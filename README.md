@@ -7,7 +7,7 @@
 ![Tradução](https://img.shields.io/badge/Tradu%C3%A7%C3%A3o-100%25-22c55e?style=for-the-badge)
 ![Revisão](https://img.shields.io/badge/Revis%C3%A3o-77%2C93%25-22c55e?style=for-the-badge)
 ![Acesso](https://img.shields.io/badge/Acesso-Gratuito-15803d?style=for-the-badge)
-![Meta](https://img.shields.io/badge/Meta-Natal%202026-15803d?style=for-the-badge)
+![Presente de Natal](https://img.shields.io/badge/Presentinho_de-Natal-15803d?style=for-the-badge)
 
 </div>
 
@@ -35,7 +35,7 @@ Decidi desenvolver minha própria versão. Sem equipe, sem financiamento coletiv
 
 A tradução dos textos foi concluída. Atualmente, estou trabalhando na revisão dos diálogos e na preparação dos arquivos para os testes dentro do jogo.
 
-A intenção é disponibilizar a tradução como presente de Natal para a comunidade brasileira, desde que os testes ocorram conforme o esperado.
+Esse projeto é um presentinho de Natal para a comunidade brasileira. A tradução será disponibilizada gratuitamente assim que estiver pronta, sem precisar esperar até o dia 25.
 
 ## Sobre a tradução
 

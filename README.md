@@ -5,7 +5,7 @@
 ![Plataforma](https://img.shields.io/badge/Plataforma-Nintendo%203DS-24292f?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-PT--BR-15803d?style=for-the-badge)
 ![Tradução](https://img.shields.io/badge/Tradu%C3%A7%C3%A3o-100%25-22c55e?style=for-the-badge)
-![Revisão](https://img.shields.io/badge/Revis%C3%A3o-77%2C93%25-22c55e?style=for-the-badge)
+![Revisão](https://img.shields.io/badge/Revis%C3%A3o-100%25-22c55e?style=for-the-badge)
 ![Acesso](https://img.shields.io/badge/Acesso-Gratuito-15803d?style=for-the-badge)
 ![Presente de Natal](https://img.shields.io/badge/Presentinho_de-Natal-15803d?style=for-the-badge)
 
@@ -27,15 +27,15 @@ Decidi desenvolver minha própria versão. Sem equipe, sem financiamento coletiv
 
 <div align="center">
 
-![Progresso da tradução: 100% dos textos traduzidos, 77,93% de revisão geral e 13,62% de revisão dos diálogos. Testes pendentes.](assets/progresso.svg)
+![Progresso da tradução: 100% da tradução, revisão e validação estrutural. Primeiros testes no Azahar realizados com sucesso.](assets/progresso.svg)
 
 </div>
 
-**Última atualização: 11/12/2026 às 23h24.**
+**Última atualização: 12/12/2026.**
 
-A tradução dos textos foi concluída. Atualmente, estou trabalhando na revisão dos diálogos e na preparação dos arquivos para os testes dentro do jogo.
+A tradução e a revisão dos textos estão concluídas. O mod já está funcionando no Azahar, e os primeiros testes de menus e diálogos foram bem-sucedidos. Se encontrar algum erro durante a aventura, pode avisar pela seção Issues.
 
-Esse projeto é um presentinho de Natal para a comunidade brasileira. A tradução será disponibilizada gratuitamente assim que estiver pronta, sem precisar esperar até o dia 25.
+Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa esperar até o dia 25 para jogar.
 
 ## Sobre a tradução
 
@@ -46,8 +46,8 @@ Desse total:
 | Registros | Quantidade |
 |---|---:|
 | Traduzidos (incluindo revisados) | 32.780 |
-| Marcados como revisados | 25.545 |
-| Aguardando revisão | 7.235 |
+| Marcados como revisados | 32.780 |
+| Aguardando revisão | 0 |
 | Preservados intencionalmente | 11.262 |
 | Aguardando tradução | 0 |
 
@@ -70,8 +70,6 @@ Algumas expressões precisaram ser adaptadas para fazer sentido em português, p
 
 Até as rimas da Equipe Skull receberam atenção para que continuassem fazendo sentido em português.
 
-Os exemplos estão acentuados para facilitar a leitura. A compatibilidade dos caracteres especiais ainda precisa ser testada.
-
 Os nomes originais dos Pokémon, a história e as características dos personagens foram preservados.
 
 ## Desenvolvimento
@@ -80,7 +78,7 @@ Utilizei Python e engenharia reversa para desenvolver as ferramentas responsáve
 
 Também utilizei o OpenAI Codex durante a programação, tradução e revisão. Não vejo motivo para esconder isso.
 
-O projeto possui glossários, regras editoriais, validação de caracteres, controle de progresso por registro e verificações estruturais dos arquivos reconstruídos.
+O projeto possui glossários, regras editoriais, controle de progresso por registro e verificações estruturais dos arquivos reconstruídos.
 
 ## Código aberto
 
@@ -101,13 +99,18 @@ Não vejo sentido em fazer outra pessoa passar pelas mesmas dificuldades que tiv
 | Emulador | Azahar |
 | Formato | ROMFS |
 
-A compatibilidade definitiva ainda depende dos testes de execução.
+Os primeiros testes no Azahar foram bem-sucedidos. A campanha inteira ainda não foi testada.
 
 ## Download
 
-A tradução ainda não foi publicada.
+Os downloads da tradução e das ferramentas ficam na seção [Releases](https://github.com/xQualy/POKEMON-SUN-PTBR/releases) deste repositório.
 
-Quando estiver pronta, será disponibilizada gratuitamente na seção [Releases](https://github.com/xQualy/POKEMON-SUN-PTBR/releases) deste repositório.
+Para instalar no Azahar:
+
+1. Baixe o ZIP da tradução na seção Releases.
+2. Abra a pasta de mods do Pokémon Sun pelo emulador.
+3. Extraia a pasta `romfs` diretamente nesse diretório.
+4. Inicie o jogo com o idioma English selecionado.
 
 Não será necessário fazer doações, assinaturas ou pagamentos para ter acesso.
 
@@ -121,4 +124,4 @@ Nenhuma ROM completa será disponibilizada. É necessário possuir uma cópia do
 
 Desenvolvido por **xQualy**.
 
-De fã para fã, sem condições.
+De fã para fã, sem condições. Se utilizar ou divulgar a tradução ou as ferramentas, dê os devidos créditos a xQualy e indique este repositório.

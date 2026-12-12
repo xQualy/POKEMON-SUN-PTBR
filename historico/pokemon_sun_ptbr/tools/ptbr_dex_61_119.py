@@ -1,0 +1,38 @@
+from story_batch import put
+from workbench import read,bank_path,apply
+from text_codec import make_branch
+from ptbr_dex import dex
+dex(r'''61 Embora possa viver em terra firme, prefere ficar na água, onde tem menos inimigos naturais.|Percorre a terra em busca de Pokémon insetos. Depois, leva-os para debaixo da água, onde pode comer em seguranca.
+62 Os Poliwrath de Alola sao excelentes no nado peito. Muitas criancas aprendem a nadar imitando Poliwrath.|Praticamente nao tem gordura corporal. É puro músculo, o que o torna pesado e o obriga a aperfeicoar seu nado.
+63 Dorme 18 horas por dia. Mesmo dormindo, teletransporta-se para a copa das árvores, onde colhe e come frutas.|Pode se teletransportar para um lugar seguro enquanto dorme. Ao acordar, porém, entra em panico por nao saber onde está.
+64 Segundo uma teoria, este Pokémon era um menino que, sem controle sobre seus poderes psíquicos, acabou se transformando.|A presenca de Kadabra enche telas de TV e monitores de sombras sinistras que trazem má sorte.
+65 Dizem que seu QI chega a cerca de 5.000. O excesso de poder psicocinético causa dor de cabeca em quem está por perto.|Suas células cerebrais se multiplicam até o fim da vida. Quanto mais velho o Alakazam, maior a cabeca.
+66 Adora se exercitar. Ao contemplar os músculos que crescem dia após dia, dedica-se cada vez mais aos treinos.|Com sua forca sobre-humana, arremessa cem pessoas de uma só vez. Ganhou essa forca levantando Graveler todos os dias.
+67 Os treinos constantes lhe deram uma forca tremenda, que usa para ajudar as pessoas em seus trabalhos.|Ajuda de bom grado nas tarefas pesadas, pois sabe que sao um ótimo treino para seus músculos.
+68 Seus socos têm a potência de megatons e mandam os adversários voando para além do horizonte.|Ergue cargas pesadas com facilidade, até caminhoes basculantes. Mas os dedos desajeitados o impedem de fazer trabalhos de precisao.
+72 Mesmo desidratados e caídos na praia, muitos ainda estao vivos. Basta mergulhá-los na água para que se recuperem.|Flutua em águas rasas, perto das praias. Se receber uma mordida ou uma picada de seus tentáculos tóxicos, corra para o hospital.
+73 Em geral, tem 80 tentáculos venenosos. Quanto mais velho fica, menos tentáculos lhe restam.|Sao raros, mas, quando aparecem em grande número, todos os Pokémon peixes somem das águas ao redor.
+74 Seu corpo redondo é fácil de pegar, mas é duro e pesado. É perigoso brincar com eles como se fossem bolas de neve.|Há muitos à beira de qualquer estrada. Um estudioso com tempo de sobra chegou a contar cem em uma única rota.
+75 Adora pedras cobertas de musgo. Pode devorar uma tonelada por dia, mastigando com grande barulho.|Como anda devagar, prefere se encolher e rolar. Com impulso suficiente, pode passar de 60 milhas por hora.
+76 Seu corpo resiste a explosoes de dinamite sem um arranhao sequer, mas ele detesta chuva e umidade.|Uma vez por ano, troca de casca. A casca antiga se incorpora ao solo e o enriquece, por isso os agricultores a recolhem.
+79 Sua longa cauda se parte com frequência. Como quase nao sente dor e a cauda volta a crescer, Slowpoke nem liga.|Na cozinha caseira de Alola, é costume secar caudas de Slowpoke e cozinhá-las em fogo baixo num ensopado salgado.
+80 Fica distraído olhando o mar. Com o veneno de Shellder circulando pelo corpo, fica ainda mais alheio a tudo.|Quando Shellder morde sua cauda com forca, Slowbro tem uma ideia brilhante... e logo depois se esquece dela.
+81 Reúnem-se onde há eletricidade. Podem ser vistos agarrados às torres de aco que sustentam as linhas de transmissao.|Flutua emitindo ondas eletromagnéticas. Quem o toca enquanto se alimenta de eletricidade leva um choque no corpo todo.
+82 Quando três Magnemite se unem, seus cérebros também viram um só. Isso nao os torna três vezes mais inteligentes.|Tem cerca de três vezes a potência elétrica de Magnemite. Por alguma razao, surge em bandos quando há muitas manchas solares.
+88 Alimenta-se sobretudo de resíduos viscosos das fábricas. Sua populacao vem diminuindo nos últimos anos.|Nasceu do lodo transformado por raios X vindos da lua. Morre se a quantidade de germes em seu corpo diminuir.
+89 O mau cheiro que exala faz qualquer um torcer o nariz. Mesmo assim, há fas de Muk que consideram isso uma qualidade.|Com as recentes melhorias no meio ambiente, quase nao se vê mais este Pokémon. Há quem tema que um dia seja extinto.
+90 Sua concha é mais dura que diamante. Antigamente, as pessoas usavam essas conchas para fazer escudos.|Está sempre com a língua de fora. Usa-a com grande destreza para cavar a areia do fundo do mar em busca de alimento.
+91 Nem uma bomba consegue partir sua dura concha. O que há lá dentro ainda é um mistério.|Nas tumbas de antigas tribos de cacadores, acharam muitas lancas com pontas feitas de espinhos caídos da concha deste Pokémon.
+92 Se uma luz estranha piscar num prédio abandonado, é sinal de que há um Gastly à espreita.|Mal dá para ver Gastly, mas, quando está por perto, um leve cheiro adocicado paira no ar.
+93 Ataca humanos na escuridao total. Quem recebe uma lambida de sua língua gelada enfraquece a cada dia até morrer.|Teme a luz e adora a escuridao. Talvez esteja à beira da extincao nas cidades que ficam muito iluminadas à noite.
+94 Sentiu um calafrio repentino? É sinal de que um Gengar se aproxima. Nao há como escapar. Desista.|Parece querer companhia para viajar. Como já foi humano, tenta conseguir um companheiro tirando a vida de outros humanos.
+96 Este Pokémon se alimenta de sonhos. Acredita-se que tenha ancestrais em comum com Munna e Musharna.|Acha deliciosos os sonhos divertidos. Pode mostrar às pessoas de quem se torna amigo os sonhos mais gostosos que já comeu.
+97 Apesar de ser extremamente perigoso, é considerado um salvador por quem precisa de uma boa noite de sono.|Por hábito, adormece quem encontra e prova seus sonhos. Se a pessoa estiver tendo um sonho bom, leva-a embora.
+102 Seus seis ovos se comunicam por telepatia. Acredita-se que tenha genes de plantas e de outras espécies.|Seis juntos formam um Pokémon completo. Crabrawler costuma cacá-lo, mas ele o afugenta com a psicocinese.
+103 Cada cabeca tem vontade própria. Elas discutem seus planos por telepatia até chegarem a uma decisao em conjunto.|Na hora certa, uma de suas três cabecas cai. Em pouco tempo, a cabeca caída se desenvolve e vira um Exeggcute.
+104 Chora alto quando pensa na mae que morreu. Ao ouvir seu choro, Mandibuzz ataca do alto.|Usa na cabeca o cranio da mae falecida. Dizem que evolui quando aprende a lidar com a dor de perdê-la.
+105 Antes era fraco e tímido. Ao evoluir, torna-se violento e passa a usar ossos como armas.|Busca vinganca contra Mandibuzz, seu inimigo natural. Atira ossos como bumerangues para tentar derrubá-lo.
+113 Os ovos que Chansey poe sao ricos em nutrientes e estao entre os alimentos favoritos de muitos Pokémon.|Além de correrem muito, sao poucos. Quem encontra um desses Pokémon tem muita sorte.
+115 O amor materno de Kangaskhan é tao profundo que ela arrisca a vida para proteger o filhote.|O filhote que vive em sua bolsa vai embora após cerca de três anos. É a única vez que se ouve a mae chorar desesperadamente.
+118 Quando o tempo esquenta, formam grupos e nadam rio acima. É uma imagem poética que anuncia a chegada da primavera.|Fascinados pelo longo chifre e pelas belas nadadeiras, muitos Treinadores excêntricos criam Goldeen e só Goldeen.
+119 Quando esfria, todo o corpo adquire um tom vermelho intenso. É uma imagem poética que anuncia a chegada do outono.|Os Treinadores apaixonados por Seaking se dividem entre fas do chifre e fas das nadadeiras. Os dois grupos nao se dao bem.''')

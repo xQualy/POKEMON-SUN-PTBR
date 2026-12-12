@@ -1,0 +1,33 @@
+Pokémon Sun — Tradução PT-BR
+
+Desenvolvido por xQualy.
+
+Este projeto foi feito de fã para fã e é disponibilizado gratuitamente para toda a comunidade brasileira.
+
+Caso utilize, modifique, divulgue ou reaproveite a tradução ou as ferramentas deste projeto, lembre-se de dar os devidos créditos ao autor e indicar o repositório original.
+
+Créditos: xQualy
+
+GitHub: https://github.com/xQualy/POKEMON-SUN-PTBR
+
+Boa aventura em Alola!
+
+Ferramentas da versão 1.0.0
+
+A pasta pokemon_sun_ptbr contém a versão final acentuada com Português no menu.
+Use Python 3.11 ou superior. Execute os comandos na raiz extraída do source.zip.
+
+1. Forneça os dois arquivos de texto originais da sua cópia de Pokémon Sun (USA):
+   pokemon_sun_textos/romfs/a/0/3/2
+   pokemon_sun_textos/romfs/a/0/4/2
+2. Para consultar os textos decodificados, crie a pasta pokemon_sun_textos/decoded e execute:
+   python pokemon_sun_textos/tools/decode_text.py pokemon_sun_textos/romfs/a/0/3/2 pokemon_sun_textos/decoded/game_text.json
+   python pokemon_sun_textos/tools/decode_text.py pokemon_sun_textos/romfs/a/0/4/2 pokemon_sun_textos/decoded/story_text.json
+3. Edite o campo target em pokemon_sun_ptbr/translations. Preserve IDs, nomes, comandos, parâmetros e quebras de linha. Consulte os glossários. A edição final usa acentos em NFC e o banco game_text/0051_00, ID 8, contém o rótulo Português.
+4. Valide e compile:
+   python pokemon_sun_ptbr/tools/build_mod.py --mode release --validate-only
+   python pokemon_sun_ptbr/tools/build_mod.py --mode release
+5. Para gerar o ZIP do mod, execute python pokemon_sun_ptbr/tools/build_mod.py --mode release --package
+6. A saída fica em pokemon_sun_ptbr/release_build/romfs. Compare os hashes do relatório com SHA256.txt.
+
+Os scripts de elaboração e as referências históricas em historico são opcionais. Alguns dependem de etapas intermediárias e dicionários externos. Não execute os lotes antigos sobre os textos finais. A compilação acima dispensa essas etapas, a ROM completa e os dicionários.

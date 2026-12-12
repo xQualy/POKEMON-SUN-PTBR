@@ -1,0 +1,5 @@
+from story_batch import put
+from workbench import read,bank_path,apply
+from text_codec import make_branch
+from ptbr_series import series
+series(83,r'''0 Escolha um Pokémon.|Registrar este Pokémon no direcional +?|Aperte Y ou A para descer deste Pokémon|Nao dá para chamar este Pokémon aqui.|Nao há espaco para chamar este Pokémon.|Nao dá para descer deste Pokémon aqui.|Nao há espaco para descer deste Pokémon.|A investida de Tauros quebra rochas.|Stoutland fareja itens enterrados.|Machamp move rochas pesadas.|Mudsdale corre por terrenos rochosos.|Com Lapras, você pode pescar na água.|A investida de Sharpedo quebra rochas.|Charizard leva você voando a outros lugares.|Há ondulacoes na água...\nQuer montar em um Pokémon de Montaria?|Nao dá para descer deste Pokémon de\nMontaria aqui.|Nao há espaco para descer deste Pokémon\nde Montaria aqui.|Nao dá para chamar este Pokémon de Montaria aqui.|Nao há espaco para chamar este Pokémon\nde Montaria aqui.|Nao dá para chamar este Pokémon de Montaria agora.|Nao dá para chamar Charizard agora.|Em que Pokémon de Montaria deseja montar?\nAperte X para ver o que cada Pokémon faz.''')

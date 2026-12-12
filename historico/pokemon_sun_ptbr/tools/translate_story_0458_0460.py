@@ -1,0 +1,42 @@
+from story_batch import put
+put(458,{
+0:r'O jovem Gladio está fazendo um bom trabalho\ncomo presidente interino da fundacao.\c\nMas nao acha que seria mais apropriado\num adulto como eu assumir o cargo...?[VAR 0114(0015)]',
+1:'Você tem razao',2:'Você acha?',
+3:'Você é surpreendentemente inteligente para uma crianca![VAR 0114(0015)]',
+4:r'É por isso que odeio lidar com crianc...\c\nAh, quer dizer...\c\nAcho muito interessante conversar com criancas.[VAR 0114(0015)]',
+})
+put(459,{
+0:'Entao você veio...[VAR 0114(0013)]',
+1:r'Acho que preciso agradecer de novo por tudo\nque fez pela minha família...\c\nPrincipalmente...pela Lílian.\c\nNunca soube que ela podia sorrir daquele jeito.[VAR 0114(0013)]',
+2:r'O desejo da minha mae de chegar até Nihilego...\ne o que fez para conseguir isso...\r\nSei que ela estava completamente fora de controle.\r\nMas isso nao quer dizer que eu nao entenda.[VAR 0114(0013)]',
+3:r'Foi meu pai que comecou tudo.\c\nEle foi o primeiro a confirmar\na existência das Ultrafendas e Ultracriaturas.[VAR 0114(0013)]',
+4:r'Mas meu pai...\c\nEle desapareceu durante um experimento.\nTentando se conectar a uma Ultrafenda.\c\nSó deixou para trás um Cosmog enfraquecido\ne suas anotacoes sobre Nihilego...[VAR 0114(0013)]',
+5:r'A obsessao de Samina pelas Ultrafendas...\ne pelas Ultracriaturas...\c\nAcho que tudo isso era basicamente\num jeito de tentar chegar até ele de novo.\r\nPrecisei acreditar nisso. Para aguentar.[VAR 0114(0013)]',
+6:r'Nao é um pedido de desculpas nem nada, mas...\nEspero que aceite este companheiro.[VAR 0114(0013)]',
+8:r'E vou dar todos os discos de memória que permitem\nà sua Evolucao, Silvally, mudar de tipo...[VAR 0114(0013)]',
+9:'Você recebeu uma pilha de discos de memória!',
+10:r'Este é outro Type: Null.\nNao é o mesmo com que fugi...\c\nEle ficava no Laboratório Secreto A.\nSua própria existência era um segredo.[VAR 0114(0013)]',
+11:r'Mas acho que conheco você bem o bastante.\nAcho que posso confiar que vai mostrar o mundo a ele.[VAR 0114(0013)]',
+12:r'Hum...\c\nTalvez seja hora de eu também\nconhecer um pouco mais do mundo...\c\nE acho que vou comecar pela Liga Pokémon.\c\nOuvi dizer que Alola tem um campeao bem forte.[VAR 0114(0013)]',
+13:r'Nao consegue nem receber Type: Null?\nQuantos Pokémon você já reuniu?\c\nVocê é inacreditável...\c\nTudo bem. Volte quando puder recebê-lo.[VAR 0114(0013)]',
+})
+put(460,{
+0:r'[VAR TRNAME(0000)].\nQue bom que voltou.[VAR 0114(0016)]',
+1:r'Preciso dizer o quanto agradeco o que fez\npela senhorita Lílian e pela senhora Samina.[VAR 0114(0016)]',
+2:r'A senhorita Lílian me pediu um último favor antes de partir.\c\nEla queria que eu explicasse por que\nela e a mae precisaram ir para Kanto.[VAR 0114(0016)]',
+3:r'Veja bem...\c\nnao sabemos se foi por causa das neurotoxinas\nde Nihilego, da fusao com aquela criatura\r\nou do desgaste causado pelo Poder Z...[VAR 0114(0016)]',
+4:r'mas os danos desse episódio ao corpo e à mente\nda senhora Samina sao inegáveis.\r\nEla mal despertou desde entao.[VAR 0114(0016)]',
+5:r'Mas a senhorita Lílian encontrou uma esperanca\nnum livro que se lembrou de ter lido há muito tempo.[VAR 0114(0016)]',
+6:r'Falava de um homem chamado Bill, que inventou\no Sistema de Armazenamento Pokémon dos nossos PCs.[VAR 0114(0016)]',
+7:r'Esse inventor, que vive na regiao de Kanto,\numa vez se fundiu com um Pokémon durante\r\num experimento que aparentemente deu errado...[VAR 0114(0016)]',
+8:'Igual à Samina...',9:'Por que ele faria isso?',
+10:r'Sim, talvez existam ainda mais casos\nde pessoas se fundindo com Pokémon pelo mundo...[VAR 0114(0016)]',
+11:r'Suponho que tenha sido a mesma curiosidade\nque o levou a criar nosso sistema de armazenamento.[VAR 0114(0016)]',
+12:r'Mas os registros desse evento dizem\nque ele foi separado do Pokémon usando\r\nseu Teletransportador e um Sistema de Separacao Celular.[VAR 0114(0016)]',
+13:r'Talvez o mesmo tipo de procedimento\npossa remover do organismo da senhora Samina\r\nos últimos vestígios das toxinas da criatura.\c\nFoi com essa esperanca que a senhorita Lílian\npartiu para Kanto.[VAR 0114(0016)]',
+14:r'Sofri muito quando a senhorita Lílian\ne o jovem Gladio deixaram o Paraiso Aether...\c\nmas tenho tanto orgulho de ver\nas pessoas maravilhosas que se tornaram.[VAR 0114(0016)]',
+15:r'Até o jovem Gladio, tao protegido, contou\nque tentou remendar as próprias roupas\r\nquando seu parceiro Null as rasgou...[VAR 0114(0016)]',
+16:r'Ah! Desculpe. Você provavelmente nao\nquer ouvir esse tipo de coisa, nao é?\c\nTome, por favor, aceite isto.[VAR 0114(0016)]',
+17:r'... ... ...\c\nAh! Leve mais um também![VAR 0114(0016)]',
+18:r'Agora vou voltar ao Laboratório Secreto B\npara continuar meu trabalho.[VAR 0114(0016)]',
+})

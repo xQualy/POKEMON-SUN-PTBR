@@ -1,0 +1,40 @@
+from story_batch import put
+from workbench import read,bank_path,apply
+from text_codec import make_branch
+from ptbr_dex import dex
+dex(r'''197 Quando se irrita, seus poros secretam um suor venenoso que ele borrifa nos olhos do adversário.|A pelagem preta o camufla na escuridao. Espera o momento certo e, quando a presa aparece, ataca sua garganta e a devora.
+198 Acordam ao entardecer e levantam voo no crepúsculo. Daí vem o ditado “Volte pra casa antes que os Murkrow voem”.|É malvisto por ser símbolo de azar. Ainda assim, presenteia os Treinadores de quem gosta com objetos brilhantes.
+199 A reacao do organismo a uma mordida venenosa lhe deu a inteligência de um gênio. Tem pleno controle dos poderes psíquicos.|Sua inteligência é tao famosa que em certas regioes ainda se ouve o ditado “Na dúvida, pergunte a Slowking”.
+200 Faz de tudo para assustar as pessoas e absorver sua energia vital. Treina sem parar para aperfeicoar a arte de causar medo.|Se ouvir um choro vindo de um quarto vazio, pode ter certeza de que é uma travessura de Misdreavus.
+209 Apesar da cara intimidadora, é bem covarde. O esforco desesperado para parecer ameacador faz sucesso entre as pessoas.|Seus rosnados deixam os adversários inquietos. De temperamento tranquilo, costuma dormir metade do dia.
+210 Conta com uma mandíbula bem desenvolvida e presas pesadas para se defender. Raramente morde sem ser provocado.|Mais tímido que Snubbull, é adorado pelos jovens, que se divertem com o contraste entre seu jeito e sua aparência.
+212 Regula a temperatura com as asas. Sem elas, seu corpo metálico esquentaria tanto no calor da batalha que derreteria.|Assim que identifica um inimigo, esmaga-o sem piedade com suas pincas duras como aco.
+215 É astuto e feroz. Espera os pais saírem do ninho e entra de fininho para roubar os ovos.|Fura ovos com as garras para sugar o conteúdo. Os Criadores o consideram uma praga e o expulsam ou exterminam.
+222 Da cabeca brotam ramos de coral que se quebram facilmente, mas voltam a crescer em cerca de três dias.|Mareanie o persegue pelos ramos na cabeca. Às vezes, quebra os próprios ramos para distrair Mareanie e fugir.
+225 Embora prefiram lugares frios por natureza, os Delibird de Alola parecem suportar o calor até certo ponto.|Como tem o generoso hábito de repartir a comida com pessoas e Pokémon, vive vasculhando tudo em busca de mais alimento.
+227 As penas que perde ao crescer sao finas e afiadas. Em tempos remotos, guerreiros as usavam como espadas.|O corpo metálico é resistente, mas enferruja com facilidade. Por isso, em dias de chuva, prefere ficar quieto no ninho.
+233 Para viabilizar o desenvolvimento de outros planetas, Porygon recebeu uma atualizacao com a tecnologia mais avancada disponível.|Porygon recebeu uma nova versao para ajudar a desenvolver outros planetas. Esse sonho, porém, ainda nao se realizou.
+235 Cada Smeargle pinta obras únicas com o líquido que escorre da cauda. É assim que marca seu território.|Desenha símbolos por toda parte para marcar território. Nas cidades com muitos Smeargle, os muros ficam cobertos de grafites.
+239 Dentro de casa, usa as tomadas como mamadeiras para sugar eletricidade.|Vive brigando com os Togedemaru que tentam roubar sua eletricidade. A disputa é bem equilibrada.
+240 É comum em áreas com atividade vulcanica. Pode se empolgar tanto na hora de comer que solta chamas de 1.100 °F.|Um ceramista famoso vive com um Magby. Dizem que as chamas suaves dele rendem obras de grande qualidade.
+241 Seu leite é rico em calorias e nutrientes. Se beber demais, você pode acabar com um corpo igual ao de Miltank.|A maioria das pessoas o cria pelo leite, mas sua forca e resistência fazem dele uma ótima escolha para batalhas.
+242 Até o Pokémon mais feroz se acalma ao comer o ovo de Blissey. Dizem que esse ovo é cheio de felicidade.|Sua pelagem fofa funciona como um sensor que lhe permite perceber os sentimentos das pessoas e dos Pokémon.
+278 Seus ossos ocos o tornam ainda mais leve. Abre as asas ao vento e sobe pelos ares.|Os pescadores ficam de olho nos Wingull. Onde eles voam em círculos, o mar está cheio de Pokémon peixes.
+279 Seu bico é tao espacoso que uma crianca pequena cabe inteira dentro dele.|Os machos jovens buscam comida. Guardam o alimento no bico espacoso e o levam aos que esperam no ninho.
+283 Move-se como se patinasse na superfície da água. Costuma disputar comida com Dewpider.|Quando sente perigo, solta um líquido doce pelo alto da cabeca. As aves Pokémon detestam o gosto desse líquido.
+284 Os desenhos nas antenas parecem olhos e intimidam os inimigos. As quatro asas permitem que voe em qualquer direcao.|As asas e as antenas nao se dao bem com a umidade. Depois da chuva, vira-se para o sol para se secar.
+296 Foi trazido de outra regiao, mas hoje os Makuhita de Alola sao os mais famosos.|Todos os dias treinam juntos logo de manha. À tarde, comem e tiram uma soneca. Depois, voltam a treinar.
+297 É famoso pela forca extraordinária, mas, com a idade, passa a se dedicar mais a treinar Makuhita.|Adoram comparar sua forca descomunal. Um único tapa basta para mandar um caminhao pelos ares.
+299 O íma no nariz de Nosepass é uma bússola infalível. Por isso, é um ótimo parceiro para Treinadores em jornada.|Atrai presas com seu poderoso magnetismo. Também atrai pedacos de metal, que reúne e usa para se proteger.
+302 Louco por pedras preciosas, segue Carbink à espreita. Para seu azar, Gabite quase sempre chega primeiro.|É um Pokémon temido. Quando seus olhos de pedras preciosas ganham um brilho sinistro, dizem que Sableye vai roubar almas humanas.
+318 Cada cardume tem seu território. Ao avistar um intruso, mostram as presas e atacam sem piedade.|Ao menor cheiro de sangue, partem para o ataque em massa. Sozinhos, sao bem covardes.
+319 Persegue a presa a 75 milhas por hora e a abate com dentes capazes de triturar ferro. É conhecido como o valentao dos mares.|Sua história é triste. No passado, a barbatana dorsal era uma iguaria tao valiosa que este Pokémon sofreu com a pesca excessiva.
+320 Adora assustar as pessoas. Enche o corpo de água do mar e se diverte quicando como uma bola.|Exibe-se lancando jatos de água do mar pelas narinas acima dos olhos. Come uma tonelada inteira de Wishiwashi por dia.
+321 Os Wailord cacam em grupos. Com suas bocas enormes, conseguem engolir cardumes inteiros de Wishiwashi de uma só vez.|É popular por seu tamanho imenso. Observar Wailord é uma das atracoes turísticas favoritas em várias partes do mundo.
+324 O carvao é a fonte de energia de Torkoal. Nas montanhas onde vive, há carvao em abundancia.|Morre se o fogo dentro do casco se apagar. Quem quiser criá-lo em casa deve ter sempre algo inflamável à mao.
+327 Tropeca e cambaleia a cada passo, mas Spinda acha que está andando em linha reta.|As pintas de cada Spinda têm uma disposicao ligeiramente diferente. Há colecionadores que apreciam essas pequenas variacoes.
+328 Pode passar uma semana sem comer nada. Espera com paciência no fundo do ninho até uma presa aparecer.|Enquanto cava a areia, tritura as pedras no caminho com as enormes mandíbulas. Faz um ninho em forma de funil.
+329 Em vez de voar com as asas pouco desenvolvidas, esfrega uma na outra para atacar os inimigos com ondas ultrassonicas.|Para ajudar as asas a crescer, todos os dias dissolve muitas presas nos sucos digestivos e as engole de uma vez.
+330 O bater de suas asas soa como um canto. Quem se deixa atrair pelo som é envolvido por uma tempestade de areia e vira presa de Flygon.|Esconde-se no centro das tempestades de areia que cria. Raramente aparece onde as pessoas possam vê-lo.
+339 Seus dois bigodes funcionam como um radar sensível. Mesmo em águas barrentas, consegue localizar as presas.|É tao escorregadio e difícil de segurar que há festivais com disputas para ver quem pega mais deles com as maos.
+340 Guloso, devora tudo que se mexe. Fica à espreita em silêncio no fundo dos pantanos, à espera de uma presa.|Dizem que ver um Whiscash saltar para fora da água é sinal de que um terremoto se aproxima.''')

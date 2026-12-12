@@ -1,0 +1,62 @@
+from story_batch import put
+put(393,{
+0:r'Vai ouvir rima de primeira, pode crer! ♪\nMas o que você veio fazer? ♪[VAR 0114(0031)]',
+1:r'Mais escuro que Darkrai, que desespero! ♪\nDá um medo danado, como dar de cara com Fearow! ♪\c\nSem ninguém por perto, bate a solidao, ♪\nmas aqui na Cidade de Po eu seguro a posicao! ♪\c\nEi, manda o giro, Spinda![VAR 0114(0032)]',
+2:'Spi-spin! ♪ Spi-spi-spin! ♪',
+3:r'Escuta aqui, invasor, sem enrolacao! ♪\nEla quer dinheiro, mas nao pega nem um tostao! ♪\c\nSkull representa! Sem grana pro aluguel! ♪\nJuventude desperdicada, só festa, um escarcéu! ♪[VAR 0114(0031)]',
+4:r'O Centro Pokémon virou nosso cantinho, ♪\nmas sem pagar a luz ficou tudo escurinho! ♪\c\nPor $10, a gente dá aquela mao, ♪\ncura sua equipe antes da próxima confusao! ♪[VAR 0114(0032)]',
+5:'Fechou, mano',6:'Nao, valeu, mano',
+7:r'Nem vem, seu traste sem nocao! ♪\nQuer ajuda? Bota a grana na mao! ♪[VAR 0114(0031)]',
+8:r'Eu sabia que podia contar com você! ♪\nAgora dá pra gente se manter! ♪[VAR 0114(0031)]',
+9:r'Dinheiro dá aquela animacao! ♪\nMesmo com sua falta de educacao, ♪\r\ncuro sua equipe pra entrar em acao! ♪[VAR 0114(0032)]',
+10:r'Skull representa e nunca vai esquecer! ♪\nDessa escolha você vai se arrepender! ♪[VAR 0114(0031)]',
+11:r'Desde que a Skull comecou a cair, ♪\ntô que nem Slaking, só quero dormir! ♪[VAR 0114(0031)]',
+12:'Spi-spin! ♪',
+},preserved=(2,12))
+put(394,{
+0:r'Ah...\c\nDesculpe. Disseram que isto era uma antiguidade,\nentao quase entreguei no lugar errado...',
+1:r'Você é [VAR TRNAME(0000)], certo?\nTenho um Pokémon aqui para você.',
+2:r'Que tal abrir espaco na sua equipe\nou nas Caixas e depois voltar a falar comigo?',
+3:r'Muito obrigado!\nAgora, com licenca...',
+4:r'Pessoas como eu chamam esse Pokémon\nde Pokémon Mítico.\c\nÉ um verdadeiro tesouro, mais precioso\ndo que imagina. Foi criado há centenas de anos!',
+})
+put(395,{
+0:'Alola!',
+1:r'Aqui no nosso salao, fazemos o penteado\ne a coloracao que você quiser.',
+2:r'Liso, baguncado, curto...\nFazemos vários estilos diferentes.',
+3:r'Chanel, trancas, coques...\nFazemos vários estilos diferentes.',
+4:'Também pintamos seu cabelo da cor que quiser!',
+5:r'O que acha? Já que está aqui, que tal\nrenovar o visual antes de ir embora?',
+6:'Se mudar de ideia, é só nos avisar!',
+},preserved=(0,))
+put(397,{
+0:r'Olá, querido...\c\nTrouxe flores para você hoje.',
+1:'Hyah!',2:'Hyah! Hyah!',
+3:r'...O que acha, querido?\nSao lindas, nao sao?',
+4:r'Hyah! Hiii-yah!\nHyah! Hyah!',
+5:r'Shhh, quietinho.\c\nHá muitas outras pessoas descansando aqui.',
+6:'Hiii-yah! Hyah hyah hyah!',
+7:r'Vamos, enxugue essas lágrimas.\nJá chega de chorar, nao é? Nós dois.\c\nPodemos vir aqui e vê-lo de novo\nsempre que quisermos.\c\nE, enquanto nao nos esquecermos dele,\nele sempre estará conosco...',
+8:'Hyah...',9:'Hyah?!',
+10:r'Ah! Olá, jovem Treinador.\nDesculpe por todo o barulho dele.',
+11:'Hyah!',
+12:r'Este é o túmulo do meu marido.\nE este bobao aqui era o Pokémon dele.',
+13:'Hyah! Hyah! Hiiii-yah!',
+14:r'Foi...um acidente.\c\nMas meu marido recolheu Machamp\npara a Pokébola no momento da batida.\r\nFoi um milagre Machamp ter sobrevivido.\r\nMas meu marido...\c\nBem, desde o acidente, Machamp\nnao suporta ficar dentro de uma Pokébola.\r\nEle até jogou a própria Pokébola para longe.',
+15:'Hi-yaaaaaahhh!',
+16:r'É claro que fiquei arrasada\nquando meu marido faleceu.\c\nE houve momentos em que odiei\no outro homem, que causou o acidente.\c\nMas aquele homem...\nEle também tinha uma família. Uma esposa jovem.\c\nQuando vi o rosto dela, nao consegui\ncontinuar odiando ninguém pelo que aconteceu.',
+17:r'Ah, desculpe...\nNao era minha intencao falar tanto...',
+18:r'Obrigada por ouvir uma velha falar tanto.\c\nIsto era do meu marido, mas eu ficaria feliz\nse você pudesse usar.',
+19:r'Você também usa Pokémon de Montaria para se locomover?\c\nÉ divertido e bem prático, mas, por favor,\ntome cuidado para nao sofrer acidentes.\c\nCuide-se, jovem Treinador.',
+20:r'Por hoje é só, querido. Boa noite...\nVoltamos amanha à noite para visitar você.',
+},preserved=(1,2,4,6,8,9,11,13,15))
+put(398,{
+0:r'Este Pokémon...tem potencial acima da média...\n*boceeejo*',
+1:'...Quem é você?',
+2:r'Ninguém que me impressione a ponto de despertar.\n*boceeejo*',
+3:r'Alguém impressionante o bastante para me despertar!\n',
+4:r'Queria minha ajuda com alguma coisa?\nAh, quer que eu avalie alguns Pokémon?',
+5:r'Entao vou atualizar suas Caixas do PC.\c\nAssim, poderá avaliar seus Pokémon\nsempre que tiver acesso a um PC!',
+6:r'A funcao Avaliar foi adicionada\nàs suas Caixas do PC!',
+7:'Acho que vou sair de fininho...',
+})

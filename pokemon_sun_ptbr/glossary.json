@@ -1,0 +1,1240 @@
+{
+  "schema_version": 1,
+  "language": "pt-BR",
+  "project": "Pokémon Sun USA — localização comunitária",
+  "policy": "Termos oficiais de jogos compatíveis têm prioridade; TCG e demais mídias oficiais complementam lacunas. Origem editorial não equivale a tradução oficial. Nenhuma regra abaixo autoriza substituição cega em frases.",
+  "sources": {
+    "types_go": {
+      "kind": "official_game",
+      "url": "https://pokemongo.com/pt-BR/news/go-battle-league-tales-of-transformation?hl=pt_BR",
+      "scope": "Terminologia de tipos, formas regionais e Ultracriaturas; não importar regras de batalha de GO."
+    },
+    "types_pokemon": {
+      "kind": "official",
+      "url": "https://www.pokemon.com/br/atividades-para-imprimir/",
+      "scope": "Tipos Aço, Água, Dragão, Elétrico, Gelo, Inseto, Pedra, Psíquico, Sombrio, Terrestre, Venenoso, Voador."
+    },
+    "types_go_2": {
+      "kind": "official_game",
+      "url": "https://pokemongo.com/pt-BR/gofest/megafinale",
+      "scope": "Planta, Lutador, Fogo e Água; uso de nomes próprios preservados."
+    },
+    "status_tcg": {
+      "kind": "official_other_medium",
+      "url": "https://assets.pokemon.com/assets/cms2-pt-br/pdf/trading-card-game/rulebook/swsh11_rulebook_br.pdf",
+      "scope": "Nomenclatura Adormecido, Confuso, Envenenado, Paralisado, Queimado. Não transferir regras do TCG para Sun."
+    },
+    "type_null": {
+      "kind": "official_other_medium",
+      "url": "https://www.pokemon.com/br/pokemon-estampas-ilustradas/cartas-de-pokemon/series/sm5/115/",
+      "scope": "Type: Null = Tipo Nulo; PS."
+    },
+    "lillie": {
+      "kind": "official_other_medium",
+      "url": "https://www.pokemon.com/br/pokemon-estampas-ilustradas/cartas-de-pokemon/series/sm1/122/",
+      "scope": "Lillie = Lílian."
+    },
+    "lusamine": {
+      "kind": "official_other_medium",
+      "url": "https://www.pokemon.com/br/pokemon-estampas-ilustradas/cartas-de-pokemon/series/sm4/110",
+      "scope": "Lusamine = Samina."
+    },
+    "gladion": {
+      "kind": "official_other_medium",
+      "url": "https://www.pokemon.com/br/pokemon-estampas-ilustradas/cartas-de-pokemon/series/sm4/95/",
+      "scope": "Gladion = Gladio."
+    },
+    "wicke": {
+      "kind": "official_other_medium",
+      "url": "https://www.pokemon.com/br/pokemon-estampas-ilustradas/cartas-de-pokemon/series/sm3/127/",
+      "scope": "Wicke = Lara."
+    },
+    "skull": {
+      "kind": "official_game",
+      "url": "https://pokemongo.com/pt-BR/news/team-skull-avatar-items",
+      "scope": "Team Skull = Equipe Skull; Alola e títulos Pokémon Sun/Pokémon Moon preservados."
+    },
+    "ultra": {
+      "kind": "official_game",
+      "url": "https://pokemongo.com/pt-BR/news/ultrabeastarrival",
+      "scope": "Ultra Beast = Ultracriatura; Beast Ball = Bola Criatura; nomes das sete Ultracriaturas de Sun preservados."
+    },
+    "bank_map": {
+      "kind": "format_reference",
+      "url": "https://github.com/kwsch/pk3DS/blob/6daaca934ca2284a73ab743bf89c848c57cd9de1/pk3DS.Core/Game/TextReference.cs",
+      "scope": "Identificação dos bancos de Game Text SM, não fonte de traduções."
+    }
+  },
+  "entries": [
+    {
+      "en": "Normal",
+      "pt": "Normal",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_go"
+      ]
+    },
+    {
+      "en": "Fighting",
+      "pt": "Lutador",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_go_2"
+      ]
+    },
+    {
+      "en": "Flying",
+      "pt": "Voador",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ]
+    },
+    {
+      "en": "Poison",
+      "pt": "Venenoso",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ],
+      "note": "Para o tipo. O estado é envenenado; a substância é veneno."
+    },
+    {
+      "en": "Ground",
+      "pt": "Terrestre",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ]
+    },
+    {
+      "en": "Rock",
+      "pt": "Pedra",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ]
+    },
+    {
+      "en": "Bug",
+      "pt": "Inseto",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ]
+    },
+    {
+      "en": "Ghost",
+      "pt": "Fantasma",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_go"
+      ]
+    },
+    {
+      "en": "Steel",
+      "pt": "Aço",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ]
+    },
+    {
+      "en": "Fire",
+      "pt": "Fogo",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_go_2"
+      ]
+    },
+    {
+      "en": "Water",
+      "pt": "Água",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ]
+    },
+    {
+      "en": "Grass",
+      "pt": "Planta",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_go_2"
+      ]
+    },
+    {
+      "en": "Electric",
+      "pt": "Elétrico",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ]
+    },
+    {
+      "en": "Psychic",
+      "pt": "Psíquico",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ]
+    },
+    {
+      "en": "Ice",
+      "pt": "Gelo",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ]
+    },
+    {
+      "en": "Dragon",
+      "pt": "Dragão",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ]
+    },
+    {
+      "en": "Dark",
+      "pt": "Sombrio",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_pokemon"
+      ],
+      "note": "Não usar Noturno, nem confundir com Pokémon Sombroso de GO."
+    },
+    {
+      "en": "Fairy",
+      "pt": "Fada",
+      "category": "type",
+      "origin": "official",
+      "sources": [
+        "types_go"
+      ]
+    },
+    {
+      "en": "asleep",
+      "pt": "adormecido",
+      "category": "status",
+      "origin": "official_other_medium",
+      "sources": [
+        "status_tcg"
+      ]
+    },
+    {
+      "en": "confused",
+      "pt": "confuso",
+      "category": "status",
+      "origin": "official_other_medium",
+      "sources": [
+        "status_tcg"
+      ]
+    },
+    {
+      "en": "poisoned",
+      "pt": "envenenado",
+      "category": "status",
+      "origin": "official_other_medium",
+      "sources": [
+        "status_tcg"
+      ]
+    },
+    {
+      "en": "badly poisoned",
+      "pt": "gravemente envenenado",
+      "category": "status",
+      "origin": "editorial",
+      "note": "Distinguir o envenenamento progressivo do envenenamento comum."
+    },
+    {
+      "en": "paralyzed",
+      "pt": "paralisado",
+      "category": "status",
+      "origin": "official_other_medium",
+      "sources": [
+        "status_tcg"
+      ]
+    },
+    {
+      "en": "burned",
+      "pt": "queimado",
+      "category": "status",
+      "origin": "official_other_medium",
+      "sources": [
+        "status_tcg"
+      ]
+    },
+    {
+      "en": "frozen",
+      "pt": "congelado",
+      "category": "status",
+      "origin": "editorial"
+    },
+    {
+      "en": "fainted",
+      "pt": "desmaiou",
+      "category": "status",
+      "origin": "editorial",
+      "note": "Estado: desmaiado. Não confundir com adormecido."
+    },
+    {
+      "en": "flinch",
+      "pt": "hesitar",
+      "category": "battle",
+      "origin": "editorial",
+      "note": "Perder a ação por hesitação; não confundir com paralisia ou recuo do TCG."
+    },
+    {
+      "en": "HP",
+      "pt": "PS",
+      "category": "stat",
+      "origin": "official_other_medium",
+      "sources": [
+        "type_null"
+      ],
+      "expanded": "pontos de saúde"
+    },
+    {
+      "en": "PP",
+      "pt": "PP",
+      "category": "stat",
+      "origin": "editorial",
+      "expanded": "pontos de poder"
+    },
+    {
+      "en": "Attack",
+      "pt": "Ataque",
+      "category": "stat",
+      "origin": "editorial",
+      "short": "Atq."
+    },
+    {
+      "en": "Defense",
+      "pt": "Defesa",
+      "category": "stat",
+      "origin": "editorial",
+      "short": "Def."
+    },
+    {
+      "en": "Sp. Atk",
+      "pt": "Atq. Esp.",
+      "category": "stat",
+      "origin": "editorial",
+      "expanded": "Ataque Especial"
+    },
+    {
+      "en": "Sp. Def",
+      "pt": "Def. Esp.",
+      "category": "stat",
+      "origin": "editorial",
+      "expanded": "Defesa Especial"
+    },
+    {
+      "en": "Speed",
+      "pt": "Velocidade",
+      "category": "stat",
+      "origin": "editorial",
+      "short": "Vel."
+    },
+    {
+      "en": "accuracy",
+      "pt": "precisão",
+      "category": "battle",
+      "origin": "editorial"
+    },
+    {
+      "en": "evasiveness",
+      "pt": "evasão",
+      "category": "battle",
+      "origin": "editorial"
+    },
+    {
+      "en": "critical hit",
+      "pt": "acerto crítico",
+      "category": "battle",
+      "origin": "editorial"
+    },
+    {
+      "en": "super effective",
+      "pt": "supereficaz",
+      "category": "battle",
+      "origin": "editorial"
+    },
+    {
+      "en": "not very effective",
+      "pt": "pouco eficaz",
+      "category": "battle",
+      "origin": "editorial"
+    },
+    {
+      "en": "move",
+      "pt": "golpe",
+      "category": "mechanic",
+      "origin": "editorial",
+      "note": "Termo geral. Nem todo golpe causa dano; não substituir mecanicamente por ataque."
+    },
+    {
+      "en": "Ability",
+      "pt": "Habilidade",
+      "category": "mechanic",
+      "origin": "editorial"
+    },
+    {
+      "en": "held item",
+      "pt": "item segurado",
+      "category": "mechanic",
+      "origin": "editorial"
+    },
+    {
+      "en": "party",
+      "pt": "equipe",
+      "category": "mechanic",
+      "origin": "editorial"
+    },
+    {
+      "en": "Bag",
+      "pt": "Bolsa",
+      "category": "ui",
+      "origin": "editorial"
+    },
+    {
+      "en": "Box",
+      "pt": "Caixa",
+      "category": "ui",
+      "origin": "editorial"
+    },
+    {
+      "en": "Nature",
+      "pt": "Natureza",
+      "category": "mechanic",
+      "origin": "editorial"
+    },
+    {
+      "en": "Z-Move",
+      "pt": "Movimento Z",
+      "category": "mechanic",
+      "origin": "editorial",
+      "note": "Grafia editorial; plural Movimentos Z. Não afirmar que a decisão foi validada como nomenclatura de Sun em PT-BR."
+    },
+    {
+      "en": "Z-Crystal",
+      "pt": "Cristal Z",
+      "category": "item_class",
+      "origin": "editorial",
+      "plural": "Cristais Z"
+    },
+    {
+      "en": "Z-Ring",
+      "pt": "Pulseira Z",
+      "category": "item",
+      "origin": "editorial"
+    },
+    {
+      "en": "island challenge",
+      "pt": "desafio das ilhas",
+      "category": "mechanic",
+      "origin": "editorial"
+    },
+    {
+      "en": "trial",
+      "pt": "prova",
+      "category": "mechanic",
+      "origin": "editorial"
+    },
+    {
+      "en": "grand trial",
+      "pt": "grande prova",
+      "category": "mechanic",
+      "origin": "editorial"
+    },
+    {
+      "en": "trial captain",
+      "pt": "capitão de prova",
+      "category": "role",
+      "origin": "editorial",
+      "note": "Flexionar capitã quando a pessoa for identificada."
+    },
+    {
+      "en": "kahuna",
+      "pt": "kahuna",
+      "category": "role",
+      "origin": "preserved",
+      "note": "Título cultural preservado; o kahuna/a kahuna."
+    },
+    {
+      "en": "Totem Pokémon",
+      "pt": "Pokémon Totem",
+      "category": "mechanic",
+      "origin": "editorial"
+    },
+    {
+      "en": "Ultra Beast",
+      "pt": "Ultracriatura",
+      "category": "mechanic",
+      "origin": "official_game",
+      "sources": [
+        "ultra"
+      ],
+      "plural": "Ultracriaturas"
+    },
+    {
+      "en": "Beast Ball",
+      "pt": "Bola Criatura",
+      "category": "item",
+      "origin": "official_game",
+      "sources": [
+        "ultra"
+      ],
+      "plural": "Bolas Criatura"
+    },
+    {
+      "en": "Ultra Wormhole",
+      "pt": "Ultrafenda",
+      "category": "world",
+      "origin": "editorial"
+    },
+    {
+      "en": "Ultra Space",
+      "pt": "Ultraespaço",
+      "category": "world",
+      "origin": "editorial"
+    },
+    {
+      "en": "Rotom Dex",
+      "pt": "Rotom Dex",
+      "category": "device",
+      "origin": "preserved",
+      "note": "Nome do dispositivo preservado provisoriamente; revisar apenas com evidência oficial material."
+    },
+    {
+      "en": "Pokémon Center",
+      "pt": "Centro Pokémon",
+      "category": "location_class",
+      "origin": "editorial"
+    },
+    {
+      "en": "Pokémon League",
+      "pt": "Liga Pokémon",
+      "category": "organization",
+      "origin": "editorial"
+    },
+    {
+      "en": "Team Skull",
+      "pt": "Equipe Skull",
+      "category": "organization",
+      "origin": "official_game",
+      "sources": [
+        "skull"
+      ]
+    },
+    {
+      "en": "Aether Foundation",
+      "pt": "Fundação Aether",
+      "category": "organization",
+      "origin": "editorial"
+    },
+    {
+      "en": "Lillie",
+      "pt": "Lílian",
+      "category": "character",
+      "origin": "official_other_medium",
+      "sources": [
+        "lillie"
+      ]
+    },
+    {
+      "en": "Lusamine",
+      "pt": "Samina",
+      "category": "character",
+      "origin": "official_other_medium",
+      "sources": [
+        "lusamine"
+      ]
+    },
+    {
+      "en": "Gladion",
+      "pt": "Gladio",
+      "category": "character",
+      "origin": "official_other_medium",
+      "sources": [
+        "gladion"
+      ]
+    },
+    {
+      "en": "Wicke",
+      "pt": "Lara",
+      "category": "character",
+      "origin": "official_other_medium",
+      "sources": [
+        "wicke"
+      ]
+    },
+    {
+      "en": "Type: Null",
+      "pt": "Type: Null",
+      "category": "species",
+      "origin": "user_instruction",
+      "sources": [
+        "type_null"
+      ],
+      "note": "Preservar nome original, conforme instrução posterior; a tradução do TCG não se aplica ao mod.",
+      "rendered_pt": "Type: Null"
+    },
+    {
+      "en": "Egg",
+      "pt": "Ovo",
+      "category": "species_placeholder",
+      "origin": "editorial",
+      "note": "Entrada 0 do banco 55 não é nome de espécie."
+    },
+    {
+      "en": "Alolan",
+      "pt": "de Alola",
+      "category": "form",
+      "origin": "official_game",
+      "sources": [
+        "types_go"
+      ],
+      "note": "Forma regional após o nome: Vulpix de Alola."
+    },
+    {
+      "en": "Exp. Share",
+      "pt": "Compart. Exp.",
+      "category": "item",
+      "origin": "editorial",
+      "expanded": "Compartilhador de Experiência",
+      "note": "Artigo masculino; abreviação de interface. Não alegar equivalência oficial específica de Sun."
+    },
+    {
+      "en": "Power Construct",
+      "pt": "Agregação de Poder",
+      "category": "ability",
+      "origin": "editorial",
+      "note": "Remete à reunião das células de Zygarde; conservar o efeito específico de Sun na descrição."
+    },
+    {
+      "en": "TM",
+      "pt": "MT",
+      "category": "item_class",
+      "origin": "editorial",
+      "expanded": "Máquina Técnica",
+      "plural": "MTs",
+      "note": "Manter o número identificador. GO também usa MT, mas o mecanismo e os números são os de Sun."
+    },
+    {
+      "en": "Poké Ride",
+      "pt": "Pokémontaria",
+      "category": "mechanic",
+      "origin": "editorial"
+    },
+    {
+      "en": "Ride Pokémon",
+      "pt": "Pokémon de montaria",
+      "category": "mechanic",
+      "origin": "editorial"
+    },
+    {
+      "en": "Poké Finder",
+      "pt": "Pokévisor",
+      "category": "device",
+      "origin": "editorial",
+      "note": "Função de fotografar; não confundir com Pokédex ou com busca de Pokémon."
+    },
+    {
+      "en": "Waterium Z",
+      "pt": "Waterium Z",
+      "category": "item",
+      "origin": "preserved",
+      "note": "Nome próprio de cristal preservado; nenhum equivalente oficial confirmado na pesquisa delimitada."
+    },
+    {
+      "en": "Rockium Z",
+      "pt": "Rockium Z",
+      "category": "item",
+      "origin": "preserved",
+      "note": "Nome próprio de cristal preservado; nenhum equivalente oficial confirmado na pesquisa delimitada."
+    },
+    {
+      "en": "Grassium Z",
+      "pt": "Grassium Z",
+      "category": "item",
+      "origin": "preserved",
+      "note": "Nome próprio de cristal preservado; nenhum equivalente oficial confirmado na pesquisa delimitada."
+    },
+    {
+      "en": "Brooklet Hill",
+      "pt": "Colina Brooklet",
+      "category": "location",
+      "origin": "editorial",
+      "note": "Traduz o descritor e preserva o topônimo; não alegar nomenclatura oficial."
+    },
+    {
+      "en": "Battle Tree",
+      "pt": "Árvore de Batalha",
+      "category": "location",
+      "origin": "editorial"
+    },
+    {
+      "en": "Battle Royal",
+      "pt": "Batalha Real",
+      "category": "battle_format",
+      "origin": "editorial",
+      "note": "Modalidade de quatro participantes; preservar regras de Sun. Não usar como sinônimo de toda batalha."
+    },
+    {
+      "en": "Battle Points",
+      "pt": "Pontos de Batalha",
+      "category": "currency",
+      "origin": "editorial",
+      "note": "Decisão editorial para os menus de loja; valores e unidades de jogo preservados.",
+      "abbreviation": "PB"
+    },
+    {
+      "en": "Festival Coins",
+      "pt": "Moedas Festival",
+      "category": "currency",
+      "origin": "editorial",
+      "note": "Decisão editorial para os menus de loja; valores e unidades de jogo preservados.",
+      "abbreviation": "MF"
+    },
+    {
+      "en": "Poké Mart",
+      "pt": "Poké Mercado",
+      "category": "facility",
+      "origin": "editorial",
+      "note": "Decisão editorial para os menus de loja; valores e unidades de jogo preservados."
+    },
+    {
+      "en": "Branch Manager",
+      "pt": "Gerente de Filial",
+      "category": "title",
+      "origin": "editorial",
+      "note": "Mesmo cargo de Faba referido como Branch Chief; manter um titulo consistente.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "en": "Branch Chief",
+      "pt": "Gerente de Filial",
+      "category": "title",
+      "origin": "editorial",
+      "note": "Mesmo cargo de Faba referido como Branch Manager.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "en": "Big Mo",
+      "pt": "Mozao",
+      "category": "character_nickname",
+      "origin": "editorial",
+      "note": "Apelido humano de Molayne; escolha editorial afetiva, sem inferir parentesco a partir do apelido.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "en": "Soffy",
+      "pt": "Soffy",
+      "category": "character_nickname",
+      "origin": "editorial",
+      "note": "Apelido humano de Sophocles preservado enquanto a nomenclatura brasileira dos personagens aguarda confirmacao.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "en": "Ping Totem Pokémon 2.0",
+      "pt": "Chama-Pokémon Totem 2.0",
+      "category": "device",
+      "origin": "editorial",
+      "note": "Nome editorial da maquina que chama o Totem por meio de sons.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "en": "Elite Four",
+      "pt": "Elite dos Quatro",
+      "category": "organization",
+      "origin": "editorial",
+      "note": "Denominacao usada na apresentacao da Liga por Kukui e Hau.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "en": "Aether House",
+      "pt": "Casa Aether",
+      "category": "location",
+      "origin": "editorial",
+      "note": "Denominacao editorial da casa mantida pela Fundacao Aether.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "en": "Tapu Cocoa",
+      "pt": "Cacau Tapu",
+      "category": "drink",
+      "origin": "editorial",
+      "note": "Bebida e opcao de senha na base da Equipe Skull.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "en": "Roserade Tea",
+      "pt": "Chá Roserade",
+      "category": "drink",
+      "origin": "editorial",
+      "note": "Bebida e opcao de senha; nome Roserade inalterado.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "en": "Skull Tank",
+      "pt": "Regata Skull",
+      "category": "clothing",
+      "origin": "editorial",
+      "note": "Regata das Recrutas; manter o termo na lista de roupas.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "en": "Grunt",
+      "pt": "Recruta",
+      "category": "trainer_class",
+      "origin": "editorial",
+      "note": "Classe dos integrantes da Equipe Skull; forma comum aos dois generos.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "en": "Island Scan",
+      "pt": "Busca Insular",
+      "category": "feature",
+      "origin": "editorial",
+      "note": "Termo de servico usado nos bancos Story 362-365; manter nos menus relacionados."
+    },
+    {
+      "en": "Name Rater",
+      "pt": "Avaliador de Nomes",
+      "category": "npc_service",
+      "origin": "editorial",
+      "note": "Termo de servico usado nos bancos Story 362-365; manter nos menus relacionados."
+    },
+    {
+      "en": "Move Deleter",
+      "pt": "Apagador de Golpes",
+      "category": "npc_service",
+      "origin": "editorial",
+      "note": "Termo de servico usado nos bancos Story 362-365; manter nos menus relacionados."
+    },
+    {
+      "en": "Madam Memorial",
+      "pt": "Madame Memória",
+      "category": "npc_service",
+      "origin": "editorial",
+      "note": "Termo de servico usado nos bancos Story 362-365; manter nos menus relacionados."
+    },
+    {
+      "en": "Poké Pelago",
+      "pt": "Poké Pelago",
+      "category": "feature",
+      "origin": "editorial",
+      "note": "Escolha para a funcao das ilhas e recursos do Poké Pelago. Nao apresentada como oficial; alinhar os menus relacionados."
+    },
+    {
+      "en": "Isle Abeens",
+      "pt": "Ilha dos Feijoes",
+      "category": "location",
+      "origin": "editorial",
+      "note": "Escolha para a funcao das ilhas e recursos do Poké Pelago. Nao apresentada como oficial; alinhar os menus relacionados."
+    },
+    {
+      "en": "Isle Aplenny",
+      "pt": "Ilha da Fartura",
+      "category": "location",
+      "origin": "editorial",
+      "note": "Escolha para a funcao das ilhas e recursos do Poké Pelago. Nao apresentada como oficial; alinhar os menus relacionados."
+    },
+    {
+      "en": "Isle Aphun",
+      "pt": "Ilha da Aventura",
+      "category": "location",
+      "origin": "editorial",
+      "note": "Escolha para a funcao das ilhas e recursos do Poké Pelago. Nao apresentada como oficial; alinhar os menus relacionados."
+    },
+    {
+      "en": "Isle Evelup",
+      "pt": "Ilha do Treino",
+      "category": "location",
+      "origin": "editorial",
+      "note": "Escolha para a funcao das ilhas e recursos do Poké Pelago. Nao apresentada como oficial; alinhar os menus relacionados."
+    },
+    {
+      "en": "Isle Avue",
+      "pt": "Ilha do Descanso",
+      "category": "location",
+      "origin": "editorial",
+      "note": "Escolha para a funcao das ilhas e recursos do Poké Pelago. Nao apresentada como oficial; alinhar os menus relacionados."
+    },
+    {
+      "en": "Plain Bean",
+      "pt": "Pokéfeijao Comum",
+      "category": "food",
+      "origin": "editorial",
+      "note": "Escolha para a funcao das ilhas e recursos do Poké Pelago. Nao apresentada como oficial; alinhar os menus relacionados."
+    },
+    {
+      "en": "Patterned Bean",
+      "pt": "Pokéfeijao Estampado",
+      "category": "food",
+      "origin": "editorial",
+      "note": "Escolha para a funcao das ilhas e recursos do Poké Pelago. Nao apresentada como oficial; alinhar os menus relacionados."
+    },
+    {
+      "en": "Rainbow Bean",
+      "pt": "Pokéfeijao Arco-Íris",
+      "category": "food",
+      "origin": "editorial",
+      "note": "Escolha para a funcao das ilhas e recursos do Poké Pelago. Nao apresentada como oficial; alinhar os menus relacionados."
+    },
+    {
+      "en": "Bean Bottle",
+      "pt": "Garrafa de Pokéfeijoes",
+      "category": "feature",
+      "origin": "editorial",
+      "note": "Escolha para a funcao das ilhas e recursos do Poké Pelago. Nao apresentada como oficial; alinhar os menus relacionados."
+    },
+    {
+      "en": "Raft Hut",
+      "pt": "Cabana da Jangada",
+      "category": "location",
+      "origin": "editorial",
+      "note": "Escolha para a funcao das ilhas e recursos do Poké Pelago. Nao apresentada como oficial; alinhar os menus relacionados."
+    },
+    {
+      "en": "Battle Buffet",
+      "pt": "Bufê de Batalha",
+      "category": "location",
+      "origin": "editorial",
+      "note": "Nome editorial do restaurante com disputas por pratos; bancos 392 e 428."
+    },
+    {
+      "en": "Hidden Machines",
+      "pt": "Máquinas Ocultas",
+      "category": "mechanic",
+      "origin": "editorial",
+      "note": "Nome descritivo, abreviado MOs; usado nos bancos 403 e 404."
+    },
+    {
+      "en": "Hidden Maidens",
+      "pt": "Mocas Ocultas",
+      "category": "group",
+      "origin": "editorial",
+      "note": "Adapta o trocadilho entre o grupo e a sigla MOs de Maquinas Ocultas; banco 404."
+    },
+    {
+      "en": "Faller",
+      "pt": "Desgarrado",
+      "category": "story",
+      "origin": "editorial",
+      "note": "Termo editorial para pessoas que atravessaram Ultrafendas ou receberam muita de sua energia; flexao Desgarrada. Nao e nome de Pokemon."
+    },
+    {
+      "en": "UB Task Force",
+      "pt": "Forca-Tarefa das Ultracriaturas",
+      "category": "group",
+      "origin": "editorial",
+      "note": "Traducao descritiva da divisao da Policia Internacional."
+    },
+    {
+      "en": "normal style",
+      "pt": "estilo normal",
+      "category": "battle_style",
+      "origin": "editorial",
+      "note": "Escolha editorial do banco 423; alinhar menus correspondentes ao traduzi-los."
+    },
+    {
+      "en": "elegant style",
+      "pt": "estilo elegante",
+      "category": "battle_style",
+      "origin": "editorial",
+      "note": "Escolha editorial do banco 423; alinhar menus correspondentes ao traduzi-los."
+    },
+    {
+      "en": "girlish style",
+      "pt": "estilo feminino",
+      "category": "battle_style",
+      "origin": "editorial",
+      "note": "Escolha editorial do banco 423; alinhar menus correspondentes ao traduzi-los."
+    },
+    {
+      "en": "reverent style",
+      "pt": "estilo reverente",
+      "category": "battle_style",
+      "origin": "editorial",
+      "note": "Escolha editorial do banco 423; alinhar menus correspondentes ao traduzi-los."
+    },
+    {
+      "en": "smug style",
+      "pt": "estilo convencido",
+      "category": "battle_style",
+      "origin": "editorial",
+      "note": "Escolha editorial do banco 423; alinhar menus correspondentes ao traduzi-los."
+    },
+    {
+      "en": "left-handed style",
+      "pt": "estilo canhoto",
+      "category": "battle_style",
+      "origin": "editorial",
+      "note": "Escolha editorial do banco 423; alinhar menus correspondentes ao traduzi-los."
+    },
+    {
+      "en": "passionate style",
+      "pt": "estilo apaixonado",
+      "category": "battle_style",
+      "origin": "editorial",
+      "note": "Escolha editorial do banco 423; alinhar menus correspondentes ao traduzi-los."
+    },
+    {
+      "en": "idol style",
+      "pt": "estilo ídolo",
+      "category": "battle_style",
+      "origin": "editorial",
+      "note": "Escolha editorial do banco 423; alinhar menus correspondentes ao traduzi-los."
+    },
+    {
+      "en": "Symbiont",
+      "pt": "Symbiont",
+      "category": "ub_codename",
+      "origin": "editorial",
+      "note": "Codinome original preservado de forma consistente; nomes das especies tambem permanecem originais."
+    },
+    {
+      "en": "Absorption",
+      "pt": "Absorption",
+      "category": "ub_codename",
+      "origin": "editorial",
+      "note": "Codinome original preservado de forma consistente; nomes das especies tambem permanecem originais."
+    },
+    {
+      "en": "Beauty",
+      "pt": "Beauty",
+      "category": "ub_codename",
+      "origin": "editorial",
+      "note": "Codinome original preservado de forma consistente; nomes das especies tambem permanecem originais."
+    },
+    {
+      "en": "Lighting",
+      "pt": "Lighting",
+      "category": "ub_codename",
+      "origin": "editorial",
+      "note": "Codinome original preservado de forma consistente; nomes das especies tambem permanecem originais."
+    },
+    {
+      "en": "Blade",
+      "pt": "Blade",
+      "category": "ub_codename",
+      "origin": "editorial",
+      "note": "Codinome original preservado de forma consistente; nomes das especies tambem permanecem originais."
+    },
+    {
+      "en": "Blaster",
+      "pt": "Blaster",
+      "category": "ub_codename",
+      "origin": "editorial",
+      "note": "Codinome original preservado de forma consistente; nomes das especies tambem permanecem originais."
+    },
+    {
+      "en": "Glutton",
+      "pt": "Glutton",
+      "category": "ub_codename",
+      "origin": "editorial",
+      "note": "Codinome original preservado de forma consistente; nomes das especies tambem permanecem originais."
+    },
+    {
+      "en": "Alola Ride Show",
+      "pt": "Show de Montaria de Alola",
+      "category": "event",
+      "origin": "editorial",
+      "note": "Escolha contextual dos bancos 442-443; sem alegacao de nomenclatura oficial."
+    },
+    {
+      "en": "Alola Riding Rodeo",
+      "pt": "Rodeio de Montaria de Alola",
+      "category": "event",
+      "origin": "editorial",
+      "note": "Escolha contextual dos bancos 442-443; sem alegacao de nomenclatura oficial."
+    },
+    {
+      "en": "Alola Transit",
+      "pt": "Alola Transit",
+      "category": "organization",
+      "origin": "editorial",
+      "note": "Escolha contextual dos bancos 442-443; sem alegacao de nomenclatura oficial."
+    }
+  ],
+  "bank_plans": {
+    "source": "bank_map",
+    "35": {
+      "category": "item_descriptions",
+      "action": "translate_contextually"
+    },
+    "36": {
+      "category": "item_names",
+      "action": "translate_with_term_research"
+    },
+    "55": {
+      "category": "species_names",
+      "action": "preserve_all_species_names_exactly",
+      "expected_count": 803,
+      "overrides": {
+        "0": {
+          "en": "Egg",
+          "pt": "Ovo",
+          "origin": "editorial"
+        }
+      },
+      "note": "IDs1–802 preservados exatamente. Só Egg é traduzido como descritor Ovo. Esta ordem do usuário prevalece sobre fontes oficiais PT."
+    },
+    "67": {
+      "category": "locations",
+      "action": "translate_generic_descriptors_preserve_untranslated_proper_names"
+    },
+    "86": {
+      "category": "battle_royal_names",
+      "action": "review_entries_preserve_personal_names"
+    },
+    "87": {
+      "category": "natures",
+      "action": "translate_editorially_consistent_with_mechanics",
+      "expected_count": 26,
+      "nature_map": {
+        "Hardy": "Firme",
+        "Lonely": "Solitária",
+        "Brave": "Valente",
+        "Adamant": "Determinada",
+        "Naughty": "Travessa",
+        "Bold": "Ousada",
+        "Docile": "Dócil",
+        "Relaxed": "Relaxada",
+        "Impish": "Arteira",
+        "Lax": "Despreocupada",
+        "Timid": "Tímida",
+        "Hasty": "Apressada",
+        "Serious": "Séria",
+        "Jolly": "Alegre",
+        "Naive": "Ingênua",
+        "Modest": "Modesta",
+        "Mild": "Branda",
+        "Quiet": "Quieta",
+        "Bashful": "Envergonhada",
+        "Rash": "Imprudente",
+        "Calm": "Calma",
+        "Gentle": "Gentil",
+        "Sassy": "Atrevida",
+        "Careful": "Cuidadosa",
+        "Quirky": "Peculiar"
+      },
+      "origin": "editorial",
+      "note": "Adjetivos concordam com natureza. São escolhas editoriais, não equivalentes oficiais alegados. ID25=[~ 25] preservado."
+    },
+    "96": {
+      "category": "ability_names",
+      "action": "translate_with_term_research"
+    },
+    "99": {
+      "category": "battle_tree_names",
+      "action": "review_entries_preserve_personal_names"
+    },
+    "104": {
+      "category": "trainer_text",
+      "action": "translate_contextually"
+    },
+    "105": {
+      "category": "trainer_names",
+      "action": "review_entries_apply_verified_character_names"
+    },
+    "106": {
+      "category": "trainer_classes",
+      "action": "translate_roles_preserve_dynamic_gender"
+    },
+    "107": {
+      "category": "types",
+      "action": "exact_name_mapping_from_entries",
+      "expected_count": 18
+    },
+    "112": {
+      "category": "move_descriptions",
+      "action": "translate_without_changing_mechanics"
+    },
+    "113": {
+      "category": "move_names",
+      "action": "translate_with_term_research"
+    },
+    "114": {
+      "category": "forms",
+      "action": "translate_descriptive_form_names"
+    },
+    "116": {
+      "category": "species_classifications",
+      "action": "translate_classifications_not_species_names"
+    },
+    "119": {
+      "category": "pokedex_sun",
+      "action": "translate_contextually"
+    },
+    "120": {
+      "category": "pokedex_moon",
+      "action": "translate_contextually_even_when_other_version"
+    }
+  },
+  "preserve_proper_names": [
+    "Pokémon",
+    "Pokédex",
+    "Alola",
+    "Melemele",
+    "Akala",
+    "Ula’ula",
+    "Poni",
+    "Kukui",
+    "Hala",
+    "Guzma",
+    "Plumeria",
+    "Acerola",
+    "Kahili",
+    "Ilima",
+    "Rowlet",
+    "Dartrix",
+    "Decidueye",
+    "Litten",
+    "Torracat",
+    "Incineroar",
+    "Popplio",
+    "Brionne",
+    "Primarina",
+    "Solgaleo",
+    "Lunala",
+    "Tapu Koko",
+    "Tapu Lele",
+    "Tapu Bulu",
+    "Tapu Fini",
+    "Cosmog",
+    "Cosmoem",
+    "Silvally"
+  ],
+  "pending_material_terms": [
+    "Hau, Faba, Sophocles, Olivia, Mallow, Lana, Molayne, Nanu: confirmar nomes brasileiros estabelecidos antes de aprovar seus bancos; não presumir inexistência de tradução por ausência neste glossário.",
+    "Itens, golpes e habilidades ainda não listados exigem decisão consistente no banco de nomes antes da aprovação das descrições e falas que os mencionam."
+  ],
+  "automatic_corpus_substitutions_performed": false,
+  "pokemon_name_policy": {
+    "all_species": "preserve_original",
+    "nicknames": "preserve_original",
+    "form_names_containing_species": "preserve_original",
+    "egg": "descriptor_not_species"
+  }
+}

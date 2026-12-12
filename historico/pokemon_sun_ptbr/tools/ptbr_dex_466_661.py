@@ -1,0 +1,40 @@
+from story_batch import put
+from workbench import read,bank_path,apply
+from text_codec import make_branch
+from ptbr_dex import dex
+dex(r'''466 Encosta as pontas das caudas nos inimigos e libera uma corrente de alta tensao que os carboniza num instante.|Quando se empolga, bate no peito. A cada batida, ouve-se um trovao e chovem faíscas elétricas ao redor.
+467 Vivem em crateras vulcanicas. Pelo que se sabe, em cada vulcao vive apenas um casal de Magmortar.|Lanca pelo braco bolas de fogo a mais de 3.500 °F. Quando dispara muitas de uma vez, o braco comeca a derreter.
+470 Suas células lembram mais as de uma planta que as de um animal. Produz energia por fotossíntese sem precisar comer.|Quanto mais jovens, mais cheiram a grama fresca. Com a idade, o aroma passa a lembrar folhas caídas.
+471 Controla a temperatura do corpo à vontade. Assim, congela a umidade do ar e cria rajadas de pó de diamante.|Congela o pelo até formar pontas de gelo afiadas e se joga contra a presa.
+474 Para criar um Pokémon mais avancado, instalaram um programa extra. Parece que um defeito nele causa os movimentos estranhos.|Alteraram o programa para facilitar suas atividades em outras dimensoes, mas isso resultou em um comportamento bem estranho.
+476 Gera um campo magnético tao poderoso que os aparelhos elétricos por perto deixam de funcionar.|O corpo principal controla três unidades móveis chamadas Mininarizes, que manobra para capturar presas.
+478 Ao encontrar pessoas ou Pokémon de que gosta, congela-os e os leva para enfeitar sua toca gelada.|A alma de uma mulher perdida numa montanha nevada possuiu uma ponta de gelo e virou este Pokémon. Adora comer almas de homens.
+506 Como nao fica ganindo, é muito popular entre os Treinadores que moram em apartamentos.|O pelo comprido ao redor do rosto funciona como um radar para avaliar o estado dos adversários em batalha.
+507 O pelo preto e denso cresce sem parar. O alto custo de manter a pelagem dura bem cuidada dificulta a vida de quem o treina.|Obedece fielmente às ordens de seu dono. Porém, recusa-se a ouvir qualquer coisa que venha de alguém que nao respeita.
+508 Inteligente, dócil e valente, é um parceiro de confianca nas equipes de resgate.|De tao sensato, nao há risco de atacar pessoas. Alguns pais até confiam a ele a tarefa de cuidar dos filhos.
+524 Nasceu nas profundezas da terra. Compara-se a espécies parecidas, como Geodude e Carbink, para ver quem tem o corpo mais duro.|A cavidade hexagonal é seu ouvido. Anda em direcao aos sons que escuta. Quando eles param, entra em panico e cai.
+525 Seu cristal laranja é uma massa de energia. Um único fragmento forneceria combustível para cem caminhoes basculantes.|Explora cavernas em busca de água subterranea. Como nao se sente à vontade perto da água, toma muito cuidado ao bebê-la.
+526 As rajadas de energia que produz com a luz do sol têm um poder assustador. Porém, nao consegue dispará-las à noite nem em dias de chuva.|Conhecido pela enorme potência física, é um parceiro muito procurado por quem trabalha na construcao civil.
+546 Ao encontrar outros da espécie, gruda neles. Quando muitos se juntam, o aglomerado parece uma nuvem de tempestade.|Camas e travesseiros recheados com o algodao que Cottonee expele sao macios, fofos, leves e arejados. Sao de primeira qualidade.
+547 Pega carona no vento e entra nas casas sem ser visto. Depois de fazer uma bagunca de algodao no quarto, dá risadinhas e vai embora.|Aparece trazido pelo vento. Mas, se vier uma rajada forte, ela leva embora todo o algodao da cabeca deste Pokémon.
+548 As folhas na cabeca sao tao amargas que dao tontura, mas aliviam o cansaco, sobretudo depois de fervidas.|Com podas regulares nas folhas da cabeca, este Pokémon cresce forte e bem rechonchudo.
+549 Por mais tempo e dinheiro que se gaste para criá-lo, suas flores ficam mais bonitas quando desabrocham na natureza.|Assim que encontra um macho para ser seu parceiro, a bela flor na cabeca escurece, pende e murcha.
+551 Mergulha na areia e se move como se nadasse. É um jeito esperto de se esconder dos inimigos e manter a temperatura do corpo.|Esconde-se na areia e morde as pernas das presas que passam por cima sem perceber. Seu alimento favorito é Trapinch.
+552 Vivem em grupos pequenos. Em geral, uma fêmea lidera o grupo e os machos buscam alimento.|A membrana especial que cobre seus olhos permite que enxergue tudo ao redor com nitidez até no meio da noite.
+553 Sua visao excepcional detecta presas pequenas a mais de 30 milhas, mesmo em plena tempestade de areia.|Depois de prender a presa nas mandíbulas poderosas, gira o corpo para rasgá-la ao meio.
+564 Estudos de sua estrutura óssea indicam que era capaz de mergulhar a mais de meia milha de profundidade no oceano.|Tido como ancestral da maioria dos Pokémon tartarugas, viveu em mares quentes há cerca de cem milhoes de anos.
+565 Formou o casco resistente ao triturar e engolir as conchas duras ou os ossos de suas presas.|Ativo em terra e no mar, arrasta as presas terrestres para a água e lá acaba com elas.
+566 Ancestral de todas as aves Pokémon, Archen nao sabia voar. Deslocava-se aos saltos entre as copas das árvores.|Ao que tudo indica, nao voava, mas conseguia planar do alto das árvores para agarrar suas presas.
+567 Embora parecessem capazes de voar, preferiam correr pelo solo a uma velocidade média de cerca de 25 milhas por hora.|Cacavam em bandos. Quando um Archeops encurralava a presa, outro mergulhava sobre ela.
+568 Gostam mesmo é de lugares imundos. Em Alola, é comum vê-los fugindo de Grimer, que vem logo atrás.|Come lixo até encher a barriga. Depois, arrota um gás tóxico. Quem tiver o azar de aspirá-lo vai parar no hospital.
+569 Cuidado com o líquido venenoso que dispara pelo braco direito. Basta uma gota na pele para sentir os efeitos da toxina desconhecida.|Por um tempo, sua populacao disparou em Alola. Com a chegada de Grimer, o número de indivíduos caiu drasticamente.
+582 Nascido de uma ponta de gelo, este Pokémon cria cristais de gelo com o hálito gelado e faz nevar.|É gostoso abracá-lo e sentir seu frescor. As famílias de regioes quentes adoram este Pokémon.
+583 Nos dias quentes, seu corpo derrete. Congelá-lo de novo restaura o corpo, mas o deixa um pouco deformado.|Existe desde a Era do Gelo. Controla partículas de gelo, congela os adversários e os despedaca com uma cabecada.
+584 Cada cabeca tem um cérebro. Quando as duas concordam, atacam os inimigos soprando uma nevasca violenta.|Mesmo que perca uma das cabecas, consegue viver sem grandes problemas. Produz nuvens de neve dentro do corpo.
+587 Plana com uma membrana que lembra uma capa. A energia elétrica que espalha dá choques tanto nos amigos quanto nos inimigos.|Assa frutas e Pokémon insetos com choques elétricos para comer. Costuma fazer o ninho nos buracos que Pikipek abre nas árvores.
+594 Usa um muco especial para fechar as feridas de Pokémon machucados. O motivo desse comportamento ainda é desconhecido.|Flutuam em mar aberto. Muitos Pokémon aquáticos se reúnem ao redor de Alomomola.
+627 Arrumam briga com qualquer um. Ficam mais fortes e poderosos a cada vez que desmaiam ou se machucam.|Perfura a presa com suas garras afiadas e depois a bica. Também come frutas, mas, no fundo, é carnívoro.
+628 Valente, nao teme nada, nem a morte. Os antigos habitantes de Alola o respeitavam e o chamavam de “herói do céu”.|Acredita-se que, no passado, os humanos perturbaram seu habitat e os Braviary se uniram para revidar.
+629 Protege o traseiro rechonchudo com ossos das presas que devorou. Troca os ossos à medida que cresce.|Ainda precisa esperar que as asas crescam para poder voar. Como está na idade de brincar, anda por aí aos pulinhos.
+630 Enfeitam-se com belos adornos de ossos, supostamente para atrair machos. No entanto, nunca se encontrou um Mandibuzz macho.|Voa em círculos, de olho em Pokémon enfraquecidos. Seu alimento predileto é Cubone.
+661 É amigável e fácil de treinar. Mas, assim que entra em batalha, mostra seu lado feroz.|Quando se agita, sua temperatura pode dobrar, o que faz disparar a producao de hormonios no corpo.''')

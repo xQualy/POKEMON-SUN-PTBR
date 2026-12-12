@@ -1,0 +1,40 @@
+from story_batch import put
+from workbench import read,bank_path,apply
+from text_codec import make_branch
+from ptbr_dex import dex
+dex(r'''662 Dispara brasas pelo bico contra as presas. Depois de capturá-las, assa tudo em fogo alto antes de se fartar.|Nao tolera que outros Fletchinder entrem em seu território, que tem vários quilometros de raio.
+663 Suas presas favoritas sao Wingull e Pikipek. Ataca com um chute poderoso e as segura com firmeza nas garras.|Voa direto para a presa a quase 500 km/h. Brasas se espalham pelas frestas entre suas penas.
+674 Cresce imitando os hábitos de Pangoro, a quem admira como líder.|A folha na boca só serve para fazer pose. É tao levado que dá trabalho a Treinadores sem experiência.
+675 Tem uma forca física extraordinária. Quem quiser ser Treinador de Pangoro vai ter que conversar com ele na base dos punhos.|Pelo leve tremor da folha de bambu, prevê os movimentos do rival. Adora uma briga, mas tem bom coracao com os companheiros.
+700 Seus sensores em forma de fita emitem uma aura que acalma a presa. Assim que ela baixa a guarda, ele ataca.|Quando avista uma presa, agita os sensores em forma de fita para distraí-la. Num instante, salta sobre ela.
+703 Nasce sob altas temperaturas e pressoes nas profundezas da terra. Defende-se disparando raios da joia em seu corpo.|É um Pokémon até comum, mas seu corpo cintilante coberto de joias chama a atencao das pessoas.
+704 É o mais fraco dos Pokémon do tipo Dragao. Se a pele resseca, nao consegue respirar. Por isso, fica na sombra.|Uma membrana viscosa e cheia de germes lhe dá protecao. Quem toca nela precisa lavar muito bem as maos.
+705 Tem dificuldade em distinguir amigos de comida. Tenta derreter e comer até os melhores amigos com a maior naturalidade.|Seu muco dissolve qualquer coisa. Como nao tem dentes, borrifa muco nas presas e as suga quando já estao bem dissolvidas.
+706 É um Pokémon muito carinhoso. Se fica só, a solidao toma conta dele e lágrimas pegajosas escorrem de seus olhos.|Por ser dócil, é alvo de provocacoes. Mas quem o provoca sente toda a forca dos chifres e leva uma surra da cauda grossa.
+707 De temperamento tranquilo, tem o hábito de colecionar chaves. Entra de fininho nas casas para roubar as chaves dos moradores.|Enfia o chifre em fendas no metal para absorver íons metálicos. Por algum motivo, coleciona chaves.
+708 Sao tocos de árvore possuídos pelos espíritos de criancas que morreram na floresta. Seus gritos sao de arrepiar.|Diz a lenda que um chá feito com as folhas verdes de sua cabeca e fervido até ficar concentrado cura qualquer doenca.
+709 Dizem que devora quem ousa devastar a floresta. Trata com muito carinho as criaturas que vivem nela.|Controla outras árvores pelas raízes. Uma maldicao fatal recai sobre quem corta árvores nas florestas onde vive Trevenant.
+718 Esta é a forma de Zygarde ao reunir 50% de suas células. Elimina sem piedade todos os que se opoem a ele.|Acredita-se que vigie o ecossistema. Há rumores de que guarda dentro de si um poder ainda maior.
+722 Este Pokémon cauteloso acumula energia por meio da fotossíntese durante o dia e entra em atividade à noite.|Plana em silêncio até chegar perto dos alvos. Antes que percebam, já estao levando uma saraivada de chutes ferozes.
+723 Vaidoso, passa o tempo livre alisando as asas. Até um cisco nas penas pode preocupá-lo a ponto de impedi-lo de batalhar.|Atira penas afiadas, chamadas penas-lamina, contra inimigos ou presas. Raramente erra o alvo.
+724 Dispara penas em forma de flecha das asas com tanta precisao que pode furar uma pedrinha a mais de 90 m de distancia.|Costuma manter a calma e agir com cautela, mas entra em panico quando é pego de surpresa.
+725 Ao se limpar, acumula pelos no estomago. Ateia fogo neles e cospe chamas em ataques que variam conforme o jeito de tossir.|É difícil saber o que sente. Leva tempo para ganhar sua confianca. Prefere ficar só.
+726 Tem um sino de fogo na garganta. Sempre que cospe fogo, o sino emite um som claro e vibrante.|Suas patas dianteiras sao tao poderosas que podem dobrar uma barra de ferro ao meio com um único soco.
+727 Tem um temperamento violento e egoísta. Se nao estiver a fim de obedecer, ignora as ordens do Treinador com a maior naturalidade.|Depois de desferir socos e chutes ferozes, acaba com o rival cuspindo fogo pela regiao do umbigo.
+728 Expele fluidos corporais pelo nariz para inflar baloes que arremessa contra os inimigos. É famoso por sua dedicacao.|Sabe controlar bolhas de água. Treina com afinco para aprender a fazer bolhas bem grandes.
+729 Com muita habilidade, cria uma série de baloes de água enquanto danca e os lanca rapidamente contra os inimigos.|Tem muito carinho pelos companheiros. Quando seu Treinador está triste, faz uma danca alegre para tentar animá-lo.
+730 Controla baloes de água com seu canto. Aprende a melodia com outros da sua espécie, que a transmitem de geracao em geracao.|Sua voz é a principal arma em batalha. Para seu Treinador, nada é mais importante que cuidar da garganta dele todos os dias.
+731 Dá até 16 bicadas por segundo para abrir buracos nas árvores. Usa os buracos para guardar comida e fazer ninhos.|Alimenta-se de Frutas. Usa as sementes que sobram como municao para os ataques que dispara pela boca.
+732 Come Frutas e guarda as sementes no bico. Ao encontrar um inimigo ou uma presa, dispara todas as sementes de uma vez.|Ao curvar o bico, produz uma variedade de sons. Com tanto barulho, acaba incomodando toda a vizinhanca.
+733 Em batalha, seu bico esquenta e passa facilmente dos 100 graus Celsius. Uma bicada pode causar queimaduras graves.|O gás no interior do bico pega fogo. A explosao lanca sementes com forca suficiente para pulverizar rochedos.
+734 Morde tudo com suas presas afiadas. Veio de outra regiao e foi introduzido em Alola.|Vaga sem parar em busca de comida. Ao anoitecer, desaba de cansaco e dorme ali mesmo.
+735 Ao achar um rastro da presa, fica de tocaia com toda a paciência do mundo... Mas, ao cair da noite, já está cochilando.|Adora jantar Rattata e Raticate, mas, como tem hábitos diurnos, nunca os encontra. Sua paciência é incrível.
+736 Usa as mandíbulas fortes para raspar as árvores e sugar a seiva. Costuma viver debaixo da terra.|Costumam se reunir perto de locais frequentados por Pokémon elétricos para evitar ataques de Pokémon aves.
+737 Seu corpo armazena eletricidade. Quem vai acampar fica muito feliz em ter um por perto.|Gera eletricidade ao digerir os alimentos e armazena essa energia em sua bolsa elétrica.
+738 Voa veloz, de olho em qualquer brecha na defesa do inimigo. Concentra energia elétrica nas grandes mandíbulas e dá choques.|Produz eletricidade com um órgao elétrico no abdome. Domina os Pokémon aves com raios de energia elétrica.
+739 Protege os pontos fracos com as pincas e espera uma brecha para dar socos. Quando perde, espuma pela boca e desmaia.|Dá tantos socos que as pincas se soltam de tanto uso, mas logo crescem de novo. A pouca carne que têm é rica e saborosa.
+740 Queria chegar ao topo, mas se perdeu e foi parar numa montanha nevada. Para suportar o frio, evoluiu e ganhou pelos.|Sai distribuindo socos a esmo. Em momentos de desespero, pode arrancar as próprias pincas e dispará-las como foguetes.
+741 Bate uma asa contra a outra para criar fogo. A cada passo de sua bela danca, envolve os rivais em chamas intensas.|Este Oricorio bebeu néctar vermelho. Os passos de sua danca apaixonada fazem arder o corpo e a mente dos inimigos.
+742 Alimenta-se do néctar e do pólen das flores. Como sente auras, sabe quais flores estao prestes a se abrir.|Inúmeros Cutiefly esvoacam sobre a cabeca de pessoas com auras parecidas com as das flores.
+743 Enrola o pólen em bolinhas de vários tipos. Algumas servem de alimento e outras sao usadas em batalha.|Algumas bolinhas de pólen de Ribombee sao muito nutritivas. Às vezes, sao vendidas como suplementos.
+744 Por ser amigável, é um bom Pokémon para iniciantes. Mas seu temperamento fica mais difícil à medida que cresce.|Convive com as pessoas desde a antiguidade. Quando percebe que seu Treinador está triste, nao sai de perto dele.''')

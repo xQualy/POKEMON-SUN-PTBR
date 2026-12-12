@@ -1,0 +1,46 @@
+from story_batch import put
+from workbench import read,write,bank_path
+put(432,{
+0:'Estávamos esperando por você, [VAR TRNAME(0000)].[VAR 0114(0016)]',
+1:'[VAR TRNAME(0000)], obrigada por vir.[VAR 0114(0029)]',
+2:r'Primeiro, quero agradecer por todo o seu\ntrabalho para conter as Ultracriaturas.\c\nEm nome de toda a fundacao,\nreceba nossos mais sinceros agradecimentos.\c\nCom isso, todas as Ultracriaturas que saíram\nda Ultrafenda aberta naquele incidente\r\nforam capturadas.[VAR 0114(0016)]',
+3:r'Ah, nao, acho que nós é que\ndevemos agradecer a você...\c\nNao teríamos conseguido sem\nas Bolas Criatura que nos forneceu.[VAR 0114(0029)]',
+4:r'Sao um legado negativo da fundacao...\nFico feliz que tenham servido para algo bom.\r\nMal sei como agradecer a vocês dois...[VAR 0114(0016)]',
+5:'A nós três',6:'Nao esqueca Looker',
+7:r'Sim, o senhor Looker também ajudou\nmuito nesta missao.[VAR 0114(0029)]',
+8:r'Mas achei que tivesse saído antes de nós.\nPor que demora tanto para chegar?\c\nSei que avisei que nos encontraríamos aqui.\nSerá que aconteceu alguma coisa?[VAR 0114(0029)]',
+9:'Taihen da![VAR 0114(001F)]',
+10:r'Ora, senhor Looker!\nMesmo depois de tanto tempo...[VAR 0114(0029)]',
+11:r'Desculpe!\nSei que é um péssimo hábito, mas nao consigo evitar!\r\nE o mais importante...é um desastre![VAR 0114(001F)]',
+12:r'Imagino que seja.\nO que aconteceu para atrasar tanto?[VAR 0114(0029)]',
+13:r'Eu estava vindo para cá e passei\nna Ilha Melemele para comprar as famosas\r\ne deliciosas malasadas de presente para vocês...[VAR 0114(001F)]',
+14:r'Mas, assim que terminei a compra,\nolhei por acaso para o céu e lá...[VAR 0114(001F)]',
+15:'lá estava aquilo![VAR 0114(001F)]',
+16:r'Uma misteriosa...coisa negra cruzava\nvelozmente o céu azul e brilhante de Alola![VAR 0114(001F)]',
+17:r'Era negra e, mesmo assim, brilhava de algum jeito!\nEra...era como se refratasse a luz![VAR 0114(001F)]',
+18:r'Podia ser uma Ultracriatura!\nNao, tenho certeza! Era uma Ultracriatura![VAR 0114(001F)]',
+19:r'Mas nao pode ser...\nNao recebemos nenhum aviso da central\r\nsobre outras Ultracriaturas![VAR 0114(0029)]',
+20:r'Por favor, fiquem tranquilos.\nNao acho que fosse uma Ultracriatura.\c\nTemos cem membros da fundacao trabalhando\nem paralelo à investigacao da Polícia Internacional,\r\nvasculhando Alola em busca de Ultracriaturas.\c\nNao detectamos nenhuma além\ndas que vocês já contiveram para nós.[VAR 0114(0016)]',
+21:r'Está vendo?\nAgora devemos estar seguros.[VAR 0114(0029)]',
+22:r'E-eu acho...\c\nTalvez eu só tenha ficado ofuscado\npelo céu brilhante e reluzente de Alola...[VAR 0114(001F)]',
+23:r'Nao seria surpresa se tivesse ficado ofuscado.\nVocês todos trabalharam muito.\c\nDeve estar muito cansado, senhor Looker.[VAR 0114(0016)]',
+24:r'B-bem...sim, acho que um bom\ndescanso cairia bem...[VAR 0114(001F)]',
+25:r'E agora você pode descansar.\c\nRecebi uma mensagem da central dizendo\nque nossa licenca remunerada foi aprovada.[VAR 0114(0029)]',
+26:'Licenca remunerada?! Quer dizer...férias de verdade?![VAR 0114(001F)]',
+27:r'Estamos livres para fazer o que quisermos\naté receber novas ordens da central.\c\nEspero que aproveite essa chance\npara relaxar um pouco, senhor Looker.[VAR 0114(0029)]',
+28:r'Acho que vou ficar por aqui e conhecer\nbem a regiao de Alola.\c\nDesta vez, nao a trabalho, mas\ncomo uma turista comum, passeando.[VAR 0114(0029)]',
+29:r'Entao acho que vou comer até me fartar\nda deliciosa culinária de Alola!\c\nHá tantos restaurantes e lanchonetes\nque quero visitar!\c\nE os pratos tradicionais do Sushi High Roller\nsao absolutamente sublimes![VAR 0114(001F)]',
+30:'Sushi...High Roller?[VAR 0114(0029)]',
+31:r'Ah, nao! Esqueci completamente!\nCombinei de encontrar uma pessoa![VAR 0114(0029)]',
+32:'O quê?! Um encontro romântico?![VAR 0114(001F)]',
+33:r'N-nao! Nao é nada disso!\nVou encontrar o senhor Nanu!\c\nDevemos muito a ele por toda a ajuda![VAR 0114(0029)]',
+34:'Sim...acho que devemos.[VAR 0114(001F)]',
+35:r'Entao, com licenca...\n[VAR TRNAME(0000)], pessoal...\r\nPreciso ir agora.[VAR 0114(0029)]',
+36:r'Mas agradeco muito a todos.\nEspero que nos encontremos de novo algum dia![VAR 0114(0029)]',
+37:r'Sim, jovem [VAR TRNAME(0000)]...\nTambém devo agradecer.\c\nFoi gracas ao seu esforco que conseguimos\nmanter a chefe segura até o fim.\c\nO pessoal da central achou que você merecia\num pagamento pelo trabalho e mandou isto. Tome.[VAR 0114(001F)]',
+38:r'E agora...acho que está na hora de ir.\c\nVou ficar no motel da Ilha Melemele,\nentao passe lá quando quiser.[VAR 0114(001F)]',
+},preserved=(9,))
+p=bank_path('story_text',432)
+b=read(p)
+b['records'][9]['reason']='Expressao japonesa intencional de Looker; preservada para manter o humor e a resposta seguinte.'
+write(p,b)

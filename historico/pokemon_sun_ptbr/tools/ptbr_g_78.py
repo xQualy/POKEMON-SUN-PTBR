@@ -1,0 +1,10 @@
+from story_batch import put
+from workbench import read,bank_path,apply
+from text_codec import make_branch
+from ptbr_series import series
+series(78,r'''0 Comunicando. Aguarde...|O que desejam fazer juntos?|Quer parar de jogar?|Encerrando a conexao...|Avisando que @ vai poder escolher...|A conexao foi encerrada.\c|Esperando uma resposta...\nAguarde.|Vai comecar uma nova Batalha Individual!|Vai comecar uma nova Batalha em Dupla!|Vai comecar uma nova Batalha Real!|Vai comecar uma nova troca!|@ deixou você decidir o que\nvao fazer juntos.
+12 @ nao pode fazer uma Troca por\nconexao. A última troca por conexao ou pelo\r\nGTS foi interrompida por um erro de\r\ncomunicacao ou porque o console desligou.\c\nAguarde um pouco e tente de novo.\c|Você nao pode fazer uma Troca por conexao.\nA última troca por conexao ou pelo GTS foi\r\ninterrompida por um erro de comunicacao ou\r\nporque o console desligou.\c\nAguarde um pouco e tente de novo.\c|Nao é possível trocar agora. Para isso,\n@ precisa de pelo menos dois\r\nPokémon.\c|Nao é possível trocar agora porque nenhum\nde vocês tem pelo menos dois Pokémon.\c|Nao é possível disputar uma Batalha em Dupla.\n@ nao tem pelo menos dois Pokémon\r\nna equipe nem na Caixa.\c|Nao é possível disputar uma Batalha em Dupla.\nNenhum de vocês tem pelo menos dois Pokémon\r\nna equipe ou na Caixa.\c
+19 【Batalha por conexao (Individual)】|【Batalha por conexao (Em Dupla)】
+22 【Troca por conexao】|【Deixar a outra pessoa decidir】|@ está escolhendo...|Batalhe com outro Treinador.\nCada Treinador precisa de pelo menos um Pokémon.|Batalhe com outro Treinador.\nCada Treinador precisa de pelo menos dois Pokémon\nna equipe ou na Caixa.|Troque Pokémon com outro Treinador.\nCada Treinador precisa de pelo menos dois Pokémon.
+29 Deixe a outra pessoa escolher como quer\nse comunicar com você.|Será escolhida uma Batalha Individual, uma Batalha\nem Dupla ou uma Troca por conexao.|Troca por conexao|Batalha por conexao (Individual)|Batalha por conexao (Em Dupla)
+35 Deixar a outra pessoa decidir|Sim|Nao''')

@@ -6,6 +6,7 @@
 ![Idioma](https://img.shields.io/badge/Idioma-PT--BR-15803d?style=for-the-badge)
 ![Tradução](https://img.shields.io/badge/Tradu%C3%A7%C3%A3o-100%25-22c55e?style=for-the-badge)
 ![Revisão](https://img.shields.io/badge/Revis%C3%A3o-100%25-22c55e?style=for-the-badge)
+![Beta Test](https://img.shields.io/badge/BETA%20TEST-orange?style=for-the-badge)
 ![Acesso](https://img.shields.io/badge/Acesso-Gratuito-15803d?style=for-the-badge)
 ![Presente de Natal](https://img.shields.io/badge/Presentinho_de-Natal-15803d?style=for-the-badge)
 

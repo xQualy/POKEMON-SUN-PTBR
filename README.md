@@ -4,8 +4,8 @@
 
 ![Plataforma](https://img.shields.io/badge/Plataforma-Nintendo%203DS-24292f?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-PT--BR-15803d?style=for-the-badge)
-![Tradução](https://img.shields.io/badge/Tradu%C3%A7%C3%A3o-100%25-22c55e?style=for-the-badge)
-![Revisão](https://img.shields.io/badge/Revis%C3%A3o-100%25-22c55e?style=for-the-badge)
+![Tradução](https://img.shields.io/badge/Tradu%C3%A7%C3%A3o%20inicial-100%25-22c55e?style=for-the-badge)
+![Revisão aprofundada](https://img.shields.io/badge/Revis%C3%A3o%20aprofundada-Em%20andamento-orange?style=for-the-badge)
 ![Beta Test](https://img.shields.io/badge/BETA%20TEST-orange?style=for-the-badge)
 ![Acesso](https://img.shields.io/badge/Acesso-Gratuito-15803d?style=for-the-badge)
 ![Presente de Natal](https://img.shields.io/badge/Presentinho_de-Natal-15803d?style=for-the-badge)
@@ -28,13 +28,13 @@ Decidi desenvolver minha própria versão. Sem equipe, sem financiamento coletiv
 
 <div align="center">
 
-![Progresso da tradução: 100% da tradução, revisão e validação estrutural. Primeiros testes no Azahar realizados com sucesso.](assets/progresso.svg)
+![Progresso real: tradução inicial concluída; revisão aprofundada, localização gráfica e testes em andamento.](assets/progresso.svg)
 
 </div>
 
 **Última atualização: 12/12/2026.**
 
-A tradução e a revisão dos textos estão concluídas. O mod já está funcionando no Azahar, e os primeiros testes de menus e diálogos foram bem-sucedidos. Se encontrar algum erro durante a aventura, pode avisar pela seção Issues.
+A tradução inicial dos textos está concluída e todos os registros traduzíveis possuem revisão inicial registrada. A revisão editorial aprofundada está em andamento. Ainda não existe um percentual confiável de conclusão global, pois a cobertura dos testes e o escopo completo das correções não foram determinados. O mod já está funcionando no Azahar, e os primeiros testes de menus e diálogos foram bem-sucedidos. Se encontrar algum erro durante a aventura, pode avisar pela seção Issues.
 
 Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa esperar até o dia 25 para jogar.
 
@@ -77,7 +77,7 @@ Desse total:
 |---|---:|
 | Traduzidos (incluindo revisados) | 32.780 |
 | Marcados como revisados | 32.780 |
-| Aguardando revisão | 0 |
+| Aguardando revisão inicial | 0 |
 | Preservados intencionalmente | 11.262 |
 | Aguardando tradução | 0 |
 
@@ -120,7 +120,7 @@ Não vejo sentido em fazer outra pessoa passar pelas mesmas dificuldades que tiv
 
 ## Contribua com o projeto
 
-Mesmo com a tradução e a revisão concluídas, ainda há muito que pode ser testado durante a aventura. Conto com a ajuda da comunidade para encontrar bugs, erros de tradução, textos cortados e possíveis problemas de compatibilidade.
+Mesmo com a tradução inicial concluída, ainda há muito que pode ser testado durante a aventura. Conto com a ajuda da comunidade para encontrar bugs, erros de tradução, textos cortados e possíveis problemas de compatibilidade.
 
 - Encontrou algum problema? Abra uma [Issue](https://github.com/xQualy/POKEMON-SUN-PTBR/issues/new), informando a versão do mod, o emulador ou console utilizado e o local do jogo onde ocorreu o erro. Se possível, inclua uma imagem e os passos para reproduzi-lo.
 - Quer corrigir algum erro ou melhorar as ferramentas? Faça um fork do repositório e envie uma [Pull Request](https://github.com/xQualy/POKEMON-SUN-PTBR/pulls) explicando suas alterações.

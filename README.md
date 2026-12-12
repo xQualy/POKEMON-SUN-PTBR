@@ -88,6 +88,16 @@ Se alguém quiser estudar como os arquivos funcionam, melhorar as ferramentas ou
 
 Não vejo sentido em fazer outra pessoa passar pelas mesmas dificuldades que tive simplesmente porque decidi guardar esse conhecimento para mim.
 
+## Contribua com o projeto
+
+Mesmo com a tradução e a revisão concluídas, ainda há muito que pode ser testado durante a aventura. Conto com a ajuda da comunidade para encontrar bugs, erros de tradução, textos cortados e possíveis problemas de compatibilidade.
+
+- Encontrou algum problema? Abra uma [Issue](https://github.com/xQualy/POKEMON-SUN-PTBR/issues/new), informando a versão do mod, o emulador ou console utilizado e o local do jogo onde ocorreu o erro. Se possível, inclua uma imagem e os passos para reproduzi-lo.
+- Quer corrigir algum erro ou melhorar as ferramentas? Faça um fork do repositório e envie uma [Pull Request](https://github.com/xQualy/POKEMON-SUN-PTBR/pulls) explicando suas alterações.
+- Sugestões de melhorias na tradução também são bem-vindas.
+
+Toda contribuição é voluntária. Quero que esse projeto continue evoluindo com a ajuda de quem realmente gosta de Pokémon. Obrigado a todos que puderem ajudar!
+
 ## Compatibilidade
 
 | | |

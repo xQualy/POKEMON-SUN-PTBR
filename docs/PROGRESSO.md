@@ -38,3 +38,14 @@ Os primeiros testes no Azahar confirmaram que o mod carrega e apresenta os menus
 | Localização gráfica | Inventário pendente |
 
 Os percentuais da tradução inicial continuam válidos para o corpus publicado, não para o projeto inteiro. Não se calcula uma média entre extração, espécies, registros e testes, porque os denominadores e a natureza do trabalho são distintos. As 89 alterações não representam a quantidade total de correções necessárias.
+
+### Cobertura editorial documentada — lotes 01–06
+
+Contagem de chaves únicas (categoria, banco, subíndice, ID): 759 registros nas decisões editoriais dos lotes 02–06, 89 no patch cumulativo 01–06, interseção de 59 e união de 789. Todos pertencem aos textos gerais. Decisões sem endereço individual do lote 01 não foram contabilizadas separadamente.
+
+- 789/44.042 = 1,79% do corpus total.
+- 789/33.689 = 2,34% dos textos gerais.
+- 43.253/44.042 = 98,21% sem decisão individual documentada nestes pacotes.
+- 0/10.353 registros de história com decisão individual nos pacotes. Isso não exclui pesquisa preliminar sobre diálogos.
+
+A cobertura inclui decisões provisórias e não equivale a validação editorial final. Os 89 registros do patch estão incluídos nos 789, não devem ser somados novamente.

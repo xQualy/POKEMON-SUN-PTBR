@@ -38,6 +38,34 @@ A tradução e a revisão dos textos estão concluídas. O mod já está funcion
 
 Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa esperar até o dia 25 para jogar.
 
+## Desenvolvimento e correções
+
+A tradução está disponível em fase de testes. Este painel acompanha as melhorias identificadas durante a análise dos arquivos e a partir do retorno da comunidade.
+
+<div align="center">
+
+![Painel de desenvolvimento: etapas das correções e progresso da pesquisa terminológica.](assets/desenvolvimento.svg)
+
+</div>
+
+### Problemas conhecidos
+
+| Problema | Situação | Identificado em |
+|---|---|---|
+| Nomes de golpes divergentes da terminologia brasileira | Em pesquisa | 12/12/2026 |
+| Nomes de habilidades e itens inconsistentes | Em pesquisa | 12/12/2026 |
+| Diálogos robóticos ou pouco naturais | Em análise | 12/12/2026 |
+| Falhas de concordância de gênero | Identificado | 12/12/2026 |
+| Expressões, rimas e trocadilhos forçados | Em análise | 12/12/2026 |
+| Possíveis textos cortados ou problemas de espaçamento | Em investigação | 12/12/2026 |
+| Elementos gráficos ainda em inglês | Melhoria planejada | 12/12/2026 |
+
+As datas indicam quando os problemas foram registrados neste acompanhamento, não necessariamente quando ocorreram pela primeira vez. As etapas do painel representam o estado do trabalho; os percentuais da auditoria representam a pesquisa de golpes e habilidades, não correções já implementadas.
+
+**Última atualização:** 12/12/2026.
+
+Encontrou outro problema? Ajude abrindo uma [Issue](https://github.com/xQualy/POKEMON-SUN-PTBR/issues/new) ou enviando uma [Pull Request](https://github.com/xQualy/POKEMON-SUN-PTBR/pulls).
+
 ## Sobre a tradução
 
 O jogo possui 44.042 registros de texto distribuídos em 898 bancos.

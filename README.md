@@ -37,10 +37,6 @@ A tradução e a revisão dos textos estão concluídas. O mod já está funcion
 
 Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa esperar até o dia 25 para jogar.
 
-## Capturas de tela
-
-Capturas dos testes no Azahar serão exibidas aqui quando os arquivos estiverem disponíveis no repositório.
-
 ## Sobre a tradução
 
 O jogo possui 44.042 registros de texto distribuídos em 898 bancos.

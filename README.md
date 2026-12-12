@@ -28,7 +28,7 @@ Decidi desenvolver minha própria versão. Sem equipe, sem financiamento coletiv
 
 <div align="center">
 
-![Progresso real: tradução inicial concluída; revisão aprofundada, localização gráfica e testes em andamento.](assets/progresso.svg)
+![Progresso da tradução e da revisão aprofundada por porcentagem.](assets/progresso.svg)
 
 </div>
 
@@ -61,7 +61,7 @@ A tradução está disponível em fase de testes. Este painel acompanha as melho
 | Elementos gráficos ainda em inglês | Melhoria planejada | 12/12/2026 |
 | Erros de interpretação e omissões na Pokédex | Correções preparadas | 12/12/2026 |
 
-As datas indicam quando os problemas foram registrados neste acompanhamento, não necessariamente quando ocorreram pela primeira vez. As etapas do painel representam o estado do trabalho. Até o lote 06, foram preparadas 89 alterações editoriais, com 69 das 802 espécies parcialmente estudadas. A verificação estrutural experimental abrangeu os 44.042 registros, mas as novas alterações ainda não foram aplicadas à distribuição nem testadas dentro do jogo. Os números do levantamento terminológico inicial são mantidos como referência histórica.
+As datas indicam quando os problemas foram registrados neste acompanhamento, não necessariamente quando ocorreram pela primeira vez. As etapas do painel representam o estado do trabalho. Até o lote 06, foram preparadas 89 alterações editoriais, com 789 registros com decisões ou correções documentadas (1,79% do corpus) e 69 das 802 espécies parcialmente estudadas. A verificação estrutural experimental abrangeu os 44.042 registros, mas as novas alterações ainda não foram aplicadas à distribuição nem testadas dentro do jogo. Os números do levantamento terminológico inicial são mantidos como referência histórica.
 
 **Última atualização:** 12/12/2026.
 
@@ -73,30 +73,32 @@ O jogo possui 44.042 registros de texto distribuídos em 898 bancos.
 
 Desse total:
 
-| Registros | Quantidade |
-|---|---:|
-| Traduzidos (incluindo revisados) | 32.780 |
-| Marcados como revisados | 32.780 |
-| Aguardando revisão inicial | 0 |
-| Preservados intencionalmente | 11.262 |
-| Aguardando tradução | 0 |
+| Registros do corpus publicado | Quantidade | % dos 44.042 registros |
+|---|---:|---:|
+| Traduzidos na etapa inicial | 32.780 | 74,43% |
+| Preservados intencionalmente | 11.262 | 25,57% |
+| Aguardando tradução inicial | 0 | 0% |
+| **Total** | **44.042** | **100%** |
+
+### Revisão editorial aprofundada
+
+| Indicador | Quantidade | Cobertura |
+|---|---:|---:|
+| Registros com decisão ou correção documentada | 789 / 44.042 | 1,79% |
+| Registros ainda sem decisão individual documentada nos lotes | 43.253 / 44.042 | 98,21% |
+| Textos gerais com decisão ou correção documentada | 789 / 33.689 | 2,34% |
+| Registros da história com decisão documentada nos lotes | 0 / 10.353 | 0% |
+| Espécies parcialmente estudadas | 69 / 802 | 8,60% |
+| Correções editoriais preparadas | 89 | — |
+| Correções preparadas aplicadas ao mod publicado | 0 / 89 | 0% |
+
+A cobertura é calculada pela união dos registros identificados por categoria, banco, subíndice e ID nas decisões dos lotes 02–06 e no patch cumulativo 01–06, sem contar duplicidades. Inclui decisões provisórias e não representa a aprovação final de cada texto.
 
 [Histórico e metodologia de cálculo](docs/PROGRESSO.md)
 
 Minha preocupação durante o desenvolvimento foi evitar aquele português engessado que parece ter saído diretamente de um tradutor automático.
 
 Algumas expressões precisaram ser adaptadas para fazer sentido em português, principalmente nos diálogos mais informais.
-
-| Original | Tradução |
-|---|---|
-| A piece of cake | Mamão com açúcar |
-| Cost an arm and a leg | Custar os olhos da cara |
-| Thick as thieves | Unha e carne |
-| Took a liking to you | Foi com a sua cara |
-| Homie | Mano |
-| Big Mo | Mozão |
-| Y'know? | Tá ligado? |
-| Rack my brain | Quebrar a cabeça |
 
 Até as rimas da Equipe Skull receberam atenção para que continuassem fazendo sentido em português.
 

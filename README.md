@@ -39,21 +39,7 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 ## Capturas de tela
 
-Algumas imagens da tradução funcionando no Azahar.
-
-<div align="center">
-  <img src="assets/screenshots/01-menu-idioma.webp" alt="Menu de idioma do Pokémon Sun PT-BR" width="45%">
-  <img src="assets/screenshots/02-apresentacao-alola.webp" alt="Apresentação de Alola em português" width="45%">
-</div>
-
-<div align="center">
-  <img src="assets/screenshots/03-selecao-personagem.webp" alt="Seleção de personagem" width="45%">
-  <img src="assets/screenshots/04-dialogo-mae.webp" alt="Diálogo traduzido" width="45%">
-</div>
-
-<div align="center">
-  <img src="assets/screenshots/05-dialogo-casa.webp" alt="Diálogo em português brasileiro" width="70%">
-</div>
+Capturas dos testes no Azahar serão exibidas aqui quando os arquivos estiverem disponíveis no repositório.
 
 ## Sobre a tradução
 

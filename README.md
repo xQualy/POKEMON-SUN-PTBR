@@ -52,15 +52,16 @@ A tradução está disponível em fase de testes. Este painel acompanha as melho
 
 | Problema | Situação | Identificado em |
 |---|---|---|
-| Nomes de golpes divergentes da terminologia brasileira | Em pesquisa | 12/12/2026 |
-| Nomes de habilidades e itens inconsistentes | Em pesquisa | 12/12/2026 |
+| Nomes de golpes divergentes da terminologia brasileira | Correções preparadas | 12/12/2026 |
+| Nomes de habilidades e itens inconsistentes | Correções preparadas | 12/12/2026 |
 | Diálogos robóticos ou pouco naturais | Em análise | 12/12/2026 |
 | Falhas de concordância de gênero | Identificado | 12/12/2026 |
 | Expressões, rimas e trocadilhos forçados | Em análise | 12/12/2026 |
 | Possíveis textos cortados ou problemas de espaçamento | Em investigação | 12/12/2026 |
 | Elementos gráficos ainda em inglês | Melhoria planejada | 12/12/2026 |
+| Erros de interpretação e omissões na Pokédex | Correções preparadas | 12/12/2026 |
 
-As datas indicam quando os problemas foram registrados neste acompanhamento, não necessariamente quando ocorreram pela primeira vez. As etapas do painel representam o estado do trabalho; os percentuais da auditoria representam a pesquisa de golpes e habilidades, não correções já implementadas.
+As datas indicam quando os problemas foram registrados neste acompanhamento, não necessariamente quando ocorreram pela primeira vez. As etapas do painel representam o estado do trabalho. Até o lote 06, foram preparadas 89 alterações editoriais, com 69 das 802 espécies parcialmente estudadas. A verificação estrutural experimental abrangeu os 44.042 registros, mas as novas alterações ainda não foram aplicadas à distribuição nem testadas dentro do jogo. Os números do levantamento terminológico inicial são mantidos como referência histórica.
 
 **Última atualização:** 12/12/2026.
 

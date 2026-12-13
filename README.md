@@ -12,6 +12,12 @@
 
 </div>
 
+<div align="center">
+
+![Etapas do projeto e datas dos marcos](assets/etapas.svg)
+
+</div>
+
 Projeto independente de tradução de Pokémon Sun para Nintendo 3DS.
 
 ## Sobre o projeto

@@ -22,7 +22,12 @@
     "Reutilizar pesquisa por categoria sem dispensar avaliação contextual individual.",
     "Meta de 1300–1500 formalizações por rodada, sem inflar métricas.",
     "Priorizar a conclusão dos 983 registros restantes da fila 71.",
-    "Não implementar alterações no jogo sem validação."
+    "Não implementar alterações no jogo sem validação.",
+    "GitHub é a fonte persistente de trabalho: ler .editorial/registro.json e .editorial/acervo.json antes de cada rodada.",
+    "Gravar pesquisas, fontes, decisões individuais, validações, filas e checkpoints diretamente em .editorial/ no GitHub; não usar anexos JSON da conversa como armazenamento de trabalho.",
+    "Preservar o histórico em arquivos por rodada, com índice por endereço e checkpoint consistente. Só contabilizar uma rodada após confirmar a gravação e reler os arquivos no GitHub.",
+    "Não incluir o nome interno do método nos documentos públicos nem em arquivos de trabalho; manter nomenclatura editorial neutra.",
+    "Não confundir triagem automatizada, validação estrutural, revisão semântica individual, proposta de correção e teste em jogo."
   ],
   "formato_indice": "Chave do banco: game_text/B/0 ou story_text/B/0. Chave de grupo: rodada:decisao mais recente registrada. Valor: índices individuais ou intervalos inclusivos separados por vírgulas. Um endereço aparece apenas uma vez. Documentado não significa aprovado.",
   "indice_por_banco": {

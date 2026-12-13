@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Plataforma](https://img.shields.io/badge/Plataforma-Nintendo%203DS-24292f?style=for-the-badge)
+![Plataforma](https://img.shields.io/badge/Plataforma-Nintendo%203DS-FF0000?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-PT--BR-15803d?style=for-the-badge)
 ![Tradução](https://img.shields.io/badge/Tradu%C3%A7%C3%A3o%20inicial-100%25-22c55e?style=for-the-badge)
 ![Revisão aprofundada](https://img.shields.io/badge/Revis%C3%A3o%20aprofundada-Em%20andamento-orange?style=for-the-badge)

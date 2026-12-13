@@ -1,6 +1,6 @@
 # Progresso da tradução
 
-Atualização: **12/12/2026**. Alvo: Pokémon Sun (USA), Nintendo 3DS.
+Atualização: **13/12/2026**. Alvo: Pokémon Sun (USA), Nintendo 3DS.
 
 ## Corpus publicado e histórico
 
@@ -25,30 +25,32 @@ A tradução inicial atingiu 100% dos registros traduzíveis (32.780/32.780), de
 
 ## Ciclo atual: protocolo Grão de Areia
 
-A referência de acompanhamento é o dossiê editorial cumulativo (rodada de cruzamento integral), incluindo os pacotes históricos disponíveis. O material de pesquisa não é uma atualização do mod.
+A referência de acompanhamento é o dossiê editorial cumulativo, com os 12 lotes recuperados do arquivo editorial.zip e as versões complementares preservadas. O material de pesquisa não é uma atualização do mod.
 
 | Indicador | Valor |
 |---|---:|
-| Espécies parcialmente estudadas (acumulado informado) | 216 / 802 (26,93%) |
-| Propostas de alteração únicas no patch cumulativo 01–12 | 139 |
-| Propostas incorporadas à distribuição neste ciclo | 0 / 139 |
-| Decisões registradas no lote 11 | 507 |
-| Decisões registradas no lote 12, após complementações | 358 |
-| Registros únicos com decisão ou correção no recorte disponível | 940 |
-| Textos gerais nesse recorte | 922 |
-| Textos narrativos nesse recorte | 18 |
+| Lotes históricos recuperados | 12/12 |
+| Espécies com fichas parciais | 216 / 802 (26,93%) |
+| Propostas no patch cumulativo 01–12 | 139 |
+| Propostas adicionais da rodada 13 | 15 |
+| Registros distintos de propostas (histórico + rodada 13) | 154 |
+| Propostas incorporadas à distribuição neste ciclo | 0 / 154 |
+| Registros históricos únicos | 3.277 |
+| Textos gerais no histórico | 3.250 |
+| Textos narrativos no histórico | 27 |
+| Registros históricos + propostas inéditas da rodada 13 | 3.289 |
+| Conflitos históricos pendentes de adjudicação | 6 |
 
 ### Método e limites da cobertura editorial
 
-O recorte de 940 é a união, por (categoria, banco, subíndice, ID), das 507 decisões do lote 11, das 358 decisões da versão mais recente do lote 12 e das 139 propostas do patch cumulativo 01–12. Há sobreposição entre esses conjuntos; não se somam seus totais. O recorte inclui manutenção, pendências e correções, não somente textos aprovados.
+União por (categoria, banco, subíndice, ID) das decisões endereçadas e patches cumulativos dos lotes 01–12, incluindo versões complementares. A indexação simples e o cruzamento terminológico não contam como revisão editorial. O ZIP recebido isoladamente contém 3.249 endereços únicos; a união com as versões já preservadas totaliza 3.277. O lote 12 recebido possui 477 decisões e 129 propostas cumulativas; versões complementares elevam o patch histórico a 139. A rodada 13 possui 15 propostas, das quais 12 endereços não apareciam no histórico; a união é 3.289. Nenhum registro histórico sem endereço correspondente no corpus foi detectado e não houve inconsistências nas comparações de hashes realizadas na auditoria.
 
-- 940/44.042 = 2,13% do corpus.
-- 922/33.689 = 2,74% dos textos gerais.
-- 18/10.353 = 0,17% dos textos narrativos.
+- 3.277/44.042 = 7,44% do corpus histórico documentado.
+- 3.250/33.689 = 9,65% dos textos gerais.
+- 27/10.353 = 0,26% dos textos narrativos.
+- 3.289/44.042 = 7,47% incluindo as propostas da rodada 13.
 
-Os relatórios completos de decisões de todos os lotes antigos não estão reunidos no recorte disponível. Assim, 940 é um mínimo documentado e não a cobertura global definitiva. A contagem anterior dos lotes 01–06 era 789 registros únicos (1,79% do corpus), com 89 propostas de alteração. Não somamos 789 a 940, pois a interseção completa não é conhecida.
-
-O número acumulado de 216 espécies representa o acompanhamento histórico da pesquisa parcial, não 216 fichas integralmente aprovadas. A indexação literal do corpus e os cruzamentos terminológicos são métricas separadas; não contam como aprovação editorial.
+O indicador substitui o mínimo anterior de 940 registros. Não se somam as contagens antigas à nova união. Decisões de manutenção, pendências e correções são contabilizadas, não apenas textos aprovados. Seis divergências entre propostas históricas, referentes às frutas que reduzem EVs, foram preservadas e aguardam resolução. A rodada 13 registrou 26 IDs com evidências terminológicas, 74 descrições conferidas inicialmente e 44 lacunas triadas, sem aprovação final automática. A pesquisa parcial de 216 espécies não equivale a fichas integralmente aprovadas.
 
 ## Inventário e cruzamento terminológico
 
@@ -85,7 +87,7 @@ A pesquisa busca também evidências na Panini, anime e TCG. Não houve acesso i
 
 ## Validação e próximos passos
 
-O relatório experimental do lote 11 registra reconstrução com 123 alterações e verificação estrutural de 44.042 registros, sem teste visual em jogo. A rodada de cruzamento integral registra 139 propostas com correspondência dos textos originais e hashes dos alvos esperados; não realizou nova reconstrução GARC nem teste no emulador. Esses resultados não devem ser confundidos com a validação binária do patch atual.
+O relatório experimental do lote 11 registra reconstrução com 123 alterações e verificação estrutural de 44.042 registros, sem teste visual em jogo. O patch histórico registra 139 propostas e a rodada 13 acrescenta 15, mantidas separadamente; a auditoria de endereços e hashes não substitui uma reconstrução binária. O ciclo atual não realizou nova reconstrução GARC nem teste no emulador. Esses resultados não devem ser confundidos com a validação binária do patch atual.
 
 Os primeiros testes da versão publicada no Azahar foram bem-sucedidos segundo o histórico do projeto. Cobertura completa da campanha, console físico, localização gráfica e largura renderizada dos novos textos não foram validadas integralmente.
 

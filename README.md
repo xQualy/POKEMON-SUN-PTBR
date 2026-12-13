@@ -32,7 +32,7 @@ Decidi desenvolver minha própria versão. Sem equipe, sem financiamento coletiv
 
 </div>
 
-**Última atualização: 12/12/2026.**
+**Última atualização: 13/12/2026.**
 
 A tradução inicial dos registros traduzíveis está concluída. A versão disponível continua em **beta**: a nova revisão aprofundada ainda não foi finalizada e suas correções não foram incorporadas ao mod publicado.
 
@@ -61,11 +61,11 @@ A pesquisa passou de pequenos lotes por espécie para um inventário integral, c
 | Diálogos, concordância, rimas e trocadilhos | Revisão contextual em andamento |
 | Interface, espaçamento e elementos gráficos | Investigação e localização gráfica pendentes |
 | Pokédex | Categorias confrontadas; revisão das descrições e unidades em andamento |
-| Implementação e testes das novas correções | 139 propostas documentadas; nenhuma incorporada à distribuição neste ciclo |
+| Implementação e testes das novas correções | 154 propostas históricas e recentes; nenhuma incorporada à distribuição neste ciclo |
 
 O cruzamento com o glossário comunitário da Bulbapedia registrou 537 coincidências exatas, 370 divergências e 44 registros sem candidato. Uma divergência pode ser apenas uma variação de grafia ou de mídia; não significa automaticamente erro. A validação em fontes oficiais brasileiras e a comparação contextual ainda são necessárias.
 
-O dossiê editorial disponível registra **216 das 802 espécies parcialmente estudadas** e **139 propostas de alteração**. A contagem deduplicada dos pacotes disponíveis (decisões dos lotes 11 e 12 e patch cumulativo 01–12) demonstra pelo menos 940 registros com decisão ou correção documentada, inclusive decisões provisórias. Os relatórios completos de todos os lotes antigos não estão reunidos nesse recorte, portanto esse número é um mínimo verificável, não a cobertura global definitiva.
+O histórico dos 12 lotes foi recuperado e integrado às complementações posteriores. A união por identificador dos registros com decisões e correções dos lotes 01–12 totaliza **3.277 registros (7,44% do corpus)**, incluindo 3.250 textos gerais e 27 narrativos. Há **216 das 802 espécies parcialmente estudadas**, 139 propostas no patch cumulativo histórico e 15 propostas adicionais na rodada 13, totalizando 154 registros de alteração distintos. A rodada 13 acrescenta 12 endereços inéditos ao histórico, chegando a 3.289 registros quando suas propostas são incluídas. Seis conflitos históricos nas descrições de frutas permanecem sinalizados para revisão; nenhuma alteração foi aplicada à distribuição neste ciclo.
 
 Encontrou outro problema? Ajude abrindo uma [Issue](https://github.com/xQualy/POKEMON-SUN-PTBR/issues/new) ou enviando uma [Pull Request](https://github.com/xQualy/POKEMON-SUN-PTBR/pulls).
 
@@ -102,14 +102,15 @@ Os números representam registros ou relações, não necessariamente entidades 
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão ou correção no recorte disponível (mínimo) | 940 / 44.042 | 2,13% |
-| Textos gerais nesse recorte (mínimo) | 922 / 33.689 | 2,74% |
-| Registros narrativos nesse recorte (mínimo) | 18 / 10.353 | 0,17% |
+| Registros com decisão ou correção — lotes 01–12 | 3.277 / 44.042 | 7,44% |
+| Textos gerais — lotes 01–12 | 3.250 / 33.689 | 9,65% |
+| Registros narrativos — lotes 01–12 | 27 / 10.353 | 0,26% |
 | Espécies parcialmente estudadas (acumulado informado) | 216 / 802 | 26,93% |
-| Propostas de alteração no patch cumulativo | 139 | — |
-| Propostas incorporadas ao mod publicado neste ciclo | 0 / 139 | 0% |
+| Registros históricos + propostas inéditas da rodada 13 | 3.289 / 44.042 | 7,47% |
+| Propostas de alteração históricas e recentes | 154 (139 + 15) | — |
+| Propostas incorporadas ao mod publicado neste ciclo | 0 / 154 | 0% |
 
-O cruzamento terminológico não foi somado à cobertura editorial: localizar nomes e ocorrências não equivale a revisar o texto em contexto. O recorte editorial inclui decisões de manutenção e pendências, além de propostas de correção.
+O cruzamento terminológico não foi somado à cobertura editorial: localizar nomes e ocorrências não equivale a revisar o texto em contexto. A cobertura editorial documentada inclui decisões de manutenção e pendências, além de propostas de correção.
 
 ### Critérios de localização
 

@@ -18,6 +18,27 @@ function fromDossier(p,old,date){
  const historico=[];for(let i=old.historico[0].rodada;i<=s.ultima_rodada_documentada;i++){const t=p.estado["rodada_"+i];if(!t)throw Error("Rodada ausente: "+i);historico.push({rodada:i,documentados:t.uniao_documentada,novos:t.novos_enderecos_documentados})}
  const d={...old,atualizado_em:date,rodada:s.ultima_rodada_documentada,documentados:done,gerais:groups.game_text,narrativos:groups.story_text,frentes,historico};validate(d);return d;
 }
+function renderRoadmap(d){
+ const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+ const ms=d.marcos;if(!Array.isArray(ms)||ms.length!==6)throw Error("Marcos inválidos");
+ const p=d.documentados/d.corpus.total;
+ const shortDate=d.atualizado_em.slice(2).split("-").reverse().join("/");
+ const pct=(p*100).toFixed(2).replace(".",",")+"%";
+ const x=24,w=712,seg=w/ms.length,y=54,h=24;
+ const filled=ms.reduce((n,m)=>n+(m.estado==="concluido"?1:m.estado==="em_andamento"?p:0),0)*seg;
+ const txt=(x,y,s,size=12,color="#e6edf3",weight=400,anchor="middle")=>`<text x="${x}" y="${y}" font-size="${size}" fill="${color}" text-anchor="${anchor}" font-weight="${weight}">${esc(s)}</text>`;
+ let b=txt(24,27,"ETAPAS DO PROJETO",14,"#e6edf3",700,"start")+txt(736,27,`Revisão aprofundada: ${pct}`,12,"#a5b4fc",700,"end");
+ b+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#272b38"/><rect x="${x}" y="${y}" width="${filled.toFixed(3)}" height="${h}" rx="12" fill="url(#gradient)"/>`;
+ for(let i=1;i<ms.length;i++)b+=`<path d="M${(x+i*seg).toFixed(3)} ${y}v${h}" stroke="#0d1117" stroke-width="3"/>`;
+ ms.forEach((m,i)=>{const cx=(x+(i+.5)*seg).toFixed(2),done=m.estado==="concluido",active=m.estado==="em_andamento",color=done?"#36c9c7":active?"#9185ff":"#697586";
+ b+=`<circle cx="${cx}" cy="94" r="4" fill="${done||active?color:"none"}" stroke="${color}" stroke-width="1.5"/>`;
+ m.linhas.forEach((s,j)=>b+=txt(cx,113+j*15,s,11,done||active?"#e6edf3":"#9da7b3",600));
+ const date=done?`${m.qualificador?m.qualificador+" ":""}${m.data||"sem data"}`:active?`${shortDate} · atual.`:"Sem data";
+ b+=txt(cx,145,date,9,"#9da7b3");
+ });
+ b+=txt(380,168,"Etapas de desenvolvimento · a barra não representa uma porcentagem global",9,"#9da7b3");
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="184" viewBox="0 0 760 184" role="img" aria-labelledby="title desc"><title id="title">Etapas do projeto Pokémon Sun PT-BR</title><desc id="desc">Tradução inicial e beta concluídas; revisão aprofundada ${pct} documentada; testes e versão final pendentes.</desc><defs><linearGradient id="gradient" x1="0" x2="1" y1="0" y2="0"><stop offset="0%" stop-color="#08c5b5"/><stop offset="55%" stop-color="#2689ee"/><stop offset="100%" stop-color="#7b5cff"/></linearGradient></defs><rect x=".5" y=".5" width="759" height="183" rx="14" fill="#0d1117" stroke="#30363d"/><g font-family="Verdana,Arial,sans-serif">${b}</g></svg>\n`;
+}
 function render(d){
  validate(d);
  const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
@@ -54,5 +75,5 @@ const read=p=>readFileSync(resolve(root,p),"utf8");
 let data=JSON.parse(read("docs/progresso.json"));
 const args=process.argv.slice(2);const i=args.indexOf("--dossie");
 if(i>=0){const j=args.indexOf("--data");if(!args[i+1]||j<0||!/^\d{4}-\d{2}-\d{2}$/.test(args[j+1]||""))throw Error("Informe --dossie ARQUIVO --data AAAA-MM-DD");data=fromDossier(JSON.parse(readFileSync(args[i+1],"utf8")),data,args[j+1]);}
-const o=render(data);const files={"docs/progresso.json":JSON.stringify(data,null,2)+"\n","assets/progresso.svg":o.progress,"assets/desenvolvimento.svg":o.development,"assets/evolucao-editorial.svg":o.development,"README.md":replaceBlock(read("README.md"),"PROGRESSO",o.readmeBlock),"docs/PROGRESSO.md":replaceBlock(read("docs/PROGRESSO.md"),"PROGRESSO",o.docsBlock)};
+const o=render(data);const files={"assets/etapas.svg":renderRoadmap(data),"docs/progresso.json":JSON.stringify(data,null,2)+"\n","assets/progresso.svg":o.progress,"assets/desenvolvimento.svg":o.development,"assets/evolucao-editorial.svg":o.development,"README.md":replaceBlock(read("README.md"),"PROGRESSO",o.readmeBlock),"docs/PROGRESSO.md":replaceBlock(read("docs/PROGRESSO.md"),"PROGRESSO",o.docsBlock)};
 if(args.includes("--check")){for(const [p,s] of Object.entries(files))if(read(p)!==s)throw Error("Desatualizado: "+p);console.log("Dados, gráficos e resumos consistentes.");}else{for(const [p,s] of Object.entries(files))writeFileSync(resolve(root,p),s);console.log("Painéis regenerados. Nenhum commit realizado.");}

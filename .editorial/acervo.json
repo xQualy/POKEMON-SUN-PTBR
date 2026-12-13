@@ -18,14 +18,23 @@
     "observacao": "Inventário conferido no arquivo recebido; este JSON é apenas um catálogo, não contém o acervo integral."
   },
   "checkpoint": {
-    "ultima_rodada": 71,
+    "ultima_rodada": 72,
     "proxima_rodada": 72,
     "total": 44042,
-    "documentados": 33281,
-    "pendentes": 10761,
-    "fila_71_restante": 983,
-    "novas_formalizacoes_71": 317,
-    "aprovacoes_definitivas_71": 0
+    "enderecos_documentados": 33997,
+    "pendentes_sem_formalizacao": 10045,
+    "novas_formalizacoes_rodada": 716,
+    "manutencoes_provisorias": 178,
+    "preservacoes_tecnicas": 109,
+    "pendencias": 427,
+    "propostas_nao_liberadas": 2,
+    "aprovacoes_definitivas_rodada": 0,
+    "estado_rodada": "PARCIAL",
+    "restantes_nos_bancos_priorizados": 321,
+    "triagem_nao_formalizada": 321,
+    "meta_minima_restante": 584,
+    "documentados": 33997,
+    "pendentes": 10045
   },
   "consulta": {
     "primeiro": ".editorial/registro.json",
@@ -34,5 +43,23 @@
     "fila": "Pokemon_Sun_PTBR_Rodada_71_Fila_Preparada.json",
     "historico_cumulativo": "Dossie_Editorial_Pokemon_Sun_PTBR_Rodada_44.json",
     "regra": "Consultar por endereço de texto, preservar referências e hashes; não contabilizar triagem como formalização. Não alterar corpus nem progresso ao importar um backup."
+  },
+  "inventario_local": {
+    "referencia": ".editorial/inventario/inventario.json",
+    "resumo_indice": ".editorial/inventario/indice_resumo.json",
+    "conflitos_para_investigar": ".editorial/inventario/conflitos_candidatos.json",
+    "raiz": "ACERVO_LOCAL (diret?rio de recupera??o)",
+    "consulta": "node .operacional/acervo/query_history.mjs address game_text/112/0/337 10",
+    "observacao": "Snapshot local ampliado. O pacote hist?rico de 53 arquivos continua catalogado ? parte. O banco SQLite e os originais permanecem locais."
+  },
+  "checkpoint_historico_71": {
+    "ultima_rodada": 71,
+    "proxima_rodada": 72,
+    "total": 44042,
+    "documentados": 33281,
+    "pendentes": 10761,
+    "fila_71_restante": 983,
+    "novas_formalizacoes_71": 317,
+    "aprovacoes_definitivas_71": 0
   }
 }

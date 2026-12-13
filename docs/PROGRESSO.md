@@ -69,6 +69,32 @@ A rodada 23 acrescentou 303 endereços inéditos em oito bancos (73 preservaçõ
 
 Rodada 24: cinco bancos (77, 79, 86, 88 e 102), com 322 endereços inéditos: 40 preservações técnicas provisórias, 134 manutenções provisórias, 143 pendências e cinco propostas. Os hashes originais e dos alvos das cinco propostas foram confrontados com o manifesto histórico. Não houve reconstrução ou teste visual. A cobertura inclui pendências, não aprovação definitiva.
 
+### Atualização acumulada — rodada 33
+
+| Indicador | Valor |
+|---|---:|
+| Endereços documentados | 12.775 / 44.042 (29,01%) |
+| Textos gerais | 10.360 / 33.689 (30,75%) |
+| Textos narrativos | 2.415 / 10.353 (23,33%) |
+| Endereços sem decisão documentada | 31.267 |
+| Entradas técnicas classificadas pelo manifesto na rodada 25 | 4.911 |
+| Registros de proposta, incluindo revisões | 428 |
+| Propostas incorporadas à distribuição neste ciclo | 0 |
+
+| Rodada | Novos endereços | Cobertura acumulada |
+|---|---:|---:|
+| 25 | 4.960 | 11.903 (27,03%) |
+| 26 | 168 | 12.071 (27,41%) |
+| 27 | 108 | 12.179 (27,65%) |
+| 28 | 125 | 12.304 (27,94%) |
+| 29 | 85 | 12.389 (28,13%) |
+| 30 | 60 | 12.449 (28,27%) |
+| 31 | 119 | 12.568 (28,54%) |
+| 32 | 127 | 12.695 (28,82%) |
+| 33 | 80 | 12.775 (29,01%) |
+
+A rodada 25 classificou 2.954 marcadores reservados e 1.957 entradas vazias pelo manifesto histórico, além de 49 novos endereços conferidos em leitura bilateral. As rodadas 26–33 acrescentaram 872 endereços inéditos. A partir da rodada 27, a pesquisa contextual e terminológica ocorre em conjunto com a revisão linguística, considerando significado, voz dos personagens, humor, gramática, naturalidade e preservação de comandos internos. Decisões provisórias anteriores devem ser reavaliadas. A contagem inclui pendências e não representa aprovação linguística definitiva. A auditoria das propostas não substitui reconstrução nem testes em jogo.
+
 ### Método e limites da cobertura editorial
 
 União por (categoria, banco, subíndice, ID) das decisões endereçadas e patches cumulativos dos lotes 01–12, incluindo versões complementares. A indexação simples e o cruzamento terminológico não contam como revisão editorial. O ZIP recebido isoladamente contém 3.249 endereços únicos; a união com as versões já preservadas totaliza 3.277. O lote 12 recebido possui 477 decisões e 129 propostas cumulativas; versões complementares elevam o patch histórico a 139. A rodada 13 possui 15 propostas, das quais 12 endereços não apareciam no histórico; a união é 3.289. Nenhum registro histórico sem endereço correspondente no corpus foi detectado e não houve inconsistências nas comparações de hashes realizadas na auditoria.
@@ -78,7 +104,7 @@ União por (categoria, banco, subíndice, ID) das decisões endereçadas e patch
 - 27/10.353 = 0,26% dos textos narrativos.
 - 3.289/44.042 = 7,47% incluindo as propostas da rodada 13.
 
-O indicador substitui o mínimo anterior de 940 registros. Não se somam as contagens antigas à nova união. Decisões de manutenção, pendências e correções são contabilizadas, não apenas textos aprovados. Seis divergências entre propostas históricas, referentes às frutas que reduzem EVs, foram preservadas e aguardam resolução. A rodada 13 registrou 26 IDs com evidências terminológicas, 74 descrições conferidas inicialmente e 44 lacunas triadas, sem aprovação final automática. A pesquisa parcial de 216 espécies não equivale a fichas integralmente aprovadas.
+O indicador substitui o mínimo anterior de 940 registros. Não se somam as contagens antigas à nova união. Decisões de manutenção, preservações técnicas, pendências e correções são contabilizadas, não apenas textos aprovados. A revisão linguística definitiva não tem percentual consolidado. Seis divergências entre propostas históricas, referentes às frutas que reduzem EVs, foram preservadas e aguardam resolução. A rodada 13 registrou 26 IDs com evidências terminológicas, 74 descrições conferidas inicialmente e 44 lacunas triadas, sem aprovação final automática. A pesquisa parcial de 216 espécies não equivale a fichas integralmente aprovadas.
 
 ## Inventário e cruzamento terminológico
 

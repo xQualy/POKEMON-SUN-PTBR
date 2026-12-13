@@ -14,15 +14,11 @@
 
 Projeto independente de tradução de Pokémon Sun para Nintendo 3DS.
 
-## Por que comecei esse projeto?
+## Sobre o projeto
 
-Sempre achei contraditório o conceito de uma tradução feita de fãs para fãs quando é necessário pagar para ter acesso às versões de desenvolvimento.
+O objetivo é disponibilizar uma localização independente de Pokémon Sun em português brasileiro, gratuita e acessível à comunidade, com atenção à fidelidade, à naturalidade dos diálogos e às mecânicas originais do jogo.
 
-Não tenho problema com doações ou com quem decide apoiar financeiramente um projeto. O problema, na minha opinião, começa quando esse apoio deixa de ser voluntário para quem deseja ter acesso à tradução.
-
-Decidi desenvolver minha própria versão. Sem equipe, sem financiamento coletivo e sem cobrar acesso ao beta.
-
-**Afinal, não é necessário fazer parte de nenhuma elite para jogar Pokémon em português.**
+As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 ## Progresso
 
@@ -61,13 +57,13 @@ A pesquisa passou de pequenos lotes por espécie para um inventário integral, c
 | Diálogos, concordância, rimas e trocadilhos | Revisão contextual em andamento |
 | Interface, espaçamento e elementos gráficos | Investigação e localização gráfica pendentes |
 | Pokédex | Categorias confrontadas; revisão das descrições e unidades em andamento |
-| Implementação e testes das novas correções | 363 endereços distintos com propostas; nenhuma incorporada à distribuição neste ciclo |
+| Implementação e testes das novas correções | 428 registros de proposta, incluindo revisões de um mesmo endereço; nenhuma incorporada à distribuição neste ciclo |
 
 O cruzamento com o glossário comunitário da Bulbapedia registrou 537 coincidências exatas, 370 divergências e 44 registros sem candidato. Uma divergência pode ser apenas uma variação de grafia ou de mídia; não significa automaticamente erro. A validação em fontes oficiais brasileiras e a comparação contextual ainda são necessárias.
 
 O histórico dos 12 lotes foi recuperado e integrado às complementações posteriores. A união por identificador dos registros com decisões e correções dos lotes 01–12 totaliza **3.277 registros (7,44% do corpus)**, incluindo 3.250 textos gerais e 27 narrativos. Há **216 das 802 espécies parcialmente estudadas**, 139 propostas no patch cumulativo histórico e 15 propostas adicionais na rodada 13, totalizando 154 registros de alteração distintos até a rodada 13. A rodada 13 acrescenta 12 endereços inéditos ao histórico, chegando a 3.289 registros quando suas propostas são incluídas. Seis conflitos históricos nas descrições de frutas foram tratados provisoriamente na rodada 14; nenhuma alteração foi aplicada à distribuição neste ciclo.
 
-**Atualização da rodada 24:** 6.943 de 44.042 registros (15,76%) com decisões documentadas, dos quais 6.843 textos gerais e 100 narrativos. Restam 37.099 endereços sem decisão registrada; as pendências já documentadas também precisam de resolução. Existem 363 endereços distintos com propostas de alteração (371 propostas registradas, incluindo revisões de um mesmo endereço). Nenhuma foi incorporada ao mod publicado neste ciclo.
+**Atualização da rodada 33:** 12.775 de 44.042 registros (29,01%) com decisões documentadas, incluindo 10.360 textos gerais e 2.415 narrativos. Restam 31.267 endereços sem decisão registrada, além das pendências já identificadas. Do avanço desde a rodada 24, 4.911 entradas vazias ou marcadores foram classificados por validação técnica do manifesto histórico, e 921 endereços receberam outras decisões. A cobertura não equivale à aprovação linguística definitiva. Há 428 registros de proposta, incluindo revisões, sem incorporação ao mod publicado neste ciclo.
 
 Encontrou outro problema? Ajude abrindo uma [Issue](https://github.com/xQualy/POKEMON-SUN-PTBR/issues/new) ou enviando uma [Pull Request](https://github.com/xQualy/POKEMON-SUN-PTBR/pulls).
 
@@ -109,13 +105,15 @@ Os números representam registros ou relações, não necessariamente entidades 
 | Registros narrativos — lotes 01–12 | 27 / 10.353 | 0,26% |
 | Espécies parcialmente estudadas (acumulado informado) | 216 / 802 | 26,93% |
 | Registros históricos + propostas inéditas da rodada 13 | 3.289 / 44.042 | 7,47% |
-| Cobertura editorial acumulada — rodada 24 | 6.943 / 44.042 | 15,76% |
-| Textos gerais — acumulado | 6.843 / 33.689 | 20,31% |
-| Textos narrativos — acumulado | 100 / 10.353 | 0,97% |
-| Endereços distintos com propostas de alteração | 363 | — |
-| Propostas incorporadas ao mod publicado neste ciclo | 0 / 363 | 0% |
+| Cobertura documentada acumulada — rodada 33 | 12.775 / 44.042 | 29,01% |
+| Textos gerais — acumulado | 10.360 / 33.689 | 30,75% |
+| Textos narrativos — acumulado | 2.415 / 10.353 | 23,33% |
+| Entradas técnicas classificadas pelo manifesto na rodada 25 | 4.911 | — |
+| Endereços sem decisão documentada | 31.267 | 70,99% |
+| Registros de proposta, incluindo revisões | 428 | — |
+| Propostas incorporadas ao mod publicado neste ciclo | 0 | — |
 
-O cruzamento terminológico não foi somado à cobertura editorial: localizar nomes e ocorrências não equivale a revisar o texto em contexto. A cobertura editorial documentada inclui decisões de manutenção e pendências, além de propostas de correção.
+O cruzamento terminológico não foi somado à cobertura editorial: localizar nomes e ocorrências não equivale a revisar o texto em contexto. A cobertura documentada inclui preservações técnicas, decisões provisórias, pendências e propostas de correção. A pesquisa contextual e a revisão linguística são realizadas em conjunto; decisões provisórias anteriores também serão reavaliadas. A validação estrutural e a aprovação linguística são indicadores distintos.
 
 ### Critérios de localização
 
@@ -187,4 +185,4 @@ Nenhuma ROM completa será disponibilizada. É necessário possuir uma cópia do
 
 Desenvolvido por **xQualy**.
 
-De fã para fã, sem condições. Se utilizar ou divulgar a tradução ou as ferramentas, dê os devidos créditos a xQualy e indique este repositório.
+Projeto de fã para fã, com acesso gratuito. Se utilizar ou divulgar a tradução ou as ferramentas, dê os devidos créditos a xQualy e indique este repositório.

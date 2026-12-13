@@ -55,6 +55,20 @@ A referência de acompanhamento é o dossiê editorial cumulativo, com os 12 lot
 
 A rodada 23 acrescentou 303 endereços inéditos em oito bancos (73 preservações técnicas provisórias, 49 manutenções provisórias, 176 pendências e 5 propostas). Os hashes das cinco propostas foram confrontados com o manifesto histórico; não houve teste visual nem reconstrução nesta rodada. O indicador é cobertura de documentação, não percentual de aprovação final. As classificações provisórias e as pendências exigem resolução antes da implementação.
 
+### Atualização acumulada — rodada 24
+
+| Indicador | Valor |
+|---|---:|
+| Endereços documentados | 6.943 / 44.042 (15,76%) |
+| Textos gerais | 6.843 / 33.689 (20,31%) |
+| Textos narrativos | 100 / 10.353 (0,97%) |
+| Endereços sem decisão documentada | 37.099 |
+| Registros de proposta, incluindo revisões | 371 |
+| Endereços distintos com propostas | 363 |
+| Propostas incorporadas à distribuição | 0 / 363 |
+
+Rodada 24: cinco bancos (77, 79, 86, 88 e 102), com 322 endereços inéditos: 40 preservações técnicas provisórias, 134 manutenções provisórias, 143 pendências e cinco propostas. Os hashes originais e dos alvos das cinco propostas foram confrontados com o manifesto histórico. Não houve reconstrução ou teste visual. A cobertura inclui pendências, não aprovação definitiva.
+
 ### Método e limites da cobertura editorial
 
 União por (categoria, banco, subíndice, ID) das decisões endereçadas e patches cumulativos dos lotes 01–12, incluindo versões complementares. A indexação simples e o cruzamento terminológico não contam como revisão editorial. O ZIP recebido isoladamente contém 3.249 endereços únicos; a união com as versões já preservadas totaliza 3.277. O lote 12 recebido possui 477 decisões e 129 propostas cumulativas; versões complementares elevam o patch histórico a 139. A rodada 13 possui 15 propostas, das quais 12 endereços não apareciam no histórico; a união é 3.289. Nenhum registro histórico sem endereço correspondente no corpus foi detectado e não houve inconsistências nas comparações de hashes realizadas na auditoria.

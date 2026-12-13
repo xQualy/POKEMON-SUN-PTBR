@@ -83,7 +83,7 @@ Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas 
 
 ### Marcos do projeto
 
-A barra de etapas no topo do README é gerada a partir de `docs/progresso.json`. As datas de conclusão referem-se aos marcos registrados no histórico; a extração já estava concluída até 11/12/2026. A data da revisão aprofundada corresponde à última atualização, não à conclusão. O preenchimento dessa etapa acompanha a cobertura documental, sem representar um percentual global. Testes completos e versão final ainda não têm data de conclusão.
+A barra de etapas no topo do README é gerada a partir de `docs/progresso.json`. A extração e a tradução começaram em 03/12/2026, conforme informado pelo responsável pelo projeto. A extração já estava concluída até 11/12/2026 (dia exato de conclusão não registrado), e a tradução inicial atingiu 100% em 11/12/2026. As demais datas de conclusão referem-se aos marcos registrados no histórico. A data da revisão aprofundada corresponde à última atualização, não à conclusão. O preenchimento dessa etapa acompanha a cobertura documental, sem representar um percentual global. Testes completos e versão final ainda não têm data de conclusão.
 
 ### Atualização dos gráficos
 

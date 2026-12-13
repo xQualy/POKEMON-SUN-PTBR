@@ -28,7 +28,18 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 </div>
 
-**Última atualização: 13/12/2026.**
+<!-- PROGRESSO:START -->
+
+**Última atualização: 13/12/2026 · rodada 41.**
+
+| Indicador | Quantidade | Cobertura |
+|---|---:|---:|
+| Registros com decisão documentada | 20.180 / 44.042 | 45,82% |
+| Textos gerais | 16.144 / 33.689 | 47,92% |
+| Textos narrativos | 4.036 / 10.353 | 38,98% |
+| Registros sem decisão documentada | 23.862 | 54,18% |
+
+<!-- PROGRESSO:END -->
 
 A tradução inicial dos registros traduzíveis está concluída. A versão disponível continua em **beta**: a nova revisão aprofundada ainda não foi finalizada e suas correções não foram incorporadas ao mod publicado.
 
@@ -42,28 +53,13 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 <div align="center">
 
-![Painel de desenvolvimento: cruzamento terminológico, histórico de propostas e pendências.](assets/desenvolvimento.svg)
+![Evolução acumulada por rodada e cobertura das frentes de trabalho.](assets/desenvolvimento.svg)
 
 </div>
 
-A pesquisa passou de pequenos lotes por espécie para um inventário integral, com cruzamento de identificadores e referências por assunto. A revisão editorial segue critérios de qualidade: investigar divergências, consultar as fontes originais, revisar os textos em contexto e documentar cada decisão antes da implementação.
+Os gráficos acompanham a cobertura documentada por endereço e a evolução acumulada de cada rodada. As barras por frente usam os bancos de texto correspondentes, incluindo entradas técnicas e pendências. Não representam aprovação definitiva.
 
-| Frente de trabalho | Situação atual |
-|---|---|
-| Nomes de golpes e habilidades | 951 registros confrontados; validação das fontes e divergências em andamento |
-| Nomes de espécies e categorias | 802 de cada confrontados com dados de referência de Pokémon GO; não constituem aprovação final |
-| Evoluções e formas | Grafo e rótulos inventariados; condições específicas de Sun e disponibilidade ainda em verificação |
-| Itens e descrições de mecânicas | Inventário inicial disponível; revisão aprofundada em andamento |
-| Diálogos, concordância, rimas e trocadilhos | Revisão contextual em andamento |
-| Interface, espaçamento e elementos gráficos | Investigação e localização gráfica pendentes |
-| Pokédex | Categorias confrontadas; revisão das descrições e unidades em andamento |
-| Implementação e testes das novas correções | 428 registros de proposta, incluindo revisões de um mesmo endereço; nenhuma incorporada à distribuição neste ciclo |
-
-O cruzamento com o glossário comunitário da Bulbapedia registrou 537 coincidências exatas, 370 divergências e 44 registros sem candidato. Uma divergência pode ser apenas uma variação de grafia ou de mídia; não significa automaticamente erro. A validação em fontes oficiais brasileiras e a comparação contextual ainda são necessárias.
-
-O histórico dos 12 lotes foi recuperado e integrado às complementações posteriores. A união por identificador dos registros com decisões e correções dos lotes 01–12 totaliza **3.277 registros (7,44% do corpus)**, incluindo 3.250 textos gerais e 27 narrativos. Há **216 das 802 espécies parcialmente estudadas**, 139 propostas no patch cumulativo histórico e 15 propostas adicionais na rodada 13, totalizando 154 registros de alteração distintos até a rodada 13. A rodada 13 acrescenta 12 endereços inéditos ao histórico, chegando a 3.289 registros quando suas propostas são incluídas. Seis conflitos históricos nas descrições de frutas foram tratados provisoriamente na rodada 14; nenhuma alteração foi aplicada à distribuição neste ciclo.
-
-**Atualização da rodada 33:** 12.775 de 44.042 registros (29,01%) com decisões documentadas, incluindo 10.360 textos gerais e 2.415 narrativos. Restam 31.267 endereços sem decisão registrada, além das pendências já identificadas. Do avanço desde a rodada 24, 4.911 entradas vazias ou marcadores foram classificados por validação técnica do manifesto histórico, e 921 endereços receberam outras decisões. A cobertura não equivale à aprovação linguística definitiva. Há 428 registros de proposta, incluindo revisões, sem incorporação ao mod publicado neste ciclo.
+A pesquisa contextual e a revisão linguística são realizadas em conjunto, com verificações específicas das mecânicas de Pokémon Sun e da terminologia brasileira. As correções ainda precisam ser consolidadas, implementadas e testadas no jogo antes da próxima distribuição.
 
 Encontrou outro problema? Ajude abrindo uma [Issue](https://github.com/xQualy/POKEMON-SUN-PTBR/issues/new) ou enviando uma [Pull Request](https://github.com/xQualy/POKEMON-SUN-PTBR/pulls).
 
@@ -98,22 +94,9 @@ Os números representam registros ou relações, não necessariamente entidades 
 
 ### Revisão editorial aprofundada
 
-| Indicador | Quantidade | Cobertura |
-|---|---:|---:|
-| Registros com decisão ou correção — lotes 01–12 | 3.277 / 44.042 | 7,44% |
-| Textos gerais — lotes 01–12 | 3.250 / 33.689 | 9,65% |
-| Registros narrativos — lotes 01–12 | 27 / 10.353 | 0,26% |
-| Espécies parcialmente estudadas (acumulado informado) | 216 / 802 | 26,93% |
-| Registros históricos + propostas inéditas da rodada 13 | 3.289 / 44.042 | 7,47% |
-| Cobertura documentada acumulada — rodada 33 | 12.775 / 44.042 | 29,01% |
-| Textos gerais — acumulado | 10.360 / 33.689 | 30,75% |
-| Textos narrativos — acumulado | 2.415 / 10.353 | 23,33% |
-| Entradas técnicas classificadas pelo manifesto na rodada 25 | 4.911 | — |
-| Endereços sem decisão documentada | 31.267 | 70,99% |
-| Registros de proposta, incluindo revisões | 428 | — |
-| Propostas incorporadas ao mod publicado neste ciclo | 0 | — |
+O painel acima é a referência de acompanhamento do ciclo atual. A contagem usa endereços únicos do corpus e inclui decisões provisórias, pendências e preservações técnicas; não equivale a um percentual de aprovação linguística final.
 
-O cruzamento terminológico não foi somado à cobertura editorial: localizar nomes e ocorrências não equivale a revisar o texto em contexto. A cobertura documentada inclui preservações técnicas, decisões provisórias, pendências e propostas de correção. A pesquisa contextual e a revisão linguística são realizadas em conjunto; decisões provisórias anteriores também serão reavaliadas. A validação estrutural e a aprovação linguística são indicadores distintos.
+Os gráficos são gerados a partir de [dados consolidados](docs/progresso.json). A metodologia e o histórico atualizado estão em [Progresso](docs/PROGRESSO.md).
 
 ### Critérios de localização
 

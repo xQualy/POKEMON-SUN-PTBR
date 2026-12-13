@@ -1,6 +1,6 @@
 # Progresso da tradução
 
-Atualização: **13/12/2026**. Alvo: Pokémon Sun (USA), Nintendo 3DS.
+Alvo: Pokémon Sun (USA), Nintendo 3DS.
 
 ## Corpus publicado e histórico
 
@@ -25,64 +25,20 @@ A tradução inicial atingiu 100% dos registros traduzíveis (32.780/32.780), de
 
 ## Ciclo atual: revisão editorial aprofundada
 
-A referência de acompanhamento é o dossiê editorial cumulativo, com os 12 lotes recuperados do arquivo editorial.zip e as versões complementares preservadas. O material de pesquisa não é uma atualização do mod.
+<!-- PROGRESSO:START -->
 
-| Indicador | Valor |
-|---|---:|
-| Lotes históricos recuperados | 12/12 |
-| Espécies com fichas parciais | 216 / 802 (26,93%) |
-| Propostas no patch cumulativo 01–12 | 139 |
-| Propostas adicionais da rodada 13 | 15 |
-| Registros distintos de propostas (histórico + rodada 13) | 154 |
-| Propostas incorporadas à distribuição até a rodada 13 | 0 / 154 |
-| Registros históricos únicos | 3.277 |
-| Textos gerais no histórico | 3.250 |
-| Textos narrativos no histórico | 27 |
-| Registros históricos + propostas inéditas da rodada 13 | 3.289 |
-| Conflitos históricos pendentes de adjudicação | 6 |
+Atualização: **13/12/2026 · rodada 41**.
 
-### Atualização acumulada — rodada 23
-
-| Indicador | Valor |
-|---|---:|
-| Endereços documentados | 6.621 / 44.042 (15,03%) |
-| Textos gerais | 6.521 / 33.689 (19,36%) |
-| Textos narrativos | 100 / 10.353 (0,97%) |
-| Endereços sem decisão documentada | 37.421 |
-| Registros de proposta, incluindo revisões | 366 |
-| Endereços distintos com propostas | 358 |
-| Propostas incorporadas à distribuição | 0 / 358 |
-
-A rodada 23 acrescentou 303 endereços inéditos em oito bancos (73 preservações técnicas provisórias, 49 manutenções provisórias, 176 pendências e 5 propostas). Os hashes das cinco propostas foram confrontados com o manifesto histórico; não houve teste visual nem reconstrução nesta rodada. O indicador é cobertura de documentação, não percentual de aprovação final. As classificações provisórias e as pendências exigem resolução antes da implementação.
-
-### Atualização acumulada — rodada 24
-
-| Indicador | Valor |
-|---|---:|
-| Endereços documentados | 6.943 / 44.042 (15,76%) |
-| Textos gerais | 6.843 / 33.689 (20,31%) |
-| Textos narrativos | 100 / 10.353 (0,97%) |
-| Endereços sem decisão documentada | 37.099 |
-| Registros de proposta, incluindo revisões | 371 |
-| Endereços distintos com propostas | 363 |
-| Propostas incorporadas à distribuição | 0 / 363 |
-
-Rodada 24: cinco bancos (77, 79, 86, 88 e 102), com 322 endereços inéditos: 40 preservações técnicas provisórias, 134 manutenções provisórias, 143 pendências e cinco propostas. Os hashes originais e dos alvos das cinco propostas foram confrontados com o manifesto histórico. Não houve reconstrução ou teste visual. A cobertura inclui pendências, não aprovação definitiva.
-
-### Atualização acumulada — rodada 33
-
-| Indicador | Valor |
-|---|---:|
-| Endereços documentados | 12.775 / 44.042 (29,01%) |
-| Textos gerais | 10.360 / 33.689 (30,75%) |
-| Textos narrativos | 2.415 / 10.353 (23,33%) |
-| Endereços sem decisão documentada | 31.267 |
-| Entradas técnicas classificadas pelo manifesto na rodada 25 | 4.911 |
-| Registros de proposta, incluindo revisões | 428 |
-| Propostas incorporadas à distribuição neste ciclo | 0 |
+| Indicador | Quantidade | Cobertura |
+|---|---:|---:|
+| Registros com decisão documentada | 20.180 / 44.042 | 45,82% |
+| Textos gerais | 16.144 / 33.689 | 47,92% |
+| Textos narrativos | 4.036 / 10.353 | 38,98% |
+| Registros sem decisão documentada | 23.862 | 54,18% |
 
 | Rodada | Novos endereços | Cobertura acumulada |
 |---|---:|---:|
+| 24 | 322 | 6.943 (15,76%) |
 | 25 | 4.960 | 11.903 (27,03%) |
 | 26 | 168 | 12.071 (27,41%) |
 | 27 | 108 | 12.179 (27,65%) |
@@ -92,19 +48,31 @@ Rodada 24: cinco bancos (77, 79, 86, 88 e 102), com 322 endereços inéditos: 40
 | 31 | 119 | 12.568 (28,54%) |
 | 32 | 127 | 12.695 (28,82%) |
 | 33 | 80 | 12.775 (29,01%) |
+| 34 | 117 | 12.892 (29,27%) |
+| 35 | 477 | 13.369 (30,36%) |
+| 36 | 614 | 13.983 (31,75%) |
+| 37 | 1.019 | 15.002 (34,06%) |
+| 38 | 1.003 | 16.005 (36,34%) |
+| 39 | 1.202 | 17.207 (39,07%) |
+| 40 | 1.267 | 18.474 (41,95%) |
+| 41 | 1.706 | 20.180 (45,82%) |
 
-A rodada 25 classificou 2.954 marcadores reservados e 1.957 entradas vazias pelo manifesto histórico, além de 49 novos endereços conferidos em leitura bilateral. As rodadas 26–33 acrescentaram 872 endereços inéditos. A partir da rodada 27, a pesquisa contextual e terminológica ocorre em conjunto com a revisão linguística, considerando significado, voz dos personagens, humor, gramática, naturalidade e preservação de comandos internos. Decisões provisórias anteriores devem ser reavaliadas. A contagem inclui pendências e não representa aprovação linguística definitiva. A auditoria das propostas não substitui reconstrução nem testes em jogo.
+<!-- PROGRESSO:END -->
 
-### Método e limites da cobertura editorial
+A cobertura contabiliza a união de endereços únicos por categoria, banco, subíndice e ID. Inclui decisões provisórias, pendências e preservações técnicas, não apenas textos aprovados. A rodada 25 inclui 4.911 classificações técnicas de marcadores reservados e entradas vazias. A revisão de medidas na rodada 41 preserva os valores e unidades originais; formas alternativas e diferenças de arredondamento permanecem separadas para análise. A leitura de um banco ou o confronto de nomes não equivale à aprovação integral de suas descrições. Não há percentual aferido de aprovação linguística definitiva ou teste integral da campanha.
 
-União por (categoria, banco, subíndice, ID) das decisões endereçadas e patches cumulativos dos lotes 01–12, incluindo versões complementares. A indexação simples e o cruzamento terminológico não contam como revisão editorial. O ZIP recebido isoladamente contém 3.249 endereços únicos; a união com as versões já preservadas totaliza 3.277. O lote 12 recebido possui 477 decisões e 129 propostas cumulativas; versões complementares elevam o patch histórico a 139. A rodada 13 possui 15 propostas, das quais 12 endereços não apareciam no histórico; a união é 3.289. Nenhum registro histórico sem endereço correspondente no corpus foi detectado e não houve inconsistências nas comparações de hashes realizadas na auditoria.
+### Atualização dos gráficos
 
-- 3.277/44.042 = 7,44% do corpus histórico documentado.
-- 3.250/33.689 = 9,65% dos textos gerais.
-- 27/10.353 = 0,26% dos textos narrativos.
-- 3.289/44.042 = 7,47% incluindo as propostas da rodada 13.
+O arquivo `docs/progresso.json` contém os dados consolidados usados por ambos os SVGs, pelo resumo do README e pela série de evolução. O gerador usa Node.js sem dependências externas e valida os denominadores, os subtotais e a continuidade da série.
 
-O indicador substitui o mínimo anterior de 940 registros. Não se somam as contagens antigas à nova união. Decisões de manutenção, preservações técnicas, pendências e correções são contabilizadas, não apenas textos aprovados. A revisão linguística definitiva não tem percentual consolidado. Seis divergências entre propostas históricas, referentes às frutas que reduzem EVs, foram preservadas e aguardam resolução. A rodada 13 registrou 26 IDs com evidências terminológicas, 74 descrições conferidas inicialmente e 44 lacunas triadas, sem aprovação final automática. A pesquisa parcial de 216 espécies não equivale a fichas integralmente aprovadas.
+Na raiz do repositório:
+
+```sh
+node tools/gerar_progresso.mjs --dossie /caminho/Dossie_Editorial.json --data AAAA-MM-DD
+node tools/gerar_progresso.mjs --check
+````
+
+Também é possível regenerar os arquivos a partir do JSON existente com `node tools/gerar_progresso.mjs`. O comando não faz commit nem push. Os números do ciclo são importados do dossiê aprovado, não inferidos pelo número de commits. Os dados por frente incluem todos os endereços dos bancos selecionados, inclusive entradas reservadas; não são contagens de entidades únicas. O dossiê completo não precisa ser publicado.
 
 ## Inventário e cruzamento terminológico
 

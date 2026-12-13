@@ -30,14 +30,14 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 <!-- PROGRESSO:START -->
 
-**Última atualização: 13/12/2026 · rodada 41.**
+**Última atualização: 13/12/2026 · rodada 59.**
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão documentada | 20.180 / 44.042 | 45,82% |
-| Textos gerais | 16.144 / 33.689 | 47,92% |
-| Textos narrativos | 4.036 / 10.353 | 38,98% |
-| Registros sem decisão documentada | 23.862 | 54,18% |
+| Registros com decisão documentada | 28.142 / 44.042 | 63,90% |
+| Textos gerais | 24.019 / 33.689 | 71,30% |
+| Textos narrativos | 4.123 / 10.353 | 39,82% |
+| Registros sem decisão documentada | 15.900 | 36,10% |
 
 <!-- PROGRESSO:END -->
 
@@ -59,7 +59,7 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 </div>
 
-Os gráficos acompanham a cobertura documentada por endereço e a evolução acumulada de cada rodada. As barras por frente usam os bancos de texto correspondentes, incluindo entradas técnicas e pendências. Não representam aprovação definitiva.
+Os gráficos acompanham a cobertura documentada por endereço e a evolução acumulada de cada rodada. Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. As rodadas 57 a 59 acrescentaram 117 endereços únicos, conferidos contra os hashes do dossiê de referência. As correções propostas ainda não fazem parte da versão publicada. As barras por frente usam os bancos de texto correspondentes, incluindo entradas técnicas e pendências. Não representam aprovação definitiva.
 
 A pesquisa contextual e a revisão linguística são realizadas em conjunto, com verificações específicas das mecânicas de Pokémon Sun e da terminologia brasileira. As correções ainda precisam ser consolidadas, implementadas e testadas no jogo antes da próxima distribuição.
 

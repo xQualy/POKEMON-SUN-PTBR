@@ -28,50 +28,50 @@ Decidi desenvolver minha própria versão. Sem equipe, sem financiamento coletiv
 
 <div align="center">
 
-![Progresso da tradução e da revisão aprofundada por porcentagem.](assets/progresso.svg)
+![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso.svg)
 
 </div>
 
 **Última atualização: 12/12/2026.**
 
-A tradução inicial dos textos está concluída e todos os registros traduzíveis possuem revisão inicial registrada. A revisão editorial aprofundada está em andamento. Ainda não existe um percentual confiável de conclusão global, pois a cobertura dos testes e o escopo completo das correções não foram determinados. O mod já está funcionando no Azahar, e os primeiros testes de menus e diálogos foram bem-sucedidos. Se encontrar algum erro durante a aventura, pode avisar pela seção Issues.
+A tradução inicial dos registros traduzíveis está concluída. A versão disponível continua em **beta**: a nova revisão aprofundada ainda não foi finalizada e suas correções não foram incorporadas ao mod publicado.
+
+O objetivo agora é aproximar a localização da terminologia brasileira utilizada nas mídias oficiais de Pokémon, mantendo os significados, as mecânicas da sétima geração e o contexto narrativo de Pokémon Sun. Trata-se de um projeto independente, não de uma tradução oficial da Nintendo ou da Panini.
+
+Os primeiros testes no Azahar foram bem-sucedidos, conforme o histórico do projeto. A campanha inteira ainda não foi testada e não existe percentual confiável de conclusão global.
 
 Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa esperar até o dia 25 para jogar.
 
 ## Desenvolvimento e correções
 
-A tradução está disponível em fase de testes. Este painel acompanha as melhorias identificadas durante a análise dos arquivos e a partir do retorno da comunidade.
-
 <div align="center">
 
-![Painel de desenvolvimento: etapas das correções e progresso da pesquisa terminológica.](assets/desenvolvimento.svg)
+![Painel de desenvolvimento: cruzamento terminológico, histórico de propostas e pendências.](assets/desenvolvimento.svg)
 
 </div>
 
-### Problemas conhecidos
+A pesquisa passou de pequenos lotes por espécie para um inventário integral, com cruzamento de identificadores e referências por assunto. O trabalho segue o **protocolo Grão de Areia**: investigar divergências, consultar as fontes originais, revisar os textos em contexto e documentar cada decisão antes da implementação.
 
-| Problema | Situação | Identificado em |
-|---|---|---|
-| Nomes de golpes divergentes da terminologia brasileira | Correções preparadas | 12/12/2026 |
-| Nomes de habilidades e itens inconsistentes | Correções preparadas | 12/12/2026 |
-| Diálogos robóticos ou pouco naturais | Em análise | 12/12/2026 |
-| Falhas de concordância de gênero | Identificado | 12/12/2026 |
-| Expressões, rimas e trocadilhos forçados | Em análise | 12/12/2026 |
-| Possíveis textos cortados ou problemas de espaçamento | Em investigação | 12/12/2026 |
-| Elementos gráficos ainda em inglês | Melhoria planejada | 12/12/2026 |
-| Erros de interpretação e omissões na Pokédex | Correções preparadas | 12/12/2026 |
+| Frente de trabalho | Situação atual |
+|---|---|
+| Nomes de golpes e habilidades | 951 registros confrontados; validação das fontes e divergências em andamento |
+| Nomes de espécies e categorias | 802 de cada confrontados com dados de referência de Pokémon GO; não constituem aprovação final |
+| Evoluções e formas | Grafo e rótulos inventariados; condições específicas de Sun e disponibilidade ainda em verificação |
+| Itens e descrições de mecânicas | Inventário inicial disponível; revisão aprofundada em andamento |
+| Diálogos, concordância, rimas e trocadilhos | Revisão contextual em andamento |
+| Interface, espaçamento e elementos gráficos | Investigação e localização gráfica pendentes |
+| Pokédex | Categorias confrontadas; revisão das descrições e unidades em andamento |
+| Implementação e testes das novas correções | 139 propostas documentadas; nenhuma incorporada à distribuição neste ciclo |
 
-As datas indicam quando os problemas foram registrados neste acompanhamento, não necessariamente quando ocorreram pela primeira vez. As etapas do painel representam o estado do trabalho. Até o lote 06, foram preparadas 89 alterações editoriais, com 789 registros com decisões ou correções documentadas (1,79% do corpus) e 69 das 802 espécies parcialmente estudadas. A verificação estrutural experimental abrangeu os 44.042 registros, mas as novas alterações ainda não foram aplicadas à distribuição nem testadas dentro do jogo. Os números do levantamento terminológico inicial são mantidos como referência histórica.
+O cruzamento com o glossário comunitário da Bulbapedia registrou 537 coincidências exatas, 370 divergências e 44 registros sem candidato. Uma divergência pode ser apenas uma variação de grafia ou de mídia; não significa automaticamente erro. A validação em fontes oficiais brasileiras e a comparação contextual ainda são necessárias.
 
-**Última atualização:** 12/12/2026.
+O dossiê editorial disponível registra **216 das 802 espécies parcialmente estudadas** e **139 propostas de alteração**. A contagem deduplicada dos pacotes disponíveis (decisões dos lotes 11 e 12 e patch cumulativo 01–12) demonstra pelo menos 940 registros com decisão ou correção documentada, inclusive decisões provisórias. Os relatórios completos de todos os lotes antigos não estão reunidos nesse recorte, portanto esse número é um mínimo verificável, não a cobertura global definitiva.
 
 Encontrou outro problema? Ajude abrindo uma [Issue](https://github.com/xQualy/POKEMON-SUN-PTBR/issues/new) ou enviando uma [Pull Request](https://github.com/xQualy/POKEMON-SUN-PTBR/pulls).
 
 ## Sobre a tradução
 
-O jogo possui 44.042 registros de texto distribuídos em 898 bancos.
-
-Desse total:
+O corpus de Pokémon Sun possui 44.042 registros de texto distribuídos em 898 bancos (33.689 registros gerais e 10.353 narrativos).
 
 | Registros do corpus publicado | Quantidade | % dos 44.042 registros |
 |---|---:|---:|
@@ -80,35 +80,50 @@ Desse total:
 | Aguardando tradução inicial | 0 | 0% |
 | **Total** | **44.042** | **100%** |
 
+Os registros preservados incluem entradas vazias, marcadores e conteúdo que não exige tradução. A cobertura de 100% da etapa inicial não significa ausência de erros nem revisão editorial definitiva.
+
+### Inventário e cruzamento de referências
+
+| Indicador | Cobertura |
+|---|---:|
+| Espécies registradas no banco de nomes | 802 / 802 |
+| Espécies da Pokédex regional original de Alola | 302 |
+| Nomes de golpes confrontados | 719 / 719 |
+| Nomes de habilidades confrontados | 232 / 232 |
+| Nomes de espécies confrontados com referência de GO | 802 / 802 |
+| Categorias da Pokédex confrontadas com referência de GO | 802 / 802 |
+| Ligações no grafo evolutivo de referência | 386 |
+| Registros não vazios de nomes de formas | 293 |
+| Posições no banco de nomes de itens, incluindo reservadas | 921 |
+
+Os números representam registros ou relações, não necessariamente entidades únicas, utilizáveis ou capturáveis. O alvo é Pokémon Sun (USA), não Ultra Sun. As condições evolutivas e a disponibilidade das formas ainda precisam de verificação específica da versão.
+
 ### Revisão editorial aprofundada
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão ou correção documentada | 789 / 44.042 | 1,79% |
-| Registros ainda sem decisão individual documentada nos lotes | 43.253 / 44.042 | 98,21% |
-| Textos gerais com decisão ou correção documentada | 789 / 33.689 | 2,34% |
-| Registros da história com decisão documentada nos lotes | 0 / 10.353 | 0% |
-| Espécies parcialmente estudadas | 69 / 802 | 8,60% |
-| Correções editoriais preparadas | 89 | — |
-| Correções preparadas aplicadas ao mod publicado | 0 / 89 | 0% |
+| Registros com decisão ou correção no recorte disponível (mínimo) | 940 / 44.042 | 2,13% |
+| Textos gerais nesse recorte (mínimo) | 922 / 33.689 | 2,74% |
+| Registros narrativos nesse recorte (mínimo) | 18 / 10.353 | 0,17% |
+| Espécies parcialmente estudadas (acumulado informado) | 216 / 802 | 26,93% |
+| Propostas de alteração no patch cumulativo | 139 | — |
+| Propostas incorporadas ao mod publicado neste ciclo | 0 / 139 | 0% |
 
-A cobertura é calculada pela união dos registros identificados por categoria, banco, subíndice e ID nas decisões dos lotes 02–06 e no patch cumulativo 01–06, sem contar duplicidades. Inclui decisões provisórias e não representa a aprovação final de cada texto.
+O cruzamento terminológico não foi somado à cobertura editorial: localizar nomes e ocorrências não equivale a revisar o texto em contexto. O recorte editorial inclui decisões de manutenção e pendências, além de propostas de correção.
 
-[Histórico e metodologia de cálculo](docs/PROGRESSO.md)
+### Critérios de localização
 
-Minha preocupação durante o desenvolvimento foi evitar aquele português engessado que parece ter saído diretamente de um tradutor automático.
+A prioridade é a fidelidade ao texto original e às mecânicas de Sun. Busco referências brasileiras em jogos e publicações da Pokémon Company, mangás licenciados da Panini, anime e TCG, distinguindo evidência oficial direta, referência secundária, adaptação editorial e pendência. Fontes comunitárias e traduções de outros fãs servem para comparação, não para adoção automática.
 
-Algumas expressões precisaram ser adaptadas para fazer sentido em português, principalmente nos diálogos mais informais.
+Quero preservar a identidade dos personagens, os significados e o humor da aventura, incluindo as rimas da Equipe Skull, sem transformar os diálogos em português engessado. O trabalho inclui revisão de gênero, unidades, flexões, variáveis e limitações de interface.
 
-Até as rimas da Equipe Skull receberam atenção para que continuassem fazendo sentido em português.
-
-Os nomes originais dos Pokémon, a história e as características dos personagens foram preservados.
+[Histórico, fontes e metodologia de cálculo](docs/PROGRESSO.md)
 
 ## Desenvolvimento
 
 Utilizei Python e engenharia reversa para desenvolver as ferramentas responsáveis pela extração, interpretação e reconstrução dos bancos de texto do jogo.
 
-Também utilizei o OpenAI Codex durante a programação, tradução e revisão. Não vejo motivo para esconder isso.
+Também utilizei o OpenAI Codex durante a programação, tradução e revisão inicial. No ciclo atual, o ChatGPT auxilia na pesquisa, localização e preparação de decisões editoriais; o Codex será utilizado para implementar as alterações aprovadas e reconstruir os arquivos. As ferramentas de IA não substituem as verificações em contexto e os testes no jogo.
 
 O projeto possui glossários, regras editoriais, controle de progresso por registro e verificações estruturais dos arquivos reconstruídos.
 

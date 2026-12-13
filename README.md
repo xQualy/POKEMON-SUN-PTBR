@@ -8,7 +8,6 @@
 ![Revisão aprofundada](https://img.shields.io/badge/Revis%C3%A3o%20aprofundada-Em%20andamento-orange?style=for-the-badge)
 ![Beta Test](https://img.shields.io/badge/BETA%20TEST-orange?style=for-the-badge)
 ![Acesso](https://img.shields.io/badge/Acesso-Gratuito-15803d?style=for-the-badge)
-![Presente de Natal](https://img.shields.io/badge/Presentinho_de-Natal-15803d?style=for-the-badge)
 
 </div>
 

@@ -61,13 +61,13 @@ A pesquisa passou de pequenos lotes por espécie para um inventário integral, c
 | Diálogos, concordância, rimas e trocadilhos | Revisão contextual em andamento |
 | Interface, espaçamento e elementos gráficos | Investigação e localização gráfica pendentes |
 | Pokédex | Categorias confrontadas; revisão das descrições e unidades em andamento |
-| Implementação e testes das novas correções | 358 endereços distintos com propostas; nenhuma incorporada à distribuição neste ciclo |
+| Implementação e testes das novas correções | 363 endereços distintos com propostas; nenhuma incorporada à distribuição neste ciclo |
 
 O cruzamento com o glossário comunitário da Bulbapedia registrou 537 coincidências exatas, 370 divergências e 44 registros sem candidato. Uma divergência pode ser apenas uma variação de grafia ou de mídia; não significa automaticamente erro. A validação em fontes oficiais brasileiras e a comparação contextual ainda são necessárias.
 
 O histórico dos 12 lotes foi recuperado e integrado às complementações posteriores. A união por identificador dos registros com decisões e correções dos lotes 01–12 totaliza **3.277 registros (7,44% do corpus)**, incluindo 3.250 textos gerais e 27 narrativos. Há **216 das 802 espécies parcialmente estudadas**, 139 propostas no patch cumulativo histórico e 15 propostas adicionais na rodada 13, totalizando 154 registros de alteração distintos até a rodada 13. A rodada 13 acrescenta 12 endereços inéditos ao histórico, chegando a 3.289 registros quando suas propostas são incluídas. Seis conflitos históricos nas descrições de frutas foram tratados provisoriamente na rodada 14; nenhuma alteração foi aplicada à distribuição neste ciclo.
 
-**Atualização da rodada 23:** 6.621 de 44.042 registros (15,03%) com decisões documentadas, dos quais 6.521 textos gerais e 100 narrativos. Restam 37.421 endereços sem decisão registrada; as pendências já documentadas também precisam de resolução. Existem 358 endereços distintos com propostas de alteração (366 propostas registradas, incluindo revisões de um mesmo endereço). Nenhuma foi incorporada ao mod publicado neste ciclo.
+**Atualização da rodada 24:** 6.943 de 44.042 registros (15,76%) com decisões documentadas, dos quais 6.843 textos gerais e 100 narrativos. Restam 37.099 endereços sem decisão registrada; as pendências já documentadas também precisam de resolução. Existem 363 endereços distintos com propostas de alteração (371 propostas registradas, incluindo revisões de um mesmo endereço). Nenhuma foi incorporada ao mod publicado neste ciclo.
 
 Encontrou outro problema? Ajude abrindo uma [Issue](https://github.com/xQualy/POKEMON-SUN-PTBR/issues/new) ou enviando uma [Pull Request](https://github.com/xQualy/POKEMON-SUN-PTBR/pulls).
 
@@ -109,11 +109,11 @@ Os números representam registros ou relações, não necessariamente entidades 
 | Registros narrativos — lotes 01–12 | 27 / 10.353 | 0,26% |
 | Espécies parcialmente estudadas (acumulado informado) | 216 / 802 | 26,93% |
 | Registros históricos + propostas inéditas da rodada 13 | 3.289 / 44.042 | 7,47% |
-| Cobertura editorial acumulada — rodada 23 | 6.621 / 44.042 | 15,03% |
-| Textos gerais — acumulado | 6.521 / 33.689 | 19,36% |
+| Cobertura editorial acumulada — rodada 24 | 6.943 / 44.042 | 15,76% |
+| Textos gerais — acumulado | 6.843 / 33.689 | 20,31% |
 | Textos narrativos — acumulado | 100 / 10.353 | 0,97% |
-| Endereços distintos com propostas de alteração | 358 | — |
-| Propostas incorporadas ao mod publicado neste ciclo | 0 / 358 | 0% |
+| Endereços distintos com propostas de alteração | 363 | — |
+| Propostas incorporadas ao mod publicado neste ciclo | 0 / 363 | 0% |
 
 O cruzamento terminológico não foi somado à cobertura editorial: localizar nomes e ocorrências não equivale a revisar o texto em contexto. A cobertura editorial documentada inclui decisões de manutenção e pendências, além de propostas de correção.
 

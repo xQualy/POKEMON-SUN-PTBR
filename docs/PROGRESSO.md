@@ -81,6 +81,10 @@ A cobertura contabiliza a união de endereços únicos por categoria, banco, sub
 
 Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. As rodadas 57 a 59 acrescentaram 117 endereços únicos, conferidos contra os hashes do dossiê de referência. As correções propostas ainda não fazem parte da versão publicada.
 
+### Marcos do projeto
+
+A barra de etapas no topo do README é gerada a partir de `docs/progresso.json`. As datas de conclusão referem-se aos marcos registrados no histórico; a extração já estava concluída até 11/12/2026. A data da revisão aprofundada corresponde à última atualização, não à conclusão. O preenchimento dessa etapa acompanha a cobertura documental, sem representar um percentual global. Testes completos e versão final ainda não têm data de conclusão.
+
 ### Atualização dos gráficos
 
 O arquivo `docs/progresso.json` contém os dados consolidados usados por ambos os SVGs, pelo resumo do README e pela série de evolução. O gerador usa Node.js sem dependências externas e valida os denominadores, os subtotais e a continuidade da série.

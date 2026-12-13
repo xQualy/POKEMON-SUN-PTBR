@@ -14,7 +14,7 @@
 
 <div align="center">
 
-![Etapas do projeto e datas dos marcos](assets/etapas.svg)
+![Etapas do projeto e datas dos marcos](assets/etapas-projeto.svg)
 
 </div>
 

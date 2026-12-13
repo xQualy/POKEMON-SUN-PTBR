@@ -23,7 +23,7 @@ A tradução inicial atingiu 100% dos registros traduzíveis (32.780/32.780), de
 | 11/12/2026 às 23h24 | 100% | 77,93% |
 | 12/12/2026 | 100% | 100% |
 
-## Ciclo atual: protocolo Grão de Areia
+## Ciclo atual: revisão editorial aprofundada
 
 A referência de acompanhamento é o dossiê editorial cumulativo, com os 12 lotes recuperados do arquivo editorial.zip e as versões complementares preservadas. O material de pesquisa não é uma atualização do mod.
 
@@ -34,12 +34,26 @@ A referência de acompanhamento é o dossiê editorial cumulativo, com os 12 lot
 | Propostas no patch cumulativo 01–12 | 139 |
 | Propostas adicionais da rodada 13 | 15 |
 | Registros distintos de propostas (histórico + rodada 13) | 154 |
-| Propostas incorporadas à distribuição neste ciclo | 0 / 154 |
+| Propostas incorporadas à distribuição até a rodada 13 | 0 / 154 |
 | Registros históricos únicos | 3.277 |
 | Textos gerais no histórico | 3.250 |
 | Textos narrativos no histórico | 27 |
 | Registros históricos + propostas inéditas da rodada 13 | 3.289 |
 | Conflitos históricos pendentes de adjudicação | 6 |
+
+### Atualização acumulada — rodada 23
+
+| Indicador | Valor |
+|---|---:|
+| Endereços documentados | 6.621 / 44.042 (15,03%) |
+| Textos gerais | 6.521 / 33.689 (19,36%) |
+| Textos narrativos | 100 / 10.353 (0,97%) |
+| Endereços sem decisão documentada | 37.421 |
+| Registros de proposta, incluindo revisões | 366 |
+| Endereços distintos com propostas | 358 |
+| Propostas incorporadas à distribuição | 0 / 358 |
+
+A rodada 23 acrescentou 303 endereços inéditos em oito bancos (73 preservações técnicas provisórias, 49 manutenções provisórias, 176 pendências e 5 propostas). Os hashes das cinco propostas foram confrontados com o manifesto histórico; não houve teste visual nem reconstrução nesta rodada. O indicador é cobertura de documentação, não percentual de aprovação final. As classificações provisórias e as pendências exigem resolução antes da implementação.
 
 ### Método e limites da cobertura editorial
 

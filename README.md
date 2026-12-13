@@ -53,7 +53,9 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 <div align="center">
 
-![Evolução acumulada por rodada e cobertura das frentes de trabalho.](assets/desenvolvimento.svg)
+![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial.svg)
+
+[Visualizar gráfico atualizado](assets/evolucao-editorial.svg)
 
 </div>
 

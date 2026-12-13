@@ -50,7 +50,7 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 </div>
 
-A pesquisa passou de pequenos lotes por espécie para um inventário integral, com cruzamento de identificadores e referências por assunto. O trabalho segue o **protocolo Grão de Areia**: investigar divergências, consultar as fontes originais, revisar os textos em contexto e documentar cada decisão antes da implementação.
+A pesquisa passou de pequenos lotes por espécie para um inventário integral, com cruzamento de identificadores e referências por assunto. A revisão editorial segue critérios de qualidade: investigar divergências, consultar as fontes originais, revisar os textos em contexto e documentar cada decisão antes da implementação.
 
 | Frente de trabalho | Situação atual |
 |---|---|

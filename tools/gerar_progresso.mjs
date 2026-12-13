@@ -34,7 +34,7 @@ function renderRoadmap(d){
  b+=`<circle cx="${cx}" cy="94" r="4" fill="${done||active?color:"none"}" stroke="${color}" stroke-width="1.5"/>`;
  m.linhas.forEach((s,j)=>b+=txt(cx,113+j*15,s,11,done||active?"#e6edf3":"#9da7b3",600));
  const date=done?`${m.qualificador?m.qualificador+" ":""}${m.data||"sem data"}`:active?`${shortDate} · atual.`:"Sem data";
- b+=txt(cx,145,date,9,"#9da7b3");
+ if(m.data_inicio){b+=txt(cx,143,"Início "+m.data_inicio,9,"#9da7b3");b+=txt(cx,155,m.qualificador?date:"Fim "+date,9,"#9da7b3");}else b+=txt(cx,145,date,9,"#9da7b3");
  });
  b+=txt(380,168,"Etapas de desenvolvimento · a barra não representa uma porcentagem global",9,"#9da7b3");
  return `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="184" viewBox="0 0 760 184" role="img" aria-labelledby="title desc"><title id="title">Etapas do projeto Pokémon Sun PT-BR</title><desc id="desc">Tradução inicial e beta concluídas; revisão aprofundada ${pct} documentada; testes e versão final pendentes.</desc><defs><linearGradient id="gradient" x1="0" x2="1" y1="0" y2="0"><stop offset="0%" stop-color="#08c5b5"/><stop offset="55%" stop-color="#2689ee"/><stop offset="100%" stop-color="#7b5cff"/></linearGradient></defs><rect x=".5" y=".5" width="759" height="183" rx="14" fill="#0d1117" stroke="#30363d"/><g font-family="Verdana,Arial,sans-serif">${b}</g></svg>\n`;

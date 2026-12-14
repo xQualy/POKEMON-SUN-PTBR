@@ -37,13 +37,6 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 **Última atualização: 14/12/2026 · rodada 72.**
 
-| Indicador | Quantidade | Cobertura |
-|---|---:|---:|
-| Registros com decisão documentada | 34.781 / 44.042 | 78,97% |
-| Textos gerais | 29.678 / 33.689 | 88,09% |
-| Textos narrativos | 5.103 / 10.353 | 49,29% |
-| Registros sem decisão documentada | 9.261 | 21,03% |
-
 <!-- PROGRESSO:END -->
 
 A tradução inicial dos registros traduzíveis está concluída. A versão disponível continua em **beta**: a nova revisão aprofundada ainda não foi finalizada e suas correções não foram incorporadas ao mod publicado.

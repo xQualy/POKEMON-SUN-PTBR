@@ -13,7 +13,7 @@
 
 <div align="center">
 
-![BLUE — Etapas do projeto e datas dos marcos](assets/blue.svg)
+![BLUE — Etapas do projeto e datas dos marcos](assets/blue.svg?v=20261214-r72-34781)
 
 </div>
 
@@ -29,7 +29,7 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 <div align="center">
 
-![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso.svg)
+![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso.svg?v=20261214-r72-34781)
 
 </div>
 
@@ -58,11 +58,13 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 <div align="center">
 
-![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial.svg)
+![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial.svg?v=20261214-r72-34781)
 
-[Visualizar gráfico atualizado](assets/evolucao-editorial.svg)
+[Visualizar gráfico atualizado](assets/evolucao-editorial.svg?v=20261214-r72-34781)
 
 </div>
+
+**Descrições de golpes: 720/720 registros documentados (100%).** Banco 112 integralmente coberto; aprovação final e testes em jogo ainda pendentes.
 
 Os gráficos acompanham a cobertura documentada por endereço e a evolução acumulada de cada rodada. Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. A rodada 70 consolidou o índice sem novos endereços; as rodadas 71 e 72 acrescentaram 317 e 1.500 endereços únicos, respectivamente. A rodada 72 foi encerrada documentalmente com 1.500 validações pelo codec, sem falhas de parsing ou incompatibilidade de comandos, e 73 diferenças de quebra de linha a conferir visualmente. Permanecem 624 pendências editoriais e duas propostas não liberadas nessa rodada. Não houve nova reconstrução GARC nem teste em jogo neste ciclo.
 

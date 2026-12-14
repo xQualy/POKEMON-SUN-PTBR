@@ -1,0 +1,2656 @@
+{
+  "schema": 1,
+  "tarefa_id": "R074-R03",
+  "agente": "/root",
+  "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "game_text/45/0/87",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 87,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "002f02438532b262fc3eea3e075eea2caa9626384014d070957d455dd6d5f234",
+      "sha256_alvo_utf8": "61ce2d91f5af9cf4630bda1d844a1843dd11d90e22ad931a51618da6a1792062",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 87",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "A série de Bolas retorna em D após os treinos. A oferta 287 contém Bolas Mergulho e continua a sequência de A a C.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/7",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/287",
+        "game_text/36/0/7",
+        "game_text/37/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3952",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/87",
+        "sha256_original_utf8": "002f02438532b262fc3eea3e075eea2caa9626384014d070957d455dd6d5f234",
+        "sha256_alvo_utf8": "61ce2d91f5af9cf4630bda1d844a1843dd11d90e22ad931a51618da6a1792062",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/88",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 88,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ba1a0c54ad36f1e332eaba75edd1db50d89fd8e168cf9fb12485ebdb3878223c",
+      "sha256_alvo_utf8": "759eba9996b7667a0513562d4c54f7269b836e370be202d3a0645ea13dae6f4a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 88",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "E identifica o conjunto de Bolas Ninho em 288. O código comercial permanece separado do nome da variedade.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/8",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/288",
+        "game_text/36/0/8",
+        "game_text/37/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3953",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/88",
+        "sha256_original_utf8": "ba1a0c54ad36f1e332eaba75edd1db50d89fd8e168cf9fb12485ebdb3878223c",
+        "sha256_alvo_utf8": "759eba9996b7667a0513562d4c54f7269b836e370be202d3a0645ea13dae6f4a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/89",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 89,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "109ef90899585849915355bc010b2df8932b8cfb17473387fb984f7b453f6072",
+      "sha256_alvo_utf8": "abe7aad110b65ab3c042f295b400056db26e215dc49254621c5d3ee1d3bb40a8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 89",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "O F deste conjunto remete às Bolas Repetição de 289. O núcleo Bolas evita confusão com a série de treinos F.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/9",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/289",
+        "game_text/36/0/9",
+        "game_text/37/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3954",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/89",
+        "sha256_original_utf8": "109ef90899585849915355bc010b2df8932b8cfb17473387fb984f7b453f6072",
+        "sha256_alvo_utf8": "abe7aad110b65ab3c042f295b400056db26e215dc49254621c5d3ee1d3bb40a8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/90",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 90,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f9e2705150a8094a6a7716855deac19347e41ecde33968d4edb9eb3dbb63e639",
+      "sha256_alvo_utf8": "eb8fc094832b6e36e6eb9b44dbcbda8c27a373965c29d69e8455c58feb7d30ca",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 90",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "G leva às doze Bolas Tempo de 290. A letra permanece entre as variantes de Repetição e Crepúsculo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/10",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/290",
+        "game_text/36/0/10",
+        "game_text/37/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3955",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/90",
+        "sha256_original_utf8": "f9e2705150a8094a6a7716855deac19347e41ecde33968d4edb9eb3dbb63e639",
+        "sha256_alvo_utf8": "eb8fc094832b6e36e6eb9b44dbcbda8c27a373965c29d69e8455c58feb7d30ca",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/91",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 91,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "80b368f7fa2e98f65da19d5e769d18908e3b1352575f995ffae516cb853e2d00",
+      "sha256_alvo_utf8": "8f153d9e7d32d47456a06a6c66432c436f7ec852bc3100190d23610b01a16da2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 91",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "H marca o conjunto de Bolas Crepúsculo em 291. O título mantém a pluralidade das unidades da oferta.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/13",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/291",
+        "game_text/36/0/13",
+        "game_text/37/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3956",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/91",
+        "sha256_original_utf8": "80b368f7fa2e98f65da19d5e769d18908e3b1352575f995ffae516cb853e2d00",
+        "sha256_alvo_utf8": "8f153d9e7d32d47456a06a6c66432c436f7ec852bc3100190d23610b01a16da2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/92",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 92,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4df1ab7f3226b90979448a3f02e17440f16233d043e839a6a54e99141df55320",
+      "sha256_alvo_utf8": "db635c8a3ca3ad9e055c67f79a028c1c80e4be2f0547d0876f037d05751f9fff",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 92",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "A variante I corresponde a Bolas Cura em 292. Preservar a letra maiúscula e conferir se é legível junto aos números da loja.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/14",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/292",
+        "game_text/36/0/14",
+        "game_text/37/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3957",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/92",
+        "sha256_original_utf8": "4df1ab7f3226b90979448a3f02e17440f16233d043e839a6a54e99141df55320",
+        "sha256_alvo_utf8": "db635c8a3ca3ad9e055c67f79a028c1c80e4be2f0547d0876f037d05751f9fff",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/93",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 93,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ef16b8169ba09d4ec56eff574e066a9000975e3966a27f81ec86b5d6dae1892e",
+      "sha256_alvo_utf8": "eb33b5382ce06cfa3732ae488706ebabe211ced605590771a451ecc4fc693ba3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 93",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "O código J identifica o pacote de Bolas Rápidas de 293. A designação curta mantém o mesmo tipo dos kits vizinhos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/15",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/293",
+        "game_text/36/0/15",
+        "game_text/37/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3958",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/93",
+        "sha256_original_utf8": "ef16b8169ba09d4ec56eff574e066a9000975e3966a27f81ec86b5d6dae1892e",
+        "sha256_alvo_utf8": "eb33b5382ce06cfa3732ae488706ebabe211ced605590771a451ecc4fc693ba3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/94",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 94,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "62838412cd1d8f69fe4e9aad17a6e89e114b4b3b3f0bb1212f55a29bfc2a4558",
+      "sha256_alvo_utf8": "e2d4e4d9911580b7895e40ad411cda106df8c42650c14944bcc8bea0ce53615d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 94",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "K encerra os conjuntos de captura com Bolas Presenteadas em 294. A letra final não sugere uma graduação por estrelas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/12",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/294",
+        "game_text/36/0/12",
+        "game_text/37/0/12",
+        "game_text/90/0/33"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3959",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/94",
+        "sha256_original_utf8": "62838412cd1d8f69fe4e9aad17a6e89e114b4b3b3f0bb1212f55a29bfc2a4558",
+        "sha256_alvo_utf8": "e2d4e4d9911580b7895e40ad411cda106df8c42650c14944bcc8bea0ce53615d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/95",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 95,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5d88405d128c249ee8cd7d84db0a4f1a27fbd0695cd998470c36799243abc686",
+      "sha256_alvo_utf8": "c13ab0586653ae37862be0beac4d56fb0adb19c613ec64049482627e95384119",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 95",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "Oferta Especial expressa a vantagem comercial da Pérola Grande em 295 sem confundir o produto com o raro de 210.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/89",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/295",
+        "game_text/36/0/89",
+        "game_text/37/0/89"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3960",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/95",
+        "sha256_original_utf8": "5d88405d128c249ee8cd7d84db0a4f1a27fbd0695cd998470c36799243abc686",
+        "sha256_alvo_utf8": "c13ab0586653ae37862be0beac4d56fb0adb19c613ec64049482627e95384119",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/96",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 96,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "39e06b231d6340908f1771262a4285c82801e46aa8c050b70d3557572a35ae53",
+      "sha256_alvo_utf8": "33f5d123ace77b73dee08e4af47f23c9b4f2e78317d08f39c03ad8fdb40ce12d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 96",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "Limonadas no plural funciona como contagem de bebidas. A descrição 296 esclarece que são doze latas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/32",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/296",
+        "game_text/36/0/32",
+        "game_text/37/0/32"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3961",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/96",
+        "sha256_original_utf8": "39e06b231d6340908f1771262a4285c82801e46aa8c050b70d3557572a35ae53",
+        "sha256_alvo_utf8": "33f5d123ace77b73dee08e4af47f23c9b4f2e78317d08f39c03ad8fdb40ce12d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/97",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 97,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c5b6adb10a5d5f583606462dff5b9b03955c1fd86e1f1f31d7396fe3077d8dc2",
+      "sha256_alvo_utf8": "2d5a859760f291be2b35577c5e47e5c90c5f8676f2830cc66c062dd94c277731",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 97",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "O código B remete ao Éter em 297 e distingue o remédio do Máximo Reviver vendido na opção A.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/38",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/297",
+        "game_text/36/0/38",
+        "game_text/37/0/38"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3962",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/97",
+        "sha256_original_utf8": "c5b6adb10a5d5f583606462dff5b9b03955c1fd86e1f1f31d7396fe3077d8dc2",
+        "sha256_alvo_utf8": "2d5a859760f291be2b35577c5e47e5c90c5f8676f2830cc66c062dd94c277731",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/98",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 98,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5fd43af07376777e9c8c3f0ead1499bfe06cd53a7c5dab310893ed4dfc7e1abe",
+      "sha256_alvo_utf8": "8c9bd855c02f0efc0c315c13def8a99bb130cc690b285cddac1518c445323f74",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 98",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "Mel no singular corresponde ao conteúdo dos quatro potes de 298. A unidade contável aparece apenas na descrição.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/94",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/298",
+        "game_text/36/0/94",
+        "game_text/37/0/94"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3963",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/98",
+        "sha256_original_utf8": "5fd43af07376777e9c8c3f0ead1499bfe06cd53a7c5dab310893ed4dfc7e1abe",
+        "sha256_alvo_utf8": "8c9bd855c02f0efc0c315c13def8a99bb130cc690b285cddac1518c445323f74",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/99",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 99,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "db2a72c05de03d6f9206b241fc326821420dc5465f19caec0c49e16813670ad8",
+      "sha256_alvo_utf8": "b958e1cd716e64ba6de4b36d7da87a746510be1784074563df32877b19bbc83c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 99",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "O nome genérico Brinquedos acomoda os quatro Pokébrinquedos em 299. O título preserva o plural sem inventar outras variedades.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        },
+        {
+          "classe": "C",
+          "tipo": "inventario_itens",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/577",
+          "evidencia": "Identificação e flexão do item no acervo. Registro sem aprovação definitiva.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49",
+          "consultada_em": "2026-12-14"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/299",
+        "game_text/36/0/577",
+        "game_text/37/0/577"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3964",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/99",
+        "sha256_original_utf8": "db2a72c05de03d6f9206b241fc326821420dc5465f19caec0c49e16813670ad8",
+        "sha256_alvo_utf8": "b958e1cd716e64ba6de4b36d7da87a746510be1784074563df32877b19bbc83c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/100",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 100,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b0e9597575a5a53c3c01c017f65c929130c760f565758ba2c8efcdf5acfc9fcb",
+      "sha256_alvo_utf8": "b045cb1ce41f3a0dfbaf17cf42c5e765954e8aa0214c4e3162ed745d88c63b3f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 100",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "Sobremesa Rara concorda no feminino. A refeição para o limite 59 em 300 completa a progressão iniciada pelo café.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/300"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3965",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/100",
+        "sha256_original_utf8": "b0e9597575a5a53c3c01c017f65c929130c760f565758ba2c8efcdf5acfc9fcb",
+        "sha256_alvo_utf8": "b045cb1ce41f3a0dfbaf17cf42c5e765954e8aa0214c4e3162ed745d88c63b3f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/101",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 101,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "72cbb8241d97e9569443f8e8a4638fd5cc8055b226a6d63eddf2c434ea8a728d",
+      "sha256_alvo_utf8": "c01107657ce6874a8eeb25f0d254924bc8f214b7be2d4bc5d687e36569f84da7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 101",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "Entrada Rara designa o prato inicial de 301 e se diferencia da sobremesa. O contexto alimentar resolve a polissemia de entrada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/301"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3966",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/101",
+        "sha256_original_utf8": "72cbb8241d97e9569443f8e8a4638fd5cc8055b226a6d63eddf2c434ea8a728d",
+        "sha256_alvo_utf8": "c01107657ce6874a8eeb25f0d254924bc8f214b7be2d4bc5d687e36569f84da7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/102",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 102,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ab323601c115b3c16bc2db7727b180a66caac2387d314838717e327f68042e17",
+      "sha256_alvo_utf8": "934cab8b681056246def2f792b6034fe557a95903da1249794266bc2698b354c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 102",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "O Almoço de PS corresponde à marmita de 302 que eleva esse atributo de base. A sigla segue a do kit de 21.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/302",
+        "game_text/45/0/21"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3967",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/102",
+        "sha256_original_utf8": "ab323601c115b3c16bc2db7727b180a66caac2387d314838717e327f68042e17",
+        "sha256_alvo_utf8": "934cab8b681056246def2f792b6034fe557a95903da1249794266bc2698b354c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/103",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 103,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dc36277ec62e2114452b1a5ebdd698178f6071fc4a571912a67aef2075aa2329",
+      "sha256_alvo_utf8": "147a94f48deef3d138dd583590f089f97d58ea6f1e6aad9b52da57898102a50f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 103",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "O almoço ligado ao Ataque em 303 conserva o atributo por extenso. Distingue-se do prato de Ataque Especial.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/303",
+        "game_text/45/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3968",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/103",
+        "sha256_original_utf8": "dc36277ec62e2114452b1a5ebdd698178f6071fc4a571912a67aef2075aa2329",
+        "sha256_alvo_utf8": "147a94f48deef3d138dd583590f089f97d58ea6f1e6aad9b52da57898102a50f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/104",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 104,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "eb513050281841a18622d00a47eb6cf2e49ce8fa78d43b71842b0590da8e1cb2",
+      "sha256_alvo_utf8": "f966fdd4c8db06417560bd3b3e41b39b194cf145d990228c9fb5400f69d8746f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 104",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "Almoço de Defesa indica o benefício defensivo da marmita em 304. O artigo do atributo é dispensável neste rótulo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/304",
+        "game_text/45/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3969",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/104",
+        "sha256_original_utf8": "eb513050281841a18622d00a47eb6cf2e49ce8fa78d43b71842b0590da8e1cb2",
+        "sha256_alvo_utf8": "f966fdd4c8db06417560bd3b3e41b39b194cf145d990228c9fb5400f69d8746f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/105",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 105,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b2556f763d1f4c2e25d9dd3eff5cfaaaf36b595c2811ebc6dbd23a3be1b3492c",
+      "sha256_alvo_utf8": "25ee866e12d2b14b038fce8e425506cc064b1582ff0df12587af620d2fba15d5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 105",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "Atq. Esp. corresponde ao efeito de 305. A sigla após Almoço de mantém os dois pontos abreviativos do painel.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/305",
+        "game_text/45/0/25"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3970",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/105",
+        "sha256_original_utf8": "b2556f763d1f4c2e25d9dd3eff5cfaaaf36b595c2811ebc6dbd23a3be1b3492c",
+        "sha256_alvo_utf8": "25ee866e12d2b14b038fce8e425506cc064b1582ff0df12587af620d2fba15d5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/106",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 106,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f750db22b1f491db3935264245853a779c1e39e6c5adc5ce7baa9977f4df15af",
+      "sha256_alvo_utf8": "28ed6988b5f4d9fd98ef56dc6e685cf1559c09d988b8a4eb536dc8c778fa493c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 106",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "Def. Esp. liga a opção à marmita em 306. Não reduzir a Defesa, pois o atributo comum tem prato próprio no ID 104.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/306",
+        "game_text/45/0/26"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3971",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/106",
+        "sha256_original_utf8": "f750db22b1f491db3935264245853a779c1e39e6c5adc5ce7baa9977f4df15af",
+        "sha256_alvo_utf8": "28ed6988b5f4d9fd98ef56dc6e685cf1559c09d988b8a4eb536dc8c778fa493c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/107",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 107,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fa244e5f6e33ae52cce5bf93451d1ef0fe22225533e1fe19bfd063151e163b60",
+      "sha256_alvo_utf8": "82af2cf5d1de9111abfcd5dab279afac5cef7640474dad85c490196d301e4154",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 107",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "O almoço de Velocidade encerra as marmitas de atributos com o benefício indicado em 307, sem referência a ganho de nível.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/307",
+        "game_text/45/0/24"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3972",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/107",
+        "sha256_original_utf8": "fa244e5f6e33ae52cce5bf93451d1ef0fe22225533e1fe19bfd063151e163b60",
+        "sha256_alvo_utf8": "82af2cf5d1de9111abfcd5dab279afac5cef7640474dad85c490196d301e4154",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/108",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 108,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2d76877fc78c44bb6322437917d3acb5ec776b85009552cb2cf206b94d970dc1",
+      "sha256_alvo_utf8": "3c8c974fb5a54aab5a5a84336c5ab7e4980b8c6d9400fba694c63a958f92edb7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 108",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "Almoço de Nível 3 pode sugerir a graduação do prato. Em 308 o número indica quantos níveis são ganhos e o limite de entrada é 69.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/308"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3973",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/108",
+        "sha256_original_utf8": "2d76877fc78c44bb6322437917d3acb5ec776b85009552cb2cf206b94d970dc1",
+        "sha256_alvo_utf8": "3c8c974fb5a54aab5a5a84336c5ab7e4980b8c6d9400fba694c63a958f92edb7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Almoço de Nível 3 pode sugerir a graduação do prato. Em 308 o número indica quantos níveis são ganhos e o limite de entrada é 69.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/109",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 109,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8ee5cb62a0c83caff5134c036e47841ca7239058d523a5890fcf0ce4edd6136b",
+      "sha256_alvo_utf8": "e5d3875e0364126ef70d641d9633e7fd66b494d99ba5a47cadc4aa5681273038",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 109",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "O 5 representa o acréscimo de cinco níveis em 309. O rótulo de Nível 5 admite leitura como requisito ou categoria do almoço.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/309"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3974",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/109",
+        "sha256_original_utf8": "8ee5cb62a0c83caff5134c036e47841ca7239058d523a5890fcf0ce4edd6136b",
+        "sha256_alvo_utf8": "e5d3875e0364126ef70d641d9633e7fd66b494d99ba5a47cadc4aa5681273038",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O 5 representa o acréscimo de cinco níveis em 309. O rótulo de Nível 5 admite leitura como requisito ou categoria do almoço.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/110",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 110,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4fc6f2074bcd775cc81b0892d7591ca76abd7cba5fce04d4380e186adc2051e3",
+      "sha256_alvo_utf8": "4d5d454ff7c38f2d97772fff77c40576d0e1bc0ab8f995f7469d9fb3fe5ae175",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 110",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "O código A remete ao prato secreto de 310, que zera os PS de base ao aumentar a amizade. Secreta concorda com Refeição.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/310"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3975",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/110",
+        "sha256_original_utf8": "4fc6f2074bcd775cc81b0892d7591ca76abd7cba5fce04d4380e186adc2051e3",
+        "sha256_alvo_utf8": "4d5d454ff7c38f2d97772fff77c40576d0e1bc0ab8f995f7469d9fb3fe5ae175",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/111",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 111,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ec781cbd79c06bc428dbadfd5dd9730e7ddb9c39a2a97080ff8726e68224bdfc",
+      "sha256_alvo_utf8": "1853ab0c429699aef872c815f6cac8312a6675799275b5e64619324e7a6dbb81",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 111",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "A letra B identifica a opção que zera o Ataque de base em 311. A indicação de sigilo mantém a unidade da série.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/311"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3976",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/111",
+        "sha256_original_utf8": "ec781cbd79c06bc428dbadfd5dd9730e7ddb9c39a2a97080ff8726e68224bdfc",
+        "sha256_alvo_utf8": "1853ab0c429699aef872c815f6cac8312a6675799275b5e64619324e7a6dbb81",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/112",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 112,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "715847d3bbc6ddf439b9f46c9623045b72d1a85860ed844a6a77819146462b47",
+      "sha256_alvo_utf8": "3c17308e0b7d3168e892acee196e47d1592822e6759aef0422c8e2e8c1bb5b06",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 112",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "O prato C corresponde à redução da Defesa de base a zero em 312. A letra diferencia o efeito daquele de Defesa Especial.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/312"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3977",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/112",
+        "sha256_original_utf8": "715847d3bbc6ddf439b9f46c9623045b72d1a85860ed844a6a77819146462b47",
+        "sha256_alvo_utf8": "3c17308e0b7d3168e892acee196e47d1592822e6759aef0422c8e2e8c1bb5b06",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/113",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 113,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "77fdca122fa0fde6c7772c4b76c2afbdaa5f492be092c915b73eda1327637695",
+      "sha256_alvo_utf8": "a577c2b8ddb718f3c8c8b8c59835458a1633e01fd94ead4c5dc4e90005ee6cae",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 113",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "O código D está associado ao Atq. Esp. de 313. O nome preserva o mistério da receita e deixa o efeito à descrição.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/313"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3978",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/113",
+        "sha256_original_utf8": "77fdca122fa0fde6c7772c4b76c2afbdaa5f492be092c915b73eda1327637695",
+        "sha256_alvo_utf8": "a577c2b8ddb718f3c8c8b8c59835458a1633e01fd94ead4c5dc4e90005ee6cae",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/114",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 114,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "306c21356944b2d961e7f4b94f04f8abb99fbfca4e0b289bfc2260e3cd509c86",
+      "sha256_alvo_utf8": "328417611d2d396dc9f421b24d6dfdc9f2eeebe381d322a8685fb4d5c340dd70",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 114",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "Refeição Secreta E está ligada à Def. Esp. em 314. A letra evita confundi-la com o prato de Defesa comum.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/314"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3979",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/114",
+        "sha256_original_utf8": "306c21356944b2d961e7f4b94f04f8abb99fbfca4e0b289bfc2260e3cd509c86",
+        "sha256_alvo_utf8": "328417611d2d396dc9f421b24d6dfdc9f2eeebe381d322a8685fb4d5c340dd70",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/45/0/115",
+      "categoria": "game_text",
+      "banco": 45,
+      "subindice": 0,
+      "id": 115,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "787aa92bcce9b389e21a586c0542d58e673197891d2c4a3639c38798f9480886",
+      "sha256_alvo_utf8": "f9ec673bc53627cf7e32f6498abb168d4f6c2691ce8c19f764a80f32cacbd389",
+      "sha256_proposta_utf8": null,
+      "commit_base": "899e42a3dfb8ffb9bad0bec9da71f0207181e901",
+      "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac",
+      "conceito": "Praça Festival · Ofertas e cardápio · 115",
+      "contexto": "Praça Festival · Ofertas e cardápio",
+      "justificativa": "F encerra a lista de pratos secretos com a opção que zera a Velocidade de base em 315. A ordem de A a F foi respeitada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0045_00.json",
+          "blob_sha": "f334a27950166f002edfe814f0d10f18090230ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/45/0/315"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/3980",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/45/0/115",
+        "sha256_original_utf8": "787aa92bcce9b389e21a586c0542d58e673197891d2c4a3639c38798f9480886",
+        "sha256_alvo_utf8": "f9ec673bc53627cf7e32f6498abb168d4f6c2691ce8c19f764a80f32cacbd389",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 74,
+      "tarefa_id": "R074-R03",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

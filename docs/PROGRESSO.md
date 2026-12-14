@@ -27,14 +27,14 @@ A tradução inicial atingiu 100% dos registros traduzíveis (32.780/32.780), de
 
 <!-- PROGRESSO:START -->
 
-Atualização: **14/12/2026 · rodada 72**.
+Atualização: **14/12/2026 · rodada 74**.
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão documentada | 34.781 / 44.042 | 78,97% |
-| Textos gerais | 29.678 / 33.689 | 88,09% |
+| Registros com decisão documentada | 37.781 / 44.042 | 85,78% |
+| Textos gerais | 32.678 / 33.689 | 97,00% |
 | Textos narrativos | 5.103 / 10.353 | 49,29% |
-| Registros sem decisão documentada | 9.261 | 21,03% |
+| Registros sem decisão documentada | 6.261 | 14,22% |
 
 | Rodada | Novos endereços | Cobertura acumulada |
 |---|---:|---:|
@@ -87,6 +87,8 @@ Atualização: **14/12/2026 · rodada 72**.
 | 70 | 0 | 32.964 (74,85%) |
 | 71 | 317 | 33.281 (75,57%) |
 | 72 | 1.500 | 34.781 (78,97%) |
+| 73 | 1.500 | 36.281 (82,38%) |
+| 74 | 1.500 | 37.781 (85,78%) |
 
 <!-- PROGRESSO:END -->
 
@@ -94,7 +96,7 @@ A cobertura contabiliza a união de endereços únicos por categoria, banco, sub
 
 Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. A rodada 70 consolidou o índice sem novos endereços; as rodadas 71 e 72 acrescentaram 317 e 1.500 endereços únicos, respectivamente. A rodada 72 foi encerrada documentalmente com 1.500 validações pelo codec, sem falhas de parsing ou incompatibilidade de comandos, e 73 diferenças de quebra de linha a conferir visualmente. Permanecem 624 pendências editoriais e duas propostas não liberadas nessa rodada. Não houve nova reconstrução GARC nem teste em jogo neste ciclo.
 
-**Rodada 73 em andamento:** 739 registros inéditos estão preservados em dez lotes, aguardando conclusão da auditoria. Quatro lotes têm auditorias parciais, sem aprovação final. A validação textual da fila de 1.500 endereços registrou zero falhas de parsing e 55 diferenças de quebra de linha. Os 739 registros ainda não integram a cobertura consolidada de 34.781 endereços (78,97%) e não representam correções já disponíveis no mod.
+**Rodadas 73 e 74 concluídas documentalmente:** foram consolidados 3.000 novos endereços únicos (1.500 em cada rodada), com 437 e 495 segundas leituras, respectivamente. A rodada 73 registrou 158 pendências e 55 diferenças de quebra de linha; a rodada 74 registrou 77 pendências e 18 diferenças de quebra de linha. Ambas passaram pela validação textual de 1.500 registros sem falhas de parsing. A cobertura acumulada chegou a 37.781 de 44.042 endereços (85,78%), restando 6.261 sem decisão documentada. Não houve aprovação definitiva, implementação de correções ou novos testes em jogo nessas rodadas. As barras por frente incluem entradas técnicas e pendências, não aprovação definitiva.
 
 ### Marcos do projeto
 

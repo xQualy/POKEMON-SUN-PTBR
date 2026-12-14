@@ -1,6 +1,6 @@
 # Progresso da tradução
 
-Atualização: **13/12/2026**. Alvo: Pokémon Sun (USA), Nintendo 3DS.
+Alvo: Pokémon Sun (USA), Nintendo 3DS.
 
 ## Corpus publicado e histórico
 
@@ -23,34 +23,80 @@ A tradução inicial atingiu 100% dos registros traduzíveis (32.780/32.780), de
 | 11/12/2026 às 23h24 | 100% | 77,93% |
 | 12/12/2026 | 100% | 100% |
 
-## Ciclo atual: protocolo Grão de Areia
+## Ciclo atual: revisão editorial aprofundada
 
-A referência de acompanhamento é o dossiê editorial cumulativo, com os 12 lotes recuperados do arquivo editorial.zip e as versões complementares preservadas. O material de pesquisa não é uma atualização do mod.
+<!-- PROGRESSO:START -->
 
-| Indicador | Valor |
-|---|---:|
-| Lotes históricos recuperados | 12/12 |
-| Espécies com fichas parciais | 216 / 802 (26,93%) |
-| Propostas no patch cumulativo 01–12 | 139 |
-| Propostas adicionais da rodada 13 | 15 |
-| Registros distintos de propostas (histórico + rodada 13) | 154 |
-| Propostas incorporadas à distribuição neste ciclo | 0 / 154 |
-| Registros históricos únicos | 3.277 |
-| Textos gerais no histórico | 3.250 |
-| Textos narrativos no histórico | 27 |
-| Registros históricos + propostas inéditas da rodada 13 | 3.289 |
-| Conflitos históricos pendentes de adjudicação | 6 |
+Atualização: **13/12/2026 · rodada 59**.
 
-### Método e limites da cobertura editorial
+| Indicador | Quantidade | Cobertura |
+|---|---:|---:|
+| Registros com decisão documentada | 28.142 / 44.042 | 63,90% |
+| Textos gerais | 24.019 / 33.689 | 71,30% |
+| Textos narrativos | 4.123 / 10.353 | 39,82% |
+| Registros sem decisão documentada | 15.900 | 36,10% |
 
-União por (categoria, banco, subíndice, ID) das decisões endereçadas e patches cumulativos dos lotes 01–12, incluindo versões complementares. A indexação simples e o cruzamento terminológico não contam como revisão editorial. O ZIP recebido isoladamente contém 3.249 endereços únicos; a união com as versões já preservadas totaliza 3.277. O lote 12 recebido possui 477 decisões e 129 propostas cumulativas; versões complementares elevam o patch histórico a 139. A rodada 13 possui 15 propostas, das quais 12 endereços não apareciam no histórico; a união é 3.289. Nenhum registro histórico sem endereço correspondente no corpus foi detectado e não houve inconsistências nas comparações de hashes realizadas na auditoria.
+| Rodada | Novos endereços | Cobertura acumulada |
+|---|---:|---:|
+| 24 | 322 | 6.943 (15,76%) |
+| 25 | 4.960 | 11.903 (27,03%) |
+| 26 | 168 | 12.071 (27,41%) |
+| 27 | 108 | 12.179 (27,65%) |
+| 28 | 125 | 12.304 (27,94%) |
+| 29 | 85 | 12.389 (28,13%) |
+| 30 | 60 | 12.449 (28,27%) |
+| 31 | 119 | 12.568 (28,54%) |
+| 32 | 127 | 12.695 (28,82%) |
+| 33 | 80 | 12.775 (29,01%) |
+| 34 | 117 | 12.892 (29,27%) |
+| 35 | 477 | 13.369 (30,36%) |
+| 36 | 614 | 13.983 (31,75%) |
+| 37 | 1.019 | 15.002 (34,06%) |
+| 38 | 1.003 | 16.005 (36,34%) |
+| 39 | 1.202 | 17.207 (39,07%) |
+| 40 | 1.267 | 18.474 (41,95%) |
+| 41 | 1.706 | 20.180 (45,82%) |
+| 42 | 2.061 | 22.241 (50,50%) |
+| 43 | 5.264 | 27.505 (62,45%) |
+| 44 | 520 | 28.025 (63,63%) |
+| 45 | 0 | 28.025 (63,63%) |
+| 46 | 0 | 28.025 (63,63%) |
+| 47 | 0 | 28.025 (63,63%) |
+| 48 | 0 | 28.025 (63,63%) |
+| 49 | 0 | 28.025 (63,63%) |
+| 50 | 0 | 28.025 (63,63%) |
+| 51 | 0 | 28.025 (63,63%) |
+| 52 | 0 | 28.025 (63,63%) |
+| 53 | 0 | 28.025 (63,63%) |
+| 54 | 0 | 28.025 (63,63%) |
+| 55 | 0 | 28.025 (63,63%) |
+| 56 | 0 | 28.025 (63,63%) |
+| 57 | 32 | 28.057 (63,71%) |
+| 58 | 28 | 28.085 (63,77%) |
+| 59 | 57 | 28.142 (63,90%) |
 
-- 3.277/44.042 = 7,44% do corpus histórico documentado.
-- 3.250/33.689 = 9,65% dos textos gerais.
-- 27/10.353 = 0,26% dos textos narrativos.
-- 3.289/44.042 = 7,47% incluindo as propostas da rodada 13.
+<!-- PROGRESSO:END -->
 
-O indicador substitui o mínimo anterior de 940 registros. Não se somam as contagens antigas à nova união. Decisões de manutenção, pendências e correções são contabilizadas, não apenas textos aprovados. Seis divergências entre propostas históricas, referentes às frutas que reduzem EVs, foram preservadas e aguardam resolução. A rodada 13 registrou 26 IDs com evidências terminológicas, 74 descrições conferidas inicialmente e 44 lacunas triadas, sem aprovação final automática. A pesquisa parcial de 216 espécies não equivale a fichas integralmente aprovadas.
+A cobertura contabiliza a união de endereços únicos por categoria, banco, subíndice e ID. Inclui decisões provisórias, pendências e preservações técnicas, não apenas textos aprovados. A rodada 25 inclui 4.911 classificações técnicas de marcadores reservados e entradas vazias. A revisão de medidas na rodada 41 preserva os valores e unidades originais; formas alternativas e diferenças de arredondamento permanecem separadas para análise. A leitura de um banco ou o confronto de nomes não equivale à aprovação integral de suas descrições. Não há percentual aferido de aprovação linguística definitiva ou teste integral da campanha.
+
+Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. As rodadas 57 a 59 acrescentaram 117 endereços únicos, conferidos contra os hashes do dossiê de referência. As correções propostas ainda não fazem parte da versão publicada.
+
+### Marcos do projeto
+
+A barra de etapas no topo do README é gerada a partir de `docs/progresso.json`. Conforme a cronologia informada pelo responsável pelo projeto, a extração e catalogação ocorreram de 03/12/2026 a 11/12/2026. A etapa de tradução ocorreu de 11/12/2026 a 12/12/2026, incluindo a preparação da publicação beta em 12/12/2026. O histórico de 100% dos registros traduzíveis em 11/12/2026 representa a conclusão dos textos iniciais, não a publicação do beta. As demais datas referem-se aos marcos registrados no histórico. A data da revisão aprofundada corresponde à última atualização, não à conclusão. O preenchimento dessa etapa acompanha a cobertura documental, sem representar um percentual global. Testes completos e versão final ainda não têm data de conclusão.
+
+### Atualização dos gráficos
+
+O arquivo `docs/progresso.json` contém os dados consolidados usados por ambos os SVGs, pelo resumo do README e pela série de evolução. O gerador usa Node.js sem dependências externas e valida os denominadores, os subtotais e a continuidade da série.
+
+Na raiz do repositório:
+
+```sh
+node tools/gerar_progresso.mjs --dossie /caminho/Dossie_Editorial.json --data AAAA-MM-DD
+node tools/gerar_progresso.mjs --check
+````
+
+Também é possível regenerar os arquivos a partir do JSON existente com `node tools/gerar_progresso.mjs`. O comando não faz commit nem push. Os números do ciclo são importados do dossiê aprovado, não inferidos pelo número de commits. Os dados por frente incluem todos os endereços dos bancos selecionados, inclusive entradas reservadas; não são contagens de entidades únicas. O dossiê completo não precisa ser publicado.
 
 ## Inventário e cruzamento terminológico
 
@@ -87,7 +133,7 @@ A pesquisa busca também evidências na Panini, anime e TCG. Não houve acesso i
 
 ## Validação e próximos passos
 
-O relatório experimental do lote 11 registra reconstrução com 123 alterações e verificação estrutural de 44.042 registros, sem teste visual em jogo. O patch histórico registra 139 propostas e a rodada 13 acrescenta 15, mantidas separadamente; a auditoria de endereços e hashes não substitui uma reconstrução binária. O ciclo atual não realizou nova reconstrução GARC nem teste no emulador. Esses resultados não devem ser confundidos com a validação binária do patch atual.
+O relatório experimental do lote 11 registra reconstrução com 123 alterações e verificação estrutural de 44.042 registros, sem teste visual em jogo. As propostas editoriais são mantidas separadas do build publicado; a auditoria de endereços e hashes não substitui uma reconstrução binária. O ciclo atual não realizou nova reconstrução GARC nem teste no emulador. Esses resultados não devem ser confundidos com a validação binária do patch atual.
 
 Os primeiros testes da versão publicada no Azahar foram bem-sucedidos segundo o histórico do projeto. Cobertura completa da campanha, console físico, localização gráfica e largura renderizada dos novos textos não foram validadas integralmente.
 

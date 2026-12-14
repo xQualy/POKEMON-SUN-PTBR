@@ -2,27 +2,28 @@
 
 <div align="center">
 
-![Plataforma](https://img.shields.io/badge/Plataforma-Nintendo%203DS-24292f?style=for-the-badge)
+![Plataforma](https://img.shields.io/badge/Plataforma-Nintendo%203DS-FF0000?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-PT--BR-15803d?style=for-the-badge)
 ![Tradução](https://img.shields.io/badge/Tradu%C3%A7%C3%A3o%20inicial-100%25-22c55e?style=for-the-badge)
 ![Revisão aprofundada](https://img.shields.io/badge/Revis%C3%A3o%20aprofundada-Em%20andamento-orange?style=for-the-badge)
 ![Beta Test](https://img.shields.io/badge/BETA%20TEST-orange?style=for-the-badge)
 ![Acesso](https://img.shields.io/badge/Acesso-Gratuito-15803d?style=for-the-badge)
-![Presente de Natal](https://img.shields.io/badge/Presentinho_de-Natal-15803d?style=for-the-badge)
+
+</div>
+
+<div align="center">
+
+![BLUE — Etapas do projeto e datas dos marcos](assets/blue.svg)
 
 </div>
 
 Projeto independente de tradução de Pokémon Sun para Nintendo 3DS.
 
-## Por que comecei esse projeto?
+## Sobre o projeto
 
-Sempre achei contraditório o conceito de uma tradução feita de fãs para fãs quando é necessário pagar para ter acesso às versões de desenvolvimento.
+O objetivo é disponibilizar uma localização independente de Pokémon Sun em português brasileiro, gratuita e acessível à comunidade, com atenção à fidelidade, à naturalidade dos diálogos e às mecânicas originais do jogo.
 
-Não tenho problema com doações ou com quem decide apoiar financeiramente um projeto. O problema, na minha opinião, começa quando esse apoio deixa de ser voluntário para quem deseja ter acesso à tradução.
-
-Decidi desenvolver minha própria versão. Sem equipe, sem financiamento coletivo e sem cobrar acesso ao beta.
-
-**Afinal, não é necessário fazer parte de nenhuma elite para jogar Pokémon em português.**
+As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 ## Progresso
 
@@ -32,7 +33,18 @@ Decidi desenvolver minha própria versão. Sem equipe, sem financiamento coletiv
 
 </div>
 
-**Última atualização: 13/12/2026.**
+<!-- PROGRESSO:START -->
+
+**Última atualização: 13/12/2026 · rodada 59.**
+
+| Indicador | Quantidade | Cobertura |
+|---|---:|---:|
+| Registros com decisão documentada | 28.142 / 44.042 | 63,90% |
+| Textos gerais | 24.019 / 33.689 | 71,30% |
+| Textos narrativos | 4.123 / 10.353 | 39,82% |
+| Registros sem decisão documentada | 15.900 | 36,10% |
+
+<!-- PROGRESSO:END -->
 
 A tradução inicial dos registros traduzíveis está concluída. A versão disponível continua em **beta**: a nova revisão aprofundada ainda não foi finalizada e suas correções não foram incorporadas ao mod publicado.
 
@@ -46,26 +58,15 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 <div align="center">
 
-![Painel de desenvolvimento: cruzamento terminológico, histórico de propostas e pendências.](assets/desenvolvimento.svg)
+![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial.svg)
+
+[Visualizar gráfico atualizado](assets/evolucao-editorial.svg)
 
 </div>
 
-A pesquisa passou de pequenos lotes por espécie para um inventário integral, com cruzamento de identificadores e referências por assunto. A revisão editorial segue critérios de qualidade: investigar divergências, consultar as fontes originais, revisar os textos em contexto e documentar cada decisão antes da implementação.
+Os gráficos acompanham a cobertura documentada por endereço e a evolução acumulada de cada rodada. Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. As rodadas 57 a 59 acrescentaram 117 endereços únicos, conferidos contra os hashes do dossiê de referência. As correções propostas ainda não fazem parte da versão publicada. As barras por frente usam os bancos de texto correspondentes, incluindo entradas técnicas e pendências. Não representam aprovação definitiva.
 
-| Frente de trabalho | Situação atual |
-|---|---|
-| Nomes de golpes e habilidades | 951 registros confrontados; validação das fontes e divergências em andamento |
-| Nomes de espécies e categorias | 802 de cada confrontados com dados de referência de Pokémon GO; não constituem aprovação final |
-| Evoluções e formas | Grafo e rótulos inventariados; condições específicas de Sun e disponibilidade ainda em verificação |
-| Itens e descrições de mecânicas | Inventário inicial disponível; revisão aprofundada em andamento |
-| Diálogos, concordância, rimas e trocadilhos | Revisão contextual em andamento |
-| Interface, espaçamento e elementos gráficos | Investigação e localização gráfica pendentes |
-| Pokédex | Categorias confrontadas; revisão das descrições e unidades em andamento |
-| Implementação e testes das novas correções | 154 propostas históricas e recentes; nenhuma incorporada à distribuição neste ciclo |
-
-O cruzamento com o glossário comunitário da Bulbapedia registrou 537 coincidências exatas, 370 divergências e 44 registros sem candidato. Uma divergência pode ser apenas uma variação de grafia ou de mídia; não significa automaticamente erro. A validação em fontes oficiais brasileiras e a comparação contextual ainda são necessárias.
-
-O histórico dos 12 lotes foi recuperado e integrado às complementações posteriores. A união por identificador dos registros com decisões e correções dos lotes 01–12 totaliza **3.277 registros (7,44% do corpus)**, incluindo 3.250 textos gerais e 27 narrativos. Há **216 das 802 espécies parcialmente estudadas**, 139 propostas no patch cumulativo histórico e 15 propostas adicionais na rodada 13, totalizando 154 registros de alteração distintos. A rodada 13 acrescenta 12 endereços inéditos ao histórico, chegando a 3.289 registros quando suas propostas são incluídas. Seis conflitos históricos nas descrições de frutas permanecem sinalizados para revisão; nenhuma alteração foi aplicada à distribuição neste ciclo.
+A pesquisa contextual e a revisão linguística são realizadas em conjunto, com verificações específicas das mecânicas de Pokémon Sun e da terminologia brasileira. As correções ainda precisam ser consolidadas, implementadas e testadas no jogo antes da próxima distribuição.
 
 Encontrou outro problema? Ajude abrindo uma [Issue](https://github.com/xQualy/POKEMON-SUN-PTBR/issues/new) ou enviando uma [Pull Request](https://github.com/xQualy/POKEMON-SUN-PTBR/pulls).
 
@@ -100,17 +101,9 @@ Os números representam registros ou relações, não necessariamente entidades 
 
 ### Revisão editorial aprofundada
 
-| Indicador | Quantidade | Cobertura |
-|---|---:|---:|
-| Registros com decisão ou correção — lotes 01–12 | 3.277 / 44.042 | 7,44% |
-| Textos gerais — lotes 01–12 | 3.250 / 33.689 | 9,65% |
-| Registros narrativos — lotes 01–12 | 27 / 10.353 | 0,26% |
-| Espécies parcialmente estudadas (acumulado informado) | 216 / 802 | 26,93% |
-| Registros históricos + propostas inéditas da rodada 13 | 3.289 / 44.042 | 7,47% |
-| Propostas de alteração históricas e recentes | 154 (139 + 15) | — |
-| Propostas incorporadas ao mod publicado neste ciclo | 0 / 154 | 0% |
+O painel acima é a referência de acompanhamento do ciclo atual. A contagem usa endereços únicos do corpus e inclui decisões provisórias, pendências e preservações técnicas; não equivale a um percentual de aprovação linguística final.
 
-O cruzamento terminológico não foi somado à cobertura editorial: localizar nomes e ocorrências não equivale a revisar o texto em contexto. A cobertura editorial documentada inclui decisões de manutenção e pendências, além de propostas de correção.
+Os gráficos são gerados a partir de [dados consolidados](docs/progresso.json). A metodologia e o histórico atualizado estão em [Progresso](docs/PROGRESSO.md).
 
 ### Critérios de localização
 
@@ -182,4 +175,4 @@ Nenhuma ROM completa será disponibilizada. É necessário possuir uma cópia do
 
 Desenvolvido por **xQualy**.
 
-De fã para fã, sem condições. Se utilizar ou divulgar a tradução ou as ferramentas, dê os devidos créditos a xQualy e indique este repositório.
+Projeto de fã para fã, com acesso gratuito. Se utilizar ou divulgar a tradução ou as ferramentas, dê os devidos créditos a xQualy e indique este repositório.

@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "tarefa_id": "R072-G112-09",
+  "agente": "/root",
+  "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "game_text/112/0/719",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 719,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "52d921c16fc6299a835a405a375bdd5f6178592ff1e24163cb1fbd4870b81ac7",
+      "sha256_alvo_utf8": "bf7dce42dd7cd2c992356e0c52cf0ebf4cbe2fec4ce3e89e0f08e61a7b0975b7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "10,000,000 Volt Thunderbolt",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "“Pikachu de boné” mantém a condição visual distintiva sem escolher uma das seis regiões ou formas do banco 114. A descarga é reforçada pelo Poder Z e o crítico tem maior chance, sem garantia. A nota inicial da rodada 13 confirma esses três elementos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/719",
+        "game_text/19/0/719",
+        "game_text/112/0/658",
+        "game_text/55/0/25",
+        "game_text/114/0/813",
+        "game_text/114/0/814",
+        "game_text/114/0/815",
+        "game_text/114/0/816",
+        "game_text/114/0/817",
+        "game_text/114/0/818"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/768",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/718",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/451",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/773",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Rodada_44.json",
+          "sha256": "ab2db7308c46ab22789d9792f5f2e1eb230272f33b15242b55ec2784ca80dcca",
+          "json_pointer": "/rodada_13_validacao_direcionada/descricoes_adicionais/24",
+          "estado": "CONFERENCIA_SEMANTICA_INICIAL; VALIDACAO_FINAL_PENDENTE"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/719",
+        "sha256_original_utf8": "52d921c16fc6299a835a405a375bdd5f6178592ff1e24163cb1fbd4870b81ac7",
+        "sha256_alvo_utf8": "bf7dce42dd7cd2c992356e0c52cf0ebf4cbe2fec4ce3e89e0f08e61a7b0975b7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-09",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

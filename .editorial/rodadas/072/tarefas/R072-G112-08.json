@@ -1,0 +1,4538 @@
+{
+  "schema": 1,
+  "tarefa_id": "R072-G112-08",
+  "agente": "/root",
+  "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "game_text/112/0/648",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 648,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ac666871fcb739d91faf0834f28bcecd630a730515f838939a37cb3be711f8eb",
+      "sha256_alvo_utf8": "08a030f385dec456f3d0e4ee83c3a3739a158c8fbf8487d748624d39f2423102",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Shattered Psyche",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "O Poder Z permite controlar o alvo e feri-lo com força total. A última oração distingue essa força da potência variável do golpe de origem. Conferir a separação visual entre “Poder” e “Z”.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/648",
+        "game_text/19/0/648",
+        "game_text/112/0/649"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/728",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/647",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/411",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/733",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "O poder depende do golpe de origem. A segmentação visual permanece em aberto."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/648",
+        "sha256_original_utf8": "ac666871fcb739d91faf0834f28bcecd630a730515f838939a37cb3be711f8eb",
+        "sha256_alvo_utf8": "08a030f385dec456f3d0e4ee83c3a3739a158c8fbf8487d748624d39f2423102",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Testar a separação de “Poder” e “Z” entre linhas, em conjunto com os IDs 624, 628, 634 e 640."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/649",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 649,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+      "sha256_alvo_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Shattered Psyche",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A posição complementar de Psique Estilhaçada contém o mesmo marcador literal nos dois idiomas. O par 648/649 compartilha o nome nos bancos 19 e 113. Só o ID 648 contém descrição.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        },
+        {
+          "classe": "C",
+          "path": "historico/pokemon_sun_ptbr/tools/preserve_move_description_placeholders.py",
+          "evidencia": "O histórico preserva os índices ímpares de 623 a 657 com o marcador técnico literal."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/649",
+        "game_text/19/0/649",
+        "game_text/112/0/648",
+        "game_text/113/0/648",
+        "game_text/19/0/648",
+        "game_text/112/0/623",
+        "game_text/112/0/625",
+        "game_text/112/0/627",
+        "game_text/112/0/629",
+        "game_text/112/0/631",
+        "game_text/112/0/633",
+        "game_text/112/0/635",
+        "game_text/112/0/637",
+        "game_text/112/0/639",
+        "game_text/112/0/641",
+        "game_text/112/0/643",
+        "game_text/112/0/645",
+        "game_text/112/0/647",
+        "game_text/112/0/651",
+        "game_text/112/0/653",
+        "game_text/112/0/655",
+        "game_text/112/0/657"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/112/0/623",
+        "game_text/112/0/625",
+        "game_text/112/0/627",
+        "game_text/112/0/629",
+        "game_text/112/0/631",
+        "game_text/112/0/633",
+        "game_text/112/0/635",
+        "game_text/112/0/637",
+        "game_text/112/0/639",
+        "game_text/112/0/641",
+        "game_text/112/0/643",
+        "game_text/112/0/645",
+        "game_text/112/0/647",
+        "game_text/112/0/651",
+        "game_text/112/0/653",
+        "game_text/112/0/655",
+        "game_text/112/0/657"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/729",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/648",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/412",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/734",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Marcador literal verificado com o par adjacente."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Não se aplica a um marcador técnico."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/649",
+        "sha256_original_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+        "sha256_alvo_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "PRESERVAR_TECNICO",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/650",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 650,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "03a46fee58c9ed135000178689438a5d31eeb0759dc240b81f849f57795a15c9",
+      "sha256_alvo_utf8": "4fd40a111841e6cfb2e5c18a0c5d4f6822e972af70c0744a152804bfab922218",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Subzero Slammer",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "O verbo “congela” acompanha a imagem do original, que também menciona a queda de temperatura e a potência variável. A seção de efeito descreve dano baseado no golpe de origem. A leitura como garantia de estado congelado exige revisão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        },
+        {
+          "classe": "C",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Subzero_Slammer_(move)#Effect",
+          "consultada_em": "2026-12-13",
+          "evidencia": "A descrição de Sun representa o congelamento. O efeito documentado trata de dano baseado no golpe original."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/650",
+        "game_text/19/0/650",
+        "game_text/112/0/651"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/730",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/649",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/413",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/735",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Distinguir a imagem de congelamento de um possível efeito de estado na redação de Impacto Subzero."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Conferência bilíngue com ressalvas registradas."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/650",
+        "sha256_original_utf8": "03a46fee58c9ed135000178689438a5d31eeb0759dc240b81f849f57795a15c9",
+        "sha256_alvo_utf8": "4fd40a111841e6cfb2e5c18a0c5d4f6822e972af70c0744a152804bfab922218",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Distinguir a imagem de congelamento de um possível efeito de estado na redação de Impacto Subzero."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/651",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 651,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+      "sha256_alvo_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Subzero Slammer",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Na dupla de Impacto Subzero, 650 descreve a queda de temperatura e 651 conserva o marcador em inglês. Nomes coincidentes em 19 e 113 confirmam o vínculo. Preservar o segundo espaço sem preenchê-lo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        },
+        {
+          "classe": "C",
+          "path": "historico/pokemon_sun_ptbr/tools/preserve_move_description_placeholders.py",
+          "evidencia": "O histórico preserva os índices ímpares de 623 a 657 com o marcador técnico literal."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/651",
+        "game_text/19/0/651",
+        "game_text/112/0/650",
+        "game_text/113/0/650",
+        "game_text/19/0/650",
+        "game_text/112/0/623",
+        "game_text/112/0/625",
+        "game_text/112/0/627",
+        "game_text/112/0/629",
+        "game_text/112/0/631",
+        "game_text/112/0/633",
+        "game_text/112/0/635",
+        "game_text/112/0/637",
+        "game_text/112/0/639",
+        "game_text/112/0/641",
+        "game_text/112/0/643",
+        "game_text/112/0/645",
+        "game_text/112/0/647",
+        "game_text/112/0/649",
+        "game_text/112/0/653",
+        "game_text/112/0/655",
+        "game_text/112/0/657"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/112/0/623",
+        "game_text/112/0/625",
+        "game_text/112/0/627",
+        "game_text/112/0/629",
+        "game_text/112/0/631",
+        "game_text/112/0/633",
+        "game_text/112/0/635",
+        "game_text/112/0/637",
+        "game_text/112/0/639",
+        "game_text/112/0/641",
+        "game_text/112/0/643",
+        "game_text/112/0/645",
+        "game_text/112/0/647",
+        "game_text/112/0/649",
+        "game_text/112/0/653",
+        "game_text/112/0/655",
+        "game_text/112/0/657"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/731",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/650",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/414",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/736",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Marcador literal verificado com o par adjacente."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Não se aplica a um marcador técnico."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/651",
+        "sha256_original_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+        "sha256_alvo_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "PRESERVAR_TECNICO",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/652",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 652,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b31bb7c94aef4d694eaf8db7a4508a98d921dbafc4c25cec95bdb0fe4844b273",
+      "sha256_alvo_utf8": "d36de2fd987d2b37e4b58d14f0d5d145927b03cc92012792c00dfde15affb409",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Devastating Drake",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A aura materializada pelo Poder Z continua sendo do usuário. O texto separa o ataque ao alvo da variação de poder conforme o golpe original. Validar a quebra que separa o Z e deixa o artigo “O” no fim da linha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/652",
+        "game_text/19/0/652",
+        "game_text/112/0/653"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/732",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/651",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/415",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/737",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "O poder depende do golpe de origem. A segmentação visual permanece em aberto."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/652",
+        "sha256_original_utf8": "b31bb7c94aef4d694eaf8db7a4508a98d921dbafc4c25cec95bdb0fe4844b273",
+        "sha256_alvo_utf8": "d36de2fd987d2b37e4b58d14f0d5d145927b03cc92012792c00dfde15affb409",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Testar a separação de “Poder” e “Z” entre linhas, em conjunto com os IDs 624, 628, 634 e 640."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/653",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 653,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+      "sha256_alvo_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Devastating Drake",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "O segundo slot de Dragão Devastador mantém o marcador idêntico ao do original. O nome duplicado em 113 e 19 aponta para o par com 652, onde já se encontra a descrição da aura.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        },
+        {
+          "classe": "C",
+          "path": "historico/pokemon_sun_ptbr/tools/preserve_move_description_placeholders.py",
+          "evidencia": "O histórico preserva os índices ímpares de 623 a 657 com o marcador técnico literal."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/653",
+        "game_text/19/0/653",
+        "game_text/112/0/652",
+        "game_text/113/0/652",
+        "game_text/19/0/652",
+        "game_text/112/0/623",
+        "game_text/112/0/625",
+        "game_text/112/0/627",
+        "game_text/112/0/629",
+        "game_text/112/0/631",
+        "game_text/112/0/633",
+        "game_text/112/0/635",
+        "game_text/112/0/637",
+        "game_text/112/0/639",
+        "game_text/112/0/641",
+        "game_text/112/0/643",
+        "game_text/112/0/645",
+        "game_text/112/0/647",
+        "game_text/112/0/649",
+        "game_text/112/0/651",
+        "game_text/112/0/655",
+        "game_text/112/0/657"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/112/0/623",
+        "game_text/112/0/625",
+        "game_text/112/0/627",
+        "game_text/112/0/629",
+        "game_text/112/0/631",
+        "game_text/112/0/633",
+        "game_text/112/0/635",
+        "game_text/112/0/637",
+        "game_text/112/0/639",
+        "game_text/112/0/641",
+        "game_text/112/0/643",
+        "game_text/112/0/645",
+        "game_text/112/0/647",
+        "game_text/112/0/649",
+        "game_text/112/0/651",
+        "game_text/112/0/655",
+        "game_text/112/0/657"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/733",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/652",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/416",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/738",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Marcador literal verificado com o par adjacente."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Não se aplica a um marcador técnico."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/653",
+        "sha256_original_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+        "sha256_alvo_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "PRESERVAR_TECNICO",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/654",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 654,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "88dc3b89c31193f68f490e5f0de57d33e3b45504486f6f3d802331b13f2b9a30",
+      "sha256_alvo_utf8": "5c80055c5cf2d688ea15c7c666e99650140d02d85825f38aab519c6ca4389e83",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Black Hole Eclipse",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A ação de reunir energia sombria e sugar o alvo está presente, assim como a potência variável. “Para dentro dela” remete à energia, mas a quebra deixa “Z” separado de “Poder” e o artigo “O” isolado no fim da linha seguinte.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/654",
+        "game_text/19/0/654",
+        "game_text/112/0/655"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/734",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/653",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/417",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/739",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "O poder depende do golpe de origem. A segmentação visual permanece em aberto."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Revisão individual com ressalva de redação indicada no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/654",
+        "sha256_original_utf8": "88dc3b89c31193f68f490e5f0de57d33e3b45504486f6f3d802331b13f2b9a30",
+        "sha256_alvo_utf8": "5c80055c5cf2d688ea15c7c666e99650140d02d85825f38aab519c6ca4389e83",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Testar a separação de “Poder” e “Z” entre linhas, em conjunto com os IDs 624, 628, 634 e 640."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/655",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 655,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+      "sha256_alvo_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Black Hole Eclipse",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A posição 655 compartilha o nome Eclipse do Buraco Negro com 654 nos bancos 19 e 113. A descrição anterior trata da energia sombria, enquanto esta posição traz somente o marcador técnico preservado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        },
+        {
+          "classe": "C",
+          "path": "historico/pokemon_sun_ptbr/tools/preserve_move_description_placeholders.py",
+          "evidencia": "O histórico preserva os índices ímpares de 623 a 657 com o marcador técnico literal."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/655",
+        "game_text/19/0/655",
+        "game_text/112/0/654",
+        "game_text/113/0/654",
+        "game_text/19/0/654",
+        "game_text/112/0/623",
+        "game_text/112/0/625",
+        "game_text/112/0/627",
+        "game_text/112/0/629",
+        "game_text/112/0/631",
+        "game_text/112/0/633",
+        "game_text/112/0/635",
+        "game_text/112/0/637",
+        "game_text/112/0/639",
+        "game_text/112/0/641",
+        "game_text/112/0/643",
+        "game_text/112/0/645",
+        "game_text/112/0/647",
+        "game_text/112/0/649",
+        "game_text/112/0/651",
+        "game_text/112/0/653",
+        "game_text/112/0/657"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/112/0/623",
+        "game_text/112/0/625",
+        "game_text/112/0/627",
+        "game_text/112/0/629",
+        "game_text/112/0/631",
+        "game_text/112/0/633",
+        "game_text/112/0/635",
+        "game_text/112/0/637",
+        "game_text/112/0/639",
+        "game_text/112/0/641",
+        "game_text/112/0/643",
+        "game_text/112/0/645",
+        "game_text/112/0/647",
+        "game_text/112/0/649",
+        "game_text/112/0/651",
+        "game_text/112/0/653",
+        "game_text/112/0/657"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/735",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/654",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/418",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/740",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Marcador literal verificado com o par adjacente."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Não se aplica a um marcador técnico."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/655",
+        "sha256_original_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+        "sha256_alvo_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "PRESERVAR_TECNICO",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/656",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 656,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cb3537db3d6c06e19d982ec622e90f203834b4b349129fb2d972bab1785f7ffd",
+      "sha256_alvo_utf8": "0db27ef54388bf802a7230244cf949f338b4caa8f15b9c2e18859cfb99595aa9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Twinkle Tackle",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "O espaço encantador e a brincadeira com o alvo sustentam o contraste de tom da Investida Cintilante. A locução “à vontade” reforça a intensidade da ação, mantendo a variação de poder segundo o golpe original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/656",
+        "game_text/19/0/656",
+        "game_text/112/0/657"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/736",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/655",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/419",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/741",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/656",
+        "sha256_original_utf8": "cb3537db3d6c06e19d982ec622e90f203834b4b349129fb2d972bab1785f7ffd",
+        "sha256_alvo_utf8": "0db27ef54388bf802a7230244cf949f338b4caa8f15b9c2e18859cfb99595aa9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/657",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 657,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+      "sha256_alvo_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Twinkle Tackle",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Última posição alternada da sequência de marcadores de golpes Z. O ID 656 traz a descrição de Investida Cintilante e o 658 já pertence a Catastropika. O marcador inglês permanece intacto neste par.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        },
+        {
+          "classe": "C",
+          "path": "historico/pokemon_sun_ptbr/tools/preserve_move_description_placeholders.py",
+          "evidencia": "O histórico preserva os índices ímpares de 623 a 657 com o marcador técnico literal."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/657",
+        "game_text/19/0/657",
+        "game_text/112/0/656",
+        "game_text/113/0/656",
+        "game_text/19/0/656",
+        "game_text/112/0/623",
+        "game_text/112/0/625",
+        "game_text/112/0/627",
+        "game_text/112/0/629",
+        "game_text/112/0/631",
+        "game_text/112/0/633",
+        "game_text/112/0/635",
+        "game_text/112/0/637",
+        "game_text/112/0/639",
+        "game_text/112/0/641",
+        "game_text/112/0/643",
+        "game_text/112/0/645",
+        "game_text/112/0/647",
+        "game_text/112/0/649",
+        "game_text/112/0/651",
+        "game_text/112/0/653",
+        "game_text/112/0/655"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/112/0/623",
+        "game_text/112/0/625",
+        "game_text/112/0/627",
+        "game_text/112/0/629",
+        "game_text/112/0/631",
+        "game_text/112/0/633",
+        "game_text/112/0/635",
+        "game_text/112/0/637",
+        "game_text/112/0/639",
+        "game_text/112/0/641",
+        "game_text/112/0/643",
+        "game_text/112/0/645",
+        "game_text/112/0/647",
+        "game_text/112/0/649",
+        "game_text/112/0/651",
+        "game_text/112/0/653",
+        "game_text/112/0/655"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/737",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/656",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/420",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/742",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Marcador literal verificado com o par adjacente."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Não se aplica a um marcador técnico."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/657",
+        "sha256_original_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+        "sha256_alvo_utf8": "638596a5bc57fef7f85e3678f2edfb671b0678e2f066f5f5495f88f09440f640",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "PRESERVAR_TECNICO",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/658",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 658,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a0f102d8a9aafa2c9e083f5f80263c5061a58f88bf2daa49b24c37f1c1a59529",
+      "sha256_alvo_utf8": "1905c763a72496252411828db88a3bb970ca096db5165a72276c5540ec259944",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Catastropika",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Pikachu é identificado como usuário, envolve-se na maior carga elétrica possível e salta sobre o alvo. A expressão “com toda a força” qualifica o salto e não acrescenta a fórmula de potência variável dos pares anteriores.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/658",
+        "game_text/19/0/658",
+        "game_text/55/0/25"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/738",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/657",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/421",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/743",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/658",
+        "sha256_original_utf8": "a0f102d8a9aafa2c9e083f5f80263c5061a58f88bf2daa49b24c37f1c1a59529",
+        "sha256_alvo_utf8": "1905c763a72496252411828db88a3bb970ca096db5165a72276c5540ec259944",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/659",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 659,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c2c34ab7bcff222eba8f7006fdc4c8dc50358f1e8e88e3dd2950e11db02f8c3b",
+      "sha256_alvo_utf8": "8285122c76d7709e47f5d6cce740036344c52216a85aa43bd66548e7e9a9bd03",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Shore Up",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "O teto normal de recuperação é metade dos PS máximos do usuário. “Recupera mais” mantém a exceção durante a tempestade de areia sem atribuir ao texto uma fração que o original omite.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/659",
+        "game_text/19/0/659",
+        "game_text/112/0/666"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/739",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/658",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/422",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/744",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/659",
+        "sha256_original_utf8": "c2c34ab7bcff222eba8f7006fdc4c8dc50358f1e8e88e3dd2950e11db02f8c3b",
+        "sha256_alvo_utf8": "8285122c76d7709e47f5d6cce740036344c52216a85aa43bd66548e7e9a9bd03",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/661",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 661,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a29f8c973f3880f66983164383e34111c3161f9aa59d040ccbf0dfccaf03feb7",
+      "sha256_alvo_utf8": "96f08c4de89816e305135457d72e94fdffef41065ae87e3e0095c4582c819fa6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Baneful Bunker",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A proteção se aplica ao usuário. O pronome “quem” designa o atacante que faz contato direto e recebe o envenenamento. Não amplia essa condição para todos os ataques à distância.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/661",
+        "game_text/19/0/661"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/740",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/660",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/423",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/745",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/661",
+        "sha256_original_utf8": "a29f8c973f3880f66983164383e34111c3161f9aa59d040ccbf0dfccaf03feb7",
+        "sha256_alvo_utf8": "96f08c4de89816e305135457d72e94fdffef41065ae87e3e0095c4582c819fa6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/665",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 665,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dce0362bc5e782f8b5cae390c36dd6166dd42b5b70faf71005e490abfc532ae0",
+      "sha256_alvo_utf8": "845e7d7e168bd5107e8792dde4d7ef8e7f583d25f349c236d24ba87901ccd8f7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Ice Hammer",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A pancada de punho pesado tem a mesma descrição bilíngue de Hammer Arm no ID 359. Em ambos, a redução de Velocidade recai sobre o usuário. A coincidência de descrições não torna os nomes intercambiáveis. O balanço do punho fica implícito no verbo atingir. Confrontar a condensação nos IDs 359 e 665 antes da aprovação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/665",
+        "game_text/19/0/665",
+        "game_text/112/0/359"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/112/0/359"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/741",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/664",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/424",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/746",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ação condensada com penalidade preservada. Revisão conjunta pendente."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/665",
+        "sha256_original_utf8": "dce0362bc5e782f8b5cae390c36dd6166dd42b5b70faf71005e490abfc532ae0",
+        "sha256_alvo_utf8": "845e7d7e168bd5107e8792dde4d7ef8e7f583d25f349c236d24ba87901ccd8f7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Avaliar a omissão do gesto de balançar o punho nos dois golpes de mesmo texto."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/666",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 666,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b4fb291107a0e1f29bcde194e9165927fe28b4badc6f45632029ce4dee84b46c",
+      "sha256_alvo_utf8": "da457ad6c999aa75328df3a320c38dbc2a6f6a8c585dd68a0e2ab3ff5c7b2f44",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Floral Healing",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "“Metade dos PS máximos do alvo” identifica o beneficiário corretamente. “Se houver grama no campo” pode sugerir vegetação do cenário, enquanto os bancos 113, 35 e 97 identificam o efeito Campo de Grama. O alvo também passa de três linhas para duas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        },
+        {
+          "classe": "C",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Floral_Healing_(move)#Effect",
+          "consultada_em": "2026-12-13",
+          "evidencia": "A recuperação aumenta durante Campo de Grama."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/666",
+        "game_text/19/0/666",
+        "game_text/112/0/580",
+        "game_text/113/0/580",
+        "game_text/35/0/884",
+        "game_text/97/0/229"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/742",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/665",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/425",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/747",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Confirmar o nome Campo de Grama na descrição de Cura Floral e testar as duas linhas."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Conferência bilíngue com ressalvas registradas."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/666",
+        "sha256_original_utf8": "b4fb291107a0e1f29bcde194e9165927fe28b4badc6f45632029ce4dee84b46c",
+        "sha256_alvo_utf8": "da457ad6c999aa75328df3a320c38dbc2a6f6a8c585dd68a0e2ab3ff5c7b2f44",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 1,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmar o nome Campo de Grama na descrição de Cura Floral e testar as duas linhas."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/667",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 667,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8a01465fa5b788cb6701c046f16d9a57ffc8deca8182b51bb08b45c7139a6296",
+      "sha256_alvo_utf8": "b668069e5a9106d186e1d869cdb27529148acbe6f8fabb26dacb98b58c37031b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "High Horsepower",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "“Ferozmente” qualifica a intensidade do golpe e “corpo inteiro” identifica como o usuário investe contra o alvo. O texto não introduz uma condição de peso nem um cavalo literal a partir do nome do golpe.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/667",
+        "game_text/19/0/667"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/743",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/666",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/426",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/748",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/667",
+        "sha256_original_utf8": "8a01465fa5b788cb6701c046f16d9a57ffc8deca8182b51bb08b45c7139a6296",
+        "sha256_alvo_utf8": "b668069e5a9106d186e1d869cdb27529148acbe6f8fabb26dacb98b58c37031b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/668",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 668,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a6fbc0b8cb7683837ce9f047345fe43dbbd5ce0c8b96fcddcd4ecb19d3a2b66f",
+      "sha256_alvo_utf8": "d8d7d51210a1b02fc858d70a5e6795ad183ef4193bfa131842785b463711a8dd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Strength Sap",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A cura do usuário usa como referência o valor de Ataque do adversário. A frase seguinte repete “do alvo” para deixar claro de quem é o atributo reduzido. A ordem coincide com a conferência preliminar do dossiê.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/668",
+        "game_text/19/0/668"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/744",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/667",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/427",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/749",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Rodada_44.json",
+          "sha256": "ab2db7308c46ab22789d9792f5f2e1eb230272f33b15242b55ec2784ca80dcca",
+          "json_pointer": "/rodada_13_validacao_direcionada/descricoes_adicionais/17",
+          "estado": "CONFERENCIA_SEMANTICA_INICIAL; VALIDACAO_FINAL_PENDENTE"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/668",
+        "sha256_original_utf8": "a6fbc0b8cb7683837ce9f047345fe43dbbd5ce0c8b96fcddcd4ecb19d3a2b66f",
+        "sha256_alvo_utf8": "d8d7d51210a1b02fc858d70a5e6795ad183ef4193bfa131842785b463711a8dd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/670",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 670,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "00b72e3b799df740b769a13bf5aecec40603e972519d40526d7c2f6f9b20482b",
+      "sha256_alvo_utf8": "452ea6b1080afb17da67f88416ef9c3f25adb7d9f7f83d2231efed399a883741",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Leafage",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "“Arremessando folhas” reproduz o ataque por lançamento de folhas contra o alvo. A forma verbal deixa clara a ação do usuário sem sugerir perseguição automática como em Folha Mágica.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/670",
+        "game_text/19/0/670",
+        "game_text/112/0/345"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/745",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/669",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/428",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/750",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/670",
+        "sha256_original_utf8": "00b72e3b799df740b769a13bf5aecec40603e972519d40526d7c2f6f9b20482b",
+        "sha256_alvo_utf8": "452ea6b1080afb17da67f88416ef9c3f25adb7d9f7f83d2231efed399a883741",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/671",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 671,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5427098b4d99a95a9366309c58d3cc53836bd7ca5b04fdd9e28664dc8f6d1586",
+      "sha256_alvo_utf8": "a3050ed6abeed645ac4949ea6ea4b3d01c013272d390efa28a7ce4290fc41d38",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Spotlight",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "O holofote e a limitação ao turno em curso estão explícitos. Em “apenas ele”, tanto usuário quanto alvo são masculinos e o pronome pode fazer a ação parecer uma proteção ao alvo, invertendo quem recebe os ataques.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/671",
+        "game_text/19/0/671"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/746",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/670",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/429",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/751",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Rever o antecedente de “ele” na frase de redirecionamento de ataques."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Revisão individual com ressalva de redação indicada no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/671",
+        "sha256_original_utf8": "5427098b4d99a95a9366309c58d3cc53836bd7ca5b04fdd9e28664dc8f6d1586",
+        "sha256_alvo_utf8": "a3050ed6abeed645ac4949ea6ea4b3d01c013272d390efa28a7ce4290fc41d38",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Rever o antecedente de “ele” na frase de redirecionamento de ataques."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/672",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 672,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e181ce01db58e3a82b9acc8c977e210a09b3b520339eff7fb9f4a197803bdfd4",
+      "sha256_alvo_utf8": "26ea24ead9569dc1a8b3f7837eaa979e273076b925316a887eadc30bdf5876ce",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Toxic Thread",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Os fios venenosos têm dois efeitos sobre o mesmo adversário. O paralelismo entre “envenenar” e “reduzir” mantém o envenenamento e a queda de Velocidade do alvo, sem transferi-la ao usuário.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/672",
+        "game_text/19/0/672"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/747",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/671",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/430",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/752",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/672",
+        "sha256_original_utf8": "e181ce01db58e3a82b9acc8c977e210a09b3b520339eff7fb9f4a197803bdfd4",
+        "sha256_alvo_utf8": "26ea24ead9569dc1a8b3f7837eaa979e273076b925316a887eadc30bdf5876ce",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/674",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 674,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8c9e5c0b98a21df1ea5fbe3ea3bcf944b900092f59041b69807103c5d06a31dd",
+      "sha256_alvo_utf8": "8d751229ef1770e5df302e614a8a0199bae31ea3a545dec90264301ed6e8201f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Gear Up",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Ataque e Atq. Esp. são os dois atributos dos aliados beneficiados pelas engrenagens. A alternativa Mais ou Menos está grafada como nos IDs 57 e 58 do banco 96 e acompanha a construção de Fluxo Magnético no ID 602. A expressão “dos aliados” pode excluir o próprio usuário, que também se beneficia se tiver Mais ou Menos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        },
+        {
+          "classe": "C",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Gear_Up_(move)#Effect",
+          "consultada_em": "2026-12-13",
+          "evidencia": "A seção de efeito inclui o próprio usuário que possuir Mais ou Menos."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/674",
+        "game_text/19/0/674",
+        "game_text/112/0/602",
+        "game_text/96/0/57",
+        "game_text/96/0/58",
+        "game_text/97/0/57",
+        "game_text/97/0/58"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/748",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/673",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/431",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/753",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ambiguidade sobre a inclusão do usuário."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/674",
+        "sha256_original_utf8": "8c9e5c0b98a21df1ea5fbe3ea3bcf944b900092f59041b69807103c5d06a31dd",
+        "sha256_alvo_utf8": "8d751229ef1770e5df302e614a8a0199bae31ea3a545dec90264301ed6e8201f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Rever o alcance de “aliados” em conjunto com o ID 602."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/675",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 675,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7cb1ea4e63cbf82a027d2c2ac73e4ecf63b980a2c20ebed2f589bc15940dea98",
+      "sha256_alvo_utf8": "38a9fdbfd480d0ad4a12f24571161bcfc6ffe01ddb5a3e1323f06977d2c7aab1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Throat Chop",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A dor após o ataque à garganta impede golpes sonoros. Em “golpes que emitem som por dois turnos”, a duração pode modificar a emissão de som, em vez de delimitar o bloqueio apontado na nota preliminar do dossiê.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/675",
+        "game_text/19/0/675"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/749",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/674",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/432",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/754",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Rodada_44.json",
+          "sha256": "ab2db7308c46ab22789d9792f5f2e1eb230272f33b15242b55ec2784ca80dcca",
+          "json_pointer": "/rodada_13_validacao_direcionada/descricoes_adicionais/18",
+          "estado": "CONFERENCIA_SEMANTICA_INICIAL; VALIDACAO_FINAL_PENDENTE"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Aproximar a duração do verbo de impedimento ao avaliar a redação, mantendo a distinção entre jogos."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Revisão individual com ressalva de redação indicada no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/675",
+        "sha256_original_utf8": "7cb1ea4e63cbf82a027d2c2ac73e4ecf63b980a2c20ebed2f589bc15940dea98",
+        "sha256_alvo_utf8": "38a9fdbfd480d0ad4a12f24571161bcfc6ffe01ddb5a3e1323f06977d2c7aab1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Aproximar a duração do verbo de impedimento ao avaliar a redação, mantendo a distinção entre jogos."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/678",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 678,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "34789caf342ec562e125295c41a6d940aa335a420b1f23cf0654554681b1bce9",
+      "sha256_alvo_utf8": "6892f39d4ede4e844df3d660bb0943296d70a1f9118fff64b36c662ca247ddb3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Psychic Terrain",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A proteção contra prioridade continua limitada aos Pokémon no chão. O fortalecimento refere-se aos golpes do tipo Psíquico e os cinco turnos permanecem explícitos. A ideia de terreno também aparece na descrição de Supernova Gênese.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/678",
+        "game_text/19/0/678",
+        "game_text/112/0/703",
+        "game_text/97/0/227",
+        "game_text/35/0/882"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/750",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/677",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/433",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/755",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/678",
+        "sha256_original_utf8": "34789caf342ec562e125295c41a6d940aa335a420b1f23cf0654554681b1bce9",
+        "sha256_alvo_utf8": "6892f39d4ede4e844df3d660bb0943296d70a1f9118fff64b36c662ca247ddb3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/680",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 680,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6bc327cae9d790ed4e083446022c975b3ba73e59537015f6feb3a063bc5dc4b1",
+      "sha256_alvo_utf8": "2e608c475d86238c34c5f9a0cb7617a6bcd25623230797190e94cf27cf287269",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Fire Lash",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "O chicote em chamas corresponde à ação de atingir o alvo. A redução recai na Defesa desse alvo e é afirmativa, ao contrário da redução apenas possível descrita em Aquaríete.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/680",
+        "game_text/19/0/680",
+        "game_text/112/0/710"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/751",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/679",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/434",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/756",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/680",
+        "sha256_original_utf8": "6bc327cae9d790ed4e083446022c975b3ba73e59537015f6feb3a063bc5dc4b1",
+        "sha256_alvo_utf8": "2e608c475d86238c34c5f9a0cb7617a6bcd25623230797190e94cf27cf287269",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/681",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 681,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d6e0be5fe9e000989c0315c70f150aff0aa8e52ca52a84edac37d736953a833c",
+      "sha256_alvo_utf8": "65fc3be7bfe15b1ef7594b5a9743266db8c514aa39ae8a47dbe19cc457b4607a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Power Trip",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Como no golpe de ID 500, a potência cresce com os aumentos de atributos do usuário. O possessivo na segunda frase vem logo após a menção ao alvo e pode atribuir os aumentos ao adversário. A ostentação inicial não elimina essa ambiguidade.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/681",
+        "game_text/19/0/681",
+        "game_text/112/0/500"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/752",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/680",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/435",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/757",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Relação crescente preservada, com ambiguidade quanto ao beneficiário dos aumentos."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Reavaliar o possessivo nas duas descrições."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/681",
+        "sha256_original_utf8": "d6e0be5fe9e000989c0315c70f150aff0aa8e52ca52a84edac37d736953a833c",
+        "sha256_alvo_utf8": "65fc3be7bfe15b1ef7594b5a9743266db8c514aa39ae8a47dbe19cc457b4607a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Tratar em conjunto com 500 a referência de “seus atributos” ao usuário."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/682",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 682,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d00b22d34da2829218e7bd039842a176c8c1f1bf549e747f5d9a64f0722b7abb",
+      "sha256_alvo_utf8": "1f4692703a7a3a7d61d465dc86661e6e212cea2f925a86aefc0328ef6d07f07a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Burn Up",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "O consumo de todo o fogo explica o dano alto e a perda posterior do tipo Fogo pelo próprio usuário. Não há referência a queimadura nem a perda do tipo pelo alvo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/682",
+        "game_text/19/0/682"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/753",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/681",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/436",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/758",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/682",
+        "sha256_original_utf8": "d00b22d34da2829218e7bd039842a176c8c1f1bf549e747f5d9a64f0722b7abb",
+        "sha256_alvo_utf8": "1f4692703a7a3a7d61d465dc86661e6e212cea2f925a86aefc0328ef6d07f07a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/683",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 683,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6b3291e46c16687f54f7b0b418f682882f506b27a5269a1d90907a581bd9f439",
+      "sha256_alvo_utf8": "b39ee7c8b133db43045692f56140bb9a63d141388d5bd4801a0ff4d2ce671fb5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Speed Swap",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "“Troca a Velocidade do usuário com a do alvo” expressa a permuta entre dois participantes. A elipse de “Velocidade” evita repetição e preserva a reciprocidade sem sugerir redução ou aumento fixo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/683",
+        "game_text/19/0/683",
+        "game_text/112/0/379"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/754",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/682",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/437",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/759",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/683",
+        "sha256_original_utf8": "6b3291e46c16687f54f7b0b418f682882f506b27a5269a1d90907a581bd9f439",
+        "sha256_alvo_utf8": "b39ee7c8b133db43045692f56140bb9a63d141388d5bd4801a0ff4d2ce671fb5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/684",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 684,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "60c851e9ec57ea84f34f538c8943ee5a7c125b80100eb66332cea821cf391a6d",
+      "sha256_alvo_utf8": "8095a4aa180f6226b68f0335580ffbacb4ef7c66508266942d2a409adebfdc5f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Smart Strike",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A perfuração é feita com chifre afiado e a segunda frase mantém a declaração de acerto do ataque. “Nunca erra” descreve precisão e não implica acerto crítico garantido.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/684",
+        "game_text/19/0/684"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/755",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/683",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/438",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/760",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/684",
+        "sha256_original_utf8": "60c851e9ec57ea84f34f538c8943ee5a7c125b80100eb66332cea821cf391a6d",
+        "sha256_alvo_utf8": "8095a4aa180f6226b68f0335580ffbacb4ef7c66508266942d2a409adebfdc5f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/687",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 687,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d9802553ce3ecbf82413bff738fdab2b96e66d93b89a4758e870c051e3ae765e",
+      "sha256_alvo_utf8": "19231d8d82b8018e77dc58246a08ffcd8436366f389ebd450861567d479504f1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Core Enforcer",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A tradução conserva a anulação do efeito da Habilidade depois de o alvo agir. “Atingidos” pode abranger quem não sofreu dano e o plural pode sugerir uma condição coletiva. A descrição mecânica delimita o efeito por alvo e por turno.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        },
+        {
+          "classe": "C",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Core_Enforcer_(move)#Effect",
+          "consultada_em": "2026-12-13",
+          "evidencia": "Supressão avaliada sobre o alvo que já agiu no turno."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/687",
+        "game_text/19/0/687"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/756",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/686",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/439",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/761",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Conferir a distinção entre sofrer dano e apenas ser atingido, além da aplicação individual em batalhas duplas."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Conferência bilíngue com ressalvas registradas."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/687",
+        "sha256_original_utf8": "d9802553ce3ecbf82413bff738fdab2b96e66d93b89a4758e870c051e3ae765e",
+        "sha256_alvo_utf8": "19231d8d82b8018e77dc58246a08ffcd8436366f389ebd450861567d479504f1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir a distinção entre sofrer dano e apenas ser atingido, além da aplicação individual em batalhas duplas."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/693",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 693,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e32d91f924ee0844334a0fccc0c10041460cc32b96551d56a0ff04b2a96199b2",
+      "sha256_alvo_utf8": "2584198b837101d15fb3041996626830541bd32b6babe0f593dd7ac2c3686825",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Brutal Swing",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A rotação violenta do corpo atinge tudo ao redor. A escolha de “tudo” conserva o alcance da descrição, sem transformar o movimento em ataque restrito a um só adversário.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/693",
+        "game_text/19/0/693",
+        "game_text/35/0/386"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/35/0/386"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/757",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/692",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/440",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/762",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/693",
+        "sha256_original_utf8": "e32d91f924ee0844334a0fccc0c10041460cc32b96551d56a0ff04b2a96199b2",
+        "sha256_alvo_utf8": "2584198b837101d15fb3041996626830541bd32b6babe0f593dd7ac2c3686825",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/694",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 694,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e96bc9a6d6ae2999d8e92f9d633e1f69fe72ad18c255003ae6c233b5cdb59479",
+      "sha256_alvo_utf8": "effddad654a879c779d9a83a9ffbd014e132ffd68dbf219aade7daec1ad8c0c7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Aurora Veil",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Apenas uma chuva de granizo permite usar o golpe. A redução do dano físico e especial dura cinco turnos. A leitura coincide com a nota anterior e mantém o fenômeno climático expresso no corpus de Sun.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/694",
+        "game_text/19/0/694",
+        "game_text/35/0/397"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/35/0/397"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/758",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/693",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/441",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/763",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Rodada_44.json",
+          "sha256": "ab2db7308c46ab22789d9792f5f2e1eb230272f33b15242b55ec2784ca80dcca",
+          "json_pointer": "/rodada_13_validacao_direcionada/descricoes_adicionais/20",
+          "estado": "CONFERENCIA_SEMANTICA_INICIAL; VALIDACAO_FINAL_PENDENTE"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/694",
+        "sha256_original_utf8": "e96bc9a6d6ae2999d8e92f9d633e1f69fe72ad18c255003ae6c233b5cdb59479",
+        "sha256_alvo_utf8": "effddad654a879c779d9a83a9ffbd014e132ffd68dbf219aade7daec1ad8c0c7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/695",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 695,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f834b8d32ceb8ce0120c2e48ea99111c8b1dd2433c18527f60ba4ed8edea03ce",
+      "sha256_alvo_utf8": "500752ae4d993a6412a7d1247d0abc95f1e3ff74dca35dbd5007fb2987f2239c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Sinister Arrow Raid",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Decidueye cria inúmeras flechas com o Poder Z e as dispara contra o alvo com força total. O nome coincide com o ID 724 do banco de espécies. A condensação remove uma quebra, passando de três linhas para duas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/695",
+        "game_text/19/0/695",
+        "game_text/55/0/724"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/759",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/694",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/442",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/764",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Conferir em tela o encaixe das duas linhas na Saraivada de Flechas Sinistras."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Conferência bilíngue com ressalvas registradas."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/695",
+        "sha256_original_utf8": "f834b8d32ceb8ce0120c2e48ea99111c8b1dd2433c18527f60ba4ed8edea03ce",
+        "sha256_alvo_utf8": "500752ae4d993a6412a7d1247d0abc95f1e3ff74dca35dbd5007fb2987f2239c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 1,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir em tela o encaixe das duas linhas na Saraivada de Flechas Sinistras."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/696",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 696,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3e015816c72a137bb05396b0ca2afb971d008407609ddb58006e9cd64fcdaf37",
+      "sha256_alvo_utf8": "543eb9dbec9ce9d5733e1cc2040be9a4aff5b6ac67d0340a386ce78ff64a68c2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Malicious Moonsault",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Incineroar se fortalece antes de se lançar contra o alvo. A locução “com força total” qualifica a investida e o nome confere com o banco 55. A segunda linha agora reúne o corpo fortalecido e a colisão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/696",
+        "game_text/19/0/696",
+        "game_text/55/0/727"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/760",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/695",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/443",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/765",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Testar a redução de três para duas linhas no Salto Lunar Malicioso."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Conferência bilíngue com ressalvas registradas."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/696",
+        "sha256_original_utf8": "3e015816c72a137bb05396b0ca2afb971d008407609ddb58006e9cd64fcdaf37",
+        "sha256_alvo_utf8": "543eb9dbec9ce9d5733e1cc2040be9a4aff5b6ac67d0340a386ce78ff64a68c2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 1,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Testar a redução de três para duas linhas no Salto Lunar Malicioso."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/697",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 697,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bbd791583d9b61a424d1376720871329bd4fb2d5043522b2c8bf18f70f7a98e9",
+      "sha256_alvo_utf8": "c94323934ad23970bbf72933e94f97df41e02859bdea38daad7e2f6a8d3bac90",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Oceanic Operetta",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Primarina invoca água em abundância e ataca o alvo com toda a força. As duas quebras precedidas por espaços no original passam a uma no alvo, mantendo as ações e exigindo conferir a redistribuição na tela.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/697",
+        "game_text/19/0/697",
+        "game_text/55/0/730"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/761",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/696",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/444",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/766",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Verificar a apresentação em duas linhas de Opereta Oceânica, incluindo a separação da locução “em abundância”."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Conferência bilíngue com ressalvas registradas."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/697",
+        "sha256_original_utf8": "bbd791583d9b61a424d1376720871329bd4fb2d5043522b2c8bf18f70f7a98e9",
+        "sha256_alvo_utf8": "c94323934ad23970bbf72933e94f97df41e02859bdea38daad7e2f6a8d3bac90",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 1,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar a apresentação em duas linhas de Opereta Oceânica, incluindo a separação da locução “em abundância”."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/701",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 701,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dc49a458630c95723f1b30fb8852f90255a95f0142bf74fb2f71d3b92fa38c8f",
+      "sha256_alvo_utf8": "ac4b3f902697f7c7b5803a9345081472d0f7c4fb09d8f87c5c255871b1768d96",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Pulverizing Pancake",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "O Poder Z revela o potencial de Snorlax. “Corpo enorme” e “com energia” conservam porte e vigor do movimento antes do ataque com força total. O pronome retoma o único participante nomeado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/701",
+        "game_text/19/0/701",
+        "game_text/55/0/143"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/762",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/700",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/445",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/767",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/701",
+        "sha256_original_utf8": "dc49a458630c95723f1b30fb8852f90255a95f0142bf74fb2f71d3b92fa38c8f",
+        "sha256_alvo_utf8": "ac4b3f902697f7c7b5803a9345081472d0f7c4fb09d8f87c5c255871b1768d96",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/703",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 703,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "304a393ce3af5c63dd81522f24d9a46522656b12accd72a4866109fc90f60e2a",
+      "sha256_alvo_utf8": "9ed375708a65482ec30b1eb0a39202bb57d44d780c2a24718b62f639e1d274e4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Genesis Supernova",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Mew ataca com o Poder Z e o campo ganha energia psíquica. A referência mecânica vincula o efeito ao Campo Psíquico do ID 678. O alvo deixa implícito o destinatário do ataque e reduz a descrição de três linhas para duas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        },
+        {
+          "classe": "C",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Genesis_Supernova_(move)#Effect",
+          "consultada_em": "2026-12-13",
+          "evidencia": "O golpe cria Campo Psíquico."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/703",
+        "game_text/19/0/703",
+        "game_text/112/0/678",
+        "game_text/55/0/151",
+        "game_text/113/0/678",
+        "game_text/15/0/1864",
+        "game_text/97/0/227"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/763",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/702",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/446",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/768",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Conferir referência ao Campo Psíquico com as mensagens do banco 15 e validar a quebra removida."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Conferência bilíngue com ressalvas registradas."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/703",
+        "sha256_original_utf8": "304a393ce3af5c63dd81522f24d9a46522656b12accd72a4866109fc90f60e2a",
+        "sha256_alvo_utf8": "9ed375708a65482ec30b1eb0a39202bb57d44d780c2a24718b62f639e1d274e4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 1,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir referência ao Campo Psíquico com as mensagens do banco 15 e validar a quebra removida."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/707",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 707,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "351b991a82bf3b50327e17864b7e54b808094bb09188d45b54a14e6ee52d0c50",
+      "sha256_alvo_utf8": "31d066e2067b332fa8cc49f6b4fd94c3d71b5dbf8aba5ca6d35d85361f6cedb3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Stomping Tantrum",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A frustração motiva o ataque, mas o dobro de poder depende da falha do golpe anterior do próprio usuário. A oração condicional preserva a diferença entre motivação e requisito da duplicação. Em português, “seu golpe anterior” vem após a menção ao alvo. O possessivo permite atribuir a falha ao adversário.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/707",
+        "game_text/19/0/707"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/764",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/706",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/447",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/769",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Atribuição ambígua da falha."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Referente do possessivo a esclarecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/707",
+        "sha256_original_utf8": "351b991a82bf3b50327e17864b7e54b808094bb09188d45b54a14e6ee52d0c50",
+        "sha256_alvo_utf8": "31d066e2067b332fa8cc49f6b4fd94c3d71b5dbf8aba5ca6d35d85361f6cedb3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Explicitar o sujeito da falha ao rever o possessivo."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/710",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 710,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2d5c80b741199306ea42a750a1d58a330cda81f9a120667b5165ec2e25b378b0",
+      "sha256_alvo_utf8": "ca565fc7562768dc7ae84fefebdc3c249429e7617a4097045ad0eb9a2fe6ea09",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Liquidation",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A colisão usa uma rajada de água em força total. “Pode reduzir” mantém a possibilidade de baixar a Defesa do alvo, em contraste com a redução afirmada em Chicote de Fogo. A nota preliminar também distingue a chance.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/710",
+        "game_text/19/0/710",
+        "game_text/112/0/680"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/765",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/709",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/448",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/770",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Rodada_44.json",
+          "sha256": "ab2db7308c46ab22789d9792f5f2e1eb230272f33b15242b55ec2784ca80dcca",
+          "json_pointer": "/rodada_13_validacao_direcionada/descricoes_adicionais/23",
+          "estado": "CONFERENCIA_SEMANTICA_INICIAL; VALIDACAO_FINAL_PENDENTE"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/710",
+        "sha256_original_utf8": "2d5c80b741199306ea42a750a1d58a330cda81f9a120667b5165ec2e25b378b0",
+        "sha256_alvo_utf8": "ca565fc7562768dc7ae84fefebdc3c249429e7617a4097045ad0eb9a2fe6ea09",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/715",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 715,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f8c4d14211ec12d5d6009be281cc8060d658a3744bad42d60fd668c2a72528b4",
+      "sha256_alvo_utf8": "fa6cdc49253fd361fabff6886222428a8557080c2bbd5bc21f8928f505c8676e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Tearful Look",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "Os olhos marejados do usuário tiram do alvo a vontade de lutar. A repetição de “do alvo” deixa claro que os dois atributos reduzidos são o Ataque físico e o especial do adversário.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/715",
+        "game_text/19/0/715"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/766",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/714",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/449",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/771",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Compatível com o original no escopo descrito; manutenção provisória."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/715",
+        "sha256_original_utf8": "f8c4d14211ec12d5d6009be281cc8060d658a3744bad42d60fd668c2a72528b4",
+        "sha256_alvo_utf8": "fa6cdc49253fd361fabff6886222428a8557080c2bbd5bc21f8928f505c8676e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual no jogo e auditoria final."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/112/0/718",
+      "categoria": "game_text",
+      "banco": 112,
+      "subindice": 0,
+      "id": 718,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c8bea5d98b9fd92463d061e6c84db40dffdcda2a6d1ca92a275dea901b2575ee",
+      "sha256_alvo_utf8": "a80105dd20359e8e92a2d5a82a40e43b7d340f3733a4a5da3898139f2e88ec8c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de",
+      "conceito": "Multi-Attack",
+      "contexto": "Descrição autônoma do golpe identificado pelo mesmo ID no banco 113; não é diálogo narrativo.",
+      "justificativa": "A Memória segurada determina o tipo de Multiataque, em linha com os itens 904 a 920. Em “a Memória que segura”, a proximidade de “alvo” pode confundir o portador. A intensidade de “high energy” também fica implícita.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0112_00.json",
+          "blob_sha": "6aa34cdb7f58916c185424fa4175f4a11f3493de"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/113/0/718",
+        "game_text/19/0/718",
+        "game_text/36/0/904",
+        "game_text/36/0/905",
+        "game_text/36/0/906",
+        "game_text/36/0/907",
+        "game_text/36/0/908",
+        "game_text/36/0/909",
+        "game_text/36/0/910",
+        "game_text/36/0/911",
+        "game_text/36/0/912",
+        "game_text/36/0/913",
+        "game_text/36/0/914",
+        "game_text/36/0/915",
+        "game_text/36/0/916",
+        "game_text/36/0/917",
+        "game_text/36/0/918",
+        "game_text/36/0/919",
+        "game_text/36/0/920"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/767",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "06_golpes_719.tsv",
+          "sha256": "239f71bf14e41559a6beed2dd2e14848b4aab68be6143f2b5e67aa2fcbdc20f3",
+          "json_pointer": "/rows/717",
+          "estado": "PENDENTE"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_71_Registro_Editorial.json",
+          "sha256": "6180ed74fe9ba01f2d5180ddefbb10dbd4db44a49700bda9c7a75406b7f037ec",
+          "json_pointer": "/triagem_nao_contabilizada/450",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_69_Registro_Editorial.json",
+          "sha256": "1924992d19854089ecc136a99a4792fa5efc95a3c8ef04f82af9f058e38c9453",
+          "json_pointer": "/triagem_nao_contabilizada/772",
+          "estado": "PENDENTE_LEITURA_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Esclarecer quem segura a Memória e avaliar a intensidade omitida dentro das duas linhas."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Revisão individual com ressalva de redação indicada no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/112/0/718",
+        "sha256_original_utf8": "c8bea5d98b9fd92463d061e6c84db40dffdcda2a6d1ca92a275dea901b2575ee",
+        "sha256_alvo_utf8": "a80105dd20359e8e92a2d5a82a40e43b7d340f3733a4a5da3898139f2e88ec8c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Esclarecer quem segura a Memória e avaliar a intensidade omitida dentro das duas linhas."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 72,
+      "tarefa_id": "R072-G112-08",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

@@ -27,14 +27,14 @@ A tradução inicial atingiu 100% dos registros traduzíveis (32.780/32.780), de
 
 <!-- PROGRESSO:START -->
 
-Atualização: **13/12/2026 · rodada 72**.
+Atualização: **14/12/2026 · rodada 72**.
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão documentada | 33.997 / 44.042 | 77,19% |
-| Textos gerais | 28.894 / 33.689 | 85,77% |
+| Registros com decisão documentada | 34.781 / 44.042 | 78,97% |
+| Textos gerais | 29.678 / 33.689 | 88,09% |
 | Textos narrativos | 5.103 / 10.353 | 49,29% |
-| Registros sem decisão documentada | 10.045 | 22,81% |
+| Registros sem decisão documentada | 9.261 | 21,03% |
 
 | Rodada | Novos endereços | Cobertura acumulada |
 |---|---:|---:|
@@ -86,13 +86,15 @@ Atualização: **13/12/2026 · rodada 72**.
 | 69 | 115 | 32.964 (74,85%) |
 | 70 | 0 | 32.964 (74,85%) |
 | 71 | 317 | 33.281 (75,57%) |
-| 72 | 716 | 33.997 (77,19%) |
+| 72 | 1.500 | 34.781 (78,97%) |
 
 <!-- PROGRESSO:END -->
 
 A cobertura contabiliza a união de endereços únicos por categoria, banco, subíndice e ID. Inclui decisões provisórias, pendências e preservações técnicas, não apenas textos aprovados. A rodada 25 inclui 4.911 classificações técnicas de marcadores reservados e entradas vazias. A revisão de medidas na rodada 41 preserva os valores e unidades originais; formas alternativas e diferenças de arredondamento permanecem separadas para análise. A leitura de um banco ou o confronto de nomes não equivale à aprovação integral de suas descrições. Não há percentual aferido de aprovação linguística definitiva ou teste integral da campanha.
 
-Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. A rodada 70 consolidou o índice sem novos endereços; as rodadas 71 e 72 acrescentaram 317 e 716 endereços únicos, respectivamente. A rodada 72 segue aberta: 716 decisões foram auditadas deterministicamente e 321 descrições de golpes passaram por validação textual pelo codec, sem falhas de parsing e com 17 diferenças de quebra de linha. Essas 321 descrições ainda estão em triagem e não aumentam a cobertura editorial. As duas propostas de correção permanecem não liberadas; não houve nova reconstrução GARC nem teste em jogo neste ciclo.
+Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. A rodada 70 consolidou o índice sem novos endereços; as rodadas 71 e 72 acrescentaram 317 e 1.500 endereços únicos, respectivamente. A rodada 72 foi encerrada documentalmente com 1.500 validações pelo codec, sem falhas de parsing ou incompatibilidade de comandos, e 73 diferenças de quebra de linha a conferir visualmente. Permanecem 624 pendências editoriais e duas propostas não liberadas nessa rodada. Não houve nova reconstrução GARC nem teste em jogo neste ciclo.
+
+**Rodada 73 em andamento:** 739 registros inéditos estão preservados em dez lotes, aguardando conclusão da auditoria. Quatro lotes têm auditorias parciais, sem aprovação final. A validação textual da fila de 1.500 endereços registrou zero falhas de parsing e 55 diferenças de quebra de linha. Os 739 registros ainda não integram a cobertura consolidada de 34.781 endereços (78,97%) e não representam correções já disponíveis no mod.
 
 ### Marcos do projeto
 

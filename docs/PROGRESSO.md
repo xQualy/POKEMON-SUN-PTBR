@@ -27,14 +27,14 @@ A tradução inicial atingiu 100% dos registros traduzíveis (32.780/32.780), de
 
 <!-- PROGRESSO:START -->
 
-Atualização: **13/12/2026 · rodada 59**.
+Atualização: **13/12/2026 · rodada 72**.
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão documentada | 28.142 / 44.042 | 63,90% |
-| Textos gerais | 24.019 / 33.689 | 71,30% |
-| Textos narrativos | 4.123 / 10.353 | 39,82% |
-| Registros sem decisão documentada | 15.900 | 36,10% |
+| Registros com decisão documentada | 33.997 / 44.042 | 77,19% |
+| Textos gerais | 28.894 / 33.689 | 85,77% |
+| Textos narrativos | 5.103 / 10.353 | 49,29% |
+| Registros sem decisão documentada | 10.045 | 22,81% |
 
 | Rodada | Novos endereços | Cobertura acumulada |
 |---|---:|---:|
@@ -74,12 +74,25 @@ Atualização: **13/12/2026 · rodada 59**.
 | 57 | 32 | 28.057 (63,71%) |
 | 58 | 28 | 28.085 (63,77%) |
 | 59 | 57 | 28.142 (63,90%) |
+| 60 | 40 | 28.182 (63,99%) |
+| 61 | 139 | 28.321 (64,30%) |
+| 62 | 196 | 28.517 (64,75%) |
+| 63 | 1.104 | 29.621 (67,26%) |
+| 64 | 1.401 | 31.022 (70,44%) |
+| 65 | 122 | 31.144 (70,71%) |
+| 66 | 145 | 31.289 (71,04%) |
+| 67 | 225 | 31.514 (71,55%) |
+| 68 | 1.335 | 32.849 (74,59%) |
+| 69 | 115 | 32.964 (74,85%) |
+| 70 | 0 | 32.964 (74,85%) |
+| 71 | 317 | 33.281 (75,57%) |
+| 72 | 716 | 33.997 (77,19%) |
 
 <!-- PROGRESSO:END -->
 
 A cobertura contabiliza a união de endereços únicos por categoria, banco, subíndice e ID. Inclui decisões provisórias, pendências e preservações técnicas, não apenas textos aprovados. A rodada 25 inclui 4.911 classificações técnicas de marcadores reservados e entradas vazias. A revisão de medidas na rodada 41 preserva os valores e unidades originais; formas alternativas e diferenças de arredondamento permanecem separadas para análise. A leitura de um banco ou o confronto de nomes não equivale à aprovação integral de suas descrições. Não há percentual aferido de aprovação linguística definitiva ou teste integral da campanha.
 
-Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. As rodadas 57 a 59 acrescentaram 117 endereços únicos, conferidos contra os hashes do dossiê de referência. As correções propostas ainda não fazem parte da versão publicada.
+Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. A rodada 70 consolidou o índice sem novos endereços; as rodadas 71 e 72 acrescentaram 317 e 716 endereços únicos, respectivamente. A rodada 72 segue aberta: 716 decisões foram auditadas deterministicamente e 321 descrições de golpes passaram por validação textual pelo codec, sem falhas de parsing e com 17 diferenças de quebra de linha. Essas 321 descrições ainda estão em triagem e não aumentam a cobertura editorial. As duas propostas de correção permanecem não liberadas; não houve nova reconstrução GARC nem teste em jogo neste ciclo.
 
 ### Marcos do projeto
 

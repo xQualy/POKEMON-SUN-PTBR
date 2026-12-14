@@ -35,14 +35,14 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 <!-- PROGRESSO:START -->
 
-**Última atualização: 13/12/2026 · rodada 59.**
+**Última atualização: 13/12/2026 · rodada 72.**
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão documentada | 28.142 / 44.042 | 63,90% |
-| Textos gerais | 24.019 / 33.689 | 71,30% |
-| Textos narrativos | 4.123 / 10.353 | 39,82% |
-| Registros sem decisão documentada | 15.900 | 36,10% |
+| Registros com decisão documentada | 33.997 / 44.042 | 77,19% |
+| Textos gerais | 28.894 / 33.689 | 85,77% |
+| Textos narrativos | 5.103 / 10.353 | 49,29% |
+| Registros sem decisão documentada | 10.045 | 22,81% |
 
 <!-- PROGRESSO:END -->
 
@@ -64,7 +64,7 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 </div>
 
-Os gráficos acompanham a cobertura documentada por endereço e a evolução acumulada de cada rodada. Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. As rodadas 57 a 59 acrescentaram 117 endereços únicos, conferidos contra os hashes do dossiê de referência. As correções propostas ainda não fazem parte da versão publicada. As barras por frente usam os bancos de texto correspondentes, incluindo entradas técnicas e pendências. Não representam aprovação definitiva.
+Os gráficos acompanham a cobertura documentada por endereço e a evolução acumulada de cada rodada. Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. A rodada 70 consolidou o índice sem novos endereços; as rodadas 71 e 72 acrescentaram 317 e 716 endereços únicos, respectivamente. A rodada 72 segue aberta: 716 decisões foram auditadas deterministicamente e 321 descrições de golpes passaram por validação textual pelo codec, sem falhas de parsing e com 17 diferenças de quebra de linha. Essas 321 descrições ainda estão em triagem e não aumentam a cobertura editorial. As duas propostas de correção permanecem não liberadas; não houve nova reconstrução GARC nem teste em jogo neste ciclo. As barras por frente usam os bancos de texto correspondentes, incluindo entradas técnicas e pendências. Não representam aprovação definitiva.
 
 A pesquisa contextual e a revisão linguística são realizadas em conjunto, com verificações específicas das mecânicas de Pokémon Sun e da terminologia brasileira. As correções ainda precisam ser consolidadas, implementadas e testadas no jogo antes da próxima distribuição.
 

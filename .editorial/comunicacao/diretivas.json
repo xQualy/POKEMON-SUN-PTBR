@@ -19,27 +19,44 @@
         "Preparar e executar revisão individual dos 321 endereços do banco 112.",
         "Consolidar resultados verificados e preparar o próximo checkpoint."
       ],
-      "criterio_qualidade": ".editorial/metodologia.md"
+      "criterio_qualidade": ".editorial/metodologia.md",
+      "acompanhamento": {
+        "rodada": 72,
+        "estado": "CICLO_DOCUMENTAL_CONCLUIDO",
+        "registro": ".editorial/rodadas/072/registro.json",
+        "validacao_configuracao": ".editorial/validacoes/configuracao_nativa_2026-12-13.json",
+        "limitacao": "A verificação local de 13/12 relatou CFG-TRUST-001 no CLI. A delegação nativa da sessão funcionou simultaneamente com os três produtores identificados nas filas. A configuração pessoal não foi alterada."
+      }
     },
     {
       "id": "RETOMADA-072-G112",
       "versao": 1,
       "origem": "Proprietário do projeto",
-      "estado": "EM_EXECUCAO",
-      "escopo": "Priorizar as 321 descrições do banco 112 com três subagentes simultâneos, reutilizar o acervo e as ferramentas, auditar e publicar incrementos editoriais sem alterar a tradução."
+      "estado": "CUMPRIDA",
+      "escopo": "Priorizar as 321 descrições do banco 112 com três subagentes simultâneos, reutilizar o acervo e as ferramentas, auditar e publicar incrementos editoriais sem alterar a tradução.",
+      "verificacao": {
+        "data": "2026-12-14",
+        "registro": ".editorial/rodadas/072/metricas.json",
+        "formalizacoes": 321
+      }
     },
     {
       "id": "META-072-1500",
       "versao": 1,
       "data": "2026-12-14",
       "origem": "Proprietário do projeto, instrução direta na sessão",
-      "estado": "EM_EXECUCAO",
+      "estado": "CUMPRIDA",
       "escopo": "Concluir os 321 registros do banco 112 e prosseguir até 1500 formalizações na rodada 72 com três subagentes simultâneos.",
       "restricoes": [
         "Reutilizar pesquisas e infraestrutura; não refazer inventário ou configurações.",
         "Pesquisa contextual e terminológica, revisão individual e auditoria incremental.",
         "Persistência editorial no GitHub, sem mudanças jogáveis."
-      ]
+      ],
+      "verificacao": {
+        "data": "2026-12-14",
+        "registro": ".editorial/rodadas/072/metricas.json",
+        "formalizacoes": 1500
+      }
     }
   ]
 }

@@ -1,0 +1,65 @@
+{
+  "data": "2026-12-14",
+  "coordenacao": "/root",
+  "escopo": [
+    "R072-DEX-01",
+    "R072-DEX-02",
+    "R072-DEX-03",
+    "R072-COMP-01",
+    "R072-COMP-02",
+    "R072-COMP-03",
+    "R072-COMP-04"
+  ],
+  "registros": 463,
+  "referencias_fila_70": {
+    "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+    "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+    "pares_conferidos": 463,
+    "verificacao": "Endereço e ambos os hashes UTF-8 recuperados pelo ponteiro de cada registro."
+  },
+  "fontes_adicionais": {
+    "registros_com_fonte_local": 394,
+    "citacoes_locais": 544,
+    "pares_arquivo_ponteiro": 264,
+    "pares_recuperados_no_sqlite": 123,
+    "pares_conferidos_diretamente_no_tsv": 141,
+    "por_arquivo": {
+      "03_especies_802.tsv": 282,
+      "Dossie_Editorial_Pokemon_Sun_PTBR_Rodada_44.json": 55,
+      "Dossie_Editorial_Pokemon_Sun_PTBR.json": 1,
+      "04_pokedex_formas.tsv": 88,
+      "01_fichas_especies_761_775.json": 48,
+      "Dossie_Editorial_Pokemon_Sun_PTBR_Rodada_17.json": 44,
+      "01_fichas_especies_776_790.json": 2,
+      "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json": 24
+    },
+    "hashes": {
+      "03_especies_802.tsv": "84f71bda0774421db7cf818f253b383738af6855a55a5cc582de81ed67b6fbcb",
+      "Dossie_Editorial_Pokemon_Sun_PTBR_Rodada_44.json": "ab2db7308c46ab22789d9792f5f2e1eb230272f33b15242b55ec2784ca80dcca",
+      "Dossie_Editorial_Pokemon_Sun_PTBR.json": "89bd7a38605916450074ff9d3f50b40e34d4c032fbf7fc2dedea1335de9a7066",
+      "04_pokedex_formas.tsv": "3fb4850c28d61ef1fc486d7b50c497005c69b568153c0f8f6f39c61e82559526",
+      "01_fichas_especies_761_775.json": "e399a40869862e0d60566fa6a653ad29006baf646f251cc630c999a3a5a2c9f1",
+      "Dossie_Editorial_Pokemon_Sun_PTBR_Rodada_17.json": "8d97445935dd477906bd49ae2dcf7f136fd19504c75b18c968b7518ab61d71c9",
+      "01_fichas_especies_776_790.json": "a239af48b54a6035f2ea89b941046a42839b331dce4b1cc8cbb1a8f73358052d",
+      "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530"
+    },
+    "citacoes_url_fora_da_contagem_local": 19
+  },
+  "metodo": "Consulta dirigida aos ponteiros citados e cotejo de SHA-256 dos arquivos utilizados. Nos TSVs, /rows/n indica o índice a partir de zero depois do cabeçalho. A linha física correspondente é n + 2. As fichas de 03_especies_802.tsv foram lidas no arquivo por falta de ocorrências no índice SQLite.",
+  "verificacao_adicional": {
+    "agente": "/root/mecanicas",
+    "escopo": [
+      "R072-DEX-01",
+      "R072-DEX-02",
+      "R072-DEX-03",
+      "R072-COMP-02",
+      "R072-COMP-03",
+      "R072-COMP-04"
+    ],
+    "registros": 419,
+    "citacoes_locais": 729,
+    "pares_arquivo_ponteiro": 498,
+    "nota": "Os 729 vínculos incluem 424 citações nos campos fontes, os 282 vínculos da fila 70 nas tarefas DEX, 23 da fila 70 e 23 remissões à rodada 16 nas tarefas de naturezas. Há repetições entre campos. A conferência de proveniência não conta como segunda leitura semântica."
+  },
+  "bloqueios": []
+}

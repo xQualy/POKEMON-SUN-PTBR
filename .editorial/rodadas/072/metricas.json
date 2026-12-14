@@ -2,23 +2,26 @@
   "rodada": 72,
   "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
   "formais_antes_da_retomada": 716,
-  "novos": 603,
+  "novos": 784,
   "por_estado_novo": {
-    "MANTER_PROVISORIAMENTE": 453,
-    "PENDENCIA_CONTEXTUAL": 49,
-    "PENDENCIA_TECNICA": 62,
-    "PENDENCIA_LINGUISTICA": 21,
-    "PRESERVAR_TECNICO": 18
+    "MANTER_PROVISORIAMENTE": 569,
+    "PENDENCIA_CONTEXTUAL": 57,
+    "PENDENCIA_TECNICA": 75,
+    "PENDENCIA_LINGUISTICA": 42,
+    "PRESERVAR_TECNICO": 18,
+    "PENDENCIA_TERMINOLOGICA": 23
   },
   "por_banco_novo": {
     "game_text/112/0": 321,
-    "game_text/119/0": 141,
-    "game_text/120/0": 141
+    "game_text/119/0": 185,
+    "game_text/120/0": 185,
+    "game_text/121/0": 70,
+    "game_text/103/0": 23
   },
-  "validacoes_estruturais_novas": 603,
-  "leituras_semanticas_individuais_novas": 585,
+  "validacoes_estruturais_novas": 784,
+  "leituras_semanticas_individuais_novas": 766,
   "preservacoes_tecnicas_novas": 18,
-  "segunda_leitura": 271,
+  "segunda_leitura": 420,
   "lotes": [
     {
       "tarefa": "R072-G112-01",
@@ -127,22 +130,59 @@
       "auditor": "/root",
       "segunda_leitura": 39,
       "sha256_auditoria_lf": "c6020eda15f29f4cbd190bf864a0996074f8a376183e0c014968597fa71dc0f8"
+    },
+    {
+      "tarefa": "R072-COMP-01",
+      "produtor": "/root/mecanicas",
+      "quantidade": 44,
+      "sha256_lote_lf": "a2dc6d725fbfcbdf61b1716ebfe69a5239934362cf8dd59d22ea8e057850fede",
+      "auditor": "/root",
+      "segunda_leitura": 36,
+      "sha256_auditoria_lf": "2efab1086a12f9d8006d5c2f1da47aca3bfe3b09d92477ebc73998bd5c89c5a0"
+    },
+    {
+      "tarefa": "R072-COMP-02",
+      "produtor": "/root/linguistica",
+      "quantidade": 44,
+      "sha256_lote_lf": "b9b26f422dc4929ee6baf712acf4b8feaf1c8d7637a8797589db4fe3e3bb1fb9",
+      "auditor": "/root",
+      "segunda_leitura": 35,
+      "sha256_auditoria_lf": "1e1d4692542c1fc8127e1a8203a2ff1042c671ef75609e7b6419b9a737e77cd6"
+    },
+    {
+      "tarefa": "R072-COMP-03",
+      "produtor": "/root/contexto",
+      "quantidade": 70,
+      "sha256_lote_lf": "d896f5eabc3d6cb8c2365c1d767cb048157b67ff7c67be7ffc595c48314bf80f",
+      "auditor": "/root",
+      "segunda_leitura": 55,
+      "sha256_auditoria_lf": "b30191aba6e6e6beae6a4e07fc636d2d19a9715ef11d1d924084dd2a6f1f085d"
+    },
+    {
+      "tarefa": "R072-COMP-04",
+      "produtor": "/root",
+      "quantidade": 23,
+      "sha256_lote_lf": "090e6a565bf58bbbe25a94eaf0ae43dea2189572499170ccf2a8af92224ee4a8",
+      "auditor": "/root/linguistica",
+      "segunda_leitura": 23,
+      "sha256_auditoria_lf": "e6041bde5559b785240d4e358372f7954961c8226ff3f9108206e3411af02b8f"
     }
   ],
   "contagens": {
-    "formalizacoes": 1319,
+    "formalizacoes": 1500,
     "triagem_nao_formalizada": 0,
     "por_decisao": {
       "PRESERVAR_TECNICO": 127,
       "PENDENCIA": 427,
       "PROPOSTA_NAO_LIBERADA": 2,
-      "MANTER_PROVISORIAMENTE": 631,
-      "PENDENCIA_CONTEXTUAL": 49,
-      "PENDENCIA_TECNICA": 62,
-      "PENDENCIA_LINGUISTICA": 21
+      "MANTER_PROVISORIAMENTE": 747,
+      "PENDENCIA_CONTEXTUAL": 57,
+      "PENDENCIA_TECNICA": 75,
+      "PENDENCIA_LINGUISTICA": 42,
+      "PENDENCIA_TERMINOLOGICA": 23
     },
-    "documentados": 34600,
-    "restantes": 9442,
+    "documentados": 34781,
+    "restantes": 9261,
     "aprovacoes_definitivas": 0,
     "testes_em_jogo": 0,
     "por_banco": {
@@ -155,15 +195,22 @@
       "game_text/116/0": 2,
       "game_text/55/0": 1,
       "game_text/112/0": 321,
-      "game_text/119/0": 141,
-      "game_text/120/0": 141
+      "game_text/119/0": 185,
+      "game_text/120/0": 185,
+      "game_text/121/0": 70,
+      "game_text/103/0": 23
     }
   },
   "alteracoes_jogaveis": 0,
   "aprovacoes_definitivas": 0,
-  "cobertura_documental_percentual": 78.56,
+  "cobertura_documental_percentual": 78.97,
   "cobertura_por_categoria": {
-    "game_text": 29497,
+    "game_text": 29678,
     "story_text": 5103
-  }
+  },
+  "validacoes_estruturais_rodada": 1500,
+  "ressalvas_de_quebra_novas": 72,
+  "criterios_cruzados": ".editorial/rodadas/072/criterios_cruzados.json",
+  "escopo_segunda_leitura": "Endereços novos com parecer de auditor distinto do produtor na retomada. A amostra das 716 decisões anteriores está na auditoria da base.",
+  "auditoria_fontes": ".editorial/rodadas/072/auditoria_fontes_complementares.json"
 }

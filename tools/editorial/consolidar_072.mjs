@@ -19,6 +19,16 @@ assert.equal(reference.indice.documentados,previous.size);
 assert.equal(reference.indice.novos72,round.decisoes.length);
 assert.equal(corpus.size,44042);
 assert.equal(git('diff','--name-only',base,'--','pokemon_sun_ptbr/translations').trim(),'');
+assert.equal(reference.registros.length,round.decisoes.length);
+for(const [i,r] of reference.registros.entries()){
+  const d=round.decisoes[i],c=corpus.get(r.text_id),v=r.validacao_estrutural;
+  assert.equal(d.text_id,r.text_id);
+  assert.equal(d.decisao,r.decisao_historica);
+  assert.equal(sha(c.source),r.sha256_original_utf8);
+  assert.equal(sha(c.target),r.sha256_alvo_utf8);
+  assert(v.parse_original && v.parse_alvo && v.assinatura_controles_igual && v.alvo_nfc &&
+    v.roundtrip_notacao_original && v.roundtrip_notacao_alvo,r.text_id);
+}
 const toMap=a=>new Map(a.map(r=>[r.text_id,r]));
 const codec=toMap(read('.editorial/validacoes/codec_banco112_2026-12-13.json').registros);
 const triage=toMap(round.triagem);
@@ -53,6 +63,10 @@ const entry=(r,t,i,p,a,expected)=>{
   assert(r.dependencias.length && r.dependencias.every(k=>corpus.has(k)),id);
   assert(r.ocorrencias_relacionadas.every(k=>k!==id&&corpus.get(k)?.source===c.source&&corpus.get(k)?.target===c.target),id);
   assert(r.historico_consultado.length && r.fontes.length,id);
+  for(const f of r.fontes.filter(f=>f.arquivo)){
+    assert(f.json_pointer?.startsWith('/') && f.sha256,id);
+    assert.equal(f.sha256,docs.get(f.arquivo),id+' '+f.arquivo);
+  }
   for(const h of r.historico_consultado){
     assert.equal(h.sha256,docs.get(h.arquivo),id+' '+h.arquivo);
     assert(h.sha256 && h.json_pointer?.startsWith('/'),id);
@@ -69,6 +83,7 @@ const entry=(r,t,i,p,a,expected)=>{
   }
   const adj=adjustments.get(id),state=adj?.decisao??r.decisao;
   if(adj)assert.equal(adj.anterior,r.decisao,id);
+  assert(approvedStates.test(state),id);
   if(state.startsWith('PENDENCIA')){
     assert(adj?.motivo || r.pendencias.length,id);
     assert(a.sample.has(id),id+' sem segunda leitura');
@@ -83,6 +98,8 @@ const entry=(r,t,i,p,a,expected)=>{
 };
 function integrate(q,name) {
   assert.equal(q.commit_base,base);
+  assert.equal(q.total,q.tarefas.flatMap(t=>t.enderecos).length);
+  assert.equal(q.total,new Set(q.tarefas.flatMap(t=>t.enderecos)).size);
   for(const t of q.tarefas){
     const num=t.tarefa_id.slice(-2),p=dir+'tarefas/'+t.tarefa_id+'.json';
     const aPath=dir+'auditoria_'+name+'_'+(name==='G112'&&Number(num)>7?'08_09':num)+'.json';
@@ -90,6 +107,10 @@ function integrate(q,name) {
       assert.notEqual(t.estado,'CONSOLIDADA');continue;
     }
     const lot=read(p),audit=read(aPath),sample=toMap(audit.amostra);
+    assert.equal(lot.commit_base,base);
+    assert.equal(t.commit_base,base);
+    const scope=new Set(q.tarefas.filter(s=>(audit.tarefas??[audit.tarefa_id]).includes(s.tarefa_id)).flatMap(s=>s.enderecos));
+    for(const k of sample.keys())assert(scope.has(k),'Amostra fora da atribuição '+k);
     assert.equal(sample.size,audit.amostra.length);
     assert.equal(audit.bloqueios.length,0);
     assert(audit.auditor && audit.auditor!==lot.agente);
@@ -141,7 +162,15 @@ assert.equal(n,33281+round.decisoes.length);
 const changes=[...result.values()],types=count(round.decisoes,x=>x.decisao);
 const outstanding=Object.entries(types).filter(([s])=>s.startsWith('PENDENCIA')).reduce((s,[,n])=>s+n,0);
 const done=round.decisoes.length,remaining=round.triagem.length;
-const closed=done>=1500 && remaining===0 && dex?.concluidos===dex?.total && complement?.concluidos===complement?.total && withComplement;
+const closed=done===1500 && remaining===0 && dex?.concluidos===dex?.total && complement?.concluidos===complement?.total && withComplement;
+assert(done<=1500);
+assert.equal(new Set(round.decisoes.map(d=>d.text_id)).size,done);
+for(const d of round.decisoes)assert.equal(fresh.get(d.text_id),'72:'+d.decisao,d.text_id);
+if(closed) {
+  for(const k of adjustments.keys())assert(result.has(k),k);
+  for(const [k,r] of corpus)if(r.category==='game_text'&&[112,119,120,121].includes(r.bank))assert(fresh.has(k),k);
+  assert.equal(read(dir+'auditoria_fontes_complementares.json').registros,dex.total+complement.total);
+}
 const cp=idx.checkpoint;
 Object.assign(cp,{proxima_rodada:closed?73:72,enderecos_documentados:n,pendentes_sem_formalizacao:total-n,
   novas_formalizacoes_rodada:done,manutencoes_provisorias:types.MANTER_PROVISORIAMENTE,preservacoes_tecnicas:types.PRESERVAR_TECNICO,
@@ -166,10 +195,29 @@ const metrics={rodada:72,commit_base:base,formais_antes_da_retomada:716,novos:ch
   preservacoes_tecnicas_novas:changes.filter(x=>x.decisao==='PRESERVAR_TECNICO').length,
   segunda_leitura:audited.size,lotes:checkpoints,contagens:round.contagens,alteracoes_jogaveis:0,aprovacoes_definitivas:0,
   cobertura_documental_percentual:Number((100*n/total).toFixed(2)),cobertura_por_categoria:count([...fresh.keys()],x=>x.split('/')[0])};
+metrics.validacoes_estruturais_rodada=reference.registros.length+changes.length;
+metrics.ressalvas_de_quebra_novas=changes.filter(x=>!codec.get(x.text_id).quebras_iguais).length;
+metrics.criterios_cruzados=dir+'criterios_cruzados.json';
+metrics.escopo_segunda_leitura='Endereços novos com parecer de auditor distinto do produtor na retomada. A amostra das 716 decisões anteriores está na auditoria da base.';
+if(closed)metrics.auditoria_fontes=dir+'auditoria_fontes_complementares.json';
 const checkpoint={...cp,commit_base:base,fila:'.editorial/filas/rodada072_golpes.json',auditoria_base:dir+'auditoria_base_2026-12-13.json',metricas:dir+'metricas.json',
   proxima_acao:remaining?'Concluir auditorias e integrar os lotes restantes do banco 112.':closed?'Retomar naturezas em game_text/103/0/24 e demais pendências não formalizadas na rodada 73.':'Concluir as filas DEX e complemento da rodada 72 até 1500 formalizações.'};
 if(withDex)checkpoint.fila_dex='.editorial/filas/rodada072_dex.json';
 if(withComplement)checkpoint.fila_complemento='.editorial/filas/rodada072_complemento.json';
+if(closed){
+  checkpoint.fechamento='.editorial/validacoes/fechamento_072_2026-12-14.json';
+  const review=read(checkpoint.fechamento);
+  assert.equal(review.registros_unicos,done);
+  assert.equal(review.hashes_bilingues_conferidos,done);
+  assert.equal(review.retomada.segunda_leitura_novos,audited.size);
+  assert.equal(review.quebras.total,metrics.ressalvas_de_quebra_novas+reference.resumo_validacao.excecoes_escapes.length);
+  assert.equal(review.painel_publico.documentados_no_indice,n);
+  checkpoint.validacao='node tools/editorial/consolidar_072.mjs --dex --complemento --check';
+  checkpoint.proxima_tarefa={rodada:73,estado:'NAO_INICIADA',enderecos:['game_text/103/0/24','game_text/103/0/25'],
+    dependencias:['game_text/87/0/23','game_text/87/0/24','game_text/10/0/22'],
+    criterio:'Concluir as duas etiquetas de natureza restantes, cotejando a decisão da rodada 16, o destaque COLOR e a concordância com Natureza. Atribuir antes de produzir.'};
+  for(const k of checkpoint.proxima_tarefa.enderecos)assert(corpus.has(k)&&!fresh.has(k),k);
+}
 if(!process.argv.includes('--check')){
   write(checkpoint.fila,queue);if(withDex)write(checkpoint.fila_dex,dex);
   if(withComplement)write(checkpoint.fila_complemento,complement);

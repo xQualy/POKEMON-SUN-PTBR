@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "data_cliente": "2026-12-13",
+  "agente_responsavel": "/root/configuracao_nativa",
+  "escopo": "Configuração e comprovação de capacidade; nenhuma revisão editorial contabilizada.",
+  "codex_cli": "codex-cli 0.177.4",
+  "documentacao": [
+    {
+      "url_solicitada": "https://developers.openai.com/codex/subagents",
+      "url_atual": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+      "consulta": "2026-12-13"
+    },
+    {
+      "url_solicitada": "https://developers.openai.com/codex/config-reference",
+      "url_atual": "https://learn.chatgpt.com/docs/config-file/config-reference",
+      "consulta": "2026-12-13"
+    }
+  ],
+  "agentes_cadastrados": [
+    {
+      "name": "auditor_independente",
+      "arquivo": ".codex/agents/auditor_independente.toml",
+      "sha256": "781c0690684b68a0d7cd498338cd0d4109a70e8528778c41f66218c5ab29b39f",
+      "modelo": "herdado",
+      "raciocinio": "high"
+    },
+    {
+      "name": "conhecimento_dados",
+      "arquivo": ".codex/agents/conhecimento_dados.toml",
+      "sha256": "db42a99eb0960fbedd8b49be15a8dfbe536f3de720c037874f9515f487b70915",
+      "modelo": "herdado",
+      "raciocinio": "high"
+    },
+    {
+      "name": "especies_universo",
+      "arquivo": ".codex/agents/especies_universo.toml",
+      "sha256": "3f217183c5ebec6b77584d862d7b33d37fd2dcce9c7fd32f11b592866ed8439d",
+      "modelo": "herdado",
+      "raciocinio": "high"
+    },
+    {
+      "name": "integridade_tecnica",
+      "arquivo": ".codex/agents/integridade_tecnica.toml",
+      "sha256": "bc65f3399a6f1f60319632157f044b0a9b34a08a5ad181f355ed48bb53a7a2f5",
+      "modelo": "herdado",
+      "raciocinio": "high"
+    },
+    {
+      "name": "interfaces",
+      "arquivo": ".codex/agents/interfaces.toml",
+      "sha256": "1c026d0c06c278ee8894369af2b92d91c49fd28181ea186defa55554c57e3f17",
+      "modelo": "herdado",
+      "raciocinio": "high"
+    },
+    {
+      "name": "linguista_ptbr",
+      "arquivo": ".codex/agents/linguista_ptbr.toml",
+      "sha256": "9205966ecad87040c0a3f754a7c761dfe07119abfa9b877baa2078129351cf8d",
+      "modelo": "herdado",
+      "raciocinio": "high"
+    },
+    {
+      "name": "mecanicas_sun",
+      "arquivo": ".codex/agents/mecanicas_sun.toml",
+      "sha256": "bc005b11162ba1db8448ef1395791e45ff0dfce8270e4a51426d61d703238710",
+      "modelo": "herdado",
+      "raciocinio": "high"
+    },
+    {
+      "name": "narrativa",
+      "arquivo": ".codex/agents/narrativa.toml",
+      "sha256": "37428629f1848febb7c015afdd1791fbd06016fe76cd80de070e55a1303c11c8",
+      "modelo": "herdado",
+      "raciocinio": "high"
+    },
+    {
+      "name": "terminologia_oficial",
+      "arquivo": ".codex/agents/terminologia_oficial.toml",
+      "sha256": "8a9cae925432b6bdf467ed9a3b9ef796e3ed2deb7ddc79a546a7f408aeacf772",
+      "modelo": "herdado",
+      "raciocinio": "high"
+    }
+  ],
+  "limites": {
+    "papeis_cadastrados": 9,
+    "threads_filhas_configuradas": 3,
+    "coordenador_excluido_da_contagem": true,
+    "runtime_observado": "4 slots totais: coordenador e até 3 subagentes; fornecido pelas instruções da sessão.",
+    "config_local_reconfigura_sessao_atual": false
+  },
+  "verificacoes": {
+    "toml_parser": {
+      "biblioteca": "Python stdlib tomllib",
+      "arquivos_validos": 10,
+      "nomes_unicos": 9,
+      "aprovado": true
+    },
+    "invariantes": {
+      "modelo_herdado": true,
+      "raciocinio_high": true,
+      "sem_override_de_permissoes": true
+    },
+    "strict_config_startup": {
+      "comando": "codex --strict-config -C <repositorio> app-server --print-startup-config",
+      "exit_code": 0,
+      "appServerVersion": "0.177.4",
+      "limite_da_evidencia": "Valida configuração carregada; não comprova camada local ignorada por falta de confiança."
+    },
+    "config_read": {
+      "metodo": "app-server JSON-RPC config/read",
+      "includeLayers": true,
+      "camada_local_detectada": true,
+      "camada_local_habilitada": false,
+      "agentes_efetivos": null,
+      "motivo_normalizado": "O clone ainda não consta como projeto confiável na configuração pessoal; camada local desabilitada."
+    },
+    "prompt_input": {
+      "comando": "codex -C <repositorio> debug prompt-input",
+      "exit_code": 0,
+      "AGENTS_md_detectado": true,
+      "papeis_customizados_nas_ferramentas": false,
+      "observacao": "Os nomes aparecem apenas no AGENTS.md. Isso não comprova carregamento de papéis."
+    },
+    "git_diff_check": {
+      "exit_code": 0
+    },
+    "inferencia_modelo_adicional": false
+  },
+  "reconhecimento_runtime": {
+    "papeis_cli_carregados": false,
+    "papeis_cli_executados": 0,
+    "delegacao_real_sessao": "Este trabalho foi executado por subagente nativo /root/configuracao_nativa. A lista total de agentes e suas tarefas é consolidada pelo coordenador.",
+    "distincao": "Definições TOML são para clientes locais compatíveis; a ferramenta collaboration da sessão atual recebe a tarefa e herda o modelo diretamente."
+  },
+  "bloqueios": [
+    {
+      "id": "CFG-TRUST-001",
+      "estado": "aberto",
+      "descricao": "Carregamento da configuração local no CLI depende da confiança do projeto, ainda não configurada. Nenhuma configuração global ou permissão foi modificada."
+    }
+  ],
+  "testes_nao_executados": [
+    "Inferência com cada um dos nove papéis TOML",
+    "Reconfiguração da sessão corrente",
+    "Validação visual, binária ou em jogo"
+  ],
+  "proxima_acao": "Coordenador decide como habilitar ou validar confiança do novo checkout; manter delegação nativa da sessão enquanto isso.",
+  "publicacao": "Relatório sem conteúdo integral de prompts, configuração pessoal, credenciais ou caminhos pessoais. Logs completos permanecem locais."
+}

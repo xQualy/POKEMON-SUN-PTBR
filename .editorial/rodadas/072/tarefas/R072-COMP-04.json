@@ -1,0 +1,2358 @@
+{
+  "schema": 1,
+  "tarefa_id": "R072-COMP-04",
+  "agente": "/root",
+  "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "game_text/103/0/1",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e482d08d4d03720b5e31d038074b5a65a82efef6130c6f445873f7786a71a9e0",
+      "sha256_alvo_utf8": "ecedb1cd03ed9a5cefd2bb33275911bfbe4fa53831f4a2def0447eb58392069b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Hardy",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Hardy corresponde a Firme no nome isolado. O histórico oferece Esforçada apenas como candidato comunitário; Firme também aparece como candidato de Adamant. A distinção entre os dois conceitos deve sobreviver a qualquer decisão futura. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/18",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/0",
+        "game_text/10/0/22",
+        "game_text/87/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5747",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/18",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Hardy corresponde a Firme no nome isolado. O histórico oferece Esforçada apenas como candidato comunitário; Firme também aparece como candidato de Adamant. A distinção entre os dois conceitos deve sobreviver a qualquer decisão futura."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/1",
+        "sha256_original_utf8": "e482d08d4d03720b5e31d038074b5a65a82efef6130c6f445873f7786a71a9e0",
+        "sha256_alvo_utf8": "ecedb1cd03ed9a5cefd2bb33275911bfbe4fa53831f4a2def0447eb58392069b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/2",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "127496dce051f21f1092938c41bd2a7d1671afa93fc5e9c122aa2abda698ed17",
+      "sha256_alvo_utf8": "39c482676206175debf7946b4efc2f720ab1c91bfd98c65ccc83055233291914",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Lonely",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Lonely foi traduzida por Solitária, concordando com Natureza. A ideia de isolamento é legível, mas o candidato histórico Carente desloca o foco para necessidade afetiva; não são substituições automáticas. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/19",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/1",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5748",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/19",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Lonely foi traduzida por Solitária, concordando com Natureza. A ideia de isolamento é legível, mas o candidato histórico Carente desloca o foco para necessidade afetiva; não são substituições automáticas."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/2",
+        "sha256_original_utf8": "127496dce051f21f1092938c41bd2a7d1671afa93fc5e9c122aa2abda698ed17",
+        "sha256_alvo_utf8": "39c482676206175debf7946b4efc2f720ab1c91bfd98c65ccc83055233291914",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/3",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e7aff34197b03832d1aa2f98377af14a384c6aa7bc811797c1bd26c2bb55b22c",
+      "sha256_alvo_utf8": "1cf90d8a27e28cacd8977346a40e9acb511f03c4dba1e391f849fbe99cbf4dc3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Brave",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Brave aparece como Valente, com sentido de coragem e forma invariável em gênero. O rótulo é coerente com o nome isolado; ausência de candidato alternativo no histórico não comprova terminologia oficial. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/20",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/2",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5749",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/20",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Brave aparece como Valente, com sentido de coragem e forma invariável em gênero. O rótulo é coerente com o nome isolado; ausência de candidato alternativo no histórico não comprova terminologia oficial."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/3",
+        "sha256_original_utf8": "e7aff34197b03832d1aa2f98377af14a384c6aa7bc811797c1bd26c2bb55b22c",
+        "sha256_alvo_utf8": "1cf90d8a27e28cacd8977346a40e9acb511f03c4dba1e391f849fbe99cbf4dc3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/4",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d38b289020dfec1495bed78ed95f46cbd6679e0177ee02ffdd172a9260ae4140",
+      "sha256_alvo_utf8": "b99a5c0220a19f4661554955dc591955a1f0a99fb97923f875e4e04ef732e21a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Adamant",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Adamant está como Determinada, expressando firmeza de propósito. Não transportar Firme do glossário secundário enquanto Hardy usa esse nome: a colisão apagaria a distinção registrada no histórico. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/21",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/3",
+        "game_text/10/0/22",
+        "game_text/87/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5750",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/21",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Adamant está como Determinada, expressando firmeza de propósito. Não transportar Firme do glossário secundário enquanto Hardy usa esse nome: a colisão apagaria a distinção registrada no histórico."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/4",
+        "sha256_original_utf8": "d38b289020dfec1495bed78ed95f46cbd6679e0177ee02ffdd172a9260ae4140",
+        "sha256_alvo_utf8": "b99a5c0220a19f4661554955dc591955a1f0a99fb97923f875e4e04ef732e21a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/5",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ee2c6ffb60f34971737e5ab1f1c8c0cc6ae98447af5a3590c552fce5c426303a",
+      "sha256_alvo_utf8": "7c7256116c21b74687d1d68f6349e8a0b20fc8b635b223087ee537e72fe6b7dd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Naughty",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Naughty usa Travessa, leitura de comportamento malicioso ou brincalhão compatível com o rótulo. Sapeca é apenas alternativa comunitária histórica; manter a pendência herdada sem troca estilística isolada. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/22",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/4",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5751",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/22",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Naughty usa Travessa, leitura de comportamento malicioso ou brincalhão compatível com o rótulo. Sapeca é apenas alternativa comunitária histórica; manter a pendência herdada sem troca estilística isolada."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/5",
+        "sha256_original_utf8": "ee2c6ffb60f34971737e5ab1f1c8c0cc6ae98447af5a3590c552fce5c426303a",
+        "sha256_alvo_utf8": "7c7256116c21b74687d1d68f6349e8a0b20fc8b635b223087ee537e72fe6b7dd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/6",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cdef1a029714010ad26bc8a718b663ee1881fc362feb392c5b12becacbbfbde9",
+      "sha256_alvo_utf8": "12ebd880d87437cb31f0d19d046ccce04c2bc442a8cf9cdbdc84f92d542881f0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Bold",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Bold está como Ousada, preservando a disposição audaciosa. O candidato Audaciosa do histórico é próximo semanticamente, mas a escolha deve ser conjunta com o nome do banco 87. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/23",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/5",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5752",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/23",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Bold está como Ousada, preservando a disposição audaciosa. O candidato Audaciosa do histórico é próximo semanticamente, mas a escolha deve ser conjunta com o nome do banco 87."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/6",
+        "sha256_original_utf8": "cdef1a029714010ad26bc8a718b663ee1881fc362feb392c5b12becacbbfbde9",
+        "sha256_alvo_utf8": "12ebd880d87437cb31f0d19d046ccce04c2bc442a8cf9cdbdc84f92d542881f0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/7",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d1803d5b68de818db2c3df8f720cfcef238e2b41002695287443dca7454721ee",
+      "sha256_alvo_utf8": "0f32f6df8a97235867372420dc0ac879696d0abcb676d07e8bb4bc39b7be6dda",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Docile",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Docile usa Dócil, adjetivo invariável com acento preservado. A leitura linguística é direta e coincide com o rótulo isolado; permanece pendente a confirmação terminológica exigida no histórico. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/24",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/6",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5753",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/24",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Docile usa Dócil, adjetivo invariável com acento preservado. A leitura linguística é direta e coincide com o rótulo isolado; permanece pendente a confirmação terminológica exigida no histórico."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/7",
+        "sha256_original_utf8": "d1803d5b68de818db2c3df8f720cfcef238e2b41002695287443dca7454721ee",
+        "sha256_alvo_utf8": "0f32f6df8a97235867372420dc0ac879696d0abcb676d07e8bb4bc39b7be6dda",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/8",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "73c31c8c37947c821c5b390e4c2188e041feddeca7622d7969e2da62e6bd42f9",
+      "sha256_alvo_utf8": "3164b4837aed9f3bc2d203407113497860cc0304987084ad18455fada19a5895",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Relaxed",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Relaxed corresponde a Relaxada e concorda com Natureza. O contexto de traço de personalidade sustenta a acepção de descontração, sem concluir que se trata de negligência. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/25",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/7",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5754",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/25",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Relaxed corresponde a Relaxada e concorda com Natureza. O contexto de traço de personalidade sustenta a acepção de descontração, sem concluir que se trata de negligência."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/8",
+        "sha256_original_utf8": "73c31c8c37947c821c5b390e4c2188e041feddeca7622d7969e2da62e6bd42f9",
+        "sha256_alvo_utf8": "3164b4837aed9f3bc2d203407113497860cc0304987084ad18455fada19a5895",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/9",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a4f8b80a0de223aff88a8674ef99906758d48a826f0515af52a1489081e0f244",
+      "sha256_alvo_utf8": "12b4a464e687342541580098b53c8086e6c1b4069ef3e250509a6dd4eaf45b83",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Impish",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Impish usa Arteira, preservando a travessura. O candidato Rebelde desloca a ênfase para insubordinação; o histórico não autoriza substituir Arteira nem aproximá-la indistintamente de Naughty. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/26",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/8",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5755",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/26",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Impish usa Arteira, preservando a travessura. O candidato Rebelde desloca a ênfase para insubordinação; o histórico não autoriza substituir Arteira nem aproximá-la indistintamente de Naughty."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/9",
+        "sha256_original_utf8": "a4f8b80a0de223aff88a8674ef99906758d48a826f0515af52a1489081e0f244",
+        "sha256_alvo_utf8": "12b4a464e687342541580098b53c8086e6c1b4069ef3e250509a6dd4eaf45b83",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/10",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6c6d47bcaf2a8ccf1471ea6e236f814c12cac8d4c5077577015cf4d8f310e7ba",
+      "sha256_alvo_utf8": "e0fd6873a17026893601414d8fd17c9617abcd0853bc72e2191c44f5e31c30ce",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Lax",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Lax aparece como Despreocupada, privilegiando a falta de preocupação. Negligente, candidato do acervo, tem carga mais crítica; a diferença pede decisão terminológica comum ao banco de nomes. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/27",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/9",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5756",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/27",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Lax aparece como Despreocupada, privilegiando a falta de preocupação. Negligente, candidato do acervo, tem carga mais crítica; a diferença pede decisão terminológica comum ao banco de nomes."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/10",
+        "sha256_original_utf8": "6c6d47bcaf2a8ccf1471ea6e236f814c12cac8d4c5077577015cf4d8f310e7ba",
+        "sha256_alvo_utf8": "e0fd6873a17026893601414d8fd17c9617abcd0853bc72e2191c44f5e31c30ce",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/11",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "97b53795327307c42c54e1a4d7a95fad39ae51b83513e788a889cf123b00a502",
+      "sha256_alvo_utf8": "e93f242d47a5a2f3739333675b620788fcdb965cdc4288043297d66939a22401",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Timid",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Timid mantém Tímida, com acento e concordância feminina. É distinto de Bashful, hoje Envergonhada; não colapsar ambos por proximidade semântica. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/28",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/10",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5757",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/28",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Timid mantém Tímida, com acento e concordância feminina. É distinto de Bashful, hoje Envergonhada; não colapsar ambos por proximidade semântica."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/11",
+        "sha256_original_utf8": "97b53795327307c42c54e1a4d7a95fad39ae51b83513e788a889cf123b00a502",
+        "sha256_alvo_utf8": "e93f242d47a5a2f3739333675b620788fcdb965cdc4288043297d66939a22401",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/12",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fbae3baa4c039733f98ec9aa95eadb92a7e07bd33f74ae33e3e434138840e1e6",
+      "sha256_alvo_utf8": "795e65b62984c89749f92e7dfa836c524a1b22ab040f75f28b00f31933615ac5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Hasty",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Hasty está como Apressada, leitura direta de agir com pressa. Agitada, candidato histórico, sugere inquietação e não necessariamente pressa; preserva-se o termo atual sob pendência. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/29",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/11",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5758",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/29",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Hasty está como Apressada, leitura direta de agir com pressa. Agitada, candidato histórico, sugere inquietação e não necessariamente pressa; preserva-se o termo atual sob pendência."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/12",
+        "sha256_original_utf8": "fbae3baa4c039733f98ec9aa95eadb92a7e07bd33f74ae33e3e434138840e1e6",
+        "sha256_alvo_utf8": "795e65b62984c89749f92e7dfa836c524a1b22ab040f75f28b00f31933615ac5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/13",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0ba0084c72ca719377a73addedefb070c60e33a4143a3bf687f8fd1fcc218787",
+      "sha256_alvo_utf8": "34d2353cf59209a1716de5e526423a741ff2c2be914ef4aed7991ec5c78ae5c0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Serious",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Serious corresponde a Séria, qualificando a natureza com seriedade. O acento evita uma leitura verbal e a etiqueta coincide com o banco 87; a validação linguística não supre a fonte primária faltante. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/30",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/12",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5759",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/30",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Serious corresponde a Séria, qualificando a natureza com seriedade. O acento evita uma leitura verbal e a etiqueta coincide com o banco 87; a validação linguística não supre a fonte primária faltante."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/13",
+        "sha256_original_utf8": "0ba0084c72ca719377a73addedefb070c60e33a4143a3bf687f8fd1fcc218787",
+        "sha256_alvo_utf8": "34d2353cf59209a1716de5e526423a741ff2c2be914ef4aed7991ec5c78ae5c0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/14",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2b8a949d67ee44af3ca11ceedf9fefa5536a7b53ccf86aac82fb40679c9a23b7",
+      "sha256_alvo_utf8": "b93540a653b3c5ab62e7996d47d7696bd396b6d3e69f448c7ba1269ad27d8426",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Jolly",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Jolly usa Alegre, forma invariável que mantém o bom humor. Não confundir o traço com ingenuidade de Naive; o nome colorido está delimitado corretamente. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/31",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/13",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5760",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/31",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Jolly usa Alegre, forma invariável que mantém o bom humor. Não confundir o traço com ingenuidade de Naive; o nome colorido está delimitado corretamente."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/14",
+        "sha256_original_utf8": "2b8a949d67ee44af3ca11ceedf9fefa5536a7b53ccf86aac82fb40679c9a23b7",
+        "sha256_alvo_utf8": "b93540a653b3c5ab62e7996d47d7696bd396b6d3e69f448c7ba1269ad27d8426",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/15",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "edc43d87a043e9a1dcf6cf640d5cb38d2252b0a1540bfa087340c22bb805724b",
+      "sha256_alvo_utf8": "fb2f35e383f7f7c95e63cd305aa91a9db391cf46f3fe49c3ad0b51d4a92a0f0c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Naive",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Naive aparece como Ingênua, preservando candura ou falta de malícia. O circunflexo e a flexão feminina estão corretos; não há fundamento no acervo consultado para torná-la aprovação definitiva. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/32",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/14",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5761",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/32",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Naive aparece como Ingênua, preservando candura ou falta de malícia. O circunflexo e a flexão feminina estão corretos; não há fundamento no acervo consultado para torná-la aprovação definitiva."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/15",
+        "sha256_original_utf8": "edc43d87a043e9a1dcf6cf640d5cb38d2252b0a1540bfa087340c22bb805724b",
+        "sha256_alvo_utf8": "fb2f35e383f7f7c95e63cd305aa91a9db391cf46f3fe49c3ad0b51d4a92a0f0c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/16",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d4231283affa2e5adf62012902c5f8b248451319f87ec5bb2f11eff8c9d5b64a",
+      "sha256_alvo_utf8": "6f354702b025eba8f9e7d2a56266ad9bfa0e46d31b2815253f70e4f4a39c29b9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Modest",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Modest está como Modesta, com sentido de modéstia e concordância explícita com Natureza. O mesmo termo ocorre isoladamente, sem implicar alteração de atributos no texto desta etiqueta. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/33",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/15",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5762",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/33",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Modest está como Modesta, com sentido de modéstia e concordância explícita com Natureza. O mesmo termo ocorre isoladamente, sem implicar alteração de atributos no texto desta etiqueta."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/16",
+        "sha256_original_utf8": "d4231283affa2e5adf62012902c5f8b248451319f87ec5bb2f11eff8c9d5b64a",
+        "sha256_alvo_utf8": "6f354702b025eba8f9e7d2a56266ad9bfa0e46d31b2815253f70e4f4a39c29b9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/17",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b8429f596df7412785e3e638aa9db95567e23cb2cab00a82f6263bd97b9047d7",
+      "sha256_alvo_utf8": "b40ac67f8096d3d1023849dd00c62772b95744dd2c53d4c177c0085e5530214f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Mild",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Mild usa Branda, indicando suavidade de temperamento. Suave é candidato secundário do histórico, não correção autorizada; manter a identidade compartilhada com o banco 87. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/34",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/16",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5763",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/34",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Mild usa Branda, indicando suavidade de temperamento. Suave é candidato secundário do histórico, não correção autorizada; manter a identidade compartilhada com o banco 87."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/17",
+        "sha256_original_utf8": "b8429f596df7412785e3e638aa9db95567e23cb2cab00a82f6263bd97b9047d7",
+        "sha256_alvo_utf8": "b40ac67f8096d3d1023849dd00c62772b95744dd2c53d4c177c0085e5530214f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/18",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c2a8dcd72dbe50d954571b6530ed2c205b2e75f6b3e1d967fcf3465ab0d032f9",
+      "sha256_alvo_utf8": "27ba7696b968b5381d9a5db6bbaa66c776acb83274837c63ef6ac48493a7cc3e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Quiet",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Quiet corresponde a Quieta, no sentido de pouco expansiva ou silenciosa. O adjetivo feminino descreve Natureza; não indica uma instrução para o Pokémon permanecer parado. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/35",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/17",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5764",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/35",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Quiet corresponde a Quieta, no sentido de pouco expansiva ou silenciosa. O adjetivo feminino descreve Natureza; não indica uma instrução para o Pokémon permanecer parado."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/18",
+        "sha256_original_utf8": "c2a8dcd72dbe50d954571b6530ed2c205b2e75f6b3e1d967fcf3465ab0d032f9",
+        "sha256_alvo_utf8": "27ba7696b968b5381d9a5db6bbaa66c776acb83274837c63ef6ac48493a7cc3e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/19",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "416f9643fb10e257aabf21330df4c9ed20dbdb4faf5570bb59ad3cd23b6a8fb3",
+      "sha256_alvo_utf8": "21a4189da886fb8b49b5d11432d257a886033c0bb8dfc2e806750bae48aed9a4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Bashful",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Bashful está como Envergonhada. Acanhada, alternativa histórica, marca disposição habitual com maior clareza que vergonha circunstancial; a decisão exige cotejo terminológico e distinção de Timid. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/36",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/18",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5765",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/36",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Bashful está como Envergonhada. Acanhada, alternativa histórica, marca disposição habitual com maior clareza que vergonha circunstancial; a decisão exige cotejo terminológico e distinção de Timid."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/19",
+        "sha256_original_utf8": "416f9643fb10e257aabf21330df4c9ed20dbdb4faf5570bb59ad3cd23b6a8fb3",
+        "sha256_alvo_utf8": "21a4189da886fb8b49b5d11432d257a886033c0bb8dfc2e806750bae48aed9a4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/20",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "682be5d5e802ab80ebfe66a1f444bf9215b19ee06aec6899c492d44a53174aa1",
+      "sha256_alvo_utf8": "fe8c7761be31b8e2f7d862981ef260ef09e821a7fef6e569ec7dfb17dd4243de",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Rash",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Rash usa Imprudente, preservando a ausência de cautela. Impulsiva, candidato comunitário, explica outra nuance do comportamento; não basta proximidade para substituir uma etiqueta mecânica. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/37",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/19",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5766",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/37",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Rash usa Imprudente, preservando a ausência de cautela. Impulsiva, candidato comunitário, explica outra nuance do comportamento; não basta proximidade para substituir uma etiqueta mecânica."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/20",
+        "sha256_original_utf8": "682be5d5e802ab80ebfe66a1f444bf9215b19ee06aec6899c492d44a53174aa1",
+        "sha256_alvo_utf8": "fe8c7761be31b8e2f7d862981ef260ef09e821a7fef6e569ec7dfb17dd4243de",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/21",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5c4662e1289a5ebc433ad890d17c9a9606d23b4e9c2329fe925e5fa027525ed8",
+      "sha256_alvo_utf8": "f2573f6543ddb3aa0bec03cbf83d976428f1f711ec918ec65b8c58fa7011240c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Calm",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Calm aparece como Calma, equivalente natural da serenidade e coerente com o nome isolado. Deve continuar distinto de Relaxed e Quiet, apesar da proximidade cotidiana. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/38",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/20",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5767",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/38",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Calm aparece como Calma, equivalente natural da serenidade e coerente com o nome isolado. Deve continuar distinto de Relaxed e Quiet, apesar da proximidade cotidiana."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/21",
+        "sha256_original_utf8": "5c4662e1289a5ebc433ad890d17c9a9606d23b4e9c2329fe925e5fa027525ed8",
+        "sha256_alvo_utf8": "f2573f6543ddb3aa0bec03cbf83d976428f1f711ec918ec65b8c58fa7011240c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/22",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 22,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "287fae35a20bf88cfa9cef5a988278061f30a89b8059ad9372ec9336b436f61c",
+      "sha256_alvo_utf8": "4a2b9d0ce3f1e1d5933949c8fc33936c9ecdaa22a3bee1294fc9ae93da807916",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Gentle",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Gentle está como Gentil, forma invariável que exprime delicadeza no trato. Não confundir com Mild, hoje Branda: são identidades separadas na tabela e nos rótulos. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/39",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/21",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5768",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/39",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Gentle está como Gentil, forma invariável que exprime delicadeza no trato. Não confundir com Mild, hoje Branda: são identidades separadas na tabela e nos rótulos."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/22",
+        "sha256_original_utf8": "287fae35a20bf88cfa9cef5a988278061f30a89b8059ad9372ec9336b436f61c",
+        "sha256_alvo_utf8": "4a2b9d0ce3f1e1d5933949c8fc33936c9ecdaa22a3bee1294fc9ae93da807916",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/103/0/23",
+      "categoria": "game_text",
+      "banco": 103,
+      "subindice": 0,
+      "id": 23,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d657f74caed7127aea26d4d94e23985aebbedcac74927fa0706f5d5fd3820475",
+      "sha256_alvo_utf8": "b7929374769879d92f2fc332c2fac776c6806dfbc5313c975f4109f330129cd2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
+      "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce",
+      "conceito": "Sassy",
+      "contexto": "Rótulo de natureza com cor destacada no resumo; nome compartilhado com banco 87.",
+      "justificativa": "Sassy usa Atrevida, transmitindo ousadia insolente. A coerência com o nome isolado está preservada, mas a proximidade com Bold não autoriza unificar os dois nomes. Os dois controles COLOR abrem o destaque em 0002 e restauram 0000; Natureza e os dois-pontos permanecem fora da cor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/game_text/0103_00.json",
+          "blob_sha": "395e73aa35599c7f475cf0f42cc2d568b585c9ce"
+        },
+        {
+          "classe": "D",
+          "tipo": "pesquisa_historica_reutilizada",
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/40",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "observacao": "Consulta ao registro histórico; os links nele presentes não foram revisitados nesta retomada."
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "game_text/87/0/22",
+        "game_text/10/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/5769",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Dossie_Editorial_Pokemon_Sun_PTBR_Cruzamento_Integral.json",
+          "sha256": "db329e4a51f6312846a21d3c6448b6511a33fe995c3c0b03035160e9f38e4530",
+          "json_pointer": "/rodada_16_tipos_naturezas_descricoes/decisoes/40",
+          "estado": "TERMINOLOGIA_PRIMARIA_PENDENTE; SEM_SUBSTITUICAO"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Sassy usa Atrevida, transmitindo ousadia insolente. A coerência com o nome isolado está preservada, mas a proximidade com Bold não autoriza unificar os dois nomes."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Rótulo nominal lido individualmente; concordância com Natureza, acentos e distinção entre adjetivos descritos no parecer."
+      },
+      "validacao_estrutural": {
+        "text_id": "game_text/103/0/23",
+        "sha256_original_utf8": "d657f74caed7127aea26d4d94e23985aebbedcac74927fa0706f5d5fd3820475",
+        "sha256_alvo_utf8": "b7929374769879d92f2fc332c2fac776c6806dfbc5313c975f4109f330129cd2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmação primária PT-BR da etiqueta, herdada da rodada 16; candidato secundário não é oficial.",
+        "Conferência visual do destaque e do espaço disponível."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 72,
+      "tarefa_id": "R072-COMP-04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

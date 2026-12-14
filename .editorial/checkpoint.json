@@ -20,6 +20,40 @@
   "codec": ".editorial/validacoes/codec_074.json",
   "metricas": ".editorial/rodadas/074/metricas.json",
   "validacao": "node tools/editorial/consolidar_rodada.mjs 74 --check",
-  "proxima_acao": "Iniciar a rodada 75 pelo saldo do índice.",
-  "aguardando": []
+  "proxima_acao": "Prosseguir somente nos lotes incompletos da rodada 75. Reaproveitar as notas parciais e a validação estrutural existente. Não contar a produção antes da consolidação.",
+  "aguardando": [],
+  "retomada_rodada_75": {
+    "fila": ".editorial/filas/rodada075.json",
+    "codec": ".editorial/validacoes/codec_075.json",
+    "commit_base": "16b7efc242c1def536f251dbd7fa3c8a19058212",
+    "produzidos": 345,
+    "lotes_registrados": [
+      "R075-R01",
+      "R075-R02",
+      "R075-M01",
+      "R075-C01",
+      "R075-L01"
+    ],
+    "consolidados": 0,
+    "tarefas_sem_registro": [
+      "R075-R03",
+      "R075-R04",
+      "R075-R05",
+      "R075-R06",
+      "R075-M02",
+      "R075-M03",
+      "R075-M04",
+      "R075-M05",
+      "R075-M06",
+      "R075-M07",
+      "R075-C02",
+      "R075-C03",
+      "R075-C04",
+      "R075-C05",
+      "R075-L02",
+      "R075-L03",
+      "R075-L04",
+      "R075-L05"
+    ]
+  }
 }

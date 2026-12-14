@@ -1,14 +1,14 @@
 {
   "rodada": 73,
   "contagens": {
-    "formalizacoes": 631,
+    "formalizacoes": 856,
     "por_decisao": {
-      "PENDENCIA_TERMINOLOGICA": 13,
-      "MANTER_PROVISORIAMENTE": 453,
-      "PENDENCIA_CONTEXTUAL": 18,
-      "PENDENCIA_LINGUISTICA": 5,
-      "PRESERVAR_TECNICO": 129,
-      "PENDENCIA_TECNICA": 13
+      "PENDENCIA_TERMINOLOGICA": 14,
+      "MANTER_PROVISORIAMENTE": 633,
+      "PENDENCIA_CONTEXTUAL": 24,
+      "PENDENCIA_LINGUISTICA": 7,
+      "PRESERVAR_TECNICO": 154,
+      "PENDENCIA_TECNICA": 24
     },
     "por_banco": {
       "game_text/103/0": 65,
@@ -19,21 +19,26 @@
       "game_text/91/0": 2,
       "game_text/56/0": 85,
       "game_text/90/0": 74,
-      "game_text/17/0": 150,
+      "game_text/17/0": 353,
+      "game_text/13/0": 4,
+      "game_text/14/0": 4,
+      "game_text/19/0": 1,
+      "game_text/97/0": 1,
+      "game_text/105/0": 12,
       "game_text/67/0": 76,
       "game_text/39/0": 85
     },
-    "documentados": 35412,
-    "restantes": 8630,
+    "documentados": 35637,
+    "restantes": 8405,
     "aprovacoes_definitivas": 0,
     "implementadas": 0,
     "testes_em_jogo": 0
   },
-  "novos": 631,
-  "segunda_leitura": 165,
-  "validacoes_estruturais_novas": 631,
-  "ressalvas_de_quebra_novas": 13,
-  "preservacoes_tecnicas_novas": 129,
+  "novos": 856,
+  "segunda_leitura": 206,
+  "validacoes_estruturais_novas": 856,
+  "ressalvas_de_quebra_novas": 24,
+  "preservacoes_tecnicas_novas": 154,
   "lotes": [
     {
       "tarefa": "R073-R01",
@@ -99,6 +104,33 @@
       "sha256_auditoria_lf": "87e2a420525eb113abc045e09eedec07363598ae24f63af80046796e2888d74c"
     },
     {
+      "tarefa": "R073-M03",
+      "produtor": "/root/mecanicas",
+      "auditor": "/root",
+      "quantidade": 75,
+      "segunda_leitura": 15,
+      "sha256_lote_lf": "114f2f0fe508b4295d45dd642ea9b968d3e550c942c4c006bc3ff310079b73a7",
+      "sha256_auditoria_lf": "6f01b5ec52a8e94661c267fff386b35cfa9335349db9e7e71537fb0485af2820"
+    },
+    {
+      "tarefa": "R073-M04",
+      "produtor": "/root/mecanicas",
+      "auditor": "/root",
+      "quantidade": 75,
+      "segunda_leitura": 15,
+      "sha256_lote_lf": "db327016bcf941e4b6ccf2cd4ceabbdd02220433685b6140f16fbbcb3f8e7be0",
+      "sha256_auditoria_lf": "7245446de003e1e4ea9718059b0ea7dd08ba9e3af1dccdefcab496249790b846"
+    },
+    {
+      "tarefa": "R073-M05",
+      "produtor": "/root/mecanicas",
+      "auditor": "/root",
+      "quantidade": 75,
+      "segunda_leitura": 11,
+      "sha256_lote_lf": "1b5635c9abd095111c64977c909e7fdafdee9cb091b4174096f3bbc45e77786d",
+      "sha256_auditoria_lf": "a6b394217204007b36ced2c0fc53b34c84ce87e9b2b0a2b08fd6352faf3f7502"
+    },
+    {
       "tarefa": "R073-C01",
       "produtor": "/root/contexto",
       "auditor": "/root",
@@ -117,5 +149,5 @@
       "sha256_auditoria_lf": "86deff6ff90f0ac87ae50126451d3fa8205240517fb38fab668bb3b69ca217ba"
     }
   ],
-  "cobertura_documental_percentual": 80.4051
+  "cobertura_documental_percentual": 80.9159
 }

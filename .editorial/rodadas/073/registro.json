@@ -5,14 +5,14 @@
   "data": "2026-12-14",
   "commit_base": "bebabbc22e399d0f41da12af33bee9029bf40b1e",
   "contagens": {
-    "formalizacoes": 631,
+    "formalizacoes": 856,
     "por_decisao": {
-      "PENDENCIA_TERMINOLOGICA": 13,
-      "MANTER_PROVISORIAMENTE": 453,
-      "PENDENCIA_CONTEXTUAL": 18,
-      "PENDENCIA_LINGUISTICA": 5,
-      "PRESERVAR_TECNICO": 129,
-      "PENDENCIA_TECNICA": 13
+      "PENDENCIA_TERMINOLOGICA": 14,
+      "MANTER_PROVISORIAMENTE": 633,
+      "PENDENCIA_CONTEXTUAL": 24,
+      "PENDENCIA_LINGUISTICA": 7,
+      "PRESERVAR_TECNICO": 154,
+      "PENDENCIA_TECNICA": 24
     },
     "por_banco": {
       "game_text/103/0": 65,
@@ -23,12 +23,17 @@
       "game_text/91/0": 2,
       "game_text/56/0": 85,
       "game_text/90/0": 74,
-      "game_text/17/0": 150,
+      "game_text/17/0": 353,
+      "game_text/13/0": 4,
+      "game_text/14/0": 4,
+      "game_text/19/0": 1,
+      "game_text/97/0": 1,
+      "game_text/105/0": 12,
       "game_text/67/0": 76,
       "game_text/39/0": 85
     },
-    "documentados": 35412,
-    "restantes": 8630,
+    "documentados": 35637,
+    "restantes": 8405,
     "aprovacoes_definitivas": 0,
     "implementadas": 0,
     "testes_em_jogo": 0
@@ -4262,6 +4267,2031 @@
       "justificativa": "A névoa deixa de proteger os adversários. A inversão para voz ativa desloca “a equipe adversária” para uma linha adicional, preservando o lado da batalha.",
       "detalhes": ".editorial/rodadas/073/tarefas/R073-M02.json#/decisoes/74",
       "auditoria": ".editorial/rodadas/073/auditoria_R073-M02.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/157",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O vento vem de trás da equipe do jogador. A grafia Vento de Cauda recupera o nome do golpe 366 e o passado marca o início do fenômeno.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/158",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O texto atribui o vento à retaguarda da equipe adversária. A mesma direção de 157 é preservada com a troca explícita do lado da batalha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/159",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O fim do efeito é atribuído a Vento de Cauda da equipe do jogador. O título permanece inteiro entre os complementos de “efeito”.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/160",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Passou” indica que o vento deixou de soprar. O termo “equipe rival” identifica o mesmo lado chamado de adversário no início de Vento de Cauda.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/161",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "Canto da Sorte protege a equipe do jogador contra acertos críticos. O título confere com o golpe 381 e o complemento foi deslocado para a segunda linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/162",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "“Equipe rival” identifica quem recebeu a proteção de Canto da Sorte. A mudança de uma para duas linhas separa o grupo protegido do risco evitado.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/163",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O verbo “acabou” marca o fim do efeito de Canto da Sorte sobre a equipe do jogador. A referência a “sua equipe” retoma a proteção de 161.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/164",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A expressão “equipe rival” se mantém entre a ativação em 162 e o fim do Canto da Sorte. O artigo antes do título permite uma frase curta e natural.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/165",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "A armadilha de Espinhos se espalha no chão do lado do jogador. A localização ao redor da equipe foi transferida para uma linha adicional.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/166",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O aviso coloca Espinhos no chão do lado adversário. “Foram espalhados” conserva a voz passiva e a concordância com o plural do nome do golpe.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/167",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "“Sumiram” informa a remoção dos espinhos e o possessivo indica o lado do jogador. A segunda linha agora reúne a posição relativa à equipe.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/168",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "São os espinhos no chão da equipe adversária que desaparecem. O verbo final no plural recupera o sujeito inicial mesmo com o complemento entre as linhas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/169",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Espinhos venenosos” remete à descrição de Espinhos Tóxicos em 112/390. A quebra antecede a referência à equipe do jogador e o chão continua explícito.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/170",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A armadilha venenosa é colocada no lado adversário. A expressão “no chão” fica antes da quebra e a equipe afetada aparece inteira depois dela.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/171",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O desaparecimento se aplica aos espinhos venenosos que cercavam a própria equipe. O adjetivo preserva a distinção em relação aos espinhos comuns de 167.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/172",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Desapareceram” retoma os espinhos venenosos sobre o chão adversário. A menção à equipe adversária está reunida na segunda linha com o verbo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/173",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "As pedras pontiagudas flutuam no ar e cercam o lado do jogador. A localização distingue a armadilha daquelas espalhadas pelo chão.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/174",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A imagem de pedras suspensas ao redor dos adversários coincide com a descrição do golpe Pedras Ocultas. O lado afetado fica expresso na segunda linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/175",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "As pedras que antes flutuavam junto à equipe do jogador desaparecem. O verbo no plural remete a “pedras pontiagudas” e mantém o fim do efeito.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/176",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O complemento “da equipe adversária” localiza o desaparecimento das pedras no lado correspondente ao aviso 174. A concordância plural está preservada.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/177",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Guarda Ampla corresponde ao título que designa a defesa contra ataques de alcance múltiplo. A mensagem indica a equipe do jogador como protegida.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/178",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A equipe adversária recebe a proteção de Guarda Ampla. O título distingue este aviso daquele de Guarda Rápida para o mesmo lado.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/179",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O nome Guarda Rápida coincide com o golpe 501, cuja descrição trata de prioridade. “Sua equipe” indica o grupo do jogador beneficiado pela proteção.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/180",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Guarda Rápida protegeu os adversários. A mesma construção de 178 conserva o destinatário e substitui corretamente o título da defesa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/181",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O arco-íris aparece no céu do lado do jogador. A grafia com hífen acompanha a descrição da combinação de Pacto d'Água com Pacto de Fogo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/182",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "O arco-íris é visível no céu do lado adversário. A quebra acrescentada deixa a indicação de equipe em linha própria depois de “céu”.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/183",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O desaparecimento atinge o arco-íris do lado do jogador. O sujeito singular e a retomada da posição mantêm a correspondência com o surgimento em 181.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/26",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/184",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A indicação “do lado da equipe adversária” retoma o arco-íris de 182. A frase inteira ocupa uma linha e o desaparecimento está no passado.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/27",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/185",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Um mar de fogo” preserva a imagem presente na combinação de Pacto de Fogo e Pacto de Planta. O grupo envolvido é a equipe do jogador.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/28",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/186",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O mar de fogo envolve o lado adversário. O objeto direto “a equipe adversária” mantém a identificação do grupo afetado pela combinação.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/29",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/187",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A referência ao fogo ao redor da própria equipe continua explícita. O verbo “desapareceu” encerra a condição anunciada na mensagem 185.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/30",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/188",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "“Equipe rival” identifica o lado adversário e “sumiu” encerra o mar de fogo. A segunda linha acrescentada contém somente esse verbo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/31",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/189",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O pântano envolve o lado do jogador. A imagem e o substantivo coincidem com o fenômeno descrito na combinação de Pacto de Planta com Pacto d'Água.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/32",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/190",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Envolveu a equipe adversária” conserva o lado em que o pântano se formou. A frase mantém o artigo indefinido próprio do anúncio inicial.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/33",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/191",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O artigo definido retoma o pântano de 189. “Ao redor da sua equipe” indica a posição do fenômeno que acabou de desaparecer.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/34",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/192",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O pântano desaparece do lado adversário, em concordância com o grupo envolvido em 190. O verbo singular tem por sujeito o pântano.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/35",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/193",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Nervosa demais para comer Frutas” traduz o impedimento por nervosismo e concorda com equipe. A grafia de Frutas coincide com a descrição de Apreensão.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/36",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/194",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "O impedimento de comer Frutas passa à equipe adversária. A segunda linha acrescentada isola a ação que o nervosismo impede, mantendo o mesmo efeito de 193.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/37",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/195",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A área provoca a troca entre Defesa e Def. Esp. Os dois nomes de atributos permanecem juntos na segunda linha, em acordo com a descrição de Espaço Fantástico.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/38",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/196",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O término de Espaço Fantástico restaura Defesa e Def. Esp. A forma plural “voltaram” retoma os dois atributos apesar da quebra antes da conjunção.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/39",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/197",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A perda de efeito se aplica aos itens que os Pokémon seguram. “Segurados” conserva essa restrição e a frase descreve a área de Espaço Mágico.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/40",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/198",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Espaço Mágico é o título do golpe 478. Os itens segurados voltam a funcionar, o que expressa a restauração dos efeitos suspensos no ID 197.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/41",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/199",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "ITEM2 é a origem do aumento de poder do golpe em MOVE. O verbo “aumentou” inverte a redução do caso 108 e a quebra mantém o complemento na segunda linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/42",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/200",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O anúncio se refere ao tempo geral esgotado. A segunda linha encerra a batalha sem atribuir o limite de tempo a um jogador específico.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/43",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/201",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Do adversário” identifica o titular do tempo esgotado. A quebra separa essa causa do encerramento da batalha na segunda linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/44",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/202",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O possessivo em “Seu tempo” atribui o limite ao jogador. A conclusão de que a batalha terminou se mantém depois da quebra como nos outros avisos.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/45",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/203",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A duração excessiva da batalha causa o cancelamento da reprodução. A segunda linha restringe o cancelamento à reprodução da gravação.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/46",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/204",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O nome Modo Zen coincide com a Habilidade 161 e o rótulo de forma 943. A voz passiva comunica a ativação, sem acrescentar condições de PS.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/47",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/205",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Terminou” delimita o fim do Modo Zen. O título mantém as iniciais do banco de Habilidades e retoma a transformação anunciada no ID anterior.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/48",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/206",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A primeira linha informa a união de dois golpes e a segunda confirma o resultado singular. “Golpe combinado” conserva a terminologia e as duas exclamações.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/49",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/207",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A negativa “não quer obedecer” comunica recusa deliberada do participante em 010C. O enunciado distingue essa atitude de simples incapacidade de agir.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/50",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/208",
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "justificativa": "O participante em 010C aparece em estado de inatividade. “Está de preguiça” transmite a ideia, embora soe menos habitual no português brasileiro que outras locuções para esse comportamento.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/51",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/209",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Virou para o outro lado” mantém o gesto de afastamento. O sujeito continua sendo o nome indicado pelo controle 010C no começo do aviso.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/52",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/210",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O verbo “fingiu” preserva a intenção de aparentar desatenção. O participante em 010C continua sujeito de “não perceber”, sem objeto explícito.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/53",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/211",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Ignorou as ordens” atribui a desobediência ao nome em 010C. O plural conserva o alcance geral de orders e evita confundir recusa com o sono do ID 213.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/54",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/212",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O início do cochilo fica marcado por “começou a”. A identificação em 010C preserva o participante que adormece, em contraste com o sono já em curso de 213.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/55",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/213",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A coordenação “ignorou ... e continuou” mantém a desobediência e a persistência do sono. O mesmo 010C fornece o sujeito das duas ações.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/56",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/214",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "“Movimento automático para o centro” interpreta center como deslocamento para uma posição de batalha. O original é elíptico e os avisos vizinhos não confirmam o evento que aciona a mensagem.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/57",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/215",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O advérbio “aí” conserva a restrição contextual de there. O aviso limita a ausência de efeito do item à situação indicada e mantém a oposição inicial.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/58",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/216",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Queda Aérea é o título registrado em 113/507. “Não deixa ... escapar” conserva o alvo retido no ar, identificado pela variável 010C.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/59",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/217",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O desfecho por desistência retoma a opção de abandonar a partida em 87. A construção impessoal evita acrescentar qual jogador desistiu.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/60",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/218",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A grama cresce e cobre o campo inteiro. As duas ações conservam o anúncio inicial da condição associada ao Campo de Grama.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/61",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/219",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O desaparecimento da grama retoma a cobertura do campo de batalha no ID 218. O ponto final acompanha a série de avisos de encerramento.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/62",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/220",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O verbo “rodopia” recupera o movimento da névoa sobre todo o campo. Essa indicação distingue o fenômeno do véu que protege só uma equipe.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/63",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/221",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O fim da névoa incide no campo de batalha inteiro. Essa localização diferencia o aviso da retirada de proteção de um lado específico em 155.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/64",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/222",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Uma corrente elétrica percorre” descreve a propagação ao longo do campo de batalha. A escolha lexical coincide com a eletrificação descrita em Campo Elétrico.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/65",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/223",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A eletricidade desaparece do campo. A referência retoma a corrente elétrica do aviso 222 e o verbo no passado marca o término do fenômeno.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/66",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/224",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Escudo Ardiloso é o título do golpe que protege contra golpes de status. O aviso mantém a equipe do jogador como beneficiária, sem ampliar a descrição.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/67",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/225",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“A equipe adversária” identifica o grupo que recebeu a proteção do Escudo Ardiloso. O nome aparece com a mesma grafia de 224 e do banco 113.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/68",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/226",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A variável MOVE identifica o golpe bloqueado. “Tatame erguido” recupera o gesto implícito na descrição de Bloqueio de Tatame e explica a defesa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/69",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/227",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "A teia pegajosa se estende no chão junto à equipe do jogador. A nova segunda linha concentra a localização da armadilha, que em inglês cabia numa linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/70",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/228",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A voz passiva “foi espalhada” preserva a instalação da teia. A quebra ocorre antes da referência à equipe adversária e o termo corresponde ao golpe 564.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/71",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/229",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Ao seu redor” reproduz o uso direto de you na remoção da teia. A expressão “no chão” conserva a localização da armadilha que desapareceu.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/72",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/230",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O verbo “desapareceu” retoma a teia no chão da equipe adversária. A segunda linha liga o lado afetado ao encerramento da condição de 228.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/73",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/231",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O impedimento de usar o golpe decorre de o Pokémon ainda não ter comido Fruta. “Nenhuma” mantém a negação total e a grafia se alinha à descrição de Arroto.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M03.json#/decisoes/74",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M03.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/232",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O item encontrado depois da batalha preserva iCOLOR2 e ITEM2 no mesmo índice 0001. A quebra deixa a indicação de tempo na segunda linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/233",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Aguentou firme” mantém a resistência do participante em 010C. A finalidade é poupar o jogador da tristeza, distinta da preocupação mencionada a seguir.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/234",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O Pokémon se sacode e desperta por iniciativa própria. O propósito de não preocupar o jogador ocupa a linha seguinte ao nome variável e à ação.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/235",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Conseguiu expelir o veneno” conserva o esforço e a remoção do envenenamento. O nome em 010C precede a oração que explica a preocupação com o jogador.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/236",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A queimadura do participante nomeado em 010C é curada graças à determinação. “Pura” dá a intensidade de sheer e a finalidade continua após a quebra.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/237",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Reunir toda a energia permite vencer a paralisia. A quebra entre “venceu” e o complemento conserva o efeito e a intenção de tranquilizar o jogador.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/238",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Determinação ardente” conserva a metáfora do calor que derrete o gelo. A segunda linha mantém a intenção de poupar o jogador de preocupação.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/239",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O participante em 010C se esquiva ao ouvir o grito do jogador. A indicação temporal mantém a coincidência entre o aviso e o desvio do golpe.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/240",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O acerto crítico motivado pelo desejo de elogio conserva o trecho entre BD00 e BD01. A vírgula e a motivação ficam fora do destaque.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/241",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Virar-se para o jogador precede o aceno de cabeça. A expressão “mostrando que entendeu” explicita o que esse gesto do Pokémon em 010C significa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/242",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A intensidade e a determinação qualificam o olhar dirigido ao jogador. Os dois adjetivos concordam com “olhos” e ficam juntos na segunda linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/243",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A expectativa é do participante em 010C, mas cabe ao jogador elaborar a estratégia. O subjuntivo “pense” preserva a expectativa ainda aberta.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/244",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Você e” seguido de 010C forma o sujeito plural da respiração. “Em perfeita sintonia” conserva a reciprocidade da sincronização.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/245",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O interesse pelo estilo de roupa é atribuído ao Pokémon em 010C. “Parece” preserva a observação incerta e “seu” aponta para o jogador.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/246",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A tranquilidade é observada diretamente, enquanto “talvez” mantém como hipótese que ver o jogador dê mais segurança ao participante nomeado.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/247",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O intensificador “muito” reforça a vontade de passar algum tempo brincando. O participante nomeado em 010C quer a companhia do jogador.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/248",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Parece interessado” preserva a incerteza quanto ao comportamento. O cheiro é do outro Pokémon, distinção importante diante da referência ao jogador em 249.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/249",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O cheiro familiar do jogador tranquiliza o participante indicado em 010C. As reticências mantêm o tom de observação breve da mensagem.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/250",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O gerúndio “admirando” mostra que a ação está em curso. “A paisagem ao redor” traduz a vista que cerca o Pokémon, sem acrescentar um lugar específico.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/251",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A lembrança se refere ao encontro inicial com o jogador. “Quando conheceu você” exprime esse primeiro contato em registro coloquial com reticências.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/252",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Pokéfeijões conserva o plural do alimento em que o Pokémon está pensando. O nome introduzido por 010C e as reticências mantêm a observação contínua.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/253",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O cochilo seguido de “Deve estar com sono” preserva a distinção entre comportamento observado e interpretação. As reticências separam as duas ideias.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/254",
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "justificativa": "A preocupação é leve e diz respeito ao desempenho na batalha. A ligação entre “preocupado” e a oração “se conseguirá” soa truncada logo após a quebra.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/255",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Parece querer carinho” comunica uma impressão sobre o desejo de ser acariciado. O nome em 010C é o sujeito e as reticências preservam o tom afetuoso.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/256",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O chamado ao Pokémon em 010C vem antes da quebra. A segunda exclamação transmite confiança na capacidade dele, como no incentivo do inglês.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/257",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A ordem de retorno com o nome em vocativo é seguida por um elogio ao desempenho em campo. O passado de “foi” conserva o caráter retrospectivo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/258",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Isso!” expressa aprovação imediata. A frase seguinte recupera a confiança anterior com “sabia” e “conseguiria”, coerente com o incentivo de 256.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/26",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/259",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O participante em 010C está em dificuldade. “Parece que vai chorar” preserva a impressão de choro iminente na segunda linha, com suspensão ao final.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/27",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/260",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Radiante de alegria” traduz a intensidade de thrilled to bits sem leitura literal da expressão inglesa. O participante nomeado precede a exclamação.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/28",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/261",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "A onomatopeia do sono aparece duas vezes. Cada grupo Zzz conserva a maiúscula inicial e três pontos, com um espaço entre os grupos.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/29",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/263",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "NUM1 indica quantos Pokémon foram derrotados. O nome invariável acompanha a quantidade e “ao mesmo tempo” preserva a simultaneidade.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/30",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/264",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A mudança para a Forma Lâmina conserva o nome registrado em 114/1005 e se distingue da passagem para a Forma Escudo no aviso seguinte.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/31",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/265",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Forma Escudo corresponde ao rótulo de 114/681. A preposição “para” indica o estado de destino da transformação em oposição à Forma Lâmina.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/32",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/266",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O Pokémon em PKNICK foi revistado e o objeto revelado vem em ITEM2 depois da quebra. O acréscimo de “item” esclarece a posse na mensagem de Revista.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/33",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/267",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O coletivo “todos” preserva a abrangência da alegria. “Entraram no clima” é uma expressão natural para o envolvimento geral na atmosfera festiva.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/34",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/269",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A enxurrada de íons abrange o campo inteiro. A imagem de inundação em “banha” conserva a metáfora do original e dialoga com o título Dilúvio de Íons.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/35",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/270",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Ninguém” e “próximo turno” preservam alcance e prazo de Trava de Fada. O termo run away indexado no histórico funciona aqui como verbo de fuga.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/36",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/271",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O pó que cobre o Pokémon é o material que explode ao tocar a chama. A descrição de Pó Explosivo confirma a leitura do pronome inglês.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/37",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/272",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "Os dois números e o nome do golpe mantêm a ordem NUM1, NUM3 e MOVE. Os dois-pontos depois do primeiro número substituem uma relação possessiva cujo referente não aparece na frase isolada.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/38",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/273",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O espanto antecede a aparição da espécie em PKNAME. A origem do salto é a grama alta, traço que identifica esta variante do encontro.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/39",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/274",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Saltou do chão” preserva a origem terrestre do salto. A espécie em PKNAME continua caracterizada como selvagem e a interjeição mantém a surpresa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/40",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/275",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A espécie selvagem mergulha a partir do céu. A escolha de “mergulhou” comunica a descida brusca e conserva a imagem mais específica que a da variante 276.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/41",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/276",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "A origem elevada é preservada em “lá de cima”, mas “veio voando” atenua a descida repentina de swooped down. O nome em PKNAME segue no lugar esperado.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/42",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/277",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A lixeira continua sendo o lugar de onde salta o Pokémon selvagem. A interjeição inicial e a posição de PKNAME acompanham os demais avisos de surpresa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/43",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/279",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Parabéns” dirige a felicitação ao Treinador de TRNAME. A vírgula de vocativo e a exclamação são adequadas ao cumprimento breve.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/44",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/280",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A dupla negativa conserva o tom de repreensão. A impossibilidade de fuga está ligada a uma prova, situação distinta da batalha de Treinadores em 86.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/45",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/281",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Chuva forte” preserva a intensidade adicional do fenômeno. A locução “começou a cair” marca o início e o diferencia da chuva comum em 95.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/46",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/282",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O verbo “passou” registra o encerramento da chuva forte. O adjetivo acompanha a variante iniciada em 281 e mantém a diferença em relação à chuva comum.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/47",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/283",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Extremamente” explicita o grau de intensidade da luz solar. O advérbio mantém a distinção entre este fenômeno e a intensificação comum anunciada em 94.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/48",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/284",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“A luz solar intensa enfraqueceu” conserva o declínio da luminosidade e o adjetivo que caracteriza a condição anterior. O ponto mantém o tom declarativo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/49",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/285",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "Ventos fortes e misteriosos protegem especificamente os Pokémon do tipo Voador. O rótulo de tipo confere e o grupo protegido passa para outra linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/50",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/286",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Se dissiparam” encerra a ação dos ventos fortes e misteriosos. O sujeito plural e os dois adjetivos retomam a mensagem de proteção anterior.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/51",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/287",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O ataque de Fogo se apaga na chuva forte. A direção da anulação é coerente com a descrição de Mar Primordial e o nome do tipo confere.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/52",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/288",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A luz intensa faz evaporar o ataque de Água. A imagem recupera a anulação de Água associada à Terra Desolada e conserva a oposição ao caso de Fogo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/53",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/289",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A expressão idiomática “não dá trégua” comunica persistência da chuva forte e mantém o tom exclamativo de frustração com o clima.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/54",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/290",
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "justificativa": "“Não diminuiu nada” conserva a ausência total de enfraquecimento. A expressão “luz intensa” perde o grau extremo que distingue este sol no ID 283.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/55",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/291",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "Os ventos misteriosos são o agente da redução do ataque. A tradução conserva a ação, mas separa o sujeito do predicado por uma nova quebra.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/56",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/292",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Continuam soprando” mantém a persistência dos ventos. O presente contrasta com o passado do anúncio de dissipação em 286.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/57",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/293",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "A expressão “do jeito que está agora” preserva a limitação ligada ao estado atual. Com PKNICK seguido de “isso”, a condição pode parecer referir-se ao objeto em vez do Pokémon.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/58",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/294",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A restrição recai sobre o golpe e o apelido PKNICK identifica quem está impedido de usá-lo. A adversativa mantém a reação à tentativa anterior.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/59",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/295",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "A horda é de Poochyena, conforme o nome de espécie 261. A contração “da” antes de 010E depende do conteúdo do título variável no contexto de Recrutas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/60",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/296",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "Mightyena coincide com o nome no banco 55, ID 262. O grupo plural de Recrutas conduz o envio da horda, mas a identificação inserida depois de “da” depende do valor de 010E.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/61",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/297",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O desafio coincide nas duas línguas com a variante de 9. BD06 antecede o aviso e o nome TRNAME aparece após a quebra com a pausa final preservada.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/62",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/298",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O anúncio de vitória retém a identificação conjunta por título e TRNAME na linha seguinte a “Você derrotou”. A sequência completa coincide com a do ID 51.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/63",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/299",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O primeiro 01B0 indica a origem e o segundo, o resultado da transformação. A causalidade permanece explícita em “por causa do clima” após a quebra.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/64",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/300",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A aura do Totem identificado por PKNAME se acende e o Ataque aumenta. A segunda linha apresenta o grau simples sem advérbio intensificador.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/65",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/301",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A elevação do Ataque é intensa. “Muito” corresponde a sharply e preserva a gradação intermediária entre o aumento simples e o drástico do mesmo atributo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/66",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/302",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O advérbio “drasticamente” acompanha o Ataque, marcando o maior grau desta série. O nome da espécie Totem continua antes da indicação do aumento.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/67",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/303",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A Defesa é o atributo aumentado depois de a aura se acender. O artigo feminino antecede o rótulo correto e o aumento fica sem intensificação.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/68",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/304",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“A Defesa aumentou muito” conserva o grau de sharply. A mudança para o atributo defensivo distingue esta variante do aumento acentuado de Ataque em 301.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/69",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/305",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O aumento drástico de Defesa continua na segunda linha. A flexão do artigo e a grafia do atributo correspondem ao nome exibido no painel.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/70",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/306",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O rótulo Atq. Esp. identifica o ataque especial do Totem. A forma simples de “aumentou” preserva a diferença para os dois graus intensificados seguintes.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/71",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/307",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Muito” marca a elevação acentuada do Atq. Esp. do Pokémon em PKNAME. A sigla mantém os dois pontos abreviativos do painel de atributos.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/72",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/308",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O aviso conserva o grau drástico de aumento do Atq. Esp. A presença de “Esp.” distingue o resultado daquele registrado para Ataque em 302.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/73",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/309",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A Def. Esp. é o atributo defensivo especial do Totem. A segunda linha conserva o aumento sem intensificador e usa o artigo feminino próprio de Defesa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M04.json#/decisoes/74",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M04.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/310",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A Def. Esp. do Totem aumenta muito. O intensificador preserva o grau de sharply e a sigla corresponde ao atributo defensivo especial do painel.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/311",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Drasticamente” atribui à Def. Esp. o maior aumento desta sequência do Totem. PKNAME se mantém antes do qualificativo na primeira linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/312",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O aviso muda o atributo para Velocidade e apresenta o aumento simples. A aura e o nome da espécie Totem permanecem juntos antes da quebra.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/313",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O grau acentuado de Velocidade está em “aumentou muito”. A presença de Totem após o nome diferencia esta mensagem da variante 331.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/314",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A Velocidade do Totem recebe o aumento drástico. O advérbio extenso aparece na linha do atributo e preserva o último grau da sequência.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/315",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A passagem para “Os atributos aumentaram” conserva a abrangência plural sem acrescentar a lista de atributos específicos. A aura é a de um Totem.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/316",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O intensificador “muito” qualifica o grupo de atributos do Totem. O verbo plural evita reduzir o anúncio ao único atributo do aviso 313.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/317",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O plural de “aumentaram” e o grau drástico encerram a série coletiva do Totem. O par 335 conserva o resultado sem o qualificativo de espécie.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/318",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A primeira aura sem Totem precede um aumento simples de Ataque. A remoção do título em relação a 300 acompanha exatamente a diferença inglesa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/319",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A aura pertence à espécie em PKNAME e o aumento de Ataque é acentuado. “Muito” preserva o mesmo grau da variante com Totem de 301.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/320",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O Ataque aumenta drasticamente, sem título após o nome da espécie. A formulação conserva a diferença de intensidade em relação a 319.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/321",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A Defesa é o atributo simples desta mensagem de aura. A segunda linha passa ao artigo feminino e o nome em PKNAME vem sem o título de 303.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/322",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O ganho acentuado de Defesa corresponde ao grau de 304. A frase da aura conserva a espécie sem Totem e o intensificador vem após o verbo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/323",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O termo “drasticamente” fecha a gradação defensiva. A Defesa continua sem abreviação especial, evitando confusão com o atributo de 329.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/324",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O Atq. Esp. aumenta sem marcador de intensidade. A distinção entre o atributo especial e o Ataque em 318 se mantém pela sigla exibida na interface.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/325",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Atq. Esp.” permanece como sujeito de “aumentou muito”. O ganho é mais forte que em 324 e mantém o grau sharp da mensagem equivalente de Totem.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/326",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O ganho drástico de Atq. Esp. se distingue do aumento físico de 320. O nome da espécie aparece apenas na linha que anuncia a aura.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/327",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A construção com “A Def. Esp.” corresponde à sigla feminina do painel. A elevação simples conserva a ausência de intensificador do texto de origem.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/328",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O efeito é o aumento acentuado da defesa especial. O advérbio “muito” e a posição da sigla reproduzem a gradação de 310 com o nome sem Totem.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/329",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A segunda linha conserva a Defesa especial com a abreviatura Def. Esp. e o grau drástico. A primeira mantém PKNAME como origem da aura.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/330",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“A Velocidade aumentou” mantém a primeira graduação do atributo. O nome em PKNAME ocupa a abertura genérica correspondente ao aviso 312.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/331",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A referência ao atributo Velocidade continua por extenso. A elevação forte é indicada por “muito”, reservando a formulação drástica para 332.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/332",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A aura provoca aumento drástico de Velocidade. O artigo e o nome completo do atributo coincidem com os de 314 e o título Totem segue ausente.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/333",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O plural de “atributos” recupera stats sem enumerar os valores. A linha do efeito traz o verbo no plural e mantém o grau básico desta série.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/334",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O sujeito coletivo “Os atributos” pede a flexão “aumentaram”. O acréscimo de “muito” mantém o grau acentuado sem se confundir com o máximo de 335.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/335",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A sequência de auras termina com vários atributos aumentando drasticamente. A redação preserva o grau de 317 e a ausência de título após PKNAME.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/336",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O pedido de ajuda é feito pela espécie de PKNAME. A frase breve permite distinguir o chamado genérico do anúncio que especifica um aliado em 337.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/26",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/337",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Chamou seu Pokémon aliado” conserva a identificação do companheiro. O nome em PKNAME indica quem faz o chamado, antes do intervalo de espera.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/27",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/338",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "Os três conjuntos de reticências e os três comandos WAIT 20 permanecem na sequência inglesa. Os espaços mantêm o intervalo durante o chamado.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/28",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/339",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Ninguém veio ajudar” comunica a ausência de resposta ao chamado sem inventar o nome de um aliado. A exclamação fecha o intervalo do ID anterior.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/29",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/340",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A chegada é anunciada pela espécie em PKNAME seguida de “apareceu”. A redação curta coincide com o ID 6 e não acrescenta a condição de selvagem.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/30",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/341",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "Orbe de Adrenalina corresponde ao item 846 e o nervosismo incide sobre o Pokémon selvagem. A tradução separa o verbo “deixa” de seu complemento.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/31",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/342",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Ficou estranho” mantém a descrição indireta da alteração no campo de batalha. O texto abre a sequência que se encerra no aviso seguinte.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/32",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/343",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“A estranheza sumiu” retoma o estado descrito por “estranho” em 342 e localiza a reversão no campo inteiro. A exclamação coincide com o original.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/33",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/344",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Domo da Batalha Real confere com o banco 8. O anúncio distingue o local do evento e conserva WAIT 60 antes da quebra que introduz a reação da plateia.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/34",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/345",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“E agora chegam” mantém o tom de narração ao vivo. O plural “competidores” prepara a sequência de apresentações por cantos da arena.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/35",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/346",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O canto verde abre a apresentação. A classe 010E e TRNAME identificam quem enviou o Pokémon e a quebra composta precede o apelido 0002.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/36",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/347",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A apresentação do canto amarelo conserva três posições de substituição. O apelido 0002 vem depois do nome do Treinador e da quebra composta.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/37",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/348",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O vermelho identifica o canto, com concordância masculina em português. O título e o nome aparecem na linha seguinte e PKNICK encerra a apresentação.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/38",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/349",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O canto azul completa a série com título. A sequência 010E, TRNAME e PKNICK guarda a distinção entre quem envia e quem entra na arena.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/39",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/350",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "No canto verde, TRNAME 0000 identifica diretamente o Treinador. O apelido 0001 ocupa a linha seguinte na variante que dispensa classe.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/40",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/351",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O canto amarelo acompanha o nome do Treinador na primeira linha. A variante curta mantém uma quebra antes de PKNICK e o verbo singular “enviou”.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/41",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/352",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A indicação vermelha continua associada ao canto da arena. O texto sem título usa um único TRNAME antes do verbo e deixa o apelido na segunda linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/42",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/353",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O aviso do canto azul fecha as apresentações sem classe. A vírgula após a localização e a quebra antes do apelido mantêm a ordem dos participantes.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/43",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/354",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Começa agora” conserva o anúncio imediato do início. Batalha Real mantém as duas iniciais do nome de modalidade registrado no banco 5.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/44",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/355",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O aviso final volta ao substantivo comum “batalha”. O passado “acabou” encerra o evento sem declarar vencedor nem repetir o nome da modalidade.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/45",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/356",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Escudos Abaixados corresponde à Habilidade 197. A explicitação de “Habilidade” sustenta o feminino singular de “desativada”, embora o nome esteja no plural.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/46",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/357",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A ativação se refere a Escudos Abaixados. O verbo e o particípio concordam com “Habilidade”, e a diferença entre ativar e desativar está preservada.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/47",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/358",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O jogador percebe várias presenças. O plural indefinido preserva a sugestão de um grupo sem indicar sua identidade ou número exato.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/48",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/359",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O trio de interrogações é idêntico e não contém variável. A proximidade de mensagens sobre presenças e disfarce não permite preencher o marcador.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/49",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/360",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A função do disfarce como isca permanece explícita. O substantivo comum é coerente com a proteção descrita na Habilidade Disfarce.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/50",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/361",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O desafio reúne dois TRNAME sob uma única identificação 010E. BD06 abre a frase e a pausa fecha a segunda linha após os nomes coordenados.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/51",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/17/0/362",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A vitória corresponde à dupla do ID 361. Um só título precede a quebra, os dois nomes ocupam a última linha e o verbo se dirige ao jogador.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/52",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/13/0/0",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O primeiro espaço do banco de uso convencional guarda só uma exclamação. A posição correspondente no banco 14 traz o mesmo sinal.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/53",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/13/0/1",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O segundo campo anterior a Pancada preserva uma exclamação sem nome ou variável. O paralelo com 13/5 não autoriza completar a frase.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/54",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/13/0/2",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "A terceira ocorrência isolada de exclamação conserva o marcador anterior à série de golpes. O campo 13/6 já contém o aviso com adversário.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/55",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/13/0/3",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "A exclamação no fim da primeira sequência de quatro campos permanece sozinha. O aviso de Totem em 13/7 não se estende a este endereço.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/56",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/14/0/0",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "Na abertura da série de mensagens de golpes Z, o conteúdo é somente uma exclamação. O texto com Pancada Z começa em 14/4.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/57",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/14/0/1",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "A segunda posição do banco 14 coincide com o sinal de 13/1. A ausência de nome de espécie e de golpe é literal nas duas línguas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/58",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/14/0/2",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O marcador isolado precede o bloco que inclui a variante com adversário em 14/6. A exclamação está preservada sem controles adicionais.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/59",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/14/0/3",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "A quarta exclamação encerra o intervalo antes da mensagem de Pancada Z. O endereço é distinto do aviso correspondente ao Totem em 14/7.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/60",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/19/0/0",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "Os três travessões anteriores a Pancada Z coincidem com o marcador inicial dos nomes de golpes em 113/0. A quantidade e a largura Unicode são idênticas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/61",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/97/0/0",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O campo anterior à primeira descrição de Habilidade contém um hífen simples. A marca difere do travessão do nome em 96/0 e preserva o original local.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/62",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/0",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O banco de nomes começa com um hífen antes de Madison. O marcador curto é idêntico nas duas línguas e não fornece nome próprio.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/63",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/17",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "Os três círculos após Makana permanecem separados da referência de índice 18 que vem em seguida. O marcador foi conservado sem preencher a lacuna.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/64",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/44",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O trio de círculos ocupa a posição entre Recruta e a referência de índice 45. A identificação do campo anterior não se repete no marcador.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/65",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/86",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "Há três círculos entre as referências 85 e 87. Essa posição contém glifos literais, distintos das duas remissões que a delimitam.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/66",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/147",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O nome Mallow precede este grupo de três círculos. O campo seguinte aponta a 148 e o marcador intermediário é igual ao inglês.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/67",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/183",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "Primeiro dos dois trios entre Jody e Gladio. A presença de três círculos em 183 não deve ser fundida ao campo consecutivo de 184.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/68",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/184",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "A segunda sequência de três círculos termina antes de Gladio. A comparação com 183 confirma marcadores idênticos em endereços distintos.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/69",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/353",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O primeiro grupo após Kahili abre um intervalo de três registros com círculos. Os três caracteres de 353 coincidem com o original.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/70",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/354",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O grupo central do intervalo entre Kahili e Hau tem três círculos, tal como cada vizinho imediato. A posição intermediária permanece íntegra.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/71",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/355",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "Os três círculos encerram a série iniciada em 353 e precedem o nome Hau. A comparação literal exclui extensão do nome seguinte ao marcador.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/72",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/370",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "Kira e Harper delimitam um único campo de três círculos. O conteúdo técnico entre os nomes foi preservado sem atribuição de identidade.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/73",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/105/0/389",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O marcador entre Marcus e Wesley contém três círculos consecutivos. Não há letras nem controle de nome a desenvolver neste campo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-M05.json#/decisoes/74",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-M05.json",
       "auditor": "/root",
       "liberada": false
     },

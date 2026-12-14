@@ -1,0 +1,2541 @@
+{
+  "schema": 1,
+  "rodada": 65,
+  "base_dossie": "Dossie_Editorial_Pokemon_Sun_PTBR_Rodada_44.json",
+  "commit_referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+  "base_cobertura": 31022,
+  "total_registros": 44042,
+  "novos_enderecos_documentados": 122,
+  "uniao_documentada_com_delta": 31144,
+  "aprovacoes_definitivas": 0,
+  "auditoria": {
+    "enderecos_examinados_tecnicamente": 1500,
+    "decisoes_individuais": 122,
+    "enderecos_somente_auditados": 1378,
+    "bancos": {
+      "15": {
+        "examinados": 102,
+        "modelos": 34,
+        "fp": "c74a2d517b32c3ca",
+        "layout": [
+          "game_text/15/0/1918"
+        ],
+        "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+        "divergencias_comandos": []
+      },
+      "98": {
+        "examinados": 1017,
+        "modelos_exatos": 1002,
+        "fp": "91944f02f2f80857",
+        "layout": [
+          1,
+          2,
+          94,
+          110,
+          156,
+          172,
+          197,
+          229,
+          352,
+          421,
+          436,
+          500,
+          523,
+          706,
+          722,
+          772,
+          778,
+          824,
+          903,
+          947,
+          961,
+          995,
+          1007,
+          1020
+        ],
+        "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+        "divergencias_comandos": []
+      },
+      "104": {
+        "examinados": 381,
+        "modelos_exatos": 350,
+        "fp": "8b2c78ac6590ab76",
+        "layout": [
+          33,
+          49,
+          60,
+          248,
+          351,
+          407
+        ],
+        "blob_sha": "5c7f0e756dc6c90a5234179238f22b8dda484a72",
+        "divergencias_comandos": []
+      }
+    },
+    "classificacoes": {
+      "PENDENCIA_TERMINOLOGIA": 37,
+      "MANTER_MODELO_LINGUISTICO_PROVISORIO": 65,
+      "PENDENCIA_CONTEXTO": 12,
+      "PENDENCIA_LAYOUT": 1,
+      "PROPOSTA_NAO_LIBERADA": 7
+    },
+    "conflitos_sha256_origem_formalizados": 0,
+    "metodo": "Auditoria técnica 1500 endereços; revisão bilíngue e formalização de 102 mensagens de batalha e 20 amostras dos demais bancos. Hashes de origem conferidos contra fila e alvos calculados; fingerprint integral do banco 15 validada. Nenhum teste runtime ou implementação.",
+    "testes_runtime": 0
+  },
+  "decisoes": [
+    {
+      "text_id": "game_text/15/0/1828",
+      "original": "[VAR PKNICK(0000)] will change [VAR MOVE(0001)] chosen\\nby Sleep Talk to its Z-Move!",
+      "alvo_atual": "[VAR PKNICK(0000)] vai transformar [VAR MOVE(0001)], escolhido\\npor Sonilóquio, em seu Movimento Z!",
+      "sha256_original_utf8": "403c3a012484508140ab836058b44e95c9a534830aa907cd7e67cdf14d77df71",
+      "sha256_alvo_utf8": "890dac4a45f3cad5ebfb6fbd5bf366d5471f43c657690557cb6311bd809ad034",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preserva a seleção por Sleep Talk ou cópia por Copycat e conversão do golpe em Movimento Z; validar nomes brasileiros com banco de golpes.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 0
+    },
+    {
+      "text_id": "game_text/15/0/1829",
+      "original": "The wild [VAR PKNICK(0000)] will change [VAR MOVE(0001)]\\nchosen by Sleep Talk to its Z-Move!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem vai transformar [VAR MOVE(0001)],\\nescolhido por Sonilóquio, em seu Movimento Z!",
+      "sha256_original_utf8": "4a184eea6dc8aa27e258c0331693fc11caf66725d4d819a2eea4baf64ee886a7",
+      "sha256_alvo_utf8": "e5595217b23ffdb027d0e4371347bd8c71cdd030edf96609a19e7b1120ee310e",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preserva a seleção por Sleep Talk ou cópia por Copycat e conversão do golpe em Movimento Z; validar nomes brasileiros com banco de golpes.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 0
+    },
+    {
+      "text_id": "game_text/15/0/1830",
+      "original": "The opposing [VAR PKNICK(0000)] will change\\n[VAR MOVE(0001)] chosen by Sleep Talk to its Z-Move!",
+      "alvo_atual": "O [VAR PKNICK(0000)] adversário vai transformar [VAR MOVE(0001)],\\nescolhido por Sonilóquio, em seu Movimento Z!",
+      "sha256_original_utf8": "78e94a5254eb3e8047aec4158dcfd92b9b68a7bf453cfc2c1b28d9f6b1b465f1",
+      "sha256_alvo_utf8": "44c1d04449743b5b0a27fc174ba0801a9bdb7be58b4abd5410d34b10658ba88b",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preserva a seleção por Sleep Talk ou cópia por Copycat e conversão do golpe em Movimento Z; validar nomes brasileiros com banco de golpes.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 0
+    },
+    {
+      "text_id": "game_text/15/0/1831",
+      "original": "Totem [VAR PKNICK(0000)] will change [VAR MOVE(0001)]\\nchosen by Sleep Talk to its Z-Move!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem vai transformar [VAR MOVE(0001)],\\nescolhido por Sonilóquio, em seu Movimento Z!",
+      "sha256_original_utf8": "9e27118f6caf36cb157f5089a94c4e19274f8ffb9e371a59d6105cdeee9ee2e2",
+      "sha256_alvo_utf8": "d17e35f075396351fb30ac0a4e75c5627f8d238e2000e13e7f8db26577efca4e",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preserva a seleção por Sleep Talk ou cópia por Copycat e conversão do golpe em Movimento Z; validar nomes brasileiros com banco de golpes.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 0
+    },
+    {
+      "text_id": "game_text/15/0/1832",
+      "original": "[VAR PKNICK(0000)] will change [VAR MOVE(0001)] copied\\nby Copycat to its Z-Move!",
+      "alvo_atual": "[VAR PKNICK(0000)] vai transformar [VAR MOVE(0001)], copiado\\ncom Copiar, em seu Movimento Z!",
+      "sha256_original_utf8": "be6faad1444cc40c294f69eca2875ea19d15656ff342511b3bffef432e7e97b3",
+      "sha256_alvo_utf8": "7daed19f6dfbf15c3b75559ef45c0440703d6ae8a03ff8a6ebe7dfe908efadde",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preserva a seleção por Sleep Talk ou cópia por Copycat e conversão do golpe em Movimento Z; validar nomes brasileiros com banco de golpes.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 1
+    },
+    {
+      "text_id": "game_text/15/0/1833",
+      "original": "The wild [VAR PKNICK(0000)] will change [VAR MOVE(0001)]\\ncopied by Copycat to its Z-Move!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem vai transformar [VAR MOVE(0001)],\\ncopiado com Copiar, em seu Movimento Z!",
+      "sha256_original_utf8": "e42bd5e63f3e47396abce4468f92fc9189a612eb63a1635b7a30a505e9c73a91",
+      "sha256_alvo_utf8": "4d2162a858caaa92564cedf88fb3669e09650380504f5a41284b28d172733c80",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preserva a seleção por Sleep Talk ou cópia por Copycat e conversão do golpe em Movimento Z; validar nomes brasileiros com banco de golpes.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 1
+    },
+    {
+      "text_id": "game_text/15/0/1834",
+      "original": "The opposing [VAR PKNICK(0000)] will change\\n[VAR MOVE(0001)] copied by Copycat to its Z-Move!",
+      "alvo_atual": "O [VAR PKNICK(0000)] adversário vai transformar [VAR MOVE(0001)],\\ncopiado com Copiar, em seu Movimento Z!",
+      "sha256_original_utf8": "c8b439c4d55cc6a97c7b0f7990a45d390cc7facc3be2511b94ad6e397c523d32",
+      "sha256_alvo_utf8": "91cf127158157468974839f775000c92f125db4a43fdda1eb84c122c6b30a98a",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preserva a seleção por Sleep Talk ou cópia por Copycat e conversão do golpe em Movimento Z; validar nomes brasileiros com banco de golpes.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 1
+    },
+    {
+      "text_id": "game_text/15/0/1835",
+      "original": "Totem [VAR PKNICK(0000)] will change [VAR MOVE(0001)]\\ncopied by Copycat to its Z-Move!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem vai transformar [VAR MOVE(0001)],\\ncopiado com Copiar, em seu Movimento Z!",
+      "sha256_original_utf8": "2f0e8a54708fcba8ba987898a0eb18a48e735913a1e2a3eed07f99f2ac58ccc8",
+      "sha256_alvo_utf8": "bdb832c7397bbdc7c4765cfc3b31732c53d8abed796368cc78e29d71dfffff87",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preserva a seleção por Sleep Talk ou cópia por Copycat e conversão do golpe em Movimento Z; validar nomes brasileiros com banco de golpes.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 1
+    },
+    {
+      "text_id": "game_text/15/0/1836",
+      "original": "[VAR PKNICK(0000)]’s Ability was suppressed!",
+      "alvo_atual": "A Habilidade de [VAR PKNICK(0000)] foi suprimida!",
+      "sha256_original_utf8": "da9e0d652b8f241a95f38d7d7f004b9b86f7a44cacb6c97e9c80ec68f1db4e46",
+      "sha256_alvo_utf8": "b7558bf8f074c79a386d62175030a33aba29c96641625ddffacfe2bfc9556486",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Supressão de habilidade não significa remoção permanente; tradução mantém a distinção.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 2
+    },
+    {
+      "text_id": "game_text/15/0/1837",
+      "original": "The wild [VAR PKNICK(0000)]’s Ability was suppressed!",
+      "alvo_atual": "A Habilidade do [VAR PKNICK(0000)] selvagem foi suprimida!",
+      "sha256_original_utf8": "f14c6b482999d9302e79e16cbb959a3b5358b0fd708638033ecf3043d3b00522",
+      "sha256_alvo_utf8": "5f942e7359d5cb70ba3873a6b70207e4d1a28c53cfea01b9f63dd23b0224d5f4",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Supressão de habilidade não significa remoção permanente; tradução mantém a distinção.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 2
+    },
+    {
+      "text_id": "game_text/15/0/1838",
+      "original": "The opposing [VAR PKNICK(0000)]’s Ability was suppressed!",
+      "alvo_atual": "A Habilidade do [VAR PKNICK(0000)] adversário foi suprimida!",
+      "sha256_original_utf8": "5773b0b7caa5b380a8f186357dd04ee80d2e111f3daf2764eeab20b4fe76ecba",
+      "sha256_alvo_utf8": "b9b2a062adfdbd1cc12a9ebd773fabe1bd6ff544f49ac3a3076fba43ab0ff701",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Supressão de habilidade não significa remoção permanente; tradução mantém a distinção.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 2
+    },
+    {
+      "text_id": "game_text/15/0/1839",
+      "original": "Totem [VAR PKNICK(0000)]’s Ability was suppressed!",
+      "alvo_atual": "A Habilidade do [VAR PKNICK(0000)] Totem foi suprimida!",
+      "sha256_original_utf8": "309414e853ef7f750b1a50f1f73469fe46683db305dcfe4af91cb97f2612d46a",
+      "sha256_alvo_utf8": "5a86dfedfd1f0875975229574afef952e615f7ba36f061532c53c7c44d7c4a0b",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Supressão de habilidade não significa remoção permanente; tradução mantém a distinção.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 2
+    },
+    {
+      "text_id": "game_text/15/0/1840",
+      "original": "[VAR PKNICK(0000)] concentrated intensely!",
+      "alvo_atual": "[VAR PKNICK(0000)] se concentrou intensamente!",
+      "sha256_original_utf8": "05e9c2f0a280ced999b66ae1722e52a4c3c41ce6f188c58da9de02dea1a50a6e",
+      "sha256_alvo_utf8": "e040128c0f09b0d02561a2513870a5649b23b4da4711401ccc422d2a27ac91fd",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Concentração intensa preservada, sem adicionar efeito numérico.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 3
+    },
+    {
+      "text_id": "game_text/15/0/1841",
+      "original": "The wild [VAR PKNICK(0000)] concentrated intensely!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem se concentrou intensamente!",
+      "sha256_original_utf8": "1a00bb5f5fc146e8e38d9873fab9f353a91bf6d1d1cdd5ee9ee5c279be65de65",
+      "sha256_alvo_utf8": "ec2b65ea2abde15f059e92a4b8762b714157698ceabf5d6be5e5e275893825ee",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Concentração intensa preservada, sem adicionar efeito numérico.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 3
+    },
+    {
+      "text_id": "game_text/15/0/1842",
+      "original": "The opposing [VAR PKNICK(0000)] concentrated intensely!",
+      "alvo_atual": "O [VAR PKNICK(0000)] adversário se concentrou intensamente!",
+      "sha256_original_utf8": "7f00c694019d5306f11b7d597c11b5e14d9dbeb2c8a5ab7193056b3f29a98534",
+      "sha256_alvo_utf8": "241ffcdc777ad5e5c6e9aeb66a3a75f0468e270e99ee5a43810dbe813df5f97f",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Concentração intensa preservada, sem adicionar efeito numérico.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 3
+    },
+    {
+      "text_id": "game_text/15/0/1843",
+      "original": "Totem [VAR PKNICK(0000)] concentrated intensely!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem se concentrou intensamente!",
+      "sha256_original_utf8": "d0d07bea5064d5351c4cd9b8f0d75a9ba3ae793df7b10a86dc6f70ef3709583d",
+      "sha256_alvo_utf8": "d279c72cda01d1f2d9d9d9caaa962fdb94b63cb61318019a0c99b010d2a2b449",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Concentração intensa preservada, sem adicionar efeito numérico.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 3
+    },
+    {
+      "text_id": "game_text/15/0/1844",
+      "original": "[VAR PKNICK(0000)] switched Speed with its target!",
+      "alvo_atual": "[VAR PKNICK(0000)] trocou de Velocidade com seu alvo!",
+      "sha256_original_utf8": "df81cf0bfb664d812a9145a25592a54fd6d057125ac03f0cdc66353970b6e9c0",
+      "sha256_alvo_utf8": "a2bcab2604da81452fa180939215e8e8311487d3c1f51fe7901bf3b376fa3889",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Troca de Velocidade com o alvo, distinta de simples aumento de estágio.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 4
+    },
+    {
+      "text_id": "game_text/15/0/1845",
+      "original": "The wild [VAR PKNICK(0000)] switched Speed with its target!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem trocou de Velocidade com seu alvo!",
+      "sha256_original_utf8": "8df75105657b0a829b2e1f6cdf9f305cb47f2711ecae8aaf3c641fb8eb462d07",
+      "sha256_alvo_utf8": "68c2615f025e5e6f6478ffadaa8f7950d9016d1446f42228f106f8ad95af6422",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Troca de Velocidade com o alvo, distinta de simples aumento de estágio.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 4
+    },
+    {
+      "text_id": "game_text/15/0/1846",
+      "original": "The opposing [VAR PKNICK(0000)] switched Speed with its\\n[VAR BD06(0000)]target!",
+      "alvo_atual": "O [VAR PKNICK(0000)] adversário trocou de Velocidade\\ncom seu [VAR BD06(0000)]alvo!",
+      "sha256_original_utf8": "1c48fd8f945206e92c6a0e3c40b1f396d3fd548f4691ac90bec1e8f63554d798",
+      "sha256_alvo_utf8": "d4ac1d95a8ae0e7f586dd448d86f942493f257dbbd3146a7883d5c9ee33b5ff9",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Troca de Velocidade com o alvo, distinta de simples aumento de estágio.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 5
+    },
+    {
+      "text_id": "game_text/15/0/1847",
+      "original": "Totem [VAR PKNICK(0000)] switched Speed with its target!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem trocou de Velocidade com seu alvo!",
+      "sha256_original_utf8": "86831b89d83bd7479e5b757a1e563f1d149ad05107cea5ee811a351eac9d686a",
+      "sha256_alvo_utf8": "af4e6976e416eee19a19cb7c48d9f98deada6786dbed56193d6e589187842e4f",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Troca de Velocidade com o alvo, distinta de simples aumento de estágio.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 4
+    },
+    {
+      "text_id": "game_text/15/0/1848",
+      "original": "[VAR PKNICK(0000)] burned itself out!",
+      "alvo_atual": "[VAR PKNICK(0000)] consumiu todo o seu fogo!",
+      "sha256_original_utf8": "924330a9fbfdb021df144cc74030e6d618cbcab7f8ce71942fc564322c4ea226",
+      "sha256_alvo_utf8": "22e2f27b1b30d95c4a0ba719f213d6e7b3d052b271f5ab94d9b259ccba0549a2",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Consumo do próprio fogo traduz o evento de Burn Up; não acrescentar dano ao usuário.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 6
+    },
+    {
+      "text_id": "game_text/15/0/1849",
+      "original": "The wild [VAR PKNICK(0000)] burned itself out!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem consumiu todo o seu fogo!",
+      "sha256_original_utf8": "f3e25450eed2ff9e601bfaaa6212dd929a2abfc81018613fac334b5e5d1cf506",
+      "sha256_alvo_utf8": "acb9a806a9873cef0c31d533f432f19625d9133d77606f16b403380d4db031aa",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Consumo do próprio fogo traduz o evento de Burn Up; não acrescentar dano ao usuário.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 6
+    },
+    {
+      "text_id": "game_text/15/0/1850",
+      "original": "The opposing [VAR PKNICK(0000)] burned itself out!",
+      "alvo_atual": "O [VAR PKNICK(0000)] adversário consumiu todo o seu fogo!",
+      "sha256_original_utf8": "9871c869d833e63848d27c523459415b81d235f8c0be91c161386ecbfed1ec01",
+      "sha256_alvo_utf8": "da4ed77ca341fe1c3496803999b03485ca0a3c0e8df8b9747bc7ff9a88287d9b",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Consumo do próprio fogo traduz o evento de Burn Up; não acrescentar dano ao usuário.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 6
+    },
+    {
+      "text_id": "game_text/15/0/1851",
+      "original": "Totem [VAR PKNICK(0000)] burned itself out!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem consumiu todo o seu fogo!",
+      "sha256_original_utf8": "8f2c63bbd2c34ae8f74d4f0f6587f530b9e8c69331bef7b460ee686e519e6a1d",
+      "sha256_alvo_utf8": "b4f51f9bef3a4e77dea4c5e1fae9ab9fc266ab062713ef3c1cd4ea984ab6cee0",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Consumo do próprio fogo traduz o evento de Burn Up; não acrescentar dano ao usuário.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 6
+    },
+    {
+      "text_id": "game_text/15/0/1852",
+      "original": "The effects of Throat Chop prevent [VAR PKNICK(0000)] from\\nusing certain moves!",
+      "alvo_atual": "Os efeitos de Golpe na Garganta impedem\\n[VAR PKNICK(0000)] de usar certos golpes!",
+      "sha256_original_utf8": "0a43f315f4caf3822f8d88edfa74662011c2e89fe0dae8e10e150a347a9b99ef",
+      "sha256_alvo_utf8": "874aabaadb2f740e92be47114e08f928dfe8cce7f5f05d2fa793f784f6d2bdf6",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Throat Chop restringe golpes específicos; a mensagem não afirma bloqueio de todos os golpes. Validar nome do golpe.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 7
+    },
+    {
+      "text_id": "game_text/15/0/1853",
+      "original": "The effects of Throat Chop prevent the wild [VAR PKNICK(0000)]\\nfrom using certain moves!",
+      "alvo_atual": "Os efeitos de Golpe na Garganta impedem o [VAR PKNICK(0000)]\\nselvagem de usar certos golpes!",
+      "sha256_original_utf8": "7fa40736b5492c78d9a0259f3ac8cfc7957319d7d539830c3abaf855b9815cc2",
+      "sha256_alvo_utf8": "0099c9625ad7602050d71af77e5b19bfa63d90f7a208e72cd734e19960310807",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Throat Chop restringe golpes específicos; a mensagem não afirma bloqueio de todos os golpes. Validar nome do golpe.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 7
+    },
+    {
+      "text_id": "game_text/15/0/1854",
+      "original": "The effects of Throat Chop prevent the opposing\\n[VAR PKNICK(0000)] from using certain moves!",
+      "alvo_atual": "Os efeitos de Golpe na Garganta impedem o [VAR PKNICK(0000)]\\nadversário de usar certos golpes!",
+      "sha256_original_utf8": "bf0739088c5ea3ba5190a22aaf2a1766fd84ca00b56d8112fd04a5261e2ead17",
+      "sha256_alvo_utf8": "3e34a9a9396c2b43540ac7f58812af95e7a47b8c1f75f52fcac7b0f82c3b0cb1",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Throat Chop restringe golpes específicos; a mensagem não afirma bloqueio de todos os golpes. Validar nome do golpe.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 7
+    },
+    {
+      "text_id": "game_text/15/0/1855",
+      "original": "The effects of Throat Chop prevent Totem [VAR PKNICK(0000)]\\nfrom using certain moves!",
+      "alvo_atual": "Os efeitos de Golpe na Garganta impedem o\\n[VAR PKNICK(0000)] Totem de usar certos golpes!",
+      "sha256_original_utf8": "1837ed78b1e9e9c24a13e4bc0ab7abb66f42098fb953b704d312d935e12cffc7",
+      "sha256_alvo_utf8": "c9e8ecc068889432091b14cb54a9f47c2009dc484eacb47116e4396e08997c5a",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Throat Chop restringe golpes específicos; a mensagem não afirma bloqueio de todos os golpes. Validar nome do golpe.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 7
+    },
+    {
+      "text_id": "game_text/15/0/1856",
+      "original": "[VAR PKNICK(0000)] formed a school!",
+      "alvo_atual": "[VAR PKNICK(0000)] formou um cardume!",
+      "sha256_original_utf8": "d0a910a5359737024bd0086b7afd659350ccc644a0de0dc59cbdb7978d515618",
+      "sha256_alvo_utf8": "711afee261790978ab0cb661ec086d5cfe7edeadc44366a2aadba3442f8df79a",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Formação e dissolução de cardume são eventos opostos, preservados nas quatro variantes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 8
+    },
+    {
+      "text_id": "game_text/15/0/1857",
+      "original": "The wild [VAR PKNICK(0000)] formed a school!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem formou um cardume!",
+      "sha256_original_utf8": "b51e7a9b927f5a849698929021d31f5f564a9ebba6c53233934542800de9c595",
+      "sha256_alvo_utf8": "3c8d3a19eed6f56861ef9cee6919ec122480eadef738c858b120e56133c66adb",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Formação e dissolução de cardume são eventos opostos, preservados nas quatro variantes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 8
+    },
+    {
+      "text_id": "game_text/15/0/1858",
+      "original": "The opposing [VAR PKNICK(0000)] formed a school!",
+      "alvo_atual": "O [VAR PKNICK(0000)] adversário formou um cardume!",
+      "sha256_original_utf8": "0139fde3e66872aeea2c13b618505bfcbb70c084a819b3d45e34f017558c197b",
+      "sha256_alvo_utf8": "2cc52de4cae08d08b79ffa35439e59c608d04e54e229bfcf43655667619ee948",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Formação e dissolução de cardume são eventos opostos, preservados nas quatro variantes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 8
+    },
+    {
+      "text_id": "game_text/15/0/1859",
+      "original": "Totem [VAR PKNICK(0000)] formed a school!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem formou um cardume!",
+      "sha256_original_utf8": "54b15775aad230d027720a0a7bc19bb4573833e68e826211ca01e2b8a1bb4268",
+      "sha256_alvo_utf8": "61bfb8126a5bfab693f40dca4c1ca5558dbb4a419286b289889093007033f155",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Formação e dissolução de cardume são eventos opostos, preservados nas quatro variantes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 8
+    },
+    {
+      "text_id": "game_text/15/0/1860",
+      "original": "[VAR PKNICK(0000)] stopped schooling!",
+      "alvo_atual": "[VAR PKNICK(0000)] deixou de formar um cardume!",
+      "sha256_original_utf8": "9ef51ca65b1c3e8c71c720aa500a5bb68aeeb9b110f698cd9866f351f503d957",
+      "sha256_alvo_utf8": "36d2be896dae296be29dac55da8ea993a91c6d265a281a74cbb245fff0d86846",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Formação e dissolução de cardume são eventos opostos, preservados nas quatro variantes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 9
+    },
+    {
+      "text_id": "game_text/15/0/1861",
+      "original": "The wild [VAR PKNICK(0000)] stopped schooling!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem deixou de formar um cardume!",
+      "sha256_original_utf8": "f83c75774f6f972fcb34df084340759d6eff47d5196df681e7027d00db9d2b32",
+      "sha256_alvo_utf8": "d287f0bff393d6e896efce7a8887a7ad9bd2ab33e29f22428c0fe4fcb3710296",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Formação e dissolução de cardume são eventos opostos, preservados nas quatro variantes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 9
+    },
+    {
+      "text_id": "game_text/15/0/1862",
+      "original": "The opposing [VAR PKNICK(0000)] stopped schooling!",
+      "alvo_atual": "O [VAR PKNICK(0000)] adversário deixou de formar um cardume!",
+      "sha256_original_utf8": "bb5e404aa2f59150053834decf7284de4d94aa190796f80e75c60410aacfd074",
+      "sha256_alvo_utf8": "d44c7efdb877595191f740fd770d895a17b99ccbc71fb5c9a1bd2caa36e955bf",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Formação e dissolução de cardume são eventos opostos, preservados nas quatro variantes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 9
+    },
+    {
+      "text_id": "game_text/15/0/1863",
+      "original": "Totem [VAR PKNICK(0000)] stopped schooling!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem deixou de formar um cardume!",
+      "sha256_original_utf8": "d0f0e8018b7d22eb318973f7f5b74d8c0060f501c13b4afbf9b308137cba6990",
+      "sha256_alvo_utf8": "adc2abb0c936166e306a3eb86d4906714e1824d94aad089607f8b4ca3f9ce198",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Formação e dissolução de cardume são eventos opostos, preservados nas quatro variantes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 9
+    },
+    {
+      "text_id": "game_text/15/0/1864",
+      "original": "[VAR PKNICK(0000)] surrounds itself with psychic terrain!",
+      "alvo_atual": "[VAR PKNICK(0000)] se cerca de um terreno psíquico!",
+      "sha256_original_utf8": "e18d5d981470a1590faff32d39b5f2ca7ec99ad17de0ded069e6d37b2390c0d9",
+      "sha256_alvo_utf8": "bcb497fd6c7fabd39ce91898f805c22d9a610413b95ba5ba3e6f37ee2b4071c3",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json",
+        "https://bulbapedia.bulbagarden.net/wiki/Psychic_Terrain_(move)"
+      ],
+      "justificativa": "Psychic Terrain: harmonizar terreno psíquico com o banco de golpes, preservando o efeito de campo e sem importar regras posteriores.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 10
+    },
+    {
+      "text_id": "game_text/15/0/1865",
+      "original": "[VAR BD06(0000)]The wild [VAR PKNICK(0000)] surrounds itself with psychic\\nterrain!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] selvagem se\\ncerca de um terreno psíquico!",
+      "sha256_original_utf8": "5d5c19fffd79793e0d55d0c697c1ea2735bf409ed73127cb4146b8ac6dcf0bb5",
+      "sha256_alvo_utf8": "7ea6c03e0b9582cbf0908f055fb3120750e577f4037f70bba0d96d84ec5f5193",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json",
+        "https://bulbapedia.bulbagarden.net/wiki/Psychic_Terrain_(move)"
+      ],
+      "justificativa": "Psychic Terrain: harmonizar terreno psíquico com o banco de golpes, preservando o efeito de campo e sem importar regras posteriores.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 11
+    },
+    {
+      "text_id": "game_text/15/0/1866",
+      "original": "[VAR BD06(0000)]The opposing [VAR PKNICK(0000)] surrounds itself with psychic\\nterrain!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] adversário\\nse cerca de um terreno psíquico!",
+      "sha256_original_utf8": "1c768cdde75e6a195b65f923b22d79a7fdfd240e7f38200f55375440f119d8f1",
+      "sha256_alvo_utf8": "f4f2ef2d339d7530beb4943c175ec3ff946ba544fdbeebff68cc87e43e5eb999",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json",
+        "https://bulbapedia.bulbagarden.net/wiki/Psychic_Terrain_(move)"
+      ],
+      "justificativa": "Psychic Terrain: harmonizar terreno psíquico com o banco de golpes, preservando o efeito de campo e sem importar regras posteriores.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 11
+    },
+    {
+      "text_id": "game_text/15/0/1867",
+      "original": "Totem [VAR PKNICK(0000)] surrounds itself with psychic terrain!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem se cerca de um terreno psíquico!",
+      "sha256_original_utf8": "32e5de9d48cabb7cfe2db3aeff4231ead37b32994042361ea1b1ea2da1e892f2",
+      "sha256_alvo_utf8": "59dcbf8e66ead2263e9b56d6740c3f8696e92d62faef85bbf01c79dc7dc42770",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json",
+        "https://bulbapedia.bulbagarden.net/wiki/Psychic_Terrain_(move)"
+      ],
+      "justificativa": "Psychic Terrain: harmonizar terreno psíquico com o banco de golpes, preservando o efeito de campo e sem importar regras posteriores.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 10
+    },
+    {
+      "text_id": "game_text/15/0/1868",
+      "original": "[VAR PKNICK(0000)] became the center of attention!",
+      "alvo_atual": "[VAR PKNICK(0000)] virou o centro das atenções!",
+      "sha256_original_utf8": "146838c3e4e0ecf5bdb3b75d7c87d9384ee239717f7acf285b73359f32eff2b0",
+      "sha256_alvo_utf8": "b98693366c4c7184f6c0ca27b5f62e34e5e92e9487f73b0927e322307eb67eaf",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Atração da atenção mantém o evento, sem generalizar a todos os golpes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 12
+    },
+    {
+      "text_id": "game_text/15/0/1869",
+      "original": "The wild [VAR PKNICK(0000)] became the center of attention!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem virou o centro das atenções!",
+      "sha256_original_utf8": "02aaafb95d89bbe949b54016e7a23d6d1941f3126d1d51323117f8e73f2448a3",
+      "sha256_alvo_utf8": "a2ed4583b596dd90abe6b5c608b381cdc44232389d5a710455b072b556c8721b",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Atração da atenção mantém o evento, sem generalizar a todos os golpes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 12
+    },
+    {
+      "text_id": "game_text/15/0/1870",
+      "original": "[VAR BD06(0000)]The opposing [VAR PKNICK(0000)] became the center of\\nattention!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] adversário\\nvirou o centro das atenções!",
+      "sha256_original_utf8": "0e1b1d3beef029cbb2e11214ad7c6ea8f94c7f071b3627382cbf230325050baf",
+      "sha256_alvo_utf8": "3b084854c5894f838bf144c3efbe41171718828f32c83bd2c8f278cc9d6ea8f9",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Atração da atenção mantém o evento, sem generalizar a todos os golpes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 13
+    },
+    {
+      "text_id": "game_text/15/0/1871",
+      "original": "Totem [VAR PKNICK(0000)] became the center of attention!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem virou o centro das atenções!",
+      "sha256_original_utf8": "b36a5dfd429a3ba395ae76b5882ab6b6b078afe0daea11755f465636fa5e1cd4",
+      "sha256_alvo_utf8": "c0b3050397a7572f94a54476118fa0979a8ae37638a348837669d0b8caedb67f",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Atração da atenção mantém o evento, sem generalizar a todos os golpes.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 12
+    },
+    {
+      "text_id": "game_text/15/0/1872",
+      "original": "[VAR PKNICK(0000)] started heating up its beak!",
+      "alvo_atual": "[VAR PKNICK(0000)] começou a aquecer o bico!",
+      "sha256_original_utf8": "6517ba4e67f25b85df73b9fc1b603cf678e913020b3a6a9ad9549f0cca39549c",
+      "sha256_alvo_utf8": "27af1de908b8c6263dad5284ef5daa135682df819947327574c22039196ee8ec",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Aquecimento do bico é preparação, não resultado do ataque.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 14
+    },
+    {
+      "text_id": "game_text/15/0/1873",
+      "original": "The wild [VAR PKNICK(0000)] started heating up its beak!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem começou a aquecer o bico!",
+      "sha256_original_utf8": "20baf0f55c402d3c63db974ccea479677fec8c4a6ae23d8ebd6d44724ee0011d",
+      "sha256_alvo_utf8": "dead0f5b316841989ecc8fcb7a89d7e267cc1cca3d061664d8709b3ef5c637c1",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Aquecimento do bico é preparação, não resultado do ataque.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 14
+    },
+    {
+      "text_id": "game_text/15/0/1874",
+      "original": "The opposing [VAR PKNICK(0000)] started heating up its beak!",
+      "alvo_atual": "O [VAR PKNICK(0000)] adversário começou a aquecer o bico!",
+      "sha256_original_utf8": "3cb28facab9333af5ed6d90aa3f5777f62447e68860e7117c94959ff10ab3c60",
+      "sha256_alvo_utf8": "05cc578b64763ae65067c206906b1ced66b3e12355112fb54b012f2c00182114",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Aquecimento do bico é preparação, não resultado do ataque.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 14
+    },
+    {
+      "text_id": "game_text/15/0/1875",
+      "original": "Totem [VAR PKNICK(0000)] started heating up its beak!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem começou a aquecer o bico!",
+      "sha256_original_utf8": "bb37a8b07ec8c37b87ec1ab94c1dc06ae49cdc72c62ef87541d460bf0192f32f",
+      "sha256_alvo_utf8": "d5c55b5f6e1f8ffbe8db60a536d6247cd347373c27d635da8aa73aa884b64b0f",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Aquecimento do bico é preparação, não resultado do ataque.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 14
+    },
+    {
+      "text_id": "game_text/15/0/1876",
+      "original": "[VAR PKNICK(0000)] set a shell trap!",
+      "alvo_atual": "[VAR PKNICK(0000)] preparou uma armadilha de casco!",
+      "sha256_original_utf8": "d9ded693fa835f9f93b6b46a0071e3a6ec66a5dce010dcf5080d4b470f0e81be",
+      "sha256_alvo_utf8": "8ec87bca5faad19f96af20a0fcdcb08e69523c7bfabc0c35818d80e607e3f9cf",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preparação e falha de Shell Trap distintas; nome do golpe precisa de validação.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 15
+    },
+    {
+      "text_id": "game_text/15/0/1877",
+      "original": "The wild [VAR PKNICK(0000)] set a shell trap!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem preparou uma armadilha de casco!",
+      "sha256_original_utf8": "dab1bc911629f523583241a520602b37928ad27d60904a7035e9e4c55dbeb8b9",
+      "sha256_alvo_utf8": "4056a34eaeb077277c3514203d8209430aff80dcf69f333a48e87b596f355e05",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preparação e falha de Shell Trap distintas; nome do golpe precisa de validação.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 15
+    },
+    {
+      "text_id": "game_text/15/0/1878",
+      "original": "The opposing [VAR PKNICK(0000)] set a shell trap!",
+      "alvo_atual": "O [VAR PKNICK(0000)] adversário preparou uma armadilha de casco!",
+      "sha256_original_utf8": "1d7ae4734ba00a71fd674e69b5f73ebd4986025aafb1f59543201c22c1490402",
+      "sha256_alvo_utf8": "444273757695a3a63f61c37cb05fece6a8b70b9106592176ee280d3315a7ead7",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preparação e falha de Shell Trap distintas; nome do golpe precisa de validação.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 15
+    },
+    {
+      "text_id": "game_text/15/0/1879",
+      "original": "Totem [VAR PKNICK(0000)] set a shell trap!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem preparou uma armadilha de casco!",
+      "sha256_original_utf8": "c47dec3c9695d81ba1f98a1113ba840f2b1f765b59aceaf4736048e46e580378",
+      "sha256_alvo_utf8": "4a36d863dfafa4c20de8cd696a3ece3681fefad5ebc1e86ea1ead59534b5d4c2",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preparação e falha de Shell Trap distintas; nome do golpe precisa de validação.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 15
+    },
+    {
+      "text_id": "game_text/15/0/1880",
+      "original": "[VAR PKNICK(0000)]’s shell trap didn’t work!",
+      "alvo_atual": "A armadilha de casco de [VAR PKNICK(0000)] não funcionou!",
+      "sha256_original_utf8": "bc73b2748036c669bbeb789000fbc714689d04da03765d065deb7ce0c1aa46b2",
+      "sha256_alvo_utf8": "21c41edaaa61e8c2e10fa0339ef654c479f420ab4b9497ccbe7db5f08f459022",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preparação e falha de Shell Trap distintas; nome do golpe precisa de validação.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 16
+    },
+    {
+      "text_id": "game_text/15/0/1881",
+      "original": "The wild [VAR PKNICK(0000)]’s shell trap didn’t work!",
+      "alvo_atual": "A armadilha de casco do [VAR PKNICK(0000)] selvagem não funcionou!",
+      "sha256_original_utf8": "45b4522c946cfd83ae72acaec80182cb4e4ec37cdd2fb03d9915dd8463ca5af1",
+      "sha256_alvo_utf8": "d3f9f93371fbc2bdb1f7f9a6639aec28739ed17263a4d07e882076cdb15762de",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preparação e falha de Shell Trap distintas; nome do golpe precisa de validação.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 16
+    },
+    {
+      "text_id": "game_text/15/0/1882",
+      "original": "The opposing [VAR PKNICK(0000)]’s shell trap didn’t work!",
+      "alvo_atual": "A armadilha de casco do [VAR PKNICK(0000)] adversário não funcionou!",
+      "sha256_original_utf8": "8aed1441c6a601d34729ee37acc84b3a91303fc7d03cf10e59f0468dad07004a",
+      "sha256_alvo_utf8": "f77897412c6edbc73bec79e89d1dcf23b68585e7027c1557abe110043e79e708",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preparação e falha de Shell Trap distintas; nome do golpe precisa de validação.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 16
+    },
+    {
+      "text_id": "game_text/15/0/1883",
+      "original": "Totem [VAR PKNICK(0000)]’s shell trap didn’t work!",
+      "alvo_atual": "A armadilha de casco do [VAR PKNICK(0000)] Totem não funcionou!",
+      "sha256_original_utf8": "f7364ce65011d3c9caf72386d0693c2c33576d200ea12d3152aaf7b6118ffdb6",
+      "sha256_alvo_utf8": "243060ee7eaac42c40b47d89c27c280e8d8f09f39b8668fde9aa1b20f5b04472",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Preparação e falha de Shell Trap distintas; nome do golpe precisa de validação.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 16
+    },
+    {
+      "text_id": "game_text/15/0/1884",
+      "original": "[VAR PKNICK(0001)] used the move instructed by\\n[VAR PKNICK(0000)]!",
+      "alvo_atual": "[VAR PKNICK(0001)] usou o golpe indicado\\npor [VAR PKNICK(0000)]!",
+      "sha256_original_utf8": "48bd529e33d8c8258b822a12a865c1013edc829fa55ab9920f310e0e3b38d191",
+      "sha256_alvo_utf8": "a5f9b8024db1cc643711c500549833374dfa9a3a71a71458afc458bae823b98e",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Instruct: executor é PKNICK(0001), instrutor PKNICK(0000); ordem e referentes preservados.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 17
+    },
+    {
+      "text_id": "game_text/15/0/1885",
+      "original": "The wild [VAR PKNICK(0001)] used the move instructed by\\n[VAR PKNICK(0000)]!",
+      "alvo_atual": "O [VAR PKNICK(0001)] selvagem usou o golpe\\nindicado por [VAR PKNICK(0000)]!",
+      "sha256_original_utf8": "e6f6c0c74ec690c2fa13f2abca9eff1c0f373f94fe47feca9a8e41d4e8ee22a9",
+      "sha256_alvo_utf8": "f69ac7d728d58a23aedae86b1dbe41a89edeb1e92c135fbff1b8d6308d864a9b",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Instruct: executor é PKNICK(0001), instrutor PKNICK(0000); ordem e referentes preservados.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 17
+    },
+    {
+      "text_id": "game_text/15/0/1886",
+      "original": "The opposing [VAR PKNICK(0001)] used the move instructed by\\n[VAR PKNICK(0000)]!",
+      "alvo_atual": "O [VAR PKNICK(0001)] adversário usou o golpe\\nindicado por [VAR PKNICK(0000)]!",
+      "sha256_original_utf8": "0353b87d158dfba4f7273ae60053b23e4318b2251dcf55bda1964760b6a4ab3a",
+      "sha256_alvo_utf8": "02742b9d2ba6d7925be7df8204791ec9292ea7911d059b9cbf0c1697ff80a3d2",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Instruct: executor é PKNICK(0001), instrutor PKNICK(0000); ordem e referentes preservados.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 17
+    },
+    {
+      "text_id": "game_text/15/0/1887",
+      "original": "Totem [VAR PKNICK(0001)] used the move instructed by\\n[VAR PKNICK(0000)]!",
+      "alvo_atual": "O [VAR PKNICK(0001)] Totem usou o golpe\\nindicado por [VAR PKNICK(0000)]!",
+      "sha256_original_utf8": "5bfa9cae73c0d1018e687326091c3e597a66c8c9fd2a60debaf6f3f93369bda4",
+      "sha256_alvo_utf8": "4c1c44bd68c3dc8ff7f8ae17fb23fa095ac7c8073679fe54cbd73abf9f1424bf",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Instruct: executor é PKNICK(0001), instrutor PKNICK(0000); ordem e referentes preservados.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 17
+    },
+    {
+      "text_id": "game_text/15/0/1888",
+      "original": "[VAR PKNICK(0001)] used the move instructed by\\nthe wild [VAR PKNICK(0000)]!",
+      "alvo_atual": "[VAR PKNICK(0001)] usou o golpe indicado\\npelo [VAR PKNICK(0000)] selvagem!",
+      "sha256_original_utf8": "5975654d908c86da1620f005a6adb1ed041711360dc3855a7e8e740b1bab3ddd",
+      "sha256_alvo_utf8": "6b2fd87d3cd172bc28c82d670aa3f82e646a25beb8f5ad96002a2944bf6379c0",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Instruct: executor é PKNICK(0001), instrutor PKNICK(0000); ordem e referentes preservados.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 17
+    },
+    {
+      "text_id": "game_text/15/0/1889",
+      "original": "The wild [VAR PKNICK(0001)] used the move instructed by\\nthe wild [VAR PKNICK(0000)]!",
+      "alvo_atual": "O [VAR PKNICK(0001)] selvagem usou o golpe indicado\\npelo [VAR PKNICK(0000)] selvagem!",
+      "sha256_original_utf8": "0c90f6c014f6b9610de5760715d24d5a9a4888b928fd66a5660d7b6f9c4f803a",
+      "sha256_alvo_utf8": "dac9d840446c11badb363a0132428ed6ee23173b33203850da3d99f335d93702",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Instruct: executor é PKNICK(0001), instrutor PKNICK(0000); ordem e referentes preservados.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 17
+    },
+    {
+      "text_id": "game_text/15/0/1890",
+      "original": "[VAR PKNICK(0001)] used the move instructed by\\nthe opposing [VAR PKNICK(0000)]!",
+      "alvo_atual": "[VAR PKNICK(0001)] usou o golpe indicado\\npelo [VAR PKNICK(0000)] adversário!",
+      "sha256_original_utf8": "3c850ff412460feff07a0782bec194e0675750f9ce5c9646c28e601cd6d35cdb",
+      "sha256_alvo_utf8": "f8885da3669743d3df0baa23d1a6bf6f9a9973b5f52a503591de78bd91ee6866",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Instruct: executor é PKNICK(0001), instrutor PKNICK(0000); ordem e referentes preservados.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 17
+    },
+    {
+      "text_id": "game_text/15/0/1891",
+      "original": "The opposing [VAR PKNICK(0001)] used the move instructed by\\nthe opposing [VAR PKNICK(0000)]!",
+      "alvo_atual": "O [VAR PKNICK(0001)] adversário usou o golpe indicado\\npelo [VAR PKNICK(0000)] adversário!",
+      "sha256_original_utf8": "b0d58c75acc2a80e0d35bd90e4e1be8eb466dfdc704f39c06252d1efbb0006ed",
+      "sha256_alvo_utf8": "a6b1c9adc2fd11ef347efe407b2d708fceda413c1165fd9a9cde7beed8f8a81a",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Instruct: executor é PKNICK(0001), instrutor PKNICK(0000); ordem e referentes preservados.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 17
+    },
+    {
+      "text_id": "game_text/15/0/1892",
+      "original": "[VAR PKNICK(0001)] used the move instructed by\\nTotem [VAR PKNICK(0000)]!",
+      "alvo_atual": "[VAR PKNICK(0001)] usou o golpe indicado\\npelo [VAR PKNICK(0000)] Totem!",
+      "sha256_original_utf8": "3a8a85b015dce07668ba113d3cd3b96442e2fecdb06c01e13929414c28917267",
+      "sha256_alvo_utf8": "6aba683e6d263ea43915e7910879a0f0047c88cab131229b71094a1df720b2ad",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Instruct: executor é PKNICK(0001), instrutor PKNICK(0000); ordem e referentes preservados.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 17
+    },
+    {
+      "text_id": "game_text/15/0/1893",
+      "original": "Totem [VAR PKNICK(0001)] used the move instructed by\\nTotem [VAR PKNICK(0000)]!",
+      "alvo_atual": "O [VAR PKNICK(0001)] Totem usou o golpe indicado\\npelo [VAR PKNICK(0000)] Totem!",
+      "sha256_original_utf8": "443932e80e741caccfd4e3d88bb7a4c9ca36caf32fa82f29b61c21d1389060c3",
+      "sha256_alvo_utf8": "07afd873ff601bde678e5135d3c45418f3ccfa9d9c8032b2894f284f95b7f6ec",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Instruct: executor é PKNICK(0001), instrutor PKNICK(0000); ordem e referentes preservados.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 17
+    },
+    {
+      "text_id": "game_text/15/0/1894",
+      "original": "[VAR PKNICK(0000)]’s [VAR ABILITY(0001)] was taken over!",
+      "alvo_atual": "[VAR PKNICK(0000)] teve sua Habilidade [VAR ABILITY(0001)] tomada!",
+      "sha256_original_utf8": "643ff6708ac3c21999e60a57700e56ca15b64effdc8aeb12265f130a51d86ebe",
+      "sha256_alvo_utf8": "fc63784b4b742ab3ec1d4a54376eec966cd9b4f1622bc64be95397f618b896bd",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Tomada de habilidade preserva a direção do efeito, mas formulação pouco natural exige confirmar situação de disparo.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 18
+    },
+    {
+      "text_id": "game_text/15/0/1895",
+      "original": "[VAR BD06(0000)]The wild [VAR PKNICK(0000)]’s [VAR ABILITY(0001)] was\\ntaken over!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] selvagem teve\\nsua Habilidade [VAR ABILITY(0001)] tomada!",
+      "sha256_original_utf8": "2ee3e4a9d1f97b1bdb8040369f26f8dea9442a14c53c478c5af40f67d9f79095",
+      "sha256_alvo_utf8": "4aab7e48291c3a2f1a4bd5c804e53a7fb61d4b0bdb7034b67504347aaec17ffa",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Tomada de habilidade preserva a direção do efeito, mas formulação pouco natural exige confirmar situação de disparo.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 19
+    },
+    {
+      "text_id": "game_text/15/0/1896",
+      "original": "[VAR BD06(0000)]The opposing [VAR PKNICK(0000)]’s [VAR ABILITY(0001)] was\\ntaken over!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] adversário teve\\nsua Habilidade [VAR ABILITY(0001)] tomada!",
+      "sha256_original_utf8": "19936be3ead16f9d6aec4fc4944b05ad50d6b4b6d65457fbb7d4e144c03075ce",
+      "sha256_alvo_utf8": "40913b5c44f6a7495a4e9993b7c5f2f5f85905d9b59c4a2094a8049303aa37c0",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Tomada de habilidade preserva a direção do efeito, mas formulação pouco natural exige confirmar situação de disparo.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 19
+    },
+    {
+      "text_id": "game_text/15/0/1897",
+      "original": "[VAR BD06(0000)]Totem [VAR PKNICK(0000)]’s [VAR ABILITY(0001)] was\\ntaken over!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] Totem teve\\nsua Habilidade [VAR ABILITY(0001)] tomada!",
+      "sha256_original_utf8": "6486d1c991481906093bc4b0f42fef2fca27495ea5fa5e0f774d105a4ab6fe9a",
+      "sha256_alvo_utf8": "545476ed1f2c7309ed6fc780bd9c7457fbfc23d8f57cc87fc7654902c1b82de9",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Tomada de habilidade preserva a direção do efeito, mas formulação pouco natural exige confirmar situação de disparo.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 19
+    },
+    {
+      "text_id": "game_text/15/0/1898",
+      "original": "[VAR PKNICK(0000)] is drowsing!",
+      "alvo_atual": "[VAR PKNICK(0000)] está cochilando!",
+      "sha256_original_utf8": "843045cd3aa401b6090524edc48c6cb5b43f2e3b4b35a97ea11b596748a5eb60",
+      "sha256_alvo_utf8": "41af8f8ebfbbd89667aec362107aef73fb475693f8fa576b38cdb69ac70faba3",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Drowsing pode representar cochilo ou sonolência; verificar se a mensagem indica estado de sono, sem confundir com Yawn.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 20
+    },
+    {
+      "text_id": "game_text/15/0/1899",
+      "original": "The wild [VAR PKNICK(0000)] is drowsing!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem está cochilando!",
+      "sha256_original_utf8": "40e95a7f61417c609608e3d66007c64aa4b1862bdbddf0933c6e392d5d3aa07a",
+      "sha256_alvo_utf8": "4e2aa4dfc45a8396ec14b6664f3eb11a3d18574d05fb0222d3ca1b037d3bf170",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Drowsing pode representar cochilo ou sonolência; verificar se a mensagem indica estado de sono, sem confundir com Yawn.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 20
+    },
+    {
+      "text_id": "game_text/15/0/1900",
+      "original": "The opposing [VAR PKNICK(0000)] is drowsing!",
+      "alvo_atual": "O [VAR PKNICK(0000)] adversário está cochilando!",
+      "sha256_original_utf8": "eacd17c353a793ab8a4007d1e1364364d2de3d451bc6123693e8cd95d3e2f66c",
+      "sha256_alvo_utf8": "dbbb707c345bcb6dba14b6a2f334283af8a45695e4fc67b9cfcfb14910b9dbdc",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Drowsing pode representar cochilo ou sonolência; verificar se a mensagem indica estado de sono, sem confundir com Yawn.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 20
+    },
+    {
+      "text_id": "game_text/15/0/1901",
+      "original": "Totem [VAR PKNICK(0000)] is drowsing!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem está cochilando!",
+      "sha256_original_utf8": "5f18ddeec5ae9481a5e945f850790874179cd982818bd021fff92197c4ce0a88",
+      "sha256_alvo_utf8": "16842652b30d3919db2bb0e7aa2d22921f3b3163b5300df78a7402c01ced82a7",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Drowsing pode representar cochilo ou sonolência; verificar se a mensagem indica estado de sono, sem confundir com Yawn.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 20
+    },
+    {
+      "text_id": "game_text/15/0/1902",
+      "original": "[VAR PKNICK(0000)]’s disguise was busted!",
+      "alvo_atual": "O disfarce de [VAR PKNICK(0000)] foi destruído!",
+      "sha256_original_utf8": "1e70be9e95f1af23ebded4f1b3e238b979e37b950b7ae181de878d8c25a9edba",
+      "sha256_alvo_utf8": "d2d00aa6bb61026c83d10bc16ff88bed5ba171ac68daf7ba807b01f16f8cb246",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ruptura do disfarce preservada sem incluir perda de PS de gerações posteriores.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 21
+    },
+    {
+      "text_id": "game_text/15/0/1903",
+      "original": "The wild [VAR PKNICK(0000)]’s disguise was busted!",
+      "alvo_atual": "O disfarce do [VAR PKNICK(0000)] selvagem foi destruído!",
+      "sha256_original_utf8": "8369a5cd84b08c899e4a1e00d52a4b6dd541b8e446b9c3cc944e0fcd1d138bb1",
+      "sha256_alvo_utf8": "aa0c11bb3673b13492a216b86b6d84efafd4983ff88a572cd7513c9494d3744c",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ruptura do disfarce preservada sem incluir perda de PS de gerações posteriores.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 21
+    },
+    {
+      "text_id": "game_text/15/0/1904",
+      "original": "The opposing [VAR PKNICK(0000)]’s disguise was busted!",
+      "alvo_atual": "O disfarce do [VAR PKNICK(0000)] adversário foi destruído!",
+      "sha256_original_utf8": "e60a29e2fcfd3f9440b8ba49e290839de093ed1bcad6613a066be88a6cc9559c",
+      "sha256_alvo_utf8": "ec635cc3b8af1048dec2f221a34cd2aa20740a51a0636991e6b22e410b1370e8",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ruptura do disfarce preservada sem incluir perda de PS de gerações posteriores.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 21
+    },
+    {
+      "text_id": "game_text/15/0/1905",
+      "original": "Totem [VAR PKNICK(0000)]’s disguise was busted!",
+      "alvo_atual": "O disfarce do [VAR PKNICK(0000)] Totem foi destruído!",
+      "sha256_original_utf8": "007145d3713e1c5b34d5f602b3b6cfeec0260e22adcbcd7a1264daff0a71fb63",
+      "sha256_alvo_utf8": "5041fab5aca88a8aae208ba8d5ae83f112a6a25201a0835c36941b14d517363c",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ruptura do disfarce preservada sem incluir perda de PS de gerações posteriores.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 21
+    },
+    {
+      "text_id": "game_text/15/0/1906",
+      "original": "[VAR PKNICK(0000)] became fully charged due to its bond\\nwith its Trainer!",
+      "alvo_atual": "[VAR PKNICK(0000)] carregou toda a sua energia\\ngraças ao vínculo com seu Treinador!",
+      "sha256_original_utf8": "04a93813d4816ecc16bd837a950231b24c72a4c7b1add7bc5f993727aaea49e3",
+      "sha256_alvo_utf8": "e7cef20607c8a531724e55faf65308adf29c915471429318fa4cb04602331dff",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Vínculo com Treinador aparece apenas nas variantes em que consta do original.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 22
+    },
+    {
+      "text_id": "game_text/15/0/1907",
+      "original": "[VAR BD06(0000)]The wild [VAR PKNICK(0000)] became fully charged due to its\\nbond!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] selvagem carregou toda\\na sua energia graças ao seu vínculo!",
+      "sha256_original_utf8": "83738fb0a07f126cb3d418535c759e6c026bde6c56ca58575f7f413582f68c73",
+      "sha256_alvo_utf8": "bf0a57f4e67baa9f26e594e388588efccc5b650d1397916ff838fb7a5af748e4",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Vínculo com Treinador aparece apenas nas variantes em que consta do original.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 23
+    },
+    {
+      "text_id": "game_text/15/0/1908",
+      "original": "[VAR BD06(0000)]The opposing [VAR PKNICK(0000)] became fully charged due to\\nits bond with its Trainer!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] adversário carregou toda a\\nsua energia graças ao vínculo com seu Treinador!",
+      "sha256_original_utf8": "cf68c6bb8cffb513c34561cfb6785bc7fd69953e9948ec9ec0906bb179b229b7",
+      "sha256_alvo_utf8": "2930c24f8197ee666a49d90fe702414d8bc57202738c3d87e5f6850ee107294f",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Vínculo com Treinador aparece apenas nas variantes em que consta do original.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 24
+    },
+    {
+      "text_id": "game_text/15/0/1909",
+      "original": "[VAR BD06(0000)]Totem [VAR PKNICK(0000)] became fully charged due to its\\nbond!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] Totem carregou toda\\na sua energia graças ao seu vínculo!",
+      "sha256_original_utf8": "80cea1499ed611dcc134b8ef85fae1cf843468e3ca4f7cdc8b3645de5853ccfb",
+      "sha256_alvo_utf8": "0a46bf16323beeb63dacf764415b65631d47d8602a70f1e765e9c87c21b1ef48",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Vínculo com Treinador aparece apenas nas variantes em que consta do original.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 23
+    },
+    {
+      "text_id": "game_text/15/0/1910",
+      "original": "[VAR PKNICK(0000)] became Ash-Greninja!",
+      "alvo_atual": "[VAR PKNICK(0000)] se tornou Ash-Greninja!",
+      "sha256_original_utf8": "d2b22439c85ca55e900b1779766413de18bff35b326aec91377eb923a41146f3",
+      "sha256_alvo_utf8": "8257aa2ac5b695528b4ccae01fbc130b83dcb33d7bb6e7ed4318dee70bc1bdcf",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ash-Greninja e Forma Completa preservam as transformações da geração VII; confrontar nomenclatura brasileira.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 25
+    },
+    {
+      "text_id": "game_text/15/0/1911",
+      "original": "The wild [VAR PKNICK(0000)] became Ash-Greninja!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem se tornou Ash-Greninja!",
+      "sha256_original_utf8": "b7de72f4641aefd7335ac17c302ae2e82ca7b8ac6e34a13b11f6e959bfabed42",
+      "sha256_alvo_utf8": "612101cdcd6f1eec0ad942131ce6104d9feb721ccbd8ea0af120cfdda4098b7c",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ash-Greninja e Forma Completa preservam as transformações da geração VII; confrontar nomenclatura brasileira.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 25
+    },
+    {
+      "text_id": "game_text/15/0/1912",
+      "original": "The opposing [VAR PKNICK(0000)] became Ash-Greninja!",
+      "alvo_atual": "O [VAR PKNICK(0000)] adversário se tornou Ash-Greninja!",
+      "sha256_original_utf8": "dc902d9f38142ecbcc5c84e73811f75cebe2a8e64dfdfdb92cb91a76fb39087c",
+      "sha256_alvo_utf8": "959e39dcf8275ef9231366ae73770e5050494592627110f94d12581e375ce5f0",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ash-Greninja e Forma Completa preservam as transformações da geração VII; confrontar nomenclatura brasileira.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 25
+    },
+    {
+      "text_id": "game_text/15/0/1913",
+      "original": "Totem [VAR PKNICK(0000)] became Ash-Greninja!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem se tornou Ash-Greninja!",
+      "sha256_original_utf8": "044459ea42a1cb964be803eb8131e4a2313fb38697d8a9d49707a747d4c388a9",
+      "sha256_alvo_utf8": "71245f63e7433010ecc24b5060390d0d68147e62a0c5d2ea1fbad50e999da3fe",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ash-Greninja e Forma Completa preservam as transformações da geração VII; confrontar nomenclatura brasileira.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 25
+    },
+    {
+      "text_id": "game_text/15/0/1914",
+      "original": "[VAR PKNICK(0000)] transformed into its Complete Forme!",
+      "alvo_atual": "[VAR PKNICK(0000)] se transformou em sua Forma Completa!",
+      "sha256_original_utf8": "07e722b5490d878e1be5b4a978fe4359611169a58ab43767753923f9d04ebae3",
+      "sha256_alvo_utf8": "77b92f6c31135c90059d5a6a19809758af7fda59cdbd6b89786d1af4562821a0",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ash-Greninja e Forma Completa preservam as transformações da geração VII; confrontar nomenclatura brasileira.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 26
+    },
+    {
+      "text_id": "game_text/15/0/1915",
+      "original": "[VAR BD06(0000)]The wild [VAR PKNICK(0000)] transformed into its Complete\\nForme!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] selvagem se\\ntransformou em sua Forma Completa!",
+      "sha256_original_utf8": "2c30ef46540a2e5db26d6bb60e8923cc012fefd691ae9a2a8f8dc3eecf966e8c",
+      "sha256_alvo_utf8": "b2fa72c53d61c782024f371d9be5611a0467bde79800bc4da5537a1ad9469181",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ash-Greninja e Forma Completa preservam as transformações da geração VII; confrontar nomenclatura brasileira.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 27
+    },
+    {
+      "text_id": "game_text/15/0/1916",
+      "original": "[VAR BD06(0000)]The opposing [VAR PKNICK(0000)] transformed into its Complete\\nForme!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] adversário se\\ntransformou em sua Forma Completa!",
+      "sha256_original_utf8": "061e012c3fdf7298216f52e97c42c3ded108d967b3a96648f3c2fbb4cad54115",
+      "sha256_alvo_utf8": "b2794b4517f041fb5fdbef93226a720ee98d76196f624f9a81de0c8e9910fbad",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ash-Greninja e Forma Completa preservam as transformações da geração VII; confrontar nomenclatura brasileira.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 27
+    },
+    {
+      "text_id": "game_text/15/0/1917",
+      "original": "Totem [VAR PKNICK(0000)] transformed into its Complete Forme!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem se transformou em sua Forma Completa!",
+      "sha256_original_utf8": "a6c2066082bb98d9a60d666ddda8225c02b269efd8800d6b88702cec461f189d",
+      "sha256_alvo_utf8": "7b36e5deec50e0437b15b5ea6d7e86f54a32126c64a52aa938e96737a3cee154",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Ash-Greninja e Forma Completa preservam as transformações da geração VII; confrontar nomenclatura brasileira.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 26
+    },
+    {
+      "text_id": "game_text/15/0/1918",
+      "original": "[VAR PKNICK(0000)] couldn’t fully protect itself and got hurt!",
+      "alvo_atual": "[VAR PKNICK(0000)] se protegeu só em parte\\ne sofreu dano!",
+      "sha256_original_utf8": "8519d139c56be9dc2964425598d4617bcfcfe87acead19adb136909d90627775",
+      "sha256_alvo_utf8": "1cdcbdb1d096db1980946db720dfaff1049f67fb08a91a402f0809c9250bb3a6",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Proteção parcial seguida de dano preservada; não especificar valor não presente no original. Quebra de linha diferente, testar em jogo.",
+      "decisao": "PENDENCIA_LAYOUT",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 28
+    },
+    {
+      "text_id": "game_text/15/0/1919",
+      "original": "[VAR BD06(0000)]The wild [VAR PKNICK(0000)] couldn’t fully protect itself and got\\nhurt!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] selvagem não conseguiu\\nse proteger por completo e sofreu dano!",
+      "sha256_original_utf8": "3dc7e90d4779ee059b9b3e9933699bb1c7c97a8e7ff3b59c3d277b84e53ce34c",
+      "sha256_alvo_utf8": "b62c58bd33d5e193c8ee6c422327a069997c4b77f040f6321245a04ad2861b1f",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Proteção parcial seguida de dano preservada; não especificar valor não presente no original.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 29
+    },
+    {
+      "text_id": "game_text/15/0/1920",
+      "original": "[VAR BD06(0000)]The opposing [VAR PKNICK(0000)] couldn’t fully protect itself\\nand got hurt!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] adversário não conseguiu\\nse proteger por completo e sofreu dano!",
+      "sha256_original_utf8": "733295c39bae87cd850cbffc9259f1c1b83f97477b9d52eed49a570e62c73d70",
+      "sha256_alvo_utf8": "cd1422ab078b313dfc3f075c99931b3ef8f431648e94e7fd91c8ba9ba30e78b7",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Proteção parcial seguida de dano preservada; não especificar valor não presente no original.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 29
+    },
+    {
+      "text_id": "game_text/15/0/1921",
+      "original": "[VAR BD06(0000)]Totem [VAR PKNICK(0000)] couldn’t fully protect itself and got\\nhurt!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] Totem não conseguiu\\nse proteger por completo e sofreu dano!",
+      "sha256_original_utf8": "ff792beebd028c6e190f753cbc7eadb48b18f582ce8cf00517b608eacc680d15",
+      "sha256_alvo_utf8": "0d1fb877154f756ebbb928565cf810769f13870824e4b15ba507bca20f65dba0",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Proteção parcial seguida de dano preservada; não especificar valor não presente no original.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 29
+    },
+    {
+      "text_id": "game_text/15/0/1922",
+      "original": "[VAR PKNICK(0000)] protected itself with the Protective Pads!",
+      "alvo_atual": "[VAR PKNICK(0000)] se protegeu com os Protetores!",
+      "sha256_original_utf8": "f27883141a117ad473265462efc79866234c7ff2f318060852cb4539fd5e2e65",
+      "sha256_alvo_utf8": "9ffcf586755c0f99e1daaebd54e2a433057f93c724ccc034e12da1d96f481fc9",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Protective Pads: nome Protetores requer cruzamento com banco de itens.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 30
+    },
+    {
+      "text_id": "game_text/15/0/1923",
+      "original": "[VAR BD06(0000)]The wild [VAR PKNICK(0000)] protected itself with the Protective\\nPads!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] selvagem\\nse protegeu com os Protetores!",
+      "sha256_original_utf8": "70a1055ae970e98fc6c4cea5f06b77e7839ad76f28add2ff5dbc3dfbc22c7c03",
+      "sha256_alvo_utf8": "48752ef0c8cfcbd4e259bbdf85763c723ccd06ab47d3e11a812864467d551fb8",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Protective Pads: nome Protetores requer cruzamento com banco de itens.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 31
+    },
+    {
+      "text_id": "game_text/15/0/1924",
+      "original": "[VAR BD06(0000)]The opposing [VAR PKNICK(0000)] protected itself with the\\nProtective Pads!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] adversário\\nse protegeu com os Protetores!",
+      "sha256_original_utf8": "125c860873adb8a59706dcd039a8d118343a520a9ff3448325d1ef18844ff02a",
+      "sha256_alvo_utf8": "8e2fee9d7b2314c40bd6612934af3a6f86c921e71251e4098cedaf7a1592ff11",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Protective Pads: nome Protetores requer cruzamento com banco de itens.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 31
+    },
+    {
+      "text_id": "game_text/15/0/1925",
+      "original": "[VAR BD06(0000)]Totem [VAR PKNICK(0000)] protected itself with the Protective\\nPads!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] Totem se\\nprotegeu com os Protetores!",
+      "sha256_original_utf8": "1beed005010ec19c59883e9771355d2a2404db4f22eff86fa939ef33cac42a4b",
+      "sha256_alvo_utf8": "390ef2608a3a21ecbfecf463fc655c1d1e49ec29efc41ec481d3877b7b229871",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json"
+      ],
+      "justificativa": "Protective Pads: nome Protetores requer cruzamento com banco de itens.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 31
+    },
+    {
+      "text_id": "game_text/15/0/1926",
+      "original": "[VAR PKNICK(0000)] stole the target’s boosted stats!",
+      "alvo_atual": "[VAR PKNICK(0000)] roubou os aumentos de atributos do alvo!",
+      "sha256_original_utf8": "74c16d5391812a385933f0527bdce5749ced48b175cbc19b4571af114329b498",
+      "sha256_alvo_utf8": "3ee0349255948ee1241b05e626048e4b3985e260d51858ed3404ff1828fb9ed3",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json",
+        "https://www.smogon.com/forums/threads/pokemon-sun-moon-battle-mechanics-research.3586701/",
+        "https://pokemondb.net/move/spectral-thief"
+      ],
+      "justificativa": "Spectral Thief rouba aumentos de atributos do alvo, não reduções nem valores base; tradução mantém aumentos.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 32
+    },
+    {
+      "text_id": "game_text/15/0/1927",
+      "original": "The wild [VAR PKNICK(0000)] stole the target’s boosted stats!",
+      "alvo_atual": "O [VAR PKNICK(0000)] selvagem roubou os aumentos de atributos do alvo!",
+      "sha256_original_utf8": "74d554a68fd394be3da67fa3a88c3e5551afd1820641409bf06e7af0ff4ba7d4",
+      "sha256_alvo_utf8": "079c904a4dd1afff2b83366af81dcf71199280dc2ec926a8a516c2fe599e96a7",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json",
+        "https://www.smogon.com/forums/threads/pokemon-sun-moon-battle-mechanics-research.3586701/",
+        "https://pokemondb.net/move/spectral-thief"
+      ],
+      "justificativa": "Spectral Thief rouba aumentos de atributos do alvo, não reduções nem valores base; tradução mantém aumentos.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 32
+    },
+    {
+      "text_id": "game_text/15/0/1928",
+      "original": "[VAR BD06(0000)]The opposing [VAR PKNICK(0000)] stole the target’s boosted\\nstats!",
+      "alvo_atual": "[VAR BD06(0000)]O [VAR PKNICK(0000)] adversário roubou\\nos aumentos de atributos do alvo!",
+      "sha256_original_utf8": "f4f6bac68b539ef16dbbbc7f6ba04faf5f5b2d986cc134bde82a9801facbc682",
+      "sha256_alvo_utf8": "99f2ceb4de6a2681353f5f6bf72c39a85186e09e165fb40223cf0441a0fbd109",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json",
+        "https://www.smogon.com/forums/threads/pokemon-sun-moon-battle-mechanics-research.3586701/",
+        "https://pokemondb.net/move/spectral-thief"
+      ],
+      "justificativa": "Spectral Thief rouba aumentos de atributos do alvo, não reduções nem valores base; tradução mantém aumentos.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "modelo_bilingue": 33
+    },
+    {
+      "text_id": "game_text/15/0/1929",
+      "original": "Totem [VAR PKNICK(0000)] stole the target’s boosted stats!",
+      "alvo_atual": "O [VAR PKNICK(0000)] Totem roubou os aumentos de atributos do alvo!",
+      "sha256_original_utf8": "8b58d21134f340f90f43d4ae3b3290ca1afa5ae1f547886c87ed5cb599bbf543",
+      "sha256_alvo_utf8": "c8b3511fa2624c5a13de2ca6f4b02e22b4f2905fc7a917536e6235e2c0be55b6",
+      "blob_sha": "3cebeb7a057126d54d5a3ca65ae6ae914b6b9070",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0015_00.json",
+        "https://www.smogon.com/forums/threads/pokemon-sun-moon-battle-mechanics-research.3586701/",
+        "https://pokemondb.net/move/spectral-thief"
+      ],
+      "justificativa": "Spectral Thief rouba aumentos de atributos do alvo, não reduções nem valores base; tradução mantém aumentos.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "modelo_bilingue": 32
+    },
+    {
+      "text_id": "game_text/98/0/65",
+      "original": "I dunno difficult stuff! But I’ll do my best!",
+      "alvo_atual": "Não entendo coisa difícil! Mas vou tentar!",
+      "sha256_original_utf8": "7e9b4700f242b3281d9be692cd1699120ed66851097caffa0e4d8f93bb2f09e2",
+      "sha256_alvo_utf8": "a20c8f41234c43ea563522c203fcb139e5f2b84b7999f0308024711d1d0e8ab1",
+      "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0098_00.json"
+      ],
+      "justificativa": "Do my best significa fazer o máximo, não apenas tentar.",
+      "decisao": "PROPOSTA_NAO_LIBERADA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "novo_alvo": "Não entendo coisa difícil! Mas vou dar tudo de mim!",
+      "sha256_novo_alvo_utf8": "aeed4d3840fe8dfa1e2efdfcf8a0fa085aa9de03df696cecb70eda7500444f2b",
+      "comandos_proposta_preservados": true
+    },
+    {
+      "text_id": "game_text/98/0/68",
+      "original": "I dunno difficult stuff! But I’ll do my best!",
+      "alvo_atual": "Não entendo coisa difícil! Mas vou tentar!",
+      "sha256_original_utf8": "7e9b4700f242b3281d9be692cd1699120ed66851097caffa0e4d8f93bb2f09e2",
+      "sha256_alvo_utf8": "a20c8f41234c43ea563522c203fcb139e5f2b84b7999f0308024711d1d0e8ab1",
+      "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0098_00.json"
+      ],
+      "justificativa": "Par idêntico a 65; preservar intensidade da promessa.",
+      "decisao": "PROPOSTA_NAO_LIBERADA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "novo_alvo": "Não entendo coisa difícil! Mas vou dar tudo de mim!",
+      "sha256_novo_alvo_utf8": "aeed4d3840fe8dfa1e2efdfcf8a0fa085aa9de03df696cecb70eda7500444f2b",
+      "comandos_proposta_preservados": true
+    },
+    {
+      "text_id": "game_text/98/0/69",
+      "original": "I dunno difficult stuff! Must be why I lose!",
+      "alvo_atual": "Não entendo coisa difícil! Por isso eu perco!",
+      "sha256_original_utf8": "65437adf9615aae5371c570f20536082f2295558e316c060caec319dec2366e2",
+      "sha256_alvo_utf8": "e90bb16fb9f723389fe1201bc1b3ef401aa8d20fd214665b76b848485fc237ee",
+      "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0098_00.json"
+      ],
+      "justificativa": "Must be why exprime hipótese, não certeza.",
+      "decisao": "PROPOSTA_NAO_LIBERADA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "novo_alvo": "Não entendo coisa difícil! Deve ser por isso que eu perco!",
+      "sha256_novo_alvo_utf8": "cdeeaa8615756057e4e1e100e13dc748efd25f37127f0fa48605a53a3da070f1",
+      "comandos_proposta_preservados": true
+    },
+    {
+      "text_id": "game_text/98/0/87",
+      "original": "Food and water poisoning are the true charm of travel,\\naren’t they...",
+      "alvo_atual": "Passar mal com a comida e a água é o verdadeiro\\ncharme de viajar, né...",
+      "sha256_original_utf8": "237b2d10552d3e502c264585921f97770b266141eb8dc5ee596eb34c09473a09",
+      "sha256_alvo_utf8": "dcb6a2eba83d60f657c1c577b170ec1792d7cce59edff47ed0ea74ecd8ad9284",
+      "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0098_00.json"
+      ],
+      "justificativa": "Ironia sobre intoxicação em viagem preservada, sem transformar em conselho.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1
+    },
+    {
+      "text_id": "game_text/98/0/193",
+      "original": "You and me as the battery!\\nWe’ll show the whole world!",
+      "alvo_atual": "Eu arremesso e você recebe!\\nVamos mostrar pro mundo inteiro!",
+      "sha256_original_utf8": "1c1fde43595b9bdfc570a7817595b0b611c67bb2f4c20e5bd10ce6b04da47c94",
+      "sha256_alvo_utf8": "1196cd2c804a0ad62ecf49b0b5bc04ef18d977efe6cb5433437d9570d28e70ea",
+      "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0098_00.json"
+      ],
+      "justificativa": "Battery no beisebol é a dupla arremessador-receptor; original não fixa quem ocupa cada posição.",
+      "decisao": "PROPOSTA_NAO_LIBERADA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "novo_alvo": "Você e eu, uma dupla de arremesso e recepção!\\nVamos mostrar pro mundo inteiro!",
+      "sha256_novo_alvo_utf8": "7ea733738ab5bf427314e9bc6993b27dc92c7875c4a3194a550d694e7c7b1e00",
+      "comandos_proposta_preservados": true
+    },
+    {
+      "text_id": "game_text/98/0/292",
+      "original": "My mop is way cuter than my nagging old lady.",
+      "alvo_atual": "Prefiro meu esfregão à minha velha rabugenta.",
+      "sha256_original_utf8": "b4cff47282e919e7e34873bd249363cdd2e9acde2e74c3c9c85efc512a39542b",
+      "sha256_alvo_utf8": "4ac16d6632104eff2f629a319687a13e03bc9cae4e6534d94fd88dc42b37441c",
+      "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0098_00.json"
+      ],
+      "justificativa": "Cuter compara fofura, não preferência explícita.",
+      "decisao": "PROPOSTA_NAO_LIBERADA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "novo_alvo": "Meu esfregão é muito mais fofo que minha velha rabugenta.",
+      "sha256_novo_alvo_utf8": "c9a5ae11bbcc151eb70c81d3800c1632cdfc658f9c8c2fee3fb55a0dcadb8135",
+      "comandos_proposta_preservados": true
+    },
+    {
+      "text_id": "game_text/98/0/350",
+      "original": "Aim for a hole in one!\\nRoar, my driver!",
+      "alvo_atual": "Vou acertar o buraco de primeira!\\nRuja, meu taco!",
+      "sha256_original_utf8": "b6e55dc01efcd0d4fa7e358d34b24146e70acc27e711bb42c19ab05041a07fca",
+      "sha256_alvo_utf8": "dfc4fe7ef55060b4c9ea0d8ab5528eff9184419af3084bc64bb109be7f3816c8",
+      "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0098_00.json"
+      ],
+      "justificativa": "Hole in one é acertar o buraco com uma tacada; tradução preserva sentido aproximado, validar voz do golfista e nome do taco.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1
+    },
+    {
+      "text_id": "game_text/98/0/427",
+      "original": "You’re no gourmand, are you? I can’t do anything for those\\nwith no taste buds.",
+      "alvo_atual": "Você não entende de cozinha, né?\\nPra quem não tem paladar, não há o que fazer.",
+      "sha256_original_utf8": "5921559db9fc49742228702390f4a6326a2a5084410867b2ac1ceb51d0ff85ff",
+      "sha256_alvo_utf8": "512444a51960b6adbd085b03141399c4b6a53ea454a56a5452cd6c0e26294808",
+      "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0098_00.json"
+      ],
+      "justificativa": "Gourmand é apreciador de boa comida, não necessariamente alguém que entende de cozinha.",
+      "decisao": "PROPOSTA_NAO_LIBERADA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1,
+      "novo_alvo": "Você não aprecia boa comida, né?\\nPra quem não tem paladar, não há o que fazer.",
+      "sha256_novo_alvo_utf8": "e2cf3544649599870c4bae7ef06681e0b241450784e36512c539a18e0bc5cf84",
+      "comandos_proposta_preservados": true
+    },
+    {
+      "text_id": "game_text/98/0/557",
+      "original": "I’m tired of computers. I want a living companion.",
+      "alvo_atual": "Cansei de computadores. Quero companhia de verdade.",
+      "sha256_original_utf8": "8180cf3faeddb4c6aab0357223a090ec9e0305a942edaf626fed68f24d28182f",
+      "sha256_alvo_utf8": "88ac454a872425f05519eb08c8f051e716cbc8563f7033f8a553edf71648bd4d",
+      "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0098_00.json"
+      ],
+      "justificativa": "Living explicita um ser vivo, em oposição a computador.",
+      "decisao": "PROPOSTA_NAO_LIBERADA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0,
+      "novo_alvo": "Cansei de computadores. Quero a companhia de um ser vivo.",
+      "sha256_novo_alvo_utf8": "60e0554cd577088e778fe6cb51af85c8b4879857935dc756290782de361d9852",
+      "comandos_proposta_preservados": true
+    },
+    {
+      "text_id": "game_text/98/0/1004",
+      "original": "Now we’ve done it! We got greedy and mixed\\ntogether a bunch of flavors, and it didn’t work!",
+      "alvo_atual": "Agora deu ruim! A gula falou mais alto,\\nmisturamos sabores demais e não deu certo!",
+      "sha256_original_utf8": "57e45d9852e999fcf4f64d3eba0df41360125005f4d626524bbbaa5a7a918708",
+      "sha256_alvo_utf8": "f25ca789f03ade1b0c54122c29ac273ec523b2776c846340f448a956857202ca",
+      "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0098_00.json"
+      ],
+      "justificativa": "Greedy pode ser excesso de ambição culinária, não gula literal; verificar voz e cena.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1
+    },
+    {
+      "text_id": "game_text/98/0/1021",
+      "original": "This is what I, Kanto’s top-level Trainer, can really do!",
+      "alvo_atual": "Veja do que um Treinador de ponta de Kanto é capaz!",
+      "sha256_original_utf8": "3ac3b1627e3cc50f81ee4e44bbe07890c6d01ac39603656c7468b65b3d9bcf68",
+      "sha256_alvo_utf8": "8c7636bd43da0819dc1e177cd7a8ead41ad39ce7ce72864e7cfe95265caadfb6",
+      "blob_sha": "7512670f1b007dac8cf15e6d66bcc940f6aac7c2",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0098_00.json"
+      ],
+      "justificativa": "Original enfatiza eu, o treinador que fala. Texto atual generaliza a categoria; verificar se convém explicitar primeira pessoa.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0
+    },
+    {
+      "text_id": "game_text/104/0/10",
+      "original": "I got it!\\nYou must love Pokémon, too!",
+      "alvo_atual": "Já sei!\\nVocê também deve adorar Pokémon!",
+      "sha256_original_utf8": "f4905d28eda72e1146bed5c5e52e71080f77fb3a48ca7f41dcc325bea22c37b1",
+      "sha256_alvo_utf8": "a87e44caa4ab181445b52de4d18b9a106609f380bd8b517e47e494ec2c5e2ffa",
+      "blob_sha": "5c7f0e756dc6c90a5234179238f22b8dda484a72",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0104_00.json"
+      ],
+      "justificativa": "Dedução de afinidade preservada.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1
+    },
+    {
+      "text_id": "game_text/104/0/14",
+      "original": "There are Pokémon that can sleep and recharge\\neven while battling!",
+      "alvo_atual": "Alguns Pokémon conseguem dormir e recuperar\\nas energias até no meio de uma batalha!",
+      "sha256_original_utf8": "52833db216286b483ef9b06e1786717fad3539ae45d1aa36728b654088a47816",
+      "sha256_alvo_utf8": "bd4c911893870ba3bd29c7ecb5d54ae6344bbde3e7fd2fdb62b65ea321fae539",
+      "blob_sha": "5c7f0e756dc6c90a5234179238f22b8dda484a72",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0104_00.json"
+      ],
+      "justificativa": "Sono e recuperação em batalha preservados; não adicionar nome de golpe.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1
+    },
+    {
+      "text_id": "game_text/104/0/45",
+      "original": "Great Trainers can sense promise in\\nother Trainers!\\r\\nDid you pick up on anything?",
+      "alvo_atual": "Grandes Treinadores percebem o potencial\\nde outros Treinadores!\\r\\nVocê percebeu alguma coisa?",
+      "sha256_original_utf8": "488fd32d04fa25c9c5210567ad8d93396908e8f8698d3b052a9ffc9fb295f900",
+      "sha256_alvo_utf8": "b16a695d22456f115fb464aa45c561ba804e55a42deace272f61dd533a747c36",
+      "blob_sha": "5c7f0e756dc6c90a5234179238f22b8dda484a72",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0104_00.json"
+      ],
+      "justificativa": "Potencial dos outros treinadores e pergunta mantidos, incluindo controle de página.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 2,
+      "quebras_alvo": 2
+    },
+    {
+      "text_id": "game_text/104/0/79",
+      "original": "When I come to the Pokémon cemetery...\\nit’s no good because I get so mournful.",
+      "alvo_atual": "Sempre que venho ao cemitério Pokémon...\\nfico tão triste que nem sei o que fazer.",
+      "sha256_original_utf8": "aa68e25895644e059678027ad5010cf774800f966707860d8a9261902781f812",
+      "sha256_alvo_utf8": "e12adb525d297f4c381ed23911af5d8e7705bc312db1df706c27d23414421e0d",
+      "blob_sha": "5c7f0e756dc6c90a5234179238f22b8dda484a72",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0104_00.json"
+      ],
+      "justificativa": "Tristeza recorrente no cemitério preservada.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1
+    },
+    {
+      "text_id": "game_text/104/0/142",
+      "original": "I’m a Breeder!\\nI’m sorry for losing!",
+      "alvo_atual": "Sou Criador!\\nDesculpe pela derrota!",
+      "sha256_original_utf8": "c52c777393a2d1f159801440a8162bcd5cd8acad4404e5664aa9c2a36effaba7",
+      "sha256_alvo_utf8": "271450e053946da833b7f97ab5c938a475d3f6dd697e786bd7805da0f1c9dc93",
+      "blob_sha": "5c7f0e756dc6c90a5234179238f22b8dda484a72",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0104_00.json"
+      ],
+      "justificativa": "Classe Breeder deve coincidir com o banco de classes, sem aprovação oficial.",
+      "decisao": "PENDENCIA_TERMINOLOGIA",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1
+    },
+    {
+      "text_id": "game_text/104/0/250",
+      "original": "Quite skillfully done!",
+      "alvo_atual": "Quanta habilidade!",
+      "sha256_original_utf8": "87cd6d766a5e2444872f86fce5758db73d3dc24667304982d157273379036762",
+      "sha256_alvo_utf8": "5f5db0960537e5e9ed0eee5fd9b79d41440a68927476338c227730191d45cde6",
+      "blob_sha": "5c7f0e756dc6c90a5234179238f22b8dda484a72",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0104_00.json"
+      ],
+      "justificativa": "Elogio à habilidade preservado.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0
+    },
+    {
+      "text_id": "game_text/104/0/300",
+      "original": "Me! I’ll go back to being an ordinary Breeder!",
+      "alvo_atual": "Eu?! Vou voltar a ser um Criador comum!",
+      "sha256_original_utf8": "9f44c8bcfa7ac58f06c0a38c5e32ee0131bd530580d9b8b838bb2b77630645e4",
+      "sha256_alvo_utf8": "6b98d902bf3e89429038b7823a1669d669afae689e7c896c5638b456f6075a5d",
+      "blob_sha": "5c7f0e756dc6c90a5234179238f22b8dda484a72",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0104_00.json"
+      ],
+      "justificativa": "Me! pode ser ênfase e não surpresa; verificar cena e nome da classe.",
+      "decisao": "PENDENCIA_CONTEXTO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0
+    },
+    {
+      "text_id": "game_text/104/0/400",
+      "original": "Wait, so I actually am wearing shorts?",
+      "alvo_atual": "Espera, então estou de bermuda mesmo?",
+      "sha256_original_utf8": "805c434d6889c5e4b28bb21e1f879d173fa42003e45adbd35776f5e6a0bf1bca",
+      "sha256_alvo_utf8": "dc3f9b462e4e0643d0de5d2943bb31a45777ba0bf0e3421912e3f8ce60cabf96",
+      "blob_sha": "5c7f0e756dc6c90a5234179238f22b8dda484a72",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0104_00.json"
+      ],
+      "justificativa": "Surpresa e reconhecimento da roupa preservados.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 0,
+      "quebras_alvo": 0
+    },
+    {
+      "text_id": "game_text/104/0/440",
+      "original": "You’re gonna fully experience my\\nWater-based tactics!",
+      "alvo_atual": "Você vai sentir na pele minhas táticas\\ncom o tipo Água!",
+      "sha256_original_utf8": "5cad54c45639669cc2e37022f57d127cfe5015e1dac9d1d92e40f56e2a50c25b",
+      "sha256_alvo_utf8": "f3e9ac5e0cebf747f26e5a1e05be60e02c5e730dfc9a0fd3cc6bef9012645be6",
+      "blob_sha": "5c7f0e756dc6c90a5234179238f22b8dda484a72",
+      "referencia": "02102552c8d2398ed70895c0cfd753b4cf48b0e8",
+      "fontes": [
+        "https://github.com/xQualy/POKEMON-SUN-PTBR/blob/02102552c8d2398ed70895c0cfd753b4cf48b0e8/pokemon_sun_ptbr/translations/game_text/0104_00.json"
+      ],
+      "justificativa": "Tática associada ao tipo Água preservada.",
+      "decisao": "MANTER_MODELO_LINGUISTICO_PROVISORIO",
+      "runtime_tested": false,
+      "rodada_origem": 65,
+      "comandos_iguais": true,
+      "quebras_origem": 1,
+      "quebras_alvo": 1
+    }
+  ]
+}

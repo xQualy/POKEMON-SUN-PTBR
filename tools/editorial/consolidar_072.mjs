@@ -112,12 +112,19 @@ function integrate(q,name) {
 }
 integrate(queue,'G112');
 const withDex=process.argv.includes('--dex');
-let dex;
+const withComplement=process.argv.includes('--complemento');
+let dex,complement;
 if(withDex){
   assert.equal(queue.concluidos,321);
   dex=read('.editorial/filas/rodada072_dex.json');
   for(const r of read('.editorial/validacoes/codec_dex_2026-12-13.json').registros)codec.set(r.text_id,r);
   integrate(dex,'DEX');
+}
+if(withComplement){
+  assert(withDex);
+  complement=read('.editorial/filas/rodada072_complemento.json');
+  for(const r of read('.editorial/validacoes/codec_complemento_2026-12-14.json').registros)codec.set(r.text_id,r);
+  integrate(complement,'COMP');
 }
 const current=indexMap();
 for(const [k,s] of current)assert(previous.get(k)===s||('72:'+result.get(k)?.decisao)===s,'Risco de regressão '+k);
@@ -134,7 +141,7 @@ assert.equal(n,33281+round.decisoes.length);
 const changes=[...result.values()],types=count(round.decisoes,x=>x.decisao);
 const outstanding=Object.entries(types).filter(([s])=>s.startsWith('PENDENCIA')).reduce((s,[,n])=>s+n,0);
 const done=round.decisoes.length,remaining=round.triagem.length;
-const closed=done>=1500 && remaining===0 && dex?.concluidos===dex?.total && withDex;
+const closed=done>=1500 && remaining===0 && dex?.concluidos===dex?.total && complement?.concluidos===complement?.total && withComplement;
 const cp=idx.checkpoint;
 Object.assign(cp,{proxima_rodada:closed?73:72,enderecos_documentados:n,pendentes_sem_formalizacao:total-n,
   novas_formalizacoes_rodada:done,manutencoes_provisorias:types.MANTER_PROVISORIAMENTE,preservacoes_tecnicas:types.PRESERVAR_TECNICO,
@@ -142,6 +149,7 @@ Object.assign(cp,{proxima_rodada:closed?73:72,enderecos_documentados:n,pendentes
   triagem_nao_formalizada:remaining,meta_formalizacoes:1500,meta_minima_restante:Math.max(0,1500-done)});
 idx.procedimento[5]=remaining?'Retomar o banco 112 pela fila de golpes da rodada 72.':'Banco 112 documentado. Consultar as pendências e o próximo lote em .editorial/checkpoint.json.';
 round.estado=cp.estado_rodada;
+round.ultima_consolidacao='2026-12-14';
 Object.assign(round.contagens,{formalizacoes:done,triagem_nao_formalizada:remaining,por_decisao:types,documentados:n,restantes:total-n,
   por_banco:count(round.decisoes,r=>r.text_id.slice(0,r.text_id.lastIndexOf('/')))});
 round.reconciliacao.nota='Diferença de 54 resolvida por conjuntos e posições no histórico. Ver auditoria_base_2026-12-13.json, campo reconciliacao54.';
@@ -150,16 +158,21 @@ round.limites[3]='Hashes individuais da base em auditoria_base_2026-12-13.json. 
 round.triagem_historica={commit:base,path:dir+'registro.json',ponteiro:'/triagem',total:321};
 round.metricas=dir+'metricas.json';
 const acervo=read('.editorial/acervo.json');
+acervo.checkpoint_conferido='2026-12-14';
 acervo.checkpoint={...cp,documentados:n,pendentes:total-n};
 const metrics={rodada:72,commit_base:base,formais_antes_da_retomada:716,novos:changes.length,por_estado_novo:count(changes,x=>x.decisao),
   por_banco_novo:count(changes,x=>x.text_id.slice(0,x.text_id.lastIndexOf('/'))),validacoes_estruturais_novas:changes.length,
+  leituras_semanticas_individuais_novas:changes.filter(x=>x.decisao!=='PRESERVAR_TECNICO').length,
+  preservacoes_tecnicas_novas:changes.filter(x=>x.decisao==='PRESERVAR_TECNICO').length,
   segunda_leitura:audited.size,lotes:checkpoints,contagens:round.contagens,alteracoes_jogaveis:0,aprovacoes_definitivas:0,
   cobertura_documental_percentual:Number((100*n/total).toFixed(2)),cobertura_por_categoria:count([...fresh.keys()],x=>x.split('/')[0])};
 const checkpoint={...cp,commit_base:base,fila:'.editorial/filas/rodada072_golpes.json',auditoria_base:dir+'auditoria_base_2026-12-13.json',metricas:dir+'metricas.json',
-  proxima_acao:remaining?'Concluir auditorias e integrar os lotes restantes do banco 112.':closed?'Retomar pela fila de formas da Pokédex da rodada 73.':'Prosseguir com os pares de espécies dos bancos 119 e 120 na fila da rodada 72.'};
+  proxima_acao:remaining?'Concluir auditorias e integrar os lotes restantes do banco 112.':closed?'Retomar naturezas em game_text/103/0/24 e demais pendências não formalizadas na rodada 73.':'Concluir as filas DEX e complemento da rodada 72 até 1500 formalizações.'};
 if(withDex)checkpoint.fila_dex='.editorial/filas/rodada072_dex.json';
+if(withComplement)checkpoint.fila_complemento='.editorial/filas/rodada072_complemento.json';
 if(!process.argv.includes('--check')){
   write(checkpoint.fila,queue);if(withDex)write(checkpoint.fila_dex,dex);
+  if(withComplement)write(checkpoint.fila_complemento,complement);
   write(dir+'registro.json',round);write('.editorial/registro.json',idx);write('.editorial/acervo.json',acervo);
   write(dir+'metricas.json',metrics);write('.editorial/checkpoint.json',checkpoint);
 }else{
@@ -167,5 +180,6 @@ if(!process.argv.includes('--check')){
   assert.deepEqual(read(dir+'metricas.json'),metrics);assert.deepEqual(read('.editorial/checkpoint.json'),checkpoint);
   assert.deepEqual(read('.editorial/acervo.json'),acervo);assert.deepEqual(read(checkpoint.fila),queue);
   if(withDex)assert.deepEqual(read(checkpoint.fila_dex),dex);
+  if(withComplement)assert.deepEqual(read(checkpoint.fila_complemento),complement);
 }
 console.log(JSON.stringify({novos:changes.length,segunda_leitura:audited.size,por_estado:metrics.por_estado_novo,documentados:n,restantes:total-n,rodada:done}));

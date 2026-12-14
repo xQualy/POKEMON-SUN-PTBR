@@ -2,19 +2,23 @@
   "rodada": 72,
   "commit_base": "31c224c7b6584635900042d4558edccbe5801ac9",
   "formais_antes_da_retomada": 716,
-  "novos": 321,
+  "novos": 603,
   "por_estado_novo": {
-    "MANTER_PROVISORIAMENTE": 236,
-    "PENDENCIA_CONTEXTUAL": 35,
-    "PENDENCIA_TECNICA": 22,
-    "PENDENCIA_LINGUISTICA": 10,
+    "MANTER_PROVISORIAMENTE": 453,
+    "PENDENCIA_CONTEXTUAL": 49,
+    "PENDENCIA_TECNICA": 62,
+    "PENDENCIA_LINGUISTICA": 21,
     "PRESERVAR_TECNICO": 18
   },
   "por_banco_novo": {
-    "game_text/112/0": 321
+    "game_text/112/0": 321,
+    "game_text/119/0": 141,
+    "game_text/120/0": 141
   },
-  "validacoes_estruturais_novas": 321,
-  "segunda_leitura": 151,
+  "validacoes_estruturais_novas": 603,
+  "leituras_semanticas_individuais_novas": 585,
+  "preservacoes_tecnicas_novas": 18,
+  "segunda_leitura": 271,
   "lotes": [
     {
       "tarefa": "R072-G112-01",
@@ -96,22 +100,49 @@
       "auditor": "/root/linguistica",
       "segunda_leitura": 1,
       "sha256_auditoria_lf": "c676937cbd925b62d41b0d15f75d5ca82ad128655f8f0de007ce2d7c5325708c"
+    },
+    {
+      "tarefa": "R072-DEX-01",
+      "produtor": "/root/mecanicas",
+      "quantidade": 94,
+      "sha256_lote_lf": "227e035f9aaae11a7f98c3a4fde0a352fc034bf615f9fbbc35dae32f3ee4af13",
+      "auditor": "/root",
+      "segunda_leitura": 39,
+      "sha256_auditoria_lf": "0fac3a8bf5fec49ea8cd422e10d22233f56b26a59264926132e71f2e62273fee"
+    },
+    {
+      "tarefa": "R072-DEX-02",
+      "produtor": "/root/linguistica",
+      "quantidade": 94,
+      "sha256_lote_lf": "5b98cdcc4d05d2d6cd2ea87feb6e7647fb7a8b1485da82ab003ae9528e97fe53",
+      "auditor": "/root",
+      "segunda_leitura": 42,
+      "sha256_auditoria_lf": "18644d702c1cd89627452a1d13e0fc684533114f6cc331f4f9c97efada97114b"
+    },
+    {
+      "tarefa": "R072-DEX-03",
+      "produtor": "/root/contexto",
+      "quantidade": 94,
+      "sha256_lote_lf": "ac78ea45d52c25cd4785821396ad00f8eb66949b14e122c085fb7e8cf23fb59e",
+      "auditor": "/root",
+      "segunda_leitura": 39,
+      "sha256_auditoria_lf": "c6020eda15f29f4cbd190bf864a0996074f8a376183e0c014968597fa71dc0f8"
     }
   ],
   "contagens": {
-    "formalizacoes": 1037,
+    "formalizacoes": 1319,
     "triagem_nao_formalizada": 0,
     "por_decisao": {
       "PRESERVAR_TECNICO": 127,
       "PENDENCIA": 427,
       "PROPOSTA_NAO_LIBERADA": 2,
-      "MANTER_PROVISORIAMENTE": 414,
-      "PENDENCIA_CONTEXTUAL": 35,
-      "PENDENCIA_TECNICA": 22,
-      "PENDENCIA_LINGUISTICA": 10
+      "MANTER_PROVISORIAMENTE": 631,
+      "PENDENCIA_CONTEXTUAL": 49,
+      "PENDENCIA_TECNICA": 62,
+      "PENDENCIA_LINGUISTICA": 21
     },
-    "documentados": 34318,
-    "restantes": 9724,
+    "documentados": 34600,
+    "restantes": 9442,
     "aprovacoes_definitivas": 0,
     "testes_em_jogo": 0,
     "por_banco": {
@@ -123,14 +154,16 @@
       "game_text/118/0": 100,
       "game_text/116/0": 2,
       "game_text/55/0": 1,
-      "game_text/112/0": 321
+      "game_text/112/0": 321,
+      "game_text/119/0": 141,
+      "game_text/120/0": 141
     }
   },
   "alteracoes_jogaveis": 0,
   "aprovacoes_definitivas": 0,
-  "cobertura_documental_percentual": 77.92,
+  "cobertura_documental_percentual": 78.56,
   "cobertura_por_categoria": {
-    "game_text": 29215,
+    "game_text": 29497,
     "story_text": 5103
   }
 }

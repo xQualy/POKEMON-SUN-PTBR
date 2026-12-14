@@ -70,10 +70,15 @@ function render(d){
  return {progress,development,readmeBlock:`**Última atualização: ${date} · rodada ${d.rodada}.**`,docsBlock:`Atualização: **${date} · rodada ${d.rodada}**.\n\n${summary}\n\n${history}`};
 }
 function replaceBlock(content,key,block){const start=`<!-- ${key}:START -->`,end=`<!-- ${key}:END -->`;if(content.split(start).length!==2||content.split(end).length!==2||content.indexOf(start)>content.indexOf(end))throw Error("Marcadores inválidos: "+key);return content.slice(0,content.indexOf(start)+start.length)+"\n\n"+block+"\n\n"+content.slice(content.indexOf(end));}
+function versionGraphLinks(content,d){const tag="r"+d.rodada+"-"+d.documentados;return content.replace(/assets\/(blue|progresso|evolucao-editorial)(?:-r\d+-\d+)?\.svg(?:\?v=[\w-]+)?/g,(_,name)=>"assets/"+name+"-"+tag+".svg");}
 const root=resolve(dirname(fileURLToPath(import.meta.url)),"..");
 const read=p=>readFileSync(resolve(root,p),"utf8");
 let data=JSON.parse(read("docs/progresso.json"));
 const args=process.argv.slice(2);const i=args.indexOf("--dossie");
 if(i>=0){const j=args.indexOf("--data");if(!args[i+1]||j<0||!/^\d{4}-\d{2}-\d{2}$/.test(args[j+1]||""))throw Error("Informe --dossie ARQUIVO --data AAAA-MM-DD");data=fromDossier(JSON.parse(readFileSync(args[i+1],"utf8")),data,args[j+1]);}
-const o=render(data);const files={"assets/etapas.svg":renderRoadmap(data),"assets/etapas-projeto.svg":renderRoadmap(data),"assets/blue.svg":renderRoadmap(data),"docs/progresso.json":JSON.stringify(data,null,2)+"\n","assets/progresso.svg":o.progress,"assets/desenvolvimento.svg":o.development,"assets/evolucao-editorial.svg":o.development,"README.md":replaceBlock(read("README.md"),"PROGRESSO",o.readmeBlock),"docs/PROGRESSO.md":replaceBlock(read("docs/PROGRESSO.md"),"PROGRESSO",o.docsBlock)};
+const o=render(data);const files={"assets/etapas.svg":renderRoadmap(data),"assets/etapas-projeto.svg":renderRoadmap(data),"assets/blue.svg":renderRoadmap(data),"docs/progresso.json":JSON.stringify(data,null,2)+"\n","assets/progresso.svg":o.progress,"assets/desenvolvimento.svg":o.development,"assets/evolucao-editorial.svg":o.development,"README.md":versionGraphLinks(replaceBlock(read("README.md"),"PROGRESSO",o.readmeBlock),data),"docs/PROGRESSO.md":replaceBlock(read("docs/PROGRESSO.md"),"PROGRESSO",o.docsBlock)};
+const tag="r"+data.rodada+"-"+data.documentados;
+files["assets/blue-"+tag+".svg"]=renderRoadmap(data);
+files["assets/progresso-"+tag+".svg"]=o.progress;
+files["assets/evolucao-editorial-"+tag+".svg"]=o.development;
 if(args.includes("--check")){for(const [p,s] of Object.entries(files))if(read(p)!==s)throw Error("Desatualizado: "+p);console.log("Dados, gráficos e resumos consistentes.");}else{for(const [p,s] of Object.entries(files))writeFileSync(resolve(root,p),s);console.log("Painéis regenerados. Nenhum commit realizado.");}

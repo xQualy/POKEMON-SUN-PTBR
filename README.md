@@ -13,7 +13,7 @@
 
 <div align="center">
 
-![BLUE — Etapas do projeto e datas dos marcos](assets/blue.svg?v=20261214-r74-37781)
+![BLUE — Etapas do projeto e datas dos marcos](assets/blue-r74-37781.svg)
 
 </div>
 
@@ -29,7 +29,7 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 <div align="center">
 
-![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso.svg?v=20261214-r74-37781)
+![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso-r74-37781.svg)
 
 </div>
 
@@ -51,9 +51,9 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 <div align="center">
 
-![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial.svg?v=20261214-r74-37781)
+![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial-r74-37781.svg)
 
-[Visualizar gráfico atualizado](assets/evolucao-editorial.svg?v=20261214-r74-37781)
+[Visualizar gráfico atualizado](assets/evolucao-editorial-r74-37781.svg)
 
 </div>
 

@@ -104,7 +104,7 @@ A barra de etapas no topo do README é gerada a partir de `docs/progresso.json`.
 
 ### Atualização dos gráficos
 
-O arquivo `docs/progresso.json` contém os dados consolidados usados por ambos os SVGs, pelo resumo do README e pela série de evolução. O gerador usa Node.js sem dependências externas e valida os denominadores, os subtotais e a continuidade da série.
+O arquivo `docs/progresso.json` contém os dados consolidados usados por ambos os SVGs, pelo resumo do README e pela série de evolução. O gerador usa Node.js sem dependências externas e valida os denominadores, os subtotais e a continuidade da série. Os três gráficos incorporados no README recebem nomes versionados pela rodada e pelo total documentado, para evitar a exibição de versões antigas em cache; os caminhos canônicos também permanecem atualizados.
 
 Na raiz do repositório:
 

@@ -10,6 +10,8 @@ const notes=JSON.parse(fs.readFileSync(notesPath,'utf8'));
 const queue=read(queuePath);
 const task=queue.tarefas.find(t=>t.tarefa_id===notes.tarefa_id);
 if(!task||task.especialista_responsavel!==notes.agente) throw Error('Tarefa não atribuída ao produtor');
+const dest='.editorial/rodadas/'+String(queue.rodada).padStart(3,'0')+'/tarefas/'+task.tarefa_id+'.json';
+if(task.estado==='CONSOLIDADA')throw Error('Lote já consolidado');
 const corpus=corpusMap();
 const history=JSON.parse(fs.readFileSync(historyPath,'utf8'));
 const historyHash=sha(fs.readFileSync(historyPath,'utf8'));
@@ -20,6 +22,12 @@ const inventory=read('.editorial/inventario/inventario.json');
 const documentHashes=new Map([...inventory.files,...inventory.members].map(f=>[f.location??f.path,f.sha256]));
 const blobs=new Map();
 const seen=new Set();
+const pairs=new Map();
+for(const [id,row] of corpus){
+  const k=JSON.stringify([row.source,row.target]);
+  if(!pairs.has(k))pairs.set(k,[]);
+  pairs.get(k).push(id);
+}
 const decisions=notes.revisoes.map(note=>{
   const address=note.text_id||'game_text/112/0/'+note.id;
   if(!task.enderecos.includes(address)||seen.has(address)) throw Error('Endereço não autorizado ou duplicado '+address);
@@ -41,7 +49,8 @@ const decisions=notes.revisoes.map(note=>{
   if(!blobs.has(row.path)) blobs.set(row.path,execFileSync('git',['rev-parse',task.commit_base+':'+row.path],{cwd:root,encoding:'utf8'}).trim());
   const previous=pending.get(address);
   if(!previous) throw Error('Histórico pendente não encontrado '+address);
-  const exact=[...corpus.entries()].filter(([id,r])=>id!==address&&r.source===row.source&&r.target===row.target).map(([id])=>id);
+  if(previous.row.sha256_original_utf8!==sha(row.source)||previous.row.sha256_alvo_utf8!==sha(row.target))throw Error('Histórico divergente '+address);
+  const exact=pairs.get(JSON.stringify([row.source,row.target])).filter(id=>id!==address);
   const defaults=row.bank===112?['game_text/113/0/'+note.id]:[];
   const dependencies=[...new Set([...defaults,...(note.dependencias||[]),...exact])];
   if(!dependencies.length||dependencies.some(k=>!corpus.has(k))) throw Error('Dependências ausentes ou inválidas '+address);
@@ -62,13 +71,19 @@ const decisions=notes.revisoes.map(note=>{
     validacao_linguistica:{realizada:note.decisao!=='PRESERVAR_TECNICO',resultado:note.resultado_linguistico||'Leitura individual de gramática, naturalidade e referências; não constitui aprovação final.'},
     validacao_estrutural:check,layout_pendente:true,runtime_tested:false,
     pendencias:note.pendencias||['Validação visual no jogo e auditoria final.'],
-    decisao:note.decisao,rodada:72,tarefa_id:task.tarefa_id,agente_responsavel:notes.agente,auditor:null,liberada:false};
+    decisao:note.decisao,rodada:queue.rodada,tarefa_id:task.tarefa_id,agente_responsavel:notes.agente,auditor:null,liberada:false};
+  if(queue.rodada>=73){
+    out.conceito=note.conceito||task.papel+' — '+address;
+    out.contexto=note.contexto||task.papel+' no banco '+row.bank+'. Ver parecer e dependências do registro.';
+    out.validacao_semantica.resultado=note.resultado_semantico||'Ver justificativa individual.';
+    if(note.decisao==='PRESERVAR_TECNICO')out.validacao_linguistica.resultado='Preservação técnica sem prosa traduzível.';
+    out.classificacao_evidencia=[...new Set(['C','D',...out.fontes.map(f=>f.classe).filter(Boolean)])];
+  }
   if(note.alvo_proposto) out.alvo_proposto=note.alvo_proposto;
   if(note.historico_adicional) out.historico_consultado.push(...note.historico_adicional);
   return out;
 });
 if(seen.size!==task.enderecos.length) throw Error('Lote incompleto: '+seen.size+'/'+task.enderecos.length);
-const dest='.editorial/rodadas/072/tarefas/'+task.tarefa_id+'.json';
 write(dest,{schema:1,tarefa_id:task.tarefa_id,agente:notes.agente,commit_base:task.commit_base,
   estado:'PRODUZIDA_AGUARDANDO_AUDITORIA',aprovacoes_definitivas:0,decisoes:decisions});
 console.log(JSON.stringify({arquivo:dest,decisoes:decisions.length}));

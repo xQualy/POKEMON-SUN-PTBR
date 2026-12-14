@@ -5,14 +5,14 @@
   "data": "2026-12-14",
   "commit_base": "bebabbc22e399d0f41da12af33bee9029bf40b1e",
   "contagens": {
-    "formalizacoes": 856,
+    "formalizacoes": 1187,
     "por_decisao": {
-      "PENDENCIA_TERMINOLOGICA": 14,
-      "MANTER_PROVISORIAMENTE": 633,
-      "PENDENCIA_CONTEXTUAL": 24,
-      "PENDENCIA_LINGUISTICA": 7,
-      "PRESERVAR_TECNICO": 154,
-      "PENDENCIA_TECNICA": 24
+      "PENDENCIA_TERMINOLOGICA": 18,
+      "MANTER_PROVISORIAMENTE": 910,
+      "PENDENCIA_CONTEXTUAL": 33,
+      "PENDENCIA_LINGUISTICA": 10,
+      "PRESERVAR_TECNICO": 179,
+      "PENDENCIA_TECNICA": 37
     },
     "por_banco": {
       "game_text/103/0": 65,
@@ -29,11 +29,13 @@
       "game_text/19/0": 1,
       "game_text/97/0": 1,
       "game_text/105/0": 12,
-      "game_text/67/0": 76,
-      "game_text/39/0": 85
+      "game_text/67/0": 106,
+      "game_text/100/0": 46,
+      "game_text/39/0": 237,
+      "game_text/43/0": 103
     },
-    "documentados": 35637,
-    "restantes": 8405,
+    "documentados": 35968,
+    "restantes": 8074,
     "aprovacoes_definitivas": 0,
     "implementadas": 0,
     "testes_em_jogo": 0
@@ -6980,6 +6982,690 @@
       "liberada": false
     },
     {
+      "text_id": "game_text/67/0/138",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Monte Blush mantém Blush como nome da montanha. A forma encontrada no diálogo de 693/20 confirma a ordem do rótulo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/140",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ruínas da Abundância traduz o conceito abstrato e restaura o circunflexo de abundância perdido no glossário. A série de ruínas usa o plural.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/142",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Lago do Sol preserva a oposição solar e lunar com 144. A grafia estilizada de Sunne foi normalizada como no nome do altar de 176.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/144",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Lago da Lua distingue Moone de Sunne pela referência lunar. A contração feminina e a normalização do nome coincidem com Altar da Lua.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/146",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Monte Lanakila traduz o acidente geográfico e mantém a grafia da montanha das orientações de 84/156. A decisão independe das quebras em diálogo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/148",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Casa Sombria passa a atmosfera sinistra de Shady House e conserva a concordância feminina, sem confundir o lugar com a Casa Aether.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/150",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Megamercado Thrifty preserva o nome da loja de 100/39. O qualificador da unidade abandonada vem em 151 e reaparece composto em 100/143.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/151",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Local Abandonado funciona como qualificador independente do mercado. A concordância masculina e o parêntese de 100/143 confirmam o vínculo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/152",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Observatório de Hokulani indica o edifício, enquanto Monte Hokulani designa a elevação. A mesma forma nomeia o ponto em 100/48.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/154",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Liga Pokémon preserva o nome da organização e a ordem natural em português. O qualificativo Pokémon permanece inalterado, sem preposição.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/156",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Prado de Poni emprega o mesmo termo campestre dos prados de outras ilhas. A grafia coincide com a referência em 35/856.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/158",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Campos de Poni identifica a área aberta citada em 84/134. O rótulo conserva o plural e distingue os campos do Prado e das Planícies locais.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/160",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Caminho Antigo de Poni associa a antiguidade ao percurso. A denominação coincide com a orientação dada em 84/143.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/162",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Costa das Ondas de Poni explicita o elemento marítimo de Breaker e evita confusão com Costa de Poni. O diálogo 294/15 usa a mesma expressão.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/164",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Bosque de Poni descreve uma área arborizada de extensão menor, distinguindo Grove do campo aberto e das planícies da ilha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/166",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Planícies de Poni preserva o plural e o relevo plano de Plains. A grafia com acento em planícies coincide com 457/109.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/168",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Costa de Poni contém apenas o nome da ilha e a feição litorânea. A ausência de “das Ondas” acompanha a distinção de Poni Breaker Coast.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/170",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "Desafio de Poni traduz Gauntlet como percurso difícil. O substantivo desafio pode ser confundido com a atividade geral do desafio das ilhas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/172",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Vila do Povo do Mar mantém o sentido coletivo de Seafolk e identifica o assentamento citado na orientação de 84/132.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/174",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Grande Cânion de Poni conserva a amplitude de Vast. O circunflexo de cânion está presente também em 84/143, embora falte no glossário.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/176",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Altar do Sol coincide com 299/6 e deixa explícita a referência solar, como em Lago do Sol. A presença do par lunar não indica acesso jogável.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/178",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Altar da Lua segue o título lunar do diálogo 299/7. O contraste com Altar do Sol foi preservado sem inferir em qual situação aparece.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/180",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ruínas da Esperança conserva o sentido de Hope e a cedilha de esperança ausente do glossário. A forma acentuada consta em 84/135.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/182",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Caverna da Determinação lê Resolution como firmeza de propósito. A grafia com cedilha e til é corroborada por 424/11, frente ao glossário anterior.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/184",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ilha de Exeggutor incorpora a grafia integral da espécie de 55/103. A ligação com a ilha reaparece no lembrete de 84/141.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/186",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Árvore de Batalha mantém a relação entre local e atividade. Os rótulos idênticos em 8/27 e 79/52 confirmam a capitalização e o acento inicial.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/188",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Paraíso Aether identifica o local com o nome próprio da organização. O destino de voo de 100/12 e a lista em 28/85 confirmam a escolha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/26",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/190",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ultraespaço conserva o prefixo unido a espaço e a cedilha da variante atual. A forma é idêntica à de 77/80, apesar da grafia histórica sem cedilha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/27",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/192",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A segunda Cidade de Malie mantém o título de 132 e introduz o qualificador Cabo Exterior. Essa ocorrência é distinta da que precede o jardim.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/28",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/67/0/193",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Cabo Exterior traduz Cape no sentido geográfico e qualifica a área de Malie. A ordem substantivo e adjetivo evita confusão com uma peça de roupa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/29",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A pergunta direta “para onde quer voar” pede o destino. O sujeito implícito é adequado ao menu e precede as duas confirmações com valores variáveis.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/30",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O infinitivo “voar” funciona como confirmação curta antes do ponto de interrogação. O comando 01B6 com argumento 0000 permanece diferente de LOCATION em 4.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/31",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/4",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Vai voar para” conserva a pergunta dirigida ao jogador. A variável LOCATION mantém o argumento 0000 e o ponto de interrogação permanece depois dela.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/32",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Sim é uma resposta afirmativa breve às perguntas de voo e mantém a posição anterior à alternativa negativa, sem pontuação adicional.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/33",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Não mantém o til da variante acentuada e se opõe a Sim nas confirmações de voo. O rótulo não acrescenta motivo para a recusa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/34",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Não pode chamar” comunica a restrição local, mantida por “aqui”. Charizard coincide com a espécie 55/6 e com a ocorrência localizada no índice contextual.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/35",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/8",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ilha Melemele abre a lista das quatro ilhas. O nome repetido de Melemele é preservado como no rótulo de habitat de 118/15.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/36",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/9",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ilha Akala segue a ordem do português e a grafia do rótulo de 118/16. O nome também identifica a ilha do terminal em 35.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/37",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/10",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ilha Ula’ula conserva o apóstrofo tipográfico entre os dois segmentos. O título coincide com 118/17 e com o nome da ilha no terminal local.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/38",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/11",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ilha Poni encerra o conjunto de ilhas antes de Paraíso Aether. A mesma forma de 118/18 é usada sem acrescentar preposição.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/39",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/12",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O destino Paraíso Aether mantém o acento e o nome próprio do local registrado em 67/188. A sequência de ilhas termina antes dele.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/40",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/13",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O campo contém somente o comando LOCATION com argumento 0000 nos dois idiomas. A identidade com 118/19 confirma que o nome será inserido dinamicamente.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/41",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/14",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Região de Alola indica a escala regional acima dos destinos de ilha. A preposição liga o nome Alola ao termo geográfico sem alterar o topônimo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/42",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/15",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A praia da Cidade de Hau’oli é ponto de encontro dos moradores e atrai gente de outras cidades. “Até” conserva a surpresa e o apóstrofo está intacto.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/43",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/16",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O centro movimentado oferece de tudo, de artigos de moda a guloseimas. A enumeração mantém a variedade de produtos característica do Distrito Comercial.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/44",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/17",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O porto recebe pessoas e embarcações, e dele se parte rumo às outras ilhas. O impessoal “se parte” funciona como informação de mapa ligada à Marina.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/45",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/18",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A área fica entre Hau’oli e a Rota 1. “Leve cheiro de sal” conserva a percepção discreta trazida pelos ventos do sul e situa os arredores da cidade.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/46",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/19",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A Vila Iki permanece ao norte e a Cidade de Hau’oli ao sul do caminho arborizado. A crase antes de Cidade marca o segundo ponto de ligação.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/47",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/20",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Centro Pokémon corresponde ao serviço nomeado em 10/66, com a ordem usual do português. O contexto é um estabelecimento do mapa da região.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/48",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/21",
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "justificativa": "Posto de Turismo comunica a função de informar visitantes. Duas placas de Alola, porém, usam Agência de Turismo para o mesmo núcleo Tourist Bureau.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/49",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/22",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Shopping é a abreviação corrente no Brasil para o centro com várias lojas. O rótulo diferencia o conjunto comercial da loja de roupas individual.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/50",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/23",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Loja de Roupas traduz a função de Apparel Shop. No diálogo de 476/1 o par formado com o salão confirma o estabelecimento e a ordem dos serviços.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/51",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/24",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Salão preserva o nome curto do serviço citado ao lado da loja de roupas e usado na saudação do próprio salão em 18/0.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/52",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/25",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Terminal de Balsas de Melemele identifica a instalação de embarque e a ilha. A indicação de 21/24 confirma o plural Balsas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/53",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/26",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Escola de Treinadores mantém o plural da comunidade atendida e traduz a relação possessiva com “de”. A instrução de 84/13 usa a mesma denominação.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/54",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/27",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Laboratório de Pesquisa Pokémon distingue o objeto do estudo da pesquisa dimensional de 37. O rótulo coincide com a placa de 21/2.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/55",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/28",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Sua Casa dirige o possessivo ao jogador e identifica a residência pessoal no mapa. Distingue-se da outra casa denominada pelo nome Aether.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/56",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/29",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Loja de Malasadas conserva o nome do doce no plural e identifica o comércio mencionado em 374/0. O termo loja segue o padrão de 23.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/57",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/30",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Base Aether conserva o nome da organização e distingue a instalação de apoio de Casa Aether e Paraíso Aether. A menção em 464/2 confirma o uso.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/58",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/31",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Pousada de Estrada comunica hospedagem para viajantes e evita a conotação brasileira de motel. A referência à estrada conserva a localização sugerida por roadside.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/59",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/32",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Bufê de Batalha combina a forma portuguesa acentuada de buffet e o tema de combate. A denominação aparece também em 42/262.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/60",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/33",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Delegacia de Hau’oli identifica a instalação policial da cidade. A grafia com apóstrofo coincide com a referência em 476/27.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/61",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/34",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Prefeitura de Hau’oli traduz City Hall pela instituição municipal, distinta da delegacia anterior. A denominação consta da placa de 21/22.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/62",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/35",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Terminal de Balsas de Akala repete o tipo de instalação de Melemele com a ilha correta. A menção de 373/1 confirma o destino.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/63",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/36",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Hotel Tide Song conserva a sequência inglesa do nome próprio e antepõe a categoria de hospedagem. A placa de 21/57 confirma o título.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/64",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/37",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Laboratório de Pesquisa Dimensional identifica a especialidade por adjetivo feminino ligado a pesquisa. O título coincide com o da orientação em 84/76.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/65",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/38",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Grande Hotel Hano mantém a distinção entre hotel e complexo turístico. A ordem acompanha a denominação de 584/0 e o nome do resort em 67/62.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/66",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/39",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Megamercado Thrifty corresponde ao nome básico da loja em 67/150. Sem o complemento de 143, o rótulo não caracteriza o estabelecimento como abandonado.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/67",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/40",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Domo da Batalha Real indica o edifício da competição. Tanto o mapa de 67/104 quanto o rótulo de 8/28 preservam a modalidade no singular.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/68",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/41",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Terminal de Balsas de Ula’ula conserva a grafia da ilha com apóstrofo. A indicação em 373/2 distingue esse terminal do de Akala em 373/1.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/69",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/42",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Biblioteca de Malie identifica o acervo público situado na cidade. O nome coincide com a indicação de 84/91 e não se confunde com o centro comunitário.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/70",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/43",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Sushi High Roller é o nome próprio do estabelecimento, também escrito assim em 432/29. A identidade com o inglês é coerente com a referência nominal.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/71",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/44",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Centro Comunitário de Malie preserva a função comunitária do espaço e o nome da cidade. A placa em 21/105 confirma a forma acentuada.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/72",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/45",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Casa Aether identifica a instituição citada em 84/103. O substantivo Casa diferencia este local da Base Aether e do Paraíso Aether.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/73",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/46",
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "justificativa": "Delegacia da Cidade de Po mantém a função policial encontrada em 627/2. O trecho Cidade de Po herda a dúvida de 67/130 sobre Town, traduzido por Vila em outros lugares.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/74",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/100/0/47",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Berçário Pokémon transmite a função de cuidado dos Pokémon. O acento e a cedilha de Berçário coincidem com o rótulo de 42/236.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-C02.json#/decisoes/75",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-C02.json",
+      "auditor": "/root/linguistica",
+      "liberada": false
+    },
+    {
       "text_id": "game_text/39/0/2",
       "decisao": "MANTER_PROVISORIAMENTE",
       "justificativa": "O período da missão mantém a sigla UTC entre parênteses, referência de fuso para o intervalo do ID 5.",
@@ -7742,6 +8428,2301 @@
       "detalhes": ".editorial/rodadas/073/tarefas/R073-L01.json#/decisoes/84",
       "auditoria": ".editorial/rodadas/073/auditoria_R073-L01.json",
       "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/97",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "O título mantém a inversão das vantagens, mas omite a referência aos tipos que aparece no teste 95 e na instrução 192.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/99",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Normal abre a busca de fãs. O tipo corresponde ao índice zero do banco 107 e a Parte 1 leva à pista de 194.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/100",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O rótulo Fogo traduz Fire no convite a localizar fãs. A primeira parte corresponde aos exemplos comuns em Alola de 195.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/101",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A acentuação de Água confere com 107/10 e “fãs” designa os interessados procurados na primeira etapa de 196.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/102",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Elétrico conserva o acento e a flexão de “tipo”. A marca Parte 1 distingue a busca da segunda série em 120.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/103",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Planta coincide com a categoria Grass de 107/11. A primeira missão de seus fãs tem a instrução de conversa no ID 198.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/104",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A busca por fãs de Gelo traz o algarismo 1 e o mesmo nome de tipo do diálogo de instrução em 199.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/105",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Lutador qualifica “tipo” em vez de designar os participantes. A referência de 200 confirma a primeira parte.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/106",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O tipo Venenoso mantém a categoria de Poison do banco 107. A pontuação separa o convite da identificação da Parte 1.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/107",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Terrestre identifica Ground como no banco 107/4, distinguindo os fãs desta primeira etapa dos de Pedra em 111.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/108",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O uso de Voador em “tipo Voador” coincide com 107/2 e conserva a busca inicial das pessoas descritas na instrução 203.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/109",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A primeira etapa de Psychic usa Psíquico, com a mesma grafia do banco de tipos e da instrução correspondente em 204.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/110",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Fãs do tipo Inseto” identifica a preferência por Bug na Parte 1, como esclarece a conversa de 205.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/111",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Pedra é o nome de Rock em 107/5 e separa a busca de fãs desta etapa da procura pelo tipo Terrestre no ID 107.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/112",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Fantasma identifica a categoria Ghost da conversa 207. A Parte 1 permanece fora do comando exclamativo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/113",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Dragão” mantém o til da designação de 107/15. A busca inicial remete à pista sobre Pokémon comuns em 208.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/114",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A forma Sombrio é a de Dark em 107/16. O rótulo da Parte 1 distingue a missão da segunda fase dos mesmos fãs.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/115",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O nome do tipo Aço conserva a cedilha e remete a Steel em 107/8. O título indica a etapa de entrada dos fãs.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/116",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Fada fecha a lista da Parte 1. O público procurado coincide com quem gosta de Pokémon desse tipo no ID 211.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/117",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Normal volta a abrir a série, agora com o algarismo 2. A dica de 212 troca os Pokémon comuns pelos ausentes de Alola.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/118",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O comando volta a pedir fãs do tipo Fogo. A indicação de Parte 2 encaminha à dica de 213 e evita duplicar a etapa 100.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/119",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Na segunda busca de Água, o tipo e a exclamação conferem com 101. É a Parte 2 que identifica a nova pista em 214.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/120",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O texto mantém o público de Elétrico da entrada 102 com a numeração atualizada para a segunda instrução, em 215.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/121",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Planta continua designando Grass. A Parte 2 pede os fãs descritos em 216 e conserva a distinção em relação à primeira rodada.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/122",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O título da segunda conversa sobre Gelo conserva o mesmo tipo do ID 104 e altera apenas o identificador da etapa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/123",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O termo Lutador permanece no masculino com “tipo”. A segunda etapa se vincula à pista negativa sobre Alola no ID 218.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/124",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Venenoso identifica o público da segunda busca e coincide com 107/3. A distinção numérica de 106 está preservada.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/26",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/125",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ground retorna como Terrestre na Parte 2. A descrição em 220 mantém a mesma classe e altera a pista geográfica.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/27",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/126",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O convite dirigido à busca de fãs de Voador mantém o nome da primeira etapa e o algarismo 2 marca a nova instrução.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/28",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/127",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A Parte 2 da busca de Psíquico é a da instrução 222. O tipo, o acento e o plural “fãs” conferem com a etapa 109.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/29",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/128",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O par de Inseto mantém a expressão “Ache fãs” e separa a fase com a pista de Pokémon ausentes pelo número 2.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/30",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/129",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A nova indicação de Parte 2 preserva o tipo Pedra de 111 e a ligação com a conversa sobre Rock em 224.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/31",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/130",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O nome Fantasma na segunda atividade permanece o de 107/7. A numeração conduz à instrução de 225, diferente da de 207.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/32",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/131",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A busca de fãs de Dragão conserva a grafia do banco de tipos e a segunda parte remete à condição de Alola em 226.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/33",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/132",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O tipo Sombrio na Parte 2 coincide com a conversa de 227 e não se mistura ao tipo Fantasma, também presente na série.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/34",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/133",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Aço” reproduz o nome de Steel em 107/8. A Parte 2 diferencia o objetivo de 228 do primeiro pedido feito em 115.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/35",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/134",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A etapa final da busca de Fada corresponde ao ID 229. O algarismo 2 e a exclamação distinguem título e parte.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/36",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/135",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“5 anos ou mais” conserva o limite inclusivo dos experientes. A saudação é polida e a primeira dica coincide com 42/366.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/37",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/136",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“5 anos ou menos” mantém a inclusão dos cinco anos também entre iniciantes, como no inglês. A dica reproduz o perfil 367.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/38",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/137",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A missão pede conversar com quem ama alguém e a pista em primeira pessoa coincide com a fala de 42/368. A dica VIP segue separada.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/39",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/138",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O duplo negativo natural “não ama ninguém” conserva a ausência de pessoa amada e coincide com a pista de 42/369.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/40",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/139",
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "justificativa": "A conversa animada e a resposta de perfil coincidem com 42/370. “Muitos amigos” pode admitir grupo misto, perdendo o recorte masculino explícito.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/41",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/140",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A quantidade e o feminino de “muitas amigas” correspondem à frase de perfil. “Bata um papo animado” mantém o tom sociável.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/42",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/141",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Antes de todos os irmãos” delimita quem nasceu primeiro. A resposta de 42/372 confirma a ordem de nascimento e evita marcar gênero.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/43",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/142",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "A posição intermediária entre irmãos coincide com a dica de 42/373. A instrução passou para uma linha e o intervalo antes das dicas ficou intacto.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/44",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/143",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O nascimento posterior ao de todos os irmãos identifica o caçula. A dica repete a fala de perfil no singular e mantém a lista VIP.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/45",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/144",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A ausência de irmãos define filho único. “Não tenho irmãos” coincide com a resposta de 42/375 e preserva a negação.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/46",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/145",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O comparativo favorece personalidade sobre aparência. A primeira dica recupera a resposta 377, apesar de sua posição após a de aparência.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/47",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/146",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A inversão da preferência está correta. Aparência vem antes de personalidade e a primeira dica corresponde à frase 376.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/48",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/147",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Pessoas discretas” traduz a reserva de quem guarda segredo. “A todo custo” conserva a intensidade da fala de perfil.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/49",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/148",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Língua solta” adapta naturalmente a expressão inglesa. “Pros outros” mantém o registro oral e a redação de 42/379.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/50",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/149",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A pergunta indireta mantém a contagem dos que preferem ficar em casa no tempo livre e coincide com a declaração das horas vagas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/51",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/150",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Quantas pessoas” conserva o objetivo da pesquisa sobre sair de casa. A resposta em primeira pessoa repete 42/381.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/52",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/151",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A Praça Festival é o cenário e o traje igual ao do jogador identifica os fãs. “Encontre-os” retoma esse plural masculino.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/53",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/152",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Os fãs organizam o concurso. “Não acertou bem no figurino” esclarece o problema que motiva localizar participantes e dar dicas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/54",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/153",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O estabelecimento é a lotérica, como no título 58. A linha vazia separa a captação de clientes da exigência de satisfazê-los.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/55",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/154",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Atraia clientes” conserva o objetivo dos pula-pulas. O imperativo da segunda frase liga a vitória à satisfação desses clientes.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/56",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/155",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A missão mantém casas mal-assombradas no plural, em linha com a instalação 46/2. A satisfação dos visitantes continua obrigatória.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/57",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/156",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A tarefa envolve atrair clientes às barracas de comida e deixá-los satisfeitos. A quebra dupla distingue essas ações.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/58",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/157",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O convite menciona as lojas de variedades nomeadas em 46/4. O êxito continua condicionado à satisfação das pessoas atraídas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/59",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/158",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "As tendas da sorte são o destino de quem deve ser atraído. O rótulo de 46/5 confere e a segunda instrução mantém o critério de vitória.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/60",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/159",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O destino plural “tinturarias” corresponde à instalação de 46/6. A satisfação da clientela continua sendo a condição de êxito.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/61",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/162",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A língua do jogo é japonês. Konnichiwa, Arigatō e Sayōnara coincidem com as três opções do banco 42, inclusive os mácrons.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/62",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/163",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Hello, Thank you e Bye são exemplos em inglês que devem coincidir com as respostas selecionáveis. As três formas conferem em 42.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/63",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/164",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A instrução de cumprimentar quem joga em francês mantém Bonjour, Merci e Au revoir, incluindo o espaço antes da exclamação em cada opção.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/64",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/165",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O texto associa o italiano a Buongiorno, Grazie e Ciao. A grafia e a ordem das opções reproduzem as expressões do banco 42.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/65",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/166",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O convite para jogadores em alemão conserva Guten Tag, Danke e Tschüss, inclusive o trema da despedida exibida em 42/343.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/66",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/167",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "As três fórmulas espanholas mantêm os sinais de abertura e fecho e o acento de Adiós. As respostas conferem com o banco 42.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/67",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/168",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "As transliterações de saudação, agradecimento e despedida em coreano coincidem com 42/329, 337 e 345, inclusive o espaço de Annyeonghi gaseyo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/68",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/169",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A alternativa entre chinês tradicional e simplificado foi preservada. Os tons de Nǐhǎo, Xièxie e Zàijiàn conferem com as mensagens selecionáveis.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/69",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/170",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "O alvo procura quem usa outro idioma e conserva as duas dicas de saudações e agradecimentos. A ordem inicial perdeu uma quebra.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/70",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/171",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "Chapéu e óculos formam juntos o disfarce procurado. A instrução em português ocupa uma única linha onde o inglês emprega duas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/71",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/172",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A negativa incide sobre o uso de chapéu e óculos para se disfarçar. O corte antes da finalidade preserva a leitura em duas linhas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/72",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/178",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "A dupla inclui Machamp e precisa de elogios suficientes para vencer. A dica preserva o tom alegre e a quebra final. Há uma linha adicional no miolo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/73",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/179",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "O par literal coincide com 178 inclusive no nome Machamp, na aprovação da dupla e na quebra terminal. A instrução central passa de duas a três linhas também aqui.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/74",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/180",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Monte em Tauros” mantém a montaria de 55/128. O comando limita a quebra às rochas que aparecem na Praça Festival.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/75",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/181",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A segunda ocorrência da missão de Tauros conserva o imperativo de quebrar rochas e o nome Praça Festival de 47/0. A quebra equivale à de 180.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/76",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/182",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O vermelho deve atingir todas as peças. Os três tons das dicas correspondem a Vermelho pastel, escuro e vivo no catálogo 49.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/77",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/183",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A roupa inteira deve ter tingimento verde. A lista mantém os tons pastel, escuro e vivo na ordem original e com os nomes do catálogo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/78",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/184",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Laranja” nomeia a cor em todas as peças. Os qualificativos de Laranja escuro e Laranja vivo reproduzem o menu 49/35 e 19.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/79",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/185",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A instrução exige roxo em todo o conjunto. O menu confirma cada variante e as três linhas mantêm “Roxo” no início.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/80",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/186",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A pista sobre o traje amarelo preserva a exigência de todas as peças. Os termos pastel, escuro e vivo conferem com as opções de Amarelo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/81",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/187",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "As três opções de Azul mantêm a identidade do catálogo de roupas. O tom escuro continua separado da família Azul-marinho do próximo registro.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/82",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/188",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O hífen de azul-marinho subsiste no objetivo e nas três opções. As peças devem pertencer à mesma família, com variação de intensidade permitida.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/83",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/189",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Todas as peças devem estar em tons de rosa. “Rosa vivo” e “Rosa escuro” reproduzem os rótulos do catálogo, ao lado de Rosa pastel.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L02.json#/decisoes/84",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L02.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/190",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Teste” recupera o título e “supereficaz” conserva o critério de escolha contra o Pokémon citado pela pessoa, em ordem normal.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/192",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O aviso final explicita a inversão das vantagens após a instrução de escolher um tipo supereficaz. A exceção fica em linha própria.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/194",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Normal corresponde ao cabeçalho 99. A pista procura os fãs pela conversa sobre Pokémon comuns em Alola, com linha vazia antes de Dicas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/195",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A conversa é com apreciadores do tipo Fogo. “Comuns em Alola” conserva a pista afirmativa que diferencia a primeira etapa da de 213.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/196",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Água mantém o acento da tabela de tipos. A dica identifica os interlocutores pelo tema dos Pokémon vistos com frequência em Alola.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/197",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "O tipo Elétrico e a pista sobre espécies comuns em Alola conferem. O convite que terminava com Pokémon na segunda linha foi reunido na primeira.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/198",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Tipo Planta” retoma a primeira busca de Grass. A frequência de avistamento em Alola caracteriza o assunto da conversa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/199",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A orientação exige falar com quem gosta de Gelo. A nota após “Dicas” mantém o caráter comum dos Pokémon mencionados em Alola.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/200",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "O nome Lutador coincide com 107/1 e a pista continua afirmativa. A quebra antes de Pokémon no início do inglês desapareceu na tradução.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/201",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O convite usa Venenoso para o tipo Poison. A pista fala das espécies comuns em Alola, sem associar a conversa ao estado de envenenamento.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/202",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Terrestre” conserva a categoria Ground. O grupo de fãs é identificado por falas sobre Pokémon comuns na região, em acordo com a Parte 1.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/203",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O comando “Fale com quem gosta” corresponde à procura dos fãs de Voador. O plural seguinte recupera as pessoas que mencionam Pokémon comuns.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/204",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "Psíquico identifica o tipo procurado e a dica mantém a frequência em Alola. A instrução de abertura foi condensada antes do espaço em branco.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/205",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Inseto é o nome de Bug na tabela. A orientação e o assunto de conversa em Alola correspondem à primeira missão desse tipo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/206",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A preferência por Pedra se liga ao título 111. As duas linhas de dica mantêm a identificação por Pokémon comuns na região.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/207",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O tipo Fantasma está explicitado na primeira frase. O tema comum em Alola é conservado após a separação entre ordem e dica.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/208",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O convite para conversar com fãs de Dragão segue a grafia de 107/15. A indicação de espécies comuns distingue esta pista de 226.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/209",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Sombrio mantém o nome de Dark e o plural “essas pessoas” retoma os fãs do título. A dica é sobre espécies frequentes em Alola.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/210",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A grafia de Aço coincide com a tabela de tipos. Os interlocutores podem ser reconhecidos pela referência a Pokémon comuns em Alola.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/211",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O comando sobre Fada encerra as conversas com pista afirmativa. A linha vazia separa o objetivo da dica, como nas demais formas da Parte 1.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/212",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Os fãs são novamente do tipo Normal. A negativa de “não aparecem em Alola” troca a condição da dica e identifica a Parte 2.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/213",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O título 118 procura pessoas que gostam de Fogo. A ausência de avistamentos em Alola se refere aos Pokémon sobre os quais falam.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/214",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O nome Água coincide com o da busca anterior. A negativa permanece na penúltima linha e modifica “aparecem em Alola” na última.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/215",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "A segunda busca de Elétrico conserva a negativa da pista. A mesma redução de linhas de 197 reaparece no convite aos fãs.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/216",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O tipo Planta se mantém, enquanto o assunto da conversa passa às espécies não vistas em Alola. A indicação de exclusão está legível.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/217",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A segunda instrução de Gelo vincula “não aparecem” aos Pokémon citados pelos fãs, preservando a distinção de 199.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/218",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "A instrução dos fãs de Lutador ocupa uma linha a menos que o inglês. O trecho de dicas preserva a ausência em Alola.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/26",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/219",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Venenoso continua sendo o tipo procurado. A dica negativa diferencia os fãs desta etapa dos que falam de Pokémon comuns na primeira.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/27",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/220",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A conversa sobre Terrestre se refere à Parte 2. “Não aparecem em Alola” é o critério presente no texto da missão.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/28",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/221",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Falar com quem gosta de Pokémon do tipo Voador é a ação pedida. A formulação negativa da dica continua se referindo aos Pokémon.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/29",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/222",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "A busca pela preferência de Psíquico inclui a negativa em Alola da segunda etapa. O convite inicial passa de duas linhas a uma.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/30",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/223",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O nome Inseto permanece o de 107/6. A conversa esperada agora é sobre Pokémon não vistos na região, como exige a Parte 2.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/31",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/224",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O comando de Pedra retoma a categoria Rock. A oração “que não aparecem em Alola” preserva a condição negativa do tema procurado.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/32",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/225",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Fantasma corresponde ao título de 130. O grupo de fãs continua sendo o interlocutor e os Pokémon ausentes são o assunto da dica.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/33",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/226",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A conversa é com os admiradores de Dragão. As linhas após Dicas mantêm a negativa que distingue esta fase da primeira em 208.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/34",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/227",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A opção Sombrio traduz Dark conforme o banco de tipos. A falta de avistamentos em Alola restringe o tema da conversa.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/35",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/228",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O rótulo Aço confere com 133 e a orientação preserva o sentido negativo da dica sobre a presença dos Pokémon em Alola.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/36",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/229",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Fada fecha a segunda sequência. A pista exclui os Pokémon vistos na região, ao contrário da orientação inicial de 211.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/37",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/230",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O imperativo “Pegue” expressa a captura de muitos Pokémon. A instrução 242 especifica a condição de serem selvagens.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/38",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/231",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Troque Pokémon pelo GTS” mantém o serviço nomeado em 40/8 e a ideia de usá-lo como meio da troca.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/39",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/232",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Choque” é o imperativo de chocar Ovos no título de incubação. A instrução 244 identifica a ação e mantém o plural.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/40",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/233",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Colha” preserva a ação de colher e a grafia Pokéfeijões coincide com o rótulo da recompensa em 372/8.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/41",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/234",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "O nome Pokévisor está correto. “Faça muitos pontos” pode sugerir uma soma, enquanto a missão 246 exige muitas fotos acima de um limite individual.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/42",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/235",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O título pede achar Pokémon pela Busca Insular e a função Island Scan coincide com a etiqueta de 77/2.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/43",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/236",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A ordem de capturar Crabrawler usa exatamente a grafia do nome da espécie 739, retomada na explicação das Frutas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/44",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/237",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "O verbo defender foi preservado. “Seu título da Liga” omite a menção explícita ao posto de Campeão que aparece no original curto e no longo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/45",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/238",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Pontos raros” identifica os locais de pesca especiais. A instrução 250 explica como encontrá-los pelas bolhas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/46",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/239",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O plural Batalhas Reais segue o nome do formato em 40/19. O objetivo é vencer e a categoria é especificada no texto longo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/47",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/240",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Tente a sorte” reproduz o convite breve e conserva a relação com o desafio de loteria detalhado no ID 252.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/48",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/241",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "PB retoma as iniciais de Pontos de Batalha e o destino Árvore de Batalha coincide com o rótulo de 8/27.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/49",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/242",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A captura deve atingir o maior número possível de Pokémon selvagens durante a missão. O corte antes da duração preserva a leitura.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/50",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/243",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O GTS é o meio obrigatório das trocas. A meta máxima se refere à quantidade de Pokémon trocados durante o período.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/51",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/244",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Choque o máximo de Ovos de Pokémon” preserva a eclosão em quantidade e limita a contagem à duração da missão.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/52",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/245",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Pokéfeijões são o objeto da colheita e Poké Pelago, o local indicado também em 70/15. O prazo da missão permanece explícito.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/53",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/246",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A meta é o número de fotos com mais de 10.000 pontos cada. O ponto indica milhar no alvo e “mais de” conserva o limite exclusivo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/54",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/247",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "“Encontre o máximo” mantém a meta da busca e a Busca Insular conserva o nome de 77/2. O recurso passou para uma segunda linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/55",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/248",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O máximo de capturas é de Crabrawler. O pronome “eles” retoma os Pokémon escondidos atrás das Frutas na segunda linha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/56",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/249",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "A defesa do título da Liga Pokémon deve ser repetida durante a missão. O posto de Campeão continua implícito, como no título 237.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/57",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/250",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A descrição explica que as bolhas identificam o ponto de pesca. Pokémon ou itens entram na contagem e a missão fornece o prazo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/58",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/251",
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "justificativa": "A meta de vitórias em Batalhas Reais foi conservada. Master Rank é Categoria Mestre em 79/67 e Classe Mestre em 8/91.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/59",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/252",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "Os dois locais de loteria e o limite de tempo estão presentes. A tradução amplia o enunciado para três linhas e deixa o fim do prazo na última.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/60",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/253",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A meta maximiza Pontos de Batalha ganhos na Árvore de Batalha durante o prazo. A expansão da sigla PB confere com 90/2.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/61",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/254",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Sim” oferece a confirmação afirmativa no par de escolhas, sem inverter a ordem de Yes e No.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/62",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/255",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Não” conserva o til e a alternativa negativa que acompanha a confirmação afirmativa de 254.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/63",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/256",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "Os dois NUM2, em ordem 0000 e 0001, mantêm os espaços em torno dos dois-pontos. O par literal reaparece em 43/189.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/64",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/257",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O gerúndio “Calculando” identifica a apuração em andamento. “Pontos” mantém o termo dos placares geral e individual.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/65",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/39/0/258",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O fim da missão explica a impossibilidade de participação. A ordem das orações muda, com a quebra interna e a pausa final mantidas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/66",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/0",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O início do banco 43 contém unicamente o nome variável do Treinador. TRNAME(0000) permanece intacto antes da lista de amigos.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/67",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Lista de amigos” distingue o grupo de amigos dos visitantes e dos integrantes da lista VIP sem abreviar a categoria.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/68",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/2",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O código isolado 0124 traz o argumento 0000. Ele permanece distinto do 0125 seguinte sem inferir o conteúdo substituído.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/69",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/3",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O identificador 0125 e seu argumento 0000 foram conservados na segunda posição variável que antecede a data de visita.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/70",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/4",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "A data da visita mantém a marca de lista e a ordem de NUM2 com ano prefixado por 20. A ordem real de mês e dia depende dos valores do jogo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/71",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A posição entre VIPs usa a abreviatura “nº” antes de NUM3(0000). O ponto de lista e a distinção entre VIP e visitante subsistem.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/72",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Posição entre visitantes” identifica o grupo da Lista de visitantes. O ordinal precede o valor preservado de NUM3.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/73",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A locução de estado “Em uma” precede Troca por Conexão, nome de 40/7. O marcador inicial e as reticências estão presentes.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/74",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/8",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A atividade em andamento é uma Batalha Individual e coincide com a opção 13. O marcador de lista precede a locução de estado.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/75",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/9",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O status em Batalha em Dupla conserva o nome do formato de 40/17 e as reticências que indicam atividade em andamento.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/76",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/10",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A Batalha Múltipla conserva a acentuação e o nome do formato de 40/18, distinto de Batalha em Dupla na linha anterior.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/77",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/11",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O cabeçalho “Lista de visitantes” recupera Guest da posição em 6 e distingue esta categoria da lista VIP.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/78",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/12",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Lista VIP” reproduz a expressão usada nas dicas de missão e corresponde ao grupo do ranking de 5.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/79",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/13",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Batalha Individual coincide com a opção de 5/4 e com o nome inserido no estado de atividade de 8.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/80",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/14",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A designação Batalha em Dupla preserva a modalidade Double Battle conforme 5/5 e o texto de atividade 9.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/81",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/15",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Batalha Real” mantém a modalidade singular do menu e corresponde ao plural da missão 39/239.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/82",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/16",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O substantivo isolado “Missão” funciona como categoria junto à ação de organizar, com til na sílaba final.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/83",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/17",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O infinitivo “Organizar” coincide com Host em 761/128. O objeto missão explicita a ação disponível ao anfitrião.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L03.json#/decisoes/84",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L03.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/18",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Entrar em missão” oferece a adesão a uma atividade existente e se distingue de organizar uma nova no comando anterior.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/19",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O marcador 01B5 tem o mesmo índice 0000 de 39/30. A preservação literal evita atribuir texto a uma variável isolada.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/20",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Nível em Batalhas” corresponde à classificação buscada na fala 760/584 e mantém a distinção dos recordes da categoria.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/21",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A categoria Trocas está no plural como em 760/586. “Nível” preserva Rank, distinto do painel de resultados de 29.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/22",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A leitura de Materialism como Bens Materiais coincide com a busca por recordes de aquisição e gasto no diálogo 760/588.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/23",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O nível em Cuidados engloba carinhos e alimentação com Pokéfeijões, duas ações explicitadas na fala 760/590.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/24",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Esforço Diário” conserva o intervalo de um dia, especificado no diálogo de classificação e nos recordes dessa categoria.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/25",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "“Nível da Praça” pode ser lido como o nível da própria Praça Festival mostrado em 117. A fala 760/594 fala de um nível na categoria Praça.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/26",
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "justificativa": "Diversos é a categoria de várias atividades em 760/596. Sem a palavra categoria, “em Diversos” deixa um adjetivo solto no rótulo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/27",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O valor após os rótulos de nível é o campo isolado NUM3(0000). Os mesmos caracteres aparecem em 51.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/28",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O cabeçalho usa “Recordes de Batalhas” e a fala 760/584 confirma a comparação de marcas na categoria de batalhas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/29",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Trocas identifica a atividade dos recordes e reproduz a categoria de nível de 21 mencionada na comparação de visitantes.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/30",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Recordes de Bens Materiais” abrange coletas e gastos. O nome coincide com o nível de Materialism do ID 22.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/31",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A seção Cuidados mantém o mesmo termo do nível 23 e reúne, entre outras ações, carinhos e Pokéfeijões dados.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/32",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Recordes de Esforço Diário” conserva o período de apuração. O diálogo sobre feitos em um só dia esclarece o alcance.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/33",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A denominação completa Praça Festival coincide com 47/0 e identifica os recordes de atividades da praça na fala 760/594.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/34",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Recordes Diversos” reúne realizações variadas, em consonância com a categoria Diversos. O adjetivo concorda com recordes.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/35",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O controle isolado 01BC(0000) precede o valor NUM9. Não há conteúdo verbal neste endereço para substituir.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/36",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O registro numérico dos recordes preserva NUM9 e os argumentos 0000 e 002C, sem introduzir formatação de milhar manual.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/37",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O primeiro de dois campos consecutivos 01B7 mantém argumento 0000 e não contém rótulo textual.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/38",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O segundo endereço repete literalmente 01B7(0000). A igualdade com 37 não justifica suprimir uma posição do painel.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/39",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O aviso “NOVO RECORDE!” conserva as maiúsculas e a exclamação e coincide com o mesmo anúncio em 39/16.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/40",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O objetivo da missão aparece como “Meta”, termo de 39/6. Os dois-pontos introduzem o valor no painel.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/41",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Tempo limite” designa o prazo total da missão, distinguível do tempo restante de 39/31. O separador final foi mantido.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/42",
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "justificativa": "“Moedas Festival possíveis” mantém o nome da moeda, mas “possíveis” deixa implícita a obtenção de uma recompensa e soa pouco natural no cabeçalho.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/43",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A melhor pontuação total indica o máximo conjunto, ao passo que 45 exibe o total atual. O rótulo mantém o separador final.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/44",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O qualificativo “individual” exclui a soma da equipe e “melhor” conserva o valor máximo da pontuação pessoal.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/26",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/45",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Pontos totais” coincide com a legenda da missão 39/32 e com a primeira linha do demonstrativo de estrelas de 183.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/27",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/46",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O rótulo dos pontos individuais conserva o plural e os dois-pontos usados também na segunda linha dos resultados.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/28",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/47",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O painel de pontos traz NUM5 com segundo argumento 0000. O valor foi mantido e difere do 002C encontrado em outros placares.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/29",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/48",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O campo NUM2(0000) se mantém imediatamente antes do separador e corresponde ao valor do painel de 39/35.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/30",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/49",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "Os dois-pontos isolados coincidem com 39/36. Não foram acrescentados espaços ou algarismos ao separador.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/31",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/51",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O campo simples NUM3(0000) antecede o intervalo de 52 e mantém o primeiro índice numérico sem texto.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/32",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/52",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O intervalo liga NUM3(0000) a NUM3(0001). Só o conector muda para “a”, mantendo a ordem dos limites.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/33",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/53",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "A entrada após o intervalo volta a um único NUM3(0000), idêntico ao de 51 e sem o índice do segundo limite.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/34",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/54",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Troca por Conexão” conserva o rótulo de Link Trade de 40/7 e o nome utilizado na atividade em curso de 7.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/35",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/55",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Posições deste VIP” preserva a referência a uma pessoa VIP específica e o plural de classificações da ficha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/36",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/56",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O possessivo inglês passa a “deste visitante”, com a mesma categoria usada na lista de visitantes e no indicador de posição.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/37",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/57",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Questionários” preserva o plural e identifica a categoria das pesquisas, sem restringir o título a uma única pergunta.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/38",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/58",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O plural de participantes e o de resultados conservam a abrangência da consulta a várias pessoas após a atividade.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/39",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/59",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Lista de bloqueio” coincide com a opção em 40/6 e com o cabeçalho da explicação sobre pedidos bloqueados em 157.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/40",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/60",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Batalha Múltipla” traz o acento de Múltipla e mantém a modalidade de 40/18, também indicada na atividade 10.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/41",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/61",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O estado “Em uma Batalha Real” emprega o nome de 15 e apresenta o ponto de lista inicial e as reticências finais.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/42",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/63",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Fazendo compras” comunica a atividade da pessoa sem repetir a loja já sugerida pelo verbo. As reticências conservam o andamento.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/43",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/64",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Conversando com alguém” indica interação com outra pessoa no presente e preserva o formato de item com reticências.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/44",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/65",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O passeio acontece na Praça Festival, nome registrado em 47/0. O gerúndio conserva a indicação de atividade em curso.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/45",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/66",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O convite permanente para batalhas é redigido em primeira pessoa. COLOR 0002 inclui o marcador e termina depois da exclamação.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/46",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/67",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A disponibilidade a qualquer hora diz respeito a trocas. Os marcadores de cor abrangem o ponto inicial e todo o aviso.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/47",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/68",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A primeira pessoa e “a qualquer hora” apresentam disponibilidade permanente para missões. O texto colorido é distinto da participação em curso de 72.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/48",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/69",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O GTS permanece como sigla da opção 40/8. “Usando” e as reticências indicam que o serviço está em uso.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/49",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/70",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Troca Surpresa” é o termo de Wonder Trade nos bancos 40 e 54. A locução de estado mantém a atividade em andamento.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/50",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/71",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“No Ponto de Batalha” conserva a localização do participante e as reticências, sem afirmar que uma luta já começou.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/51",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/72",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A forma “Participando” comunica uma missão atual. A ausência de destaque distingue este estado do convite permanente em 68.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/52",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/73",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Em uma aventura” preserva o estado genérico do jogador fora da indicação de missão, com o marcador inicial intacto.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/53",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/74",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "Os três hifens permanecem caracteres separados. Esse marcador tem formato diferente do travessão isolado de 84.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/54",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/75",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A legenda de nível da Praça Festival inclui o ponto de lista e NUM3(0000), em acordo com a referência da fala 760/550.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/55",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/76",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Nº” abrevia número em rótulo autônomo. A inicial maiúscula o distingue da abreviatura no interior das posições de VIP e visitante.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/56",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/77",
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "justificativa": "“Batalhas por Conexão” coincide com a contagem de 760/498 e o singular de 40/10. A inicial de conexão aparece minúscula em 8/25.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/57",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/78",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O contador de batalhas no Ponto de Batalha reproduz o local do menu 5/23 e o da fala que quantifica as participações.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/58",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/79",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O plural “Batalhas” identifica as disputas na Árvore de Batalha. A fala 760/496 preserva a mesma localização.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/59",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/80",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Batalhas com Pokémon selvagens” é legível como confronto, conforme a referência a enfrentar selvagens em 760/500.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/60",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/81",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "A contagem de defesas segue a fala de 760/502. “Título da Liga” omite Campeão, assim como nos objetivos de missão de 39/237 e 249.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/61",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/82",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Supereficazes” usa uma palavra e concorda com golpes. A fala de 760/504 confirma a contagem de usos.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/62",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/83",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Movimentos Z usados” segue o nome das descrições de cristais e a contagem na fala 760/506, distinta do total de golpes supereficazes.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/63",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/84",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O único sinal é um travessão, preservado na transição dos contadores de batalha para os de troca. Não equivale aos três hifens de 74.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/64",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/85",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O contador pluraliza corretamente Troca por Conexão. A alternativa plural da fala de 760/508 confirma o mesmo nome.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/65",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/86",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O segundo substantivo permanece singular em “Trocas Surpresa”, exatamente como na alternativa plural da contagem de 760/514.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/66",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/87",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A etiqueta conta trocas concluídas no GTS. A distinção frente a depósitos acompanha as falas separadas do serviço.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/67",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/88",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Depósitos no GTS” recupera a ação de depositar Pokémon registrada na fala de 760/510, sem confundir com a troca concluída.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/68",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/89",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O primeiro espaço após os depósitos no GTS contém só hífen simples nos dois idiomas e mantém a posição entre contadores.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/69",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/90",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O segundo hífen consecutivo depois do bloco de trocas preserva o mesmo caractere de 89 em endereço próprio.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/70",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/91",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O terceiro espaço da sequência entre Depósitos e Pokéfeijões mantém um hífen, sem preenchimento de rótulo.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/71",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/92",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O hífen que encerra a sequência anterior à coleta de Pokéfeijões coincide literalmente com a entrada de origem.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/72",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/93",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O contador refere-se à coleta de Pokéfeijões, com o plural da fala 760/518 e o mesmo nome empregado na missão de colheita.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/73",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/94",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Colheitas de Frutas” conta ocasiões de colher. O número de vezes na fala 760/520 sustenta a escolha do plural.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/74",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/95",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O dinheiro gasto é a soma monetária desembolsada, indicada por um valor em 760/524 e separada dos Pontos de Batalha.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/75",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/96",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O nome Pontos de Batalha reproduz 90/2. A fala 760/526 usa a sigla PB para a quantidade despendida, preservada por “gastos”.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/76",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/97",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "“Artigos de moda” admite acessórios além de roupa. A fala 760/522 conta “peças de roupa” para o mesmo substantivo inglês fashion items.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/77",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/98",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O primeiro hífen depois dos artigos de moda preserva a lacuna entre rótulos de bens e de cuidados.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/78",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/99",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "A posição central do trio anterior a Pokémon capturados tem apenas o hífen original e não contém unidade de contagem.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/79",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/100",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O último hífen simples antes de iniciar o bloco de capturas permanece literal, sem confundir com o travessão do ID 84.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/80",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/101",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Pokémon capturados” designa o total acumulado na fala 760/528. O mesmo texto volta como medida diária no ID 110.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/81",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/102",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ovos chocados são contados pelo resultado da incubação. O verbo segue a descrição da missão e a fala 760/530.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/82",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/103",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "“Carinhos em Pokémon” conta as ações realizadas, como explicita “fiz carinho” seguido do número de vezes em 760/532.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/83",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
+      "liberada": false
+    },
+    {
+      "text_id": "game_text/43/0/104",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O contexto de alimentação e o nome completo Pokéfeijões na fala 760/534 justificam expandir Beans aqui. O contador trata das unidades dadas.",
+      "detalhes": ".editorial/rodadas/073/tarefas/R073-L04.json#/decisoes/84",
+      "auditoria": ".editorial/rodadas/073/auditoria_R073-L04.json",
+      "auditor": "/root/mecanicas",
       "liberada": false
     }
   ],

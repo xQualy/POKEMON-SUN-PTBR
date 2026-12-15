@@ -31,10 +31,10 @@ Atualização: **15/12/2026 · rodada 76**.
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão documentada | 39.597 / 44.042 | 89,91% |
+| Registros com decisão documentada | 40.781 / 44.042 | 92,60% |
 | Textos gerais | 33.689 / 33.689 | 100,00% |
-| Textos narrativos | 5.908 / 10.353 | 57,07% |
-| Registros sem decisão documentada | 4.445 | 10,09% |
+| Textos narrativos | 7.092 / 10.353 | 68,50% |
+| Registros sem decisão documentada | 3.261 | 7,40% |
 
 | Rodada | Novos endereços | Cobertura acumulada |
 |---|---:|---:|
@@ -90,7 +90,7 @@ Atualização: **15/12/2026 · rodada 76**.
 | 73 | 1.500 | 36.281 (82,38%) |
 | 74 | 1.500 | 37.781 (85,78%) |
 | 75 | 1.500 | 39.281 (89,19%) |
-| 76 | 316 | 39.597 (89,91%) |
+| 76 | 1.500 | 40.781 (92,60%) |
 
 <!-- PROGRESSO:END -->
 
@@ -98,9 +98,9 @@ A cobertura contabiliza a união de endereços únicos por categoria, banco, sub
 
 Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. A série fica estável nesse intervalo; zero novos endereços formalizados não significa ausência de trabalho. A rodada 70 consolidou o índice sem acrescentar endereços únicos.
 
-**Rodadas 73–75:** cada rodada fechou documentalmente com 1.500 novos endereços; na rodada 75 houve 547 segundas leituras, 149 pendências e 39 diferenças de quebra de linha para conferência visual. **Rodada 76 (parcial, em 15/12/2026):** 316 novos endereços, 56 segundas leituras, 25 pendências e 5 ressalvas de quebra de linha. A fila da rodada prevê 1.500 endereços e ainda restam 1.184 para cumprir essa meta; pareceres produzidos mas não formalizados não contam na cobertura.
+**Rodadas 73–75:** cada rodada fechou documentalmente com 1.500 novos endereços; na rodada 75 houve 547 segundas leituras, 149 pendências e 39 diferenças de quebra de linha para conferência visual. **A rodada 76 foi concluída documentalmente em 15/12/2026.** Foram consolidados 1.500 registros, com 326 segundas leituras e 147 pendências editoriais. Há 28 diferenças de quebra de linha para conferir em tela.
 
-Até este checkpoint, a revisão aprofundada documentou **39.597 de 44.042 registros (89,91%)**; faltam **4.445**. Não houve aprovação linguística definitiva, implementação cumulativa no mod ou teste em jogo neste ciclo. A validação estrutural dos textos e dos comandos não substitui testes visuais de renderização e interface.
+A cobertura chegou a **40.781 de 44.042 registros (92,60%)**. Restam **3.261** sem decisão documentada. A rodada não incluiu aprovação definitiva, implementação ou testes em jogo.
 
 ### Marcos do projeto
 

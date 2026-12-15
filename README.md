@@ -13,7 +13,7 @@
 
 <div align="center">
 
-![BLUE — Etapas do projeto e datas dos marcos](assets/blue-r76-39597.svg)
+![BLUE — Etapas do projeto e datas dos marcos](assets/blue-r76-40781.svg)
 
 </div>
 
@@ -29,7 +29,7 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 <div align="center">
 
-![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso-r76-39597.svg)
+![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso-r76-40781.svg)
 
 </div>
 
@@ -51,9 +51,9 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 <div align="center">
 
-![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial-r76-39597.svg)
+![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial-r76-40781.svg)
 
-[Visualizar gráfico atualizado](assets/evolucao-editorial-r76-39597.svg)
+[Visualizar gráfico atualizado](assets/evolucao-editorial-r76-40781.svg)
 
 </div>
 
@@ -63,7 +63,7 @@ Os gráficos refletem os **endereços únicos documentados**, incluindo decisõe
 
 **Rodadas 73, 74 e 75 concluídas documentalmente:** cada uma acrescentou 1.500 registros. A rodada 75 fechou com 547 segundas leituras e 39 diferenças de quebra de linha sinalizadas para conferência.
 
-**Rodada 76 em andamento:** 316 novos registros consolidados, 56 segundas leituras e 25 pendências editoriais registradas até 15/12/2026. O checkpoint totaliza **39.597/44.042 registros (89,91%)**, com **4.445 ainda sem formalização**. Existem também 1.199 pareceres produzidos na rodada 76, mas os não consolidados **não entram no percentual**. Não foram registradas aprovações definitivas, implementação das correções ou novos testes em jogo nessa rodada.
+**A rodada 76 foi concluída documentalmente em 15/12/2026.** Foram consolidados 1.500 registros, com 326 segundas leituras e 147 pendências editoriais. Há 28 diferenças de quebra de linha para conferir em tela.
 
 A pesquisa contextual e a revisão linguística são realizadas em conjunto, com verificações específicas das mecânicas de Pokémon Sun e da terminologia brasileira. As correções ainda precisam ser consolidadas, implementadas e testadas no jogo antes da próxima distribuição.
 

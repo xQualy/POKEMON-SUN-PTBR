@@ -27,14 +27,14 @@ A tradução inicial atingiu 100% dos registros traduzíveis (32.780/32.780), de
 
 <!-- PROGRESSO:START -->
 
-Atualização: **15/12/2026 · rodada 76**.
+Atualização: **15/12/2026 · rodada 77**.
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão documentada | 40.781 / 44.042 | 92,60% |
+| Registros com decisão documentada | 40.858 / 44.042 | 92,77% |
 | Textos gerais | 33.689 / 33.689 | 100,00% |
-| Textos narrativos | 7.092 / 10.353 | 68,50% |
-| Registros sem decisão documentada | 3.261 | 7,40% |
+| Textos narrativos | 7.169 / 10.353 | 69,25% |
+| Registros sem decisão documentada | 3.184 | 7,23% |
 
 | Rodada | Novos endereços | Cobertura acumulada |
 |---|---:|---:|
@@ -91,6 +91,7 @@ Atualização: **15/12/2026 · rodada 76**.
 | 74 | 1.500 | 37.781 (85,78%) |
 | 75 | 1.500 | 39.281 (89,19%) |
 | 76 | 1.500 | 40.781 (92,60%) |
+| 77 | 77 | 40.858 (92,77%) |
 
 <!-- PROGRESSO:END -->
 
@@ -100,7 +101,8 @@ Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas 
 
 **Rodadas 73–75:** cada rodada fechou documentalmente com 1.500 novos endereços; na rodada 75 houve 547 segundas leituras, 149 pendências e 39 diferenças de quebra de linha para conferência visual. **A rodada 76 foi concluída documentalmente em 15/12/2026.** Foram consolidados 1.500 registros, com 326 segundas leituras e 147 pendências editoriais. Há 28 diferenças de quebra de linha para conferir em tela.
 
-A cobertura chegou a **40.781 de 44.042 registros (92,60%)**. Restam **3.261** sem decisão documentada. A rodada não incluiu aprovação definitiva, implementação ou testes em jogo.
+**A rodada 77 está em andamento.** Dos 1.500 diálogos verificados pelo codec, 77 já têm decisão documentada. A auditoria incluiu 27 segundas leituras. A cobertura acumulada chegou a 40.858 de 44.042 registros (92,77%). Restam 3.184 sem decisão documentada. A conferência visual e os testes em jogo continuam pendentes.
+
 
 ### Marcos do projeto
 

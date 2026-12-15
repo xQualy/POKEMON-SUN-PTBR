@@ -13,7 +13,7 @@
 
 <div align="center">
 
-![BLUE — Etapas do projeto e datas dos marcos](assets/blue-r76-40781.svg)
+![BLUE — Etapas do projeto e datas dos marcos](assets/blue-r77-40858.svg)
 
 </div>
 
@@ -29,13 +29,13 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 <div align="center">
 
-![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso-r76-40781.svg)
+![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso-r77-40858.svg)
 
 </div>
 
 <!-- PROGRESSO:START -->
 
-**Última atualização: 15/12/2026 · rodada 76.**
+**Última atualização: 15/12/2026 · rodada 77.**
 
 <!-- PROGRESSO:END -->
 
@@ -51,9 +51,9 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 <div align="center">
 
-![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial-r76-40781.svg)
+![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial-r77-40858.svg)
 
-[Visualizar gráfico atualizado](assets/evolucao-editorial-r76-40781.svg)
+[Visualizar gráfico atualizado](assets/evolucao-editorial-r77-40858.svg)
 
 </div>
 
@@ -64,6 +64,8 @@ Os gráficos refletem os **endereços únicos documentados**, incluindo decisõe
 **Rodadas 73, 74 e 75 concluídas documentalmente:** cada uma acrescentou 1.500 registros. A rodada 75 fechou com 547 segundas leituras e 39 diferenças de quebra de linha sinalizadas para conferência.
 
 **A rodada 76 foi concluída documentalmente em 15/12/2026.** Foram consolidados 1.500 registros, com 326 segundas leituras e 147 pendências editoriais. Há 28 diferenças de quebra de linha para conferir em tela.
+
+**A rodada 77 está em andamento.** Dos 1.500 diálogos verificados pelo codec, 77 já têm decisão documentada. A auditoria incluiu 27 segundas leituras. A cobertura acumulada chegou a 40.858 de 44.042 registros (92,77%). Restam 3.184 sem decisão documentada. A conferência visual e os testes em jogo continuam pendentes.
 
 A pesquisa contextual e a revisão linguística são realizadas em conjunto, com verificações específicas das mecânicas de Pokémon Sun e da terminologia brasileira. As correções ainda precisam ser consolidadas, implementadas e testadas no jogo antes da próxima distribuição.
 

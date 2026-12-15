@@ -3,21 +3,21 @@
   "projeto": "Pokemon Sun PT-BR",
   "base": "source.zip / Alternativa_Acentuada",
   "checkpoint": {
-    "ultima_rodada": 76,
+    "ultima_rodada": 77,
     "proxima_rodada": 77,
     "total": 44042,
-    "enderecos_documentados": 40781,
-    "pendentes_sem_formalizacao": 3261,
-    "novas_formalizacoes_rodada": 1500,
-    "manutencoes_provisorias": 1349,
-    "preservacoes_tecnicas": 4,
-    "pendencias": 147,
+    "enderecos_documentados": 40858,
+    "pendentes_sem_formalizacao": 3184,
+    "novas_formalizacoes_rodada": 77,
+    "manutencoes_provisorias": 70,
+    "preservacoes_tecnicas": 1,
+    "pendencias": 6,
     "propostas_nao_liberadas": 0,
     "aprovacoes_definitivas_rodada": 0,
-    "estado_rodada": "CONCLUIDA_DOCUMENTALMENTE",
-    "restantes_nos_bancos_priorizados": 0,
-    "triagem_nao_formalizada": 0,
-    "meta_minima_restante": 0,
+    "estado_rodada": "PARCIAL",
+    "restantes_nos_bancos_priorizados": 1423,
+    "triagem_nao_formalizada": 1423,
+    "meta_minima_restante": 1423,
     "meta_formalizacoes": 1500
   },
   "procedimento": [
@@ -860,7 +860,9 @@
       "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "11-12"
     },
     "story_text/17/0": {
-      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "2,6,9,13-22"
+      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "2,6,9,13-22",
+      "77:MANTER_PROVISORIAMENTE": "0,1,3,4,5,7,8,10,11,23,24,25,26,27,28,29,30,31",
+      "77:PRESERVAR_TECNICO": "12"
     },
     "story_text/18/0": {
       "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "6",
@@ -891,23 +893,31 @@
       "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "0-2"
     },
     "story_text/24/0": {
-      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "4-13"
+      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "4-13",
+      "77:MANTER_PROVISORIAMENTE": "0,1,2,3,14"
     },
     "story_text/25/0": {
       "26:MANTER_PROVISORIAMENTE": "0-2"
     },
     "story_text/26/0": {
-      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "20,28-39"
+      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "20,28-39",
+      "77:MANTER_PROVISORIAMENTE": "0,1,2,3,4,5,6,7,8,9,10,12,13,14,15,16,18,21,22,23,25,26,27",
+      "77:PENDENCIA_CONTEXTUAL": "11,19,24",
+      "77:PENDENCIA_TERMINOLOGICA": "17"
     },
     "story_text/27/0": {
-      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "8-13"
+      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "8-13",
+      "77:PENDENCIA_CONTEXTUAL": "0",
+      "77:MANTER_PROVISORIAMENTE": "1,2,3,4,5,6,7,14"
     },
     "story_text/28/0": {
       "26:PENDENCIA_CONTEXTUAL_OU_TERMINOLOGICA": "0-1,3-5",
       "26:MANTER_PROVISORIAMENTE": "2"
     },
     "story_text/29/0": {
-      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "5,15,18-20"
+      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "5,15,18-20",
+      "77:MANTER_PROVISORIAMENTE": "0,1,2,3,6,7,8,9,10,11,12,13,14,16,17,21",
+      "77:PENDENCIA_CONTEXTUAL": "4"
     },
     "story_text/30/0": {
       "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "2-4"
@@ -6662,6 +6672,7 @@
     "73": ".editorial/rodadas/073/registro.json",
     "74": ".editorial/rodadas/074/registro.json",
     "75": ".editorial/rodadas/075/registro.json",
-    "76": ".editorial/rodadas/076/registro.json"
+    "76": ".editorial/rodadas/076/registro.json",
+    "77": ".editorial/rodadas/077/registro.json"
   }
 }

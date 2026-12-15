@@ -1,0 +1,726 @@
+{
+  "schema": 1,
+  "rodada": 77,
+  "estado": "PARCIAL",
+  "data": "2026-12-15",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "contagens": {
+    "formalizacoes": 77,
+    "por_decisao": {
+      "MANTER_PROVISORIAMENTE": 70,
+      "PRESERVAR_TECNICO": 1,
+      "PENDENCIA_CONTEXTUAL": 5,
+      "PENDENCIA_TERMINOLOGICA": 1
+    },
+    "por_banco": {
+      "story_text/17/0": 19,
+      "story_text/24/0": 5,
+      "story_text/26/0": 27,
+      "story_text/27/0": 9,
+      "story_text/29/0": 17
+    },
+    "documentados": 40858,
+    "restantes": 3184,
+    "aprovacoes_definitivas": 0,
+    "implementadas": 0,
+    "testes_em_jogo": 0
+  },
+  "limites": "Segunda leitura de todas as pendências e amostragem dos demais registros. Preservação técnica não equivale a revisão semântica. Layout e execução em jogo pendentes.",
+  "decisoes": [
+    {
+      "text_id": "story_text/17/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Boas-vindas conserva a saudação sem marcar gênero e a frase seguinte mantém o paralelo entre sonhos e fósseis que ganham vida.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "As duas perguntas verificam a posse de fósseis e o desejo de restaurá-los, com aí e Quer preservando a conversa informal.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A pergunta solicita qual fóssil restaurar e mantém a transformação de volta em Pokémon como finalidade da escolha.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/4",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Beleza e Deixa comigo mantêm a confiança informal; num piscar de olhos traduz a rapidez sem alterar ITEM2(0000).",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A surpresa com a recusa é seguida da insistência na oportunidade, enquanto Poxa adapta a interjeição de desapontamento.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A restauração devolve o fóssil ao Pokémon anterior, e PKNAME(0001) identifica o recebido antes do pedido de cuidado.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/8",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O aviso de obtenção preserva PKNAME(0001), o mesmo nome anunciado pelo restaurador, com exclamação de confirmação.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/10",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A equipe lotada impede a entrega imediata e o falante promete cuidar do Pokémon até haver espaço, com fofura como carinho.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/11",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A expectativa de encher o lugar de Pokémon antigos sustenta o nome Parque dos Sonhos e a intenção de reviver o passado.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/12",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O registro contém somente ITEM2(0003), idêntico nos dois lados; preservar o parâmetro sem atribuir uma espécie ou item específico.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/23",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Não, valeu oferece uma recusa informal e cortês, compatível com a reação do restaurador ao serviço dispensado.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/24",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A busca por Pokémon desaparecidos é condicionada a encontrar fósseis, e a pergunta final introduz a explicação do conceito.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/25",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Meu pai mantém o parentesco indicado por pa e apresenta a análise do fóssil como possibilidade, sem prometer uma recompensa.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/26",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A explicação conserva restos antigos preservados no solo e a restauração que permite reencontrar Pokémon, seguida do convite à admiração.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/27",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A recompensa se liga a encontrar todos os fósseis restauráveis conhecidos; maestria em fósseis evita flexionar o título do jogador.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/28",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Fossilomania recria o entusiasmo por fósseis; GENDBR separa meu caro e minha cara, e ITEM2(000A) mantém o objeto do desafio.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/29",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A recusa não deve fossilizar, preservando o trocadilho antes do convite para voltar e batalhar quando quiser.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/30",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A resposta revela a relação entre ITEM2(000A) e PKNAME(000B), mantendo as variáveis do fóssil restaurado e do Pokémon resultante.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/31",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A esperança é encontrar outros fósseis além do indicado por ITEM2(000A); adoráveis mantém o afeto exagerado do colecionador.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C01.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/24/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O calor do primeiro dia em Alola é recebido com entusiasmo. Calorzinho e quentinho reforçam a voz afetuosa sem mudar a oposição com a versão noturna.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/24/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A serenidade da lua motiva o desejo de ficar fora a noite inteira. Primeira noite adapta evening neste contexto sem acrescentar um horário exato.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/24/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Chega de descanso encerra a contemplação anterior e introduz a tarefa de desempacotar. Tirar tudo dessas caixas conserva a ação e o imperativo implícito.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/24/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A mãe pede a Meowth que chame o jogador nomeado por TRNAME. A pergunta pode ser conserva o pedido cortês depois da ordem direta.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/24/0/14",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Miau adapta a vocalização interrogativa de Meowth sem tratá-la como palavra humana. O ponto de interrogação e a ausência de 0114 seguem o original.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Dormiu feito uma pedra adapta out like a light para o sono profundo. A energia recuperada continua sendo uma expectativa da mãe, não uma medição.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A mãe pergunta pelo entusiasmo em conhecer Pokémon de Alola. Mal pode esperar mantém a expectativa positiva e conduz às respostas afirmativas ou hesitantes.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Claro é a confirmação enfática à pergunta sobre conhecer os Pokémon locais. A exclamação distingue essa opção da reserva expressa em Acho que sim.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Acho que sim traduz a aceitação hesitante de I guess, com reticências preservadas para contrastar com as respostas entusiasmadas do mesmo conjunto.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/4",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Pode apostar funciona como resposta confiante ao convite, preservando o tom de Yeah, I am sem exigir repetição literal do verbo da pergunta.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Não sei conserva a incerteza da resposta e as reticências. A alternativa se opõe às confirmações 2 e 4 sem acrescentar recusa categórica.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A mãe compartilha a vontade de conhecer Pokémon e usa louca para conhecer em sentido figurado. Alguns retoma os Pokémon de Alola de 1.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Aprender a se encantar com a vida recupera wonder como admiração. A observação levemente repreensiva responde à falta de entusiasmo sem mudar o destinatário.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/8",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A mudança para Alola é afirmada antes do elogio às ilhas. A suposição de Pokémon amigáveis continua acompanhada de pergunta de confirmação.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/9",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A campainha sugere a chegada de Kukui e motiva o pedido de abrir a porta ao jogador. Deve ser mantém a identificação como inferência da mãe.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/10",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Miau adapta a segunda vocalização interrogativa de Meowth. A grafia coincide com 24/14, embora o inglês use Mrowr nesta ocorrência.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/11",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "Kukui se apresenta pelo nome ao jogador identificado por TRNAME. Parceiro adapta cousin informalmente, mas o vocativo masculino não tem seletor GENDBR e exige conferir o tratamento da protagonista.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/12",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Canseira conserva o cansaço presumido após a longa viagem até Alola, em linguagem coloquial compatível com a voz do professor.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/13",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O efeito do fuso é explicado como sono desregulado. A distância de Kanto antecede a informação de que ainda é dia, distinta da variante noturna em 14.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/14",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A variante mantém o mesmo comentário sobre fuso e distância, mas termina explicitamente com noite. Não cabe fundir as duas condições temporais.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/15",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A mãe reconhece o professor e situa a chegada em ontem. Mesmo intensifica a confirmação sem alterar a referência temporal da resposta.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/16",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Kukui admite ter entrado por conta própria e pede o uso do nome sem título. Mamãe reproduz o tratamento familiar, seguido das boas-vindas a Alola.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/17",
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "justificativa": "A lembrança de batalhas em Kanto motiva a mudança para Alola. Liga Indigo explicita uma associação ausente na formulação Indigo Gym Leaders e pede confirmação terminológica contextual.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/18",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Kukui contrapõe o objetivo de pesquisar golpes à confiança desmentida pelos Líderes de Ginásio. Me mostraram o contrário conserva a admissão de erro.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/19",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "O convite liga a vila vizinha ao kahuna destacado por COLOR e ao primeiro Pokémon. Parceiro dirige-se ao jogador sem GENDBR; verificar a mesma fala com a protagonista antes de manter o tratamento.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/21",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Um Pokémon seguido de interrogação e exclamação expressa surpresa com a oferta de 19, sem antecipar qual criatura será entregue.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/22",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Kahuna em forma de pergunta pede explicação do cargo destacado em 19. O termo permanece igual, com a interrogação distinguindo-o de um título de menu.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/26",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/23",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O kahuna da Vila Iki oferece o primeiro Pokémon às crianças aventureiras. O alerta seguinte preserva a força atribuída aos kahunas e o exagero do professor.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/27",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/24",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "A resposta explica primeiro a força dos kahunas e depois a oferta do primeiro Pokémon. O vocativo parceiro, ausente de ramificação de gênero, exige conferência para a protagonista como em 26/11 e 26/19.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/28",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/25",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A mãe reage à oferta com meu filho ou minha filha conforme GENDBR. O benefício motiva a conclusão de que vale conhecer os kahunas, sem trocar o destinatário.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/29",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/26",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Bolsa, chapéu e demais objetos permanecem nas caixas do quarto, segundo a lembrança incerta da mãe. Regras de Aventura coincide com o item 36/703.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/30",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/26/0/27",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O comentário associa o chapéu estiloso do jogador ao de Kukui. Aposto e né preservam a suposição bem-humorada em vez de afirmar uma combinação já vista.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M01.json#/decisoes/31",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/27/0/0",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "A saudação acolhedora preserva a apresentação de Alola como paraíso. Parceiro adapta cousin, mas o masculino exige confirmar o tratamento da protagonista.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/27/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A gente leva a vida mantém o registro coloquial de Kukui e reúne morar e trabalhar com Pokémon como base da convivência em Alola.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/27/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A ajuda dos Pokémon continua sendo a condição para circular pela região; a exclamação mantém o entusiasmo com essa possibilidade.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/27/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A necessidade de levar o jogador ao kahuna decorre da explicação sobre a ajuda dos Pokémon, preservando o vínculo causal de por isso.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/27/0/4",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Vila Iki é o primeiro destino e cortar por aqui indica o atalho; pra e vem mantêm a voz informal do professor.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/27/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A brincadeira sobre o calor afetar a cabeça precede a correção do caminho, mantendo a advertência bem-humorada de Kukui.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/27/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A facilidade de apertar um botão continua associada a trocar ou batalhar com pessoas próximas; não se acrescenta alcance remoto ao recurso.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/27/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Mooo-ar conserva o prolongamento, o hífen e a exclamação da vocalização, sem tratar o som de Tauros como fala humana.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/27/0/14",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A ordem para Tauros se acalmar preserva a advertência de que ele pode machucar alguém, sem identificar uma vítima que o original não nomeia.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Já tá adorando Alola mantém a pergunta amistosa de Kukui e o nome variável como vocativo na saudação inicial.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Sim responde com entusiasmo à pergunta sobre gostar de Alola; a exclamação diferencia a opção da resposta hesitante de 2.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Acho que sim mantém a aceitação incerta da opção original, com reticências iniciais que preparam o consolo de Kukui.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A felicidade do professor cresce conforme o jogador gosta de Alola; a construção quanto mais preserva essa relação gradual.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/4",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "Fica de boa mantém o consolo informal diante do lugar novo, mas parceiro repete o tratamento masculino cuja apresentação à protagonista requer conferência.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A chegada de um Treinador animado interrompe a conversa; olha ali preserva o chamado de atenção de Kukui antes da fala ao professor.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O pedido de recomendar outro golpe é dirigido a Kukui para outra ocasião, mantendo a insistência cortês de por favor.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/8",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Kukui distingue os golpes já escolhidos de um golpe que o Pokémon ainda aprenderá; a batalha fica condicionada a esse novo aprendizado.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/9",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O convite hipotético a entrar no mato alto depende de ter um Pokémon e visa capturar parceiros selvagens para a equipe, preservando as quatro linhas.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/10",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O enfrentamento é entre Treinadores acompanhados de seus Pokémon queridos; aí mantém a progressão da explicação após a captura.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/11",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Vamos funciona como incentivo direto a Yungoos, preservando a identificação do Pokémon chamado e a exclamação breve.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/12",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A chegada recente de avião é seguida do convite para batalhar outra hora; a formulação evita marcar gênero ao adaptar new kid.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/13",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Aproximar-se das pessoas adapta a comunicação por meio dos Pokémon e prepara o convite a seguir até a Vila Iki logo adiante.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/14",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A vocalização Mooo-ar repete o par literal do banco 27/7, mantendo a mesma extensão escrita e o mesmo sinal de exclamação.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/16",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O convite desta ocorrência é idêntico ao de 12: chegada de avião e batalha futura permanecem, sem presumir que a repetição seja um erro de roteiro.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": "/root",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/17",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Hsss preserva o sibilo breve e a exclamação; o texto isolado não permite atribuir intenção verbal específica ao som.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/29/0/21",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A repreensão ao Tauros repete a advertência do banco 27/14, conservando a ordem de se acalmar e o risco de ferir alguém.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R01.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R01.json",
+      "auditor": "/root",
+      "liberada": false
+    }
+  ],
+  "metricas": ".editorial/rodadas/077/metricas.json",
+  "fila": ".editorial/filas/rodada077.json"
+}

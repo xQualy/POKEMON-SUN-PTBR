@@ -1,0 +1,1698 @@
+{
+  "schema": 1,
+  "tarefa_id": "R077-C01",
+  "agente": "/root/auditoria_c",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/17/0/0",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ffcc03e7c4f15d2515a0550f56b6a22c87b46dc33039a51fa42ca983739c7731",
+      "sha256_alvo_utf8": "26fd17ea344a81a497858c6cfa7b66e1595d28b9378231aa3dc99d002a3c4d4b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Restauração e atendimento do Parque dos Sonhos · 0",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "Boas-vindas conserva a saudação sem marcar gênero e a frase seguinte mantém o paralelo entre sonhos e fósseis que ganham vida.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/1",
+        "story_text/17/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6088",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/0",
+        "sha256_original_utf8": "ffcc03e7c4f15d2515a0550f56b6a22c87b46dc33039a51fa42ca983739c7731",
+        "sha256_alvo_utf8": "26fd17ea344a81a497858c6cfa7b66e1595d28b9378231aa3dc99d002a3c4d4b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/1",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ec185b31f4a57264e7742373411d1ee371f9f02e40e31b5d3e55250e4d4040ce",
+      "sha256_alvo_utf8": "fd56ea924e3770402a9c240955a466b1024bfd052e52527437840e50e34f2de8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Restauração e atendimento do Parque dos Sonhos · 1",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "As duas perguntas verificam a posse de fósseis e o desejo de restaurá-los, com aí e Quer preservando a conversa informal.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/3",
+        "story_text/17/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6089",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/1",
+        "sha256_original_utf8": "ec185b31f4a57264e7742373411d1ee371f9f02e40e31b5d3e55250e4d4040ce",
+        "sha256_alvo_utf8": "fd56ea924e3770402a9c240955a466b1024bfd052e52527437840e50e34f2de8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/3",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "eb22f93c729127de0f710a6f77fedd8f5b58602d9cf0d7cc1d9163725e246395",
+      "sha256_alvo_utf8": "03bcf7c1b7bc1debfd6bc2c1c53b54531fd1b37327761e25baed8fcea3cacfff",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Restauração e atendimento do Parque dos Sonhos · 3",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "A pergunta solicita qual fóssil restaurar e mantém a transformação de volta em Pokémon como finalidade da escolha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/1",
+        "story_text/17/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6090",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/3",
+        "sha256_original_utf8": "eb22f93c729127de0f710a6f77fedd8f5b58602d9cf0d7cc1d9163725e246395",
+        "sha256_alvo_utf8": "03bcf7c1b7bc1debfd6bc2c1c53b54531fd1b37327761e25baed8fcea3cacfff",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/4",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "12e01b709393916de7e74374f1556c6f2ab154328e7382e74f0a4c8dc358db5b",
+      "sha256_alvo_utf8": "93d6e9859723657d66188df0a7bfd7d1e49ad9d87df173e4420e34aa57336ff4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Restauração e atendimento do Parque dos Sonhos · 4",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "Beleza e Deixa comigo mantêm a confiança informal; num piscar de olhos traduz a rapidez sem alterar ITEM2(0000).",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/3",
+        "story_text/17/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6091",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/4",
+        "sha256_original_utf8": "12e01b709393916de7e74374f1556c6f2ab154328e7382e74f0a4c8dc358db5b",
+        "sha256_alvo_utf8": "93d6e9859723657d66188df0a7bfd7d1e49ad9d87df173e4420e34aa57336ff4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/5",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "86f69a12010c3a7bdd3149cfb587a8f65330abb6e61f62bfbcb97b68c4976e79",
+      "sha256_alvo_utf8": "486d2682492d6890ab9e1f382a4d9963a9e87396b7170a8fcb8ff1ad2c8ab71b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Restauração e atendimento do Parque dos Sonhos · 5",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "A surpresa com a recusa é seguida da insistência na oportunidade, enquanto Poxa adapta a interjeição de desapontamento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/1",
+        "story_text/17/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6092",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/5",
+        "sha256_original_utf8": "86f69a12010c3a7bdd3149cfb587a8f65330abb6e61f62bfbcb97b68c4976e79",
+        "sha256_alvo_utf8": "486d2682492d6890ab9e1f382a4d9963a9e87396b7170a8fcb8ff1ad2c8ab71b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/7",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2f2767919cd2bb1e9b647d7f849e77a26e9f3e3d7d4aa3731448331e5e795143",
+      "sha256_alvo_utf8": "503de7988751e522432ff99e48de0270a235e6c55ec3a82f1f36ad6649b0c12a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Restauração e atendimento do Parque dos Sonhos · 7",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "A restauração devolve o fóssil ao Pokémon anterior, e PKNAME(0001) identifica o recebido antes do pedido de cuidado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/4",
+        "story_text/17/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6093",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/7",
+        "sha256_original_utf8": "2f2767919cd2bb1e9b647d7f849e77a26e9f3e3d7d4aa3731448331e5e795143",
+        "sha256_alvo_utf8": "503de7988751e522432ff99e48de0270a235e6c55ec3a82f1f36ad6649b0c12a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/8",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "aedefbc5216de53e1e9f90770a12e9b6f7267404bddb745d010cbf1cc29c8bb2",
+      "sha256_alvo_utf8": "93b799d78accec8b2d2cbd544f1b1812a21a7e5a308033cfea91e7bff687d05c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Restauração e atendimento do Parque dos Sonhos · 8",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "O aviso de obtenção preserva PKNAME(0001), o mesmo nome anunciado pelo restaurador, com exclamação de confirmação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/7",
+        "story_text/17/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6094",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/8",
+        "sha256_original_utf8": "aedefbc5216de53e1e9f90770a12e9b6f7267404bddb745d010cbf1cc29c8bb2",
+        "sha256_alvo_utf8": "93b799d78accec8b2d2cbd544f1b1812a21a7e5a308033cfea91e7bff687d05c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/10",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5659c27d90a5a26df45351f473cb49f19fcf74fd5852af36ca86e6df4b22aee4",
+      "sha256_alvo_utf8": "eaf4d00a2b27e37a69308c31425958cd9bd4b6c4d03177f7a6b0e55012387d7b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Restauração e atendimento do Parque dos Sonhos · 10",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "A equipe lotada impede a entrega imediata e o falante promete cuidar do Pokémon até haver espaço, com fofura como carinho.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/7",
+        "story_text/17/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6095",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/10",
+        "sha256_original_utf8": "5659c27d90a5a26df45351f473cb49f19fcf74fd5852af36ca86e6df4b22aee4",
+        "sha256_alvo_utf8": "eaf4d00a2b27e37a69308c31425958cd9bd4b6c4d03177f7a6b0e55012387d7b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/11",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e1f516d24e65169604fa87e50a1c601866bab10964ef215289f8727c38669e18",
+      "sha256_alvo_utf8": "6e02ea467838a8dc98551599909b88d0793f9dfac392a838c5f990cc6f082b03",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Restauração e atendimento do Parque dos Sonhos · 11",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "A expectativa de encher o lugar de Pokémon antigos sustenta o nome Parque dos Sonhos e a intenção de reviver o passado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/0",
+        "story_text/17/0/24"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6096",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/11",
+        "sha256_original_utf8": "e1f516d24e65169604fa87e50a1c601866bab10964ef215289f8727c38669e18",
+        "sha256_alvo_utf8": "6e02ea467838a8dc98551599909b88d0793f9dfac392a838c5f990cc6f082b03",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/12",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "38cd0f6f57708bc9a7ab9dd2356d94b29f5fc37762576318b99e500e1c518734",
+      "sha256_alvo_utf8": "38cd0f6f57708bc9a7ab9dd2356d94b29f5fc37762576318b99e500e1c518734",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Restauração e atendimento do Parque dos Sonhos · 12",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "O registro contém somente ITEM2(0003), idêntico nos dois lados; preservar o parâmetro sem atribuir uma espécie ou item específico.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/3",
+        "story_text/17/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/1991",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": false,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": false,
+        "resultado": "Preservação técnica sem prosa traduzível."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/12",
+        "sha256_original_utf8": "38cd0f6f57708bc9a7ab9dd2356d94b29f5fc37762576318b99e500e1c518734",
+        "sha256_alvo_utf8": "38cd0f6f57708bc9a7ab9dd2356d94b29f5fc37762576318b99e500e1c518734",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "PRESERVAR_TECNICO",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/23",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 23,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "49780701dc2d7cc65cb60e61a79e282a7f062cadaf32890796c36723f277f236",
+      "sha256_alvo_utf8": "9ae675f070cb77f9f5b0677d94f795dbd1e6ce9a12fda55ec7ef7819c73eeff0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Restauração e atendimento do Parque dos Sonhos · 23",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "Não, valeu oferece uma recusa informal e cortês, compatível com a reação do restaurador ao serviço dispensado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/1",
+        "story_text/17/0/5",
+        "story_text/259/0/4",
+        "story_text/760/0/145",
+        "story_text/761/0/273"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/259/0/4",
+        "story_text/760/0/145",
+        "story_text/761/0/273"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6097",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/23",
+        "sha256_original_utf8": "49780701dc2d7cc65cb60e61a79e282a7f062cadaf32890796c36723f277f236",
+        "sha256_alvo_utf8": "9ae675f070cb77f9f5b0677d94f795dbd1e6ce9a12fda55ec7ef7819c73eeff0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/24",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 24,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1ac4d938adcfcbdb26e693e4db3e15f2b9743a906daaf7c3ae4e0d7cb2dcf9da",
+      "sha256_alvo_utf8": "6a61f5dab538c74a6be6666161e34c9b5677c0966f4ddf98c297d74ff61ce518",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Conversas e desafio sobre fósseis · 24",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "A busca por Pokémon desaparecidos é condicionada a encontrar fósseis, e a pergunta final introduz a explicação do conceito.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/25",
+        "story_text/17/0/26"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6098",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/24",
+        "sha256_original_utf8": "1ac4d938adcfcbdb26e693e4db3e15f2b9743a906daaf7c3ae4e0d7cb2dcf9da",
+        "sha256_alvo_utf8": "6a61f5dab538c74a6be6666161e34c9b5677c0966f4ddf98c297d74ff61ce518",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/25",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 25,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c13892129341aec269164b68f209a54307f39067fc6049f2fce75cfaf31a6ed0",
+      "sha256_alvo_utf8": "df60bf3a1625101c5a5343aba4204678e3cbdc1a11bf71d032d3c9104d5a357b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Conversas e desafio sobre fósseis · 25",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "Meu pai mantém o parentesco indicado por pa e apresenta a análise do fóssil como possibilidade, sem prometer uma recompensa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/24",
+        "story_text/17/0/26"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6099",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/25",
+        "sha256_original_utf8": "c13892129341aec269164b68f209a54307f39067fc6049f2fce75cfaf31a6ed0",
+        "sha256_alvo_utf8": "df60bf3a1625101c5a5343aba4204678e3cbdc1a11bf71d032d3c9104d5a357b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/26",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 26,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b0480713d369ed1a87f251c9510a04de880b123c24c6d5aaf71a74fe878787e0",
+      "sha256_alvo_utf8": "7e1934f9e41c8ba6b27f9b4016f4009235c4f43cc6eed8edcef5360adee59fdd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Conversas e desafio sobre fósseis · 26",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "A explicação conserva restos antigos preservados no solo e a restauração que permite reencontrar Pokémon, seguida do convite à admiração.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/24",
+        "story_text/17/0/27"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6100",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/26",
+        "sha256_original_utf8": "b0480713d369ed1a87f251c9510a04de880b123c24c6d5aaf71a74fe878787e0",
+        "sha256_alvo_utf8": "7e1934f9e41c8ba6b27f9b4016f4009235c4f43cc6eed8edcef5360adee59fdd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/27",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 27,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f252e199cd81d95c84faf91782e7edbb9b3f7a5aa4b661c19d8922d03c5d1ff9",
+      "sha256_alvo_utf8": "c65975fed785bf5ee658b1926f6a76db03797c362bb24138c7dfc9d0df4aea63",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Conversas e desafio sobre fósseis · 27",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "A recompensa se liga a encontrar todos os fósseis restauráveis conhecidos; maestria em fósseis evita flexionar o título do jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/26",
+        "story_text/17/0/28"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6101",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/27",
+        "sha256_original_utf8": "f252e199cd81d95c84faf91782e7edbb9b3f7a5aa4b661c19d8922d03c5d1ff9",
+        "sha256_alvo_utf8": "c65975fed785bf5ee658b1926f6a76db03797c362bb24138c7dfc9d0df4aea63",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/28",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 28,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "64bbcceb0ea4f7a493cf574ee06e29ab81e45ba7220cad1e7a9ae683fc300fb2",
+      "sha256_alvo_utf8": "06d1e2037a33e3f41c16c3285db65968210d7e0e2a026f624d57369b8928c49d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Conversas e desafio sobre fósseis · 28",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "Fossilomania recria o entusiasmo por fósseis; GENDBR separa meu caro e minha cara, e ITEM2(000A) mantém o objeto do desafio.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/29",
+        "story_text/17/0/30"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6102",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/28",
+        "sha256_original_utf8": "64bbcceb0ea4f7a493cf574ee06e29ab81e45ba7220cad1e7a9ae683fc300fb2",
+        "sha256_alvo_utf8": "06d1e2037a33e3f41c16c3285db65968210d7e0e2a026f624d57369b8928c49d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 51,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              3,
+              4
+            ],
+            "alternatives": [
+              "boy",
+              "girl"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 50,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              8,
+              10
+            ],
+            "alternatives": [
+              "meu caro",
+              "minha cara"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/29",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 29,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "df1605c05a376c8ddd639cff8b4d9c3f036225796f106d2a732c9083202db988",
+      "sha256_alvo_utf8": "bf365f44810100f751e4d48ce38d0c5b5f50d1aec24fd3662a613e155836f5bd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Conversas e desafio sobre fósseis · 29",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "A recusa não deve fossilizar, preservando o trocadilho antes do convite para voltar e batalhar quando quiser.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/28",
+        "story_text/17/0/30"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6103",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/29",
+        "sha256_original_utf8": "df1605c05a376c8ddd639cff8b4d9c3f036225796f106d2a732c9083202db988",
+        "sha256_alvo_utf8": "bf365f44810100f751e4d48ce38d0c5b5f50d1aec24fd3662a613e155836f5bd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/30",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 30,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b99225935d4b07939bb1049f21c5c2b74a3dae87df4b4d55c57b42d197393e76",
+      "sha256_alvo_utf8": "c3e460670a733052bbd5ef91f3c0864524539bbf02efc27a739db8458b579bef",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Conversas e desafio sobre fósseis · 30",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "A resposta revela a relação entre ITEM2(000A) e PKNAME(000B), mantendo as variáveis do fóssil restaurado e do Pokémon resultante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/28",
+        "story_text/17/0/31"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6104",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/30",
+        "sha256_original_utf8": "b99225935d4b07939bb1049f21c5c2b74a3dae87df4b4d55c57b42d197393e76",
+        "sha256_alvo_utf8": "c3e460670a733052bbd5ef91f3c0864524539bbf02efc27a739db8458b579bef",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/17/0/31",
+      "categoria": "story_text",
+      "banco": 17,
+      "subindice": 0,
+      "id": 31,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3dc271b3e051d2866be938b1d45e0d60c27fcdf98ec556cb39ac1984fe89f8ba",
+      "sha256_alvo_utf8": "12f5bbc9119476c32d355466da5c96d8bfbbdc50350b2ac84ed14c7d5966d8bd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044",
+      "conceito": "Conversas e desafio sobre fósseis · 31",
+      "contexto": "Banco 17: serviço de restauração, explicação de fósseis e colecionador. Parâmetros dinâmicos conferidos textualmente; identidade efetiva dos itens e renderização dependem do jogo.",
+      "justificativa": "A esperança é encontrar outros fósseis além do indicado por ITEM2(000A); adoráveis mantém o afeto exagerado do colecionador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0017_00.json",
+          "blob_sha": "1ed041b5d826a7bd446ffc37cebb6935bfa14044"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/17/0/28",
+        "story_text/17/0/30"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6105",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/17/0/31",
+        "sha256_original_utf8": "3dc271b3e051d2866be938b1d45e0d60c27fcdf98ec556cb39ac1984fe89f8ba",
+        "sha256_alvo_utf8": "12f5bbc9119476c32d355466da5c96d8bfbbdc50350b2ac84ed14c7d5966d8bd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo, incluindo nomes dinâmicos de itens e Pokémon quando presentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C01",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

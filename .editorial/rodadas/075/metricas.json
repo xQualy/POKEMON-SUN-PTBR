@@ -1,31 +1,32 @@
 {
   "rodada": 75,
   "contagens": {
-    "formalizacoes": 833,
+    "formalizacoes": 1174,
     "por_decisao": {
-      "MANTER_PROVISORIAMENTE": 734,
-      "PENDENCIA_CONTEXTUAL": 35,
-      "PENDENCIA_TECNICA": 22,
-      "PENDENCIA_LINGUISTICA": 16,
-      "PENDENCIA_TERMINOLOGICA": 9,
-      "PRESERVAR_TECNICO": 17
+      "MANTER_PROVISORIAMENTE": 1036,
+      "PENDENCIA_CONTEXTUAL": 48,
+      "PENDENCIA_TECNICA": 33,
+      "PENDENCIA_LINGUISTICA": 22,
+      "PENDENCIA_TERMINOLOGICA": 12,
+      "PRESERVAR_TECNICO": 23
     },
     "por_banco": {
-      "game_text/104/0": 352,
+      "game_text/104/0": 576,
       "story_text/761/0": 197,
-      "game_text/98/0": 284
+      "story_text/0/0": 46,
+      "game_text/98/0": 355
     },
-    "documentados": 38614,
-    "restantes": 5428,
+    "documentados": 38955,
+    "restantes": 5087,
     "aprovacoes_definitivas": 0,
     "implementadas": 0,
     "testes_em_jogo": 0
   },
-  "novos": 833,
-  "segunda_leitura": 248,
-  "validacoes_estruturais_novas": 833,
-  "ressalvas_de_quebra_novas": 23,
-  "preservacoes_tecnicas_novas": 17,
+  "novos": 1174,
+  "segunda_leitura": 376,
+  "validacoes_estruturais_novas": 1174,
+  "ressalvas_de_quebra_novas": 35,
+  "preservacoes_tecnicas_novas": 23,
   "lotes": [
     {
       "tarefa": "R075-R01",
@@ -55,6 +56,15 @@
       "sha256_auditoria_lf": "2e76f4232f359d5f67e2d22d2d5df836324ef1bd9ab6d2f2a6a65ffbc6bc0d91"
     },
     {
+      "tarefa": "R075-R04",
+      "produtor": "/root",
+      "auditor": "/root/mecanicas",
+      "quantidade": 64,
+      "segunda_leitura": 19,
+      "sha256_lote_lf": "2e9605a83d7dbdcf62fb82389d1fb213ea32fa3ee3a5196a54f1a8f3ff563965",
+      "sha256_auditoria_lf": "d45f6c0aff8f8c27580b234cbd17bc3d046af1cbc78314ea597aaa5cc694d658"
+    },
+    {
       "tarefa": "R075-M01",
       "produtor": "/root/mecanicas",
       "auditor": "/root/contexto",
@@ -82,6 +92,15 @@
       "sha256_auditoria_lf": "275173203942803295bd8d2ada2ce4b1e70fdba6f56bc9724cbe56674ea73ee8"
     },
     {
+      "tarefa": "R075-M04",
+      "produtor": "/root/mecanicas",
+      "auditor": "/root/contexto",
+      "quantidade": 46,
+      "segunda_leitura": 22,
+      "sha256_lote_lf": "986ab5161f9ebd92155a2233bdf8926429914639a0a46b76f394546847550606",
+      "sha256_auditoria_lf": "505745db7397b522c7e081f335ed8f937bcfd84350a315e8c033a10f59b97c2f"
+    },
+    {
       "tarefa": "R075-C01",
       "produtor": "/root/contexto",
       "auditor": "/root/linguistica",
@@ -98,6 +117,24 @@
       "segunda_leitura": 37,
       "sha256_lote_lf": "3815a389bf189a8d5192e907795bca5012d01b04bf2bf6074b3bcec72dead3db",
       "sha256_auditoria_lf": "9e7561fdaf5a5a1ae6ec0bae33fb6726fb5f9f5437b2e80c1dfa8deab9011ea2"
+    },
+    {
+      "tarefa": "R075-C03",
+      "produtor": "/root/contexto",
+      "auditor": "/root/linguistica",
+      "quantidade": 80,
+      "segunda_leitura": 32,
+      "sha256_lote_lf": "39401f84490d2d50f3dac4e5930dc33bfc56e204c45ba11da31c1547757ef95d",
+      "sha256_auditoria_lf": "e42ff92aa3c5c71dd7e43151e6d293730a9cf3936e599f1b01e42c567ab33d5c"
+    },
+    {
+      "tarefa": "R075-C04",
+      "produtor": "/root/contexto",
+      "auditor": "/root/linguistica",
+      "quantidade": 80,
+      "segunda_leitura": 37,
+      "sha256_lote_lf": "66d8a94b227f3496793b03c2ddbedc4ef366abac63b0d50c12bc81ac185fdb9a",
+      "sha256_auditoria_lf": "7893ace3c7704517d803c6b5c6aed0d35e09002c56aee4b9374c2c35ba5db0cd"
     },
     {
       "tarefa": "R075-L01",
@@ -134,7 +171,16 @@
       "segunda_leitura": 11,
       "sha256_lote_lf": "c477bc7e43e4b54f719c8580bf79d2ed1fdd54f04d7fa1f27dab2372f705b827",
       "sha256_auditoria_lf": "e389575e6a9372e20cb817bf73c986cfba76d388b455cac62d53cd3d23fad665"
+    },
+    {
+      "tarefa": "R075-L05",
+      "produtor": "/root/linguistica",
+      "auditor": "/root",
+      "quantidade": 71,
+      "segunda_leitura": 18,
+      "sha256_lote_lf": "668a1b54e257d3805843e42530872fdea4e53c898e5cf177dc8483ae72833f53",
+      "sha256_auditoria_lf": "fd776c5387bdc60ea86487f0bf48f9e4bf7c306d978d58ede365b0141d090838"
     }
   ],
-  "cobertura_documental_percentual": 87.6754
+  "cobertura_documental_percentual": 88.4497
 }

@@ -1,0 +1,3409 @@
+{
+  "schema": 1,
+  "tarefa_id": "R076-C07",
+  "agente": "/root/contexto",
+  "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/413/0/37",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 37,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f40d99509c969acf3292a00ad5b3056060a2ad4fb5eb231950ceb6bae814e32f",
+      "sha256_alvo_utf8": "d67344859d20a901db784489d10a0875f4875225d89a6f049b085010c41d8184",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/37",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A chuva que se dissipa ilustra a passagem do tempo. A aposentada limpa janelas com Vaporeon e pergunta por Kagetora.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/36",
+        "story_text/413/0/38",
+        "story_text/413/0/15",
+        "game_text/55/0/134"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8325",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/37",
+        "sha256_original_utf8": "f40d99509c969acf3292a00ad5b3056060a2ad4fb5eb231950ceb6bae814e32f",
+        "sha256_alvo_utf8": "d67344859d20a901db784489d10a0875f4875225d89a6f049b085010c41d8184",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/38",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 38,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fed7303d70e0086a74c11e47ad09f238b1ad588185b4e5a51c51b095f7bada61",
+      "sha256_alvo_utf8": "6f39ae1188be8cd1441deb026d090948e932ab59c5a927978d4a7bb642f75531",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/38",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "As pausas iniciais e as perguntas curtas mostram a incerteza de quem foi abordado por um visitante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/37",
+        "story_text/413/0/39"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8326",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/38",
+        "sha256_original_utf8": "fed7303d70e0086a74c11e47ad09f238b1ad588185b4e5a51c51b095f7bada61",
+        "sha256_alvo_utf8": "6f39ae1188be8cd1441deb026d090948e932ab59c5a927978d4a7bb642f75531",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/39",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 39,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cc21c3df7388f88c75e9fa80389c49ab9870740ba14042af2e17f3896828cf2d",
+      "sha256_alvo_utf8": "c491cb47256f7cb4503f732a375e2bfff37439a984574401d288dba87da9edfa",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/39",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A pergunta repete Mestre de Flareon do menu, enquanto 106/130 identifica a classe como Especialista em Flareon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/38",
+        "story_text/413/0/40",
+        "story_text/413/0/7",
+        "story_text/413/0/16",
+        "game_text/106/0/130"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8327",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/39",
+        "sha256_original_utf8": "cc21c3df7388f88c75e9fa80389c49ab9870740ba14042af2e17f3896828cf2d",
+        "sha256_alvo_utf8": "c491cb47256f7cb4503f732a375e2bfff37439a984574401d288dba87da9edfa",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir a função do título de Chad nessa abordagem em relação ao nome exibido na batalha."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/40",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 40,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+      "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/40",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "Não é nada declina explicar o motivo da visita a Chad e conserva a suspensão de fala.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/39",
+        "story_text/413/0/41",
+        "story_text/413/0/35",
+        "story_text/413/0/45",
+        "story_text/413/0/50",
+        "story_text/413/0/55",
+        "story_text/413/0/60",
+        "story_text/413/0/65",
+        "story_text/413/0/70"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/413/0/35",
+        "story_text/413/0/45",
+        "story_text/413/0/50",
+        "story_text/413/0/55",
+        "story_text/413/0/60",
+        "story_text/413/0/65",
+        "story_text/413/0/70"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8328",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/40",
+        "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+        "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/41",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 41,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c35c21f8edfd919b1a2e320434639c12d3b5aa4e3ee667f98a60271a69ee190e",
+      "sha256_alvo_utf8": "8ecef3376216176e0bd98b1b70b1dc7be49751211052bdfdb3fd7dc664b4d77d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/41",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "As interjeições e pausas marcam o reconhecimento de Kagetora. Saudade traduz a nostalgia da batalha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/40",
+        "story_text/413/0/42",
+        "story_text/413/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8329",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/41",
+        "sha256_original_utf8": "c35c21f8edfd919b1a2e320434639c12d3b5aa4e3ee667f98a60271a69ee190e",
+        "sha256_alvo_utf8": "8ecef3376216176e0bd98b1b70b1dc7be49751211052bdfdb3fd7dc664b4d77d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/42",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 42,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "edbfac222f46deba4d47e86ec629e97b7fae93157f424e4797d3c39181f848c0",
+      "sha256_alvo_utf8": "66c9e55272b73eefcf39f05cc15c64f3b7d323e796ac0d07a51579946b2bbc9e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/42",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "As cinzas se tornam imagem da aposentadoria. O desejo de relaxar com lomi lomi substitui as batalhas de Flareon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/41",
+        "story_text/413/0/43",
+        "game_text/55/0/136"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8330",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/42",
+        "sha256_original_utf8": "edbfac222f46deba4d47e86ec629e97b7fae93157f424e4797d3c39181f848c0",
+        "sha256_alvo_utf8": "66c9e55272b73eefcf39f05cc15c64f3b7d323e796ac0d07a51579946b2bbc9e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/43",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 43,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "019128dd93b014b171431f3191f62a2ec16960776bad90600f4b94f3d1232ce4",
+      "sha256_alvo_utf8": "834afac9e633b84a0173c8c7bfb10fc93dfd7e5b0b5ad42ebbd2c0da8c88e183",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/43",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "O Aaah prolongado sugere bocejo e a segunda linha confirma o cansaço dos olhos de Jane.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/42",
+        "story_text/413/0/44"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8331",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/43",
+        "sha256_original_utf8": "019128dd93b014b171431f3191f62a2ec16960776bad90600f4b94f3d1232ce4",
+        "sha256_alvo_utf8": "834afac9e633b84a0173c8c7bfb10fc93dfd7e5b0b5ad42ebbd2c0da8c88e183",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/44",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 44,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5cc4c950403815b47f68c6f217c2975f2eb5934c6cb9a80b079720c026aa64b7",
+      "sha256_alvo_utf8": "3cb3c36b804e43f7799ecc220206f43dbfa37326b12f685d0a969441a007de0c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/44",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A pergunta usa a forma feminina de 8 para identificar Jane, mas 106/137 registra Especialista em Jolteon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/43",
+        "story_text/413/0/45",
+        "story_text/413/0/8",
+        "story_text/413/0/17",
+        "game_text/106/0/137"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8332",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/44",
+        "sha256_original_utf8": "5cc4c950403815b47f68c6f217c2975f2eb5934c6cb9a80b079720c026aa64b7",
+        "sha256_alvo_utf8": "3cb3c36b804e43f7799ecc220206f43dbfa37326b12f685d0a969441a007de0c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir a equivalência de Mestra de Jolteon com a classe de batalha correspondente."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/45",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 45,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+      "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/45",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A resposta evita a pergunta sobre Jolteon e deixa a fala em suspenso, tal como em 40.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/44",
+        "story_text/413/0/46",
+        "story_text/413/0/40",
+        "story_text/413/0/35",
+        "story_text/413/0/50",
+        "story_text/413/0/55",
+        "story_text/413/0/60",
+        "story_text/413/0/65",
+        "story_text/413/0/70"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/413/0/35",
+        "story_text/413/0/40",
+        "story_text/413/0/50",
+        "story_text/413/0/55",
+        "story_text/413/0/60",
+        "story_text/413/0/65",
+        "story_text/413/0/70"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8333",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/45",
+        "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+        "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/46",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 46,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ac5a42e4a61977cfba807f8767ca04edbe35269b04242c0c91d703685b53281b",
+      "sha256_alvo_utf8": "46d67746255e38056d620cf6dd355c6a173fc6bf4451143bd48f44c15941589e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/46",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "Jane reconhece as batalhas mas esqueceu Eevee e Kagetora. As pausas mantêm a hesitação sobre ainda conseguir lutar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/45",
+        "story_text/413/0/47",
+        "game_text/105/0/362",
+        "game_text/55/0/133"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8334",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/46",
+        "sha256_original_utf8": "ac5a42e4a61977cfba807f8767ca04edbe35269b04242c0c91d703685b53281b",
+        "sha256_alvo_utf8": "46d67746255e38056d620cf6dd355c6a173fc6bf4451143bd48f44c15941589e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/47",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 47,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "721359b430885ca99571ffccb7afa4fdad6f00491f1f0ca463bf3053c9837d5f",
+      "sha256_alvo_utf8": "99b0c96ce2a4d528596abf0e755c1e98ed808bd66b3379cae560ba896a20f0ef",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/47",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A imagem do raio absorvido pela terra retoma Jolteon. O esquecimento de Kagetora é reafirmado no fim.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/46",
+        "story_text/413/0/48"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8335",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/47",
+        "sha256_original_utf8": "721359b430885ca99571ffccb7afa4fdad6f00491f1f0ca463bf3053c9837d5f",
+        "sha256_alvo_utf8": "99b0c96ce2a4d528596abf0e755c1e98ed808bd66b3379cae560ba896a20f0ef",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/48",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 48,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "86121542b6cd77eee991b7059646abab8e17e36685f987e6feb1f69e9d09f6be",
+      "sha256_alvo_utf8": "43cc30645dc5f933becf611dcd6752470070282b3f6e589375f572d43bdb3a95",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/48",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "O compromisso de preparar o jantar para Espeon explica a vontade de ir embora antes da abordagem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/47",
+        "story_text/413/0/49",
+        "game_text/55/0/196"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8336",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/48",
+        "sha256_original_utf8": "86121542b6cd77eee991b7059646abab8e17e36685f987e6feb1f69e9d09f6be",
+        "sha256_alvo_utf8": "43cc30645dc5f933becf611dcd6752470070282b3f6e589375f572d43bdb3a95",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/49",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 49,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "11d6b71200a1e6ab00404727d284ba189c0d252c8423418791da462b867bcb7d",
+      "sha256_alvo_utf8": "1d63b85ce5f967950ec6dee5af2edb4ef6f4cc8b92cc428a8e1fc5bf9a97e790",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/49",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "Mestre de Espeon identifica o interlocutor de 48 com o título de 9, distinto de Especialista em Espeon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/48",
+        "story_text/413/0/50",
+        "story_text/413/0/9",
+        "story_text/413/0/18",
+        "game_text/106/0/131"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8337",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/49",
+        "sha256_original_utf8": "11d6b71200a1e6ab00404727d284ba189c0d252c8423418791da462b867bcb7d",
+        "sha256_alvo_utf8": "1d63b85ce5f967950ec6dee5af2edb4ef6f4cc8b92cc428a8e1fc5bf9a97e790",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Comparar a pergunta de reconhecimento de Ishaan com a classe de 106/131."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/50",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 50,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+      "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/50",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A desistência de perguntar por Espeon mantém a mesma negativa reticente das outras abordagens.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/49",
+        "story_text/413/0/51",
+        "story_text/413/0/45",
+        "story_text/413/0/35",
+        "story_text/413/0/40",
+        "story_text/413/0/55",
+        "story_text/413/0/60",
+        "story_text/413/0/65",
+        "story_text/413/0/70"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/413/0/35",
+        "story_text/413/0/40",
+        "story_text/413/0/45",
+        "story_text/413/0/55",
+        "story_text/413/0/60",
+        "story_text/413/0/65",
+        "story_text/413/0/70"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8338",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/50",
+        "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+        "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/51",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 51,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "486c7c43dd6712811ea9b0cacb4828764b4cb20b866fc82deb6472fcb2204de1",
+      "sha256_alvo_utf8": "95b58d7ad8214df2e2b0f933d7adac53affa43264ec25e665f3e81aff6552fc6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/51",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "Ishaan lembra do menino Kagetora e aceita batalhar com a ressalva da idade. As pausas preservam cada reação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/50",
+        "story_text/413/0/52",
+        "game_text/105/0/365"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8339",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/51",
+        "sha256_original_utf8": "486c7c43dd6712811ea9b0cacb4828764b4cb20b866fc82deb6472fcb2204de1",
+        "sha256_alvo_utf8": "95b58d7ad8214df2e2b0f933d7adac53affa43264ec25e665f3e81aff6552fc6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 7,
+        "quebras_alvo": 7,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/52",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 52,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c34e648c96a52bef421e876927416a1ec0dbf0caba966ea505d835ccf612e763",
+      "sha256_alvo_utf8": "cac25ce4dc41c30d54fca8015c36a113db933035c5f2a8e9921dbae9887ed37a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/52",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A analogia entre a vida e o pôr do sol funciona, mas o infinitivo aparece sem o acento em precisa se por.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/51",
+        "story_text/413/0/53"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8340",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/52",
+        "sha256_original_utf8": "c34e648c96a52bef421e876927416a1ec0dbf0caba966ea505d835ccf612e763",
+        "sha256_alvo_utf8": "cac25ce4dc41c30d54fca8015c36a113db933035c5f2a8e9921dbae9887ed37a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir o acento diferencial do verbo pôr na imagem do entardecer antes da referência à lua."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/53",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 53,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "29954b7476b242b8d427ef6163db60897340fdc9f4a1e7b133c304f22b34dded",
+      "sha256_alvo_utf8": "85aa17465ce1cbd47a8be49b30354b67b4172e98e55d35d7caf9044d1af02b1f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/53",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "O medo de outra bronca do filho por sair de casa explica a pressa do personagem em voltar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/52",
+        "story_text/413/0/54"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8341",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/53",
+        "sha256_original_utf8": "29954b7476b242b8d427ef6163db60897340fdc9f4a1e7b133c304f22b34dded",
+        "sha256_alvo_utf8": "85aa17465ce1cbd47a8be49b30354b67b4172e98e55d35d7caf9044d1af02b1f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/54",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 54,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cda12071eaf4273746bea0fc8d507c63ab8b5fda76070a86c7e2aa3a615d59cc",
+      "sha256_alvo_utf8": "fe9464e873e19f4cac31b8bc340d20d63e3cc03cc1dcc53d6d91303d03b6ee70",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/54",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A pergunta sobre o Mestre de Umbreon usa o tratamento de 10 e diverge da classe de 106/135.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/53",
+        "story_text/413/0/55",
+        "story_text/413/0/10",
+        "story_text/413/0/19",
+        "game_text/106/0/135"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8342",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/54",
+        "sha256_original_utf8": "cda12071eaf4273746bea0fc8d507c63ab8b5fda76070a86c7e2aa3a615d59cc",
+        "sha256_alvo_utf8": "fe9464e873e19f4cac31b8bc340d20d63e3cc03cc1dcc53d6d91303d03b6ee70",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Avaliar o uso de Mestre na abordagem de Braiden em relação a Especialista em Umbreon."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/55",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 55,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+      "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/55",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A resposta curta encerra o contato antes que Braiden precise confirmar a história antiga da própria identidade.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/54",
+        "story_text/413/0/56",
+        "story_text/413/0/35",
+        "story_text/413/0/40",
+        "story_text/413/0/45",
+        "story_text/413/0/50",
+        "story_text/413/0/60",
+        "story_text/413/0/65",
+        "story_text/413/0/70"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/413/0/35",
+        "story_text/413/0/40",
+        "story_text/413/0/45",
+        "story_text/413/0/50",
+        "story_text/413/0/60",
+        "story_text/413/0/65",
+        "story_text/413/0/70"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8343",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/55",
+        "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+        "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/56",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 56,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8b9fba0dbfb1c69690a9a7df8605414f4c9afecd912882decbc80180a822e901",
+      "sha256_alvo_utf8": "784280b7f7f9cfbe337dce00c05f06508597cfafebb77c4bf74e2e5c55e57732",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/56",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "GENDBR dá menino e menina com seis caracteres cada. Braiden confirma Mestre de Umbreon, termo diferente da classe.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/55",
+        "story_text/413/0/57",
+        "game_text/105/0/367",
+        "story_text/413/0/19",
+        "game_text/106/0/135"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8344",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/56",
+        "sha256_original_utf8": "8b9fba0dbfb1c69690a9a7df8605414f4c9afecd912882decbc80180a822e901",
+        "sha256_alvo_utf8": "784280b7f7f9cfbe337dce00c05f06508597cfafebb77c4bf74e2e5c55e57732",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 53,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              3,
+              4
+            ],
+            "alternatives": [
+              "boy",
+              "girl"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 57,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              6,
+              6
+            ],
+            "alternatives": [
+              "menino",
+              "menina"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 7,
+        "quebras_alvo": 7,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conciliar o nome pelo qual Braiden diz ter sido conhecido com a classe de 106/135."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/57",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 57,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2d068ff598f0c0550fa6d744b3038ccde39e36a2c30b0aa0fe098c21f9492414",
+      "sha256_alvo_utf8": "91230fc64cd481efee092e0757da8868529fe5830f0e8a89e11980fc1833f361",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/57",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A noite termina e a internação explica o boato de imortalidade. Os retornos separam o desmentido das lembranças.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/56",
+        "story_text/413/0/58",
+        "story_text/413/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8345",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/57",
+        "sha256_original_utf8": "2d068ff598f0c0550fa6d744b3038ccde39e36a2c30b0aa0fe098c21f9492414",
+        "sha256_alvo_utf8": "91230fc64cd481efee092e0757da8868529fe5830f0e8a89e11980fc1833f361",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 8,
+        "quebras_alvo": 8,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/58",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 58,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "01747b79a3e7d923cd513ab5bd280761d0b9bdadd746ef3368cbb88ff7e99614",
+      "sha256_alvo_utf8": "19fd0e592abdcdfca0d1a8a53bf5b3ede1a0a2ccfeb081f4ac1f21cb5b4f6601",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/58",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A obrigação de ir à esteticista prepara a preocupação de Linnea com a aparência em 62.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/57",
+        "story_text/413/0/59",
+        "story_text/413/0/21",
+        "story_text/413/0/62"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8346",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/58",
+        "sha256_original_utf8": "01747b79a3e7d923cd513ab5bd280761d0b9bdadd746ef3368cbb88ff7e99614",
+        "sha256_alvo_utf8": "19fd0e592abdcdfca0d1a8a53bf5b3ede1a0a2ccfeb081f4ac1f21cb5b4f6601",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/59",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 59,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6f4b085469922d1aec415a7112dae0d08e0a18fc778968b4a13e09102d18ae72",
+      "sha256_alvo_utf8": "f866da421216d29ee118892b5d391c34627997a04c6ce77bee6bdebf2f57964d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/59",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "Mestra de Leafeon coincide com 12, mas a identidade de Linnea no banco 106 usa Especialista em Leafeon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/58",
+        "story_text/413/0/60",
+        "story_text/413/0/12",
+        "story_text/413/0/21",
+        "game_text/106/0/132"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8347",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/59",
+        "sha256_original_utf8": "6f4b085469922d1aec415a7112dae0d08e0a18fc778968b4a13e09102d18ae72",
+        "sha256_alvo_utf8": "f866da421216d29ee118892b5d391c34627997a04c6ce77bee6bdebf2f57964d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Cotejar o título da pergunta com o que identifica a adversária na batalha."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/60",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 60,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+      "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/60",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A negativa dispensa a apresentação da usuária de Leafeon e conserva as reticências das recusas anteriores.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/59",
+        "story_text/413/0/61",
+        "story_text/413/0/55",
+        "story_text/413/0/35",
+        "story_text/413/0/40",
+        "story_text/413/0/45",
+        "story_text/413/0/50",
+        "story_text/413/0/65",
+        "story_text/413/0/70"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/413/0/35",
+        "story_text/413/0/40",
+        "story_text/413/0/45",
+        "story_text/413/0/50",
+        "story_text/413/0/55",
+        "story_text/413/0/65",
+        "story_text/413/0/70"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8348",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/60",
+        "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+        "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/61",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 61,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "648742397cf8013f56fa74b913762d10eb17e0ea96b09df1366cbbc3ffebf6b1",
+      "sha256_alvo_utf8": "c13383374e2361341d045dfac9f79285ee54f4712af400a0b02ee7284f387304",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/61",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "B-bem marca a hesitação e o aceite é entusiasmado. Energia de sobra intensifica some spirit left in me.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/60",
+        "story_text/413/0/62"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8349",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/61",
+        "sha256_original_utf8": "648742397cf8013f56fa74b913762d10eb17e0ea96b09df1366cbbc3ffebf6b1",
+        "sha256_alvo_utf8": "c13383374e2361341d045dfac9f79285ee54f4712af400a0b02ee7284f387304",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Avaliar se o exagero da energia combina com a recusa de Linnea em aceitar a idade em 62."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/62",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 62,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cdfa675e76a0758338679008f3d479723751218f86be696b4cc39a1c5dca4d13",
+      "sha256_alvo_utf8": "aab226dddd3e9b570fb650d0493d2413f7a768c3026b274e22b232f330b2d025",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/62",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A flor que murcha se opõe à determinação de preservar a aparência. Os ossos revelam a idade apesar dos esforços.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/61",
+        "story_text/413/0/63",
+        "story_text/413/0/21",
+        "game_text/55/0/470"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8350",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/62",
+        "sha256_original_utf8": "cdfa675e76a0758338679008f3d479723751218f86be696b4cc39a1c5dca4d13",
+        "sha256_alvo_utf8": "aab226dddd3e9b570fb650d0493d2413f7a768c3026b274e22b232f330b2d025",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 7,
+        "quebras_alvo": 7,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/63",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 63,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "10d0524c3d3a9477750f308f15ed24421f853efe7562575613fe26c62ee51495",
+      "sha256_alvo_utf8": "8a51944609b5b328df2b261080a9978b29e5b31894d81a33a58d8710df7d65a9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/63",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A pergunta sobre a volta do neto prepara a prioridade que Rea dará ao convívio com os netos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/62",
+        "story_text/413/0/64",
+        "story_text/413/0/67"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8351",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/63",
+        "sha256_original_utf8": "10d0524c3d3a9477750f308f15ed24421f853efe7562575613fe26c62ee51495",
+        "sha256_alvo_utf8": "8a51944609b5b328df2b261080a9978b29e5b31894d81a33a58d8710df7d65a9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/64",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 64,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8992fdc0f02a99e76e5fde5ae1971698d4025e2fd056bb46f52378a9c58106b3",
+      "sha256_alvo_utf8": "f89653649dbb4e523f9682577a61e880520363e841411165724a585532851e9c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/64",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "O título de Mestra de Glaceon volta na pergunta pela identidade de Rea. A classe de 106/138 usa Especialista.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/63",
+        "story_text/413/0/65",
+        "story_text/413/0/11",
+        "story_text/413/0/20",
+        "game_text/106/0/138"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8352",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/64",
+        "sha256_original_utf8": "8992fdc0f02a99e76e5fde5ae1971698d4025e2fd056bb46f52378a9c58106b3",
+        "sha256_alvo_utf8": "f89653649dbb4e523f9682577a61e880520363e841411165724a585532851e9c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir a denominação em relação à opção de 11 e à identificação da adversária em batalha."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/65",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 65,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+      "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/65",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "Não é nada oferece recuar da conversa sobre Glaceon, conservando a suspensão da resposta curta.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/64",
+        "story_text/413/0/66",
+        "story_text/413/0/60",
+        "story_text/413/0/35",
+        "story_text/413/0/40",
+        "story_text/413/0/45",
+        "story_text/413/0/50",
+        "story_text/413/0/55",
+        "story_text/413/0/70"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/413/0/35",
+        "story_text/413/0/40",
+        "story_text/413/0/45",
+        "story_text/413/0/50",
+        "story_text/413/0/55",
+        "story_text/413/0/60",
+        "story_text/413/0/70"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8353",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/65",
+        "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+        "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/66",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 66,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0cb2bb846a0e7c2cc31a1df956bb5b619a2b6dcdbec3d3cddd8b0d2e5915f868",
+      "sha256_alvo_utf8": "d759efe8b76dc1b7047a144d3299de421df82167154b9f1e403ecfb638423ec5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/66",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "Rea confirma que usava Glaceon e aceita encerrar a batalha depressa. Conhece atenua a amizade com Kagetora.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/65",
+        "story_text/413/0/67",
+        "game_text/105/0/363",
+        "game_text/55/0/471"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8354",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/66",
+        "sha256_original_utf8": "0cb2bb846a0e7c2cc31a1df956bb5b619a2b6dcdbec3d3cddd8b0d2e5915f868",
+        "sha256_alvo_utf8": "d759efe8b76dc1b7047a144d3299de421df82167154b9f1e403ecfb638423ec5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/67",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 67,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "008a7018e0533ee23ffcb8b5752602e32bbb5576b343862ecc167aeb18436f0d",
+      "sha256_alvo_utf8": "afdfc80056065a09dede13e02f367652669c7777d874e4bce603cb3263eac854",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/67",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "O derretimento da neve introduz a prioridade de estar com os netos. O pedido final é cessar os desafios.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/66",
+        "story_text/413/0/68",
+        "story_text/413/0/63"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8355",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/67",
+        "sha256_original_utf8": "008a7018e0533ee23ffcb8b5752602e32bbb5576b343862ecc167aeb18436f0d",
+        "sha256_alvo_utf8": "afdfc80056065a09dede13e02f367652669c7777d874e4bce603cb3263eac854",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/68",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 68,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7821aa5b3f5d1c28eccac1842d9608c0160dda202cf828d52f0a9b598f158060",
+      "sha256_alvo_utf8": "c183b40177fd9347b833dfab7165bb0308f0d56e6dd1527774c7c9cb500d6b00",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/68",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A compra de lanches para Sylveon na loja de malasadas preserva a lista inacabada e as duas hesitações.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/67",
+        "story_text/413/0/69",
+        "game_text/55/0/700"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8356",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/68",
+        "sha256_original_utf8": "7821aa5b3f5d1c28eccac1842d9608c0160dda202cf828d52f0a9b598f158060",
+        "sha256_alvo_utf8": "c183b40177fd9347b833dfab7165bb0308f0d56e6dd1527774c7c9cb500d6b00",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/69",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 69,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "affa38d1f2e7c91d37730da0bd6b3f0fc6d50078f30862f2b5a197bb99ffbff1",
+      "sha256_alvo_utf8": "528c2bbce7de22c6bf73156eb6233e6ab9e35dac819da992281e85577762898a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/69",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A pergunta pela Mestra de Sylveon leva à distinção entre Sakura e quem cuida de Sylveon agora.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/68",
+        "story_text/413/0/70",
+        "story_text/413/0/13",
+        "story_text/413/0/22",
+        "story_text/413/0/71",
+        "game_text/106/0/133"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8357",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/69",
+        "sha256_original_utf8": "affa38d1f2e7c91d37730da0bd6b3f0fc6d50078f30862f2b5a197bb99ffbff1",
+        "sha256_alvo_utf8": "528c2bbce7de22c6bf73156eb6233e6ab9e35dac819da992281e85577762898a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir se o título de Especialista em Sylveon em 106/133 distingue a neta da antiga Mestra."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/70",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 70,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+      "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/70",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A opção negativa não antecipa a revelação sobre a avó e repete a fórmula de recuo de 65.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/69",
+        "story_text/413/0/71",
+        "story_text/413/0/65",
+        "story_text/413/0/35",
+        "story_text/413/0/40",
+        "story_text/413/0/45",
+        "story_text/413/0/50",
+        "story_text/413/0/55",
+        "story_text/413/0/60"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/413/0/35",
+        "story_text/413/0/40",
+        "story_text/413/0/45",
+        "story_text/413/0/50",
+        "story_text/413/0/55",
+        "story_text/413/0/60",
+        "story_text/413/0/65"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8358",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/70",
+        "sha256_original_utf8": "d0acd5711b267daf543d3694e7d9e4954136e50bbeb9b7c6939571d812f228ef",
+        "sha256_alvo_utf8": "c74e98cbc35204a0a18d7cfde953608dbfc638af67751dd6cd5e6419b4ea20db",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/71",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 71,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "91f03d8faa8bc4277eb4d5a35d7896e3fb682b4da812cb8319e5b3a3b739ab87",
+      "sha256_alvo_utf8": "bc23747408e769da5d99c85d02ce4f2d95c92ba5bc79fe199702e42be5071cb0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/71",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A morte de Sakura no ano anterior explica a substituição pela neta. Mestra de Sylveon continua aplicado à avó.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/70",
+        "story_text/413/0/72",
+        "story_text/413/0/22",
+        "story_text/413/0/69",
+        "game_text/106/0/133"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8359",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/71",
+        "sha256_original_utf8": "91f03d8faa8bc4277eb4d5a35d7896e3fb682b4da812cb8319e5b3a3b739ab87",
+        "sha256_alvo_utf8": "bc23747408e769da5d99c85d02ce4f2d95c92ba5bc79fe199702e42be5071cb0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 7,
+        "quebras_alvo": 7,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conciliar a identificação de Sakura no diálogo com a classe Especialista em Sylveon da pessoa que batalha."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/72",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 72,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d1dc0d77036760e0b91c3ebe35f6f8e93cb6709bbe299de2640ef9ee0f7bcae0",
+      "sha256_alvo_utf8": "18e65f2dcafe9a131049af50832fec8dca5199bdc6cc7204aaf310918f6509a7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/72",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A repetição de fase mais doce retém a lição sobre a brevidade da juventude e o recado incerto para Kagetora.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/71",
+        "story_text/413/0/73"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8360",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/72",
+        "sha256_original_utf8": "d1dc0d77036760e0b91c3ebe35f6f8e93cb6709bbe299de2640ef9ee0f7bcae0",
+        "sha256_alvo_utf8": "18e65f2dcafe9a131049af50832fec8dca5199bdc6cc7204aaf310918f6509a7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e conferência visual no jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/413/0/73",
+      "categoria": "story_text",
+      "banco": 413,
+      "subindice": 0,
+      "id": 73,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1f6dcef02bf996953fbfa28c79cdbf22395ec049330b258a53eb14000d870dd4",
+      "sha256_alvo_utf8": "f2b713b0fa6ac7be4ccb39a1c870d8207a83a00de1ee2850dd250f4933830b56",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae",
+      "conceito": "Cenas, referências e personagens — story_text/413/0/73",
+      "contexto": "Diálogo ou mensagem narrativa do banco 413.",
+      "justificativa": "A dupla saudação do mercado retorna antes da avaliação do iniciante. Chegar ao topo resume ser o mais forte.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0413_00.json",
+          "blob_sha": "c35281de2f99ae3a68389381e365be125387dcae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/413/0/72",
+        "story_text/413/0/0",
+        "game_text/67/0/150"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8361",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/413/0/73",
+        "sha256_original_utf8": "1f6dcef02bf996953fbfa28c79cdbf22395ec049330b258a53eb14000d870dd4",
+        "sha256_alvo_utf8": "f2b713b0fa6ac7be4ccb39a1c870d8207a83a00de1ee2850dd250f4933830b56",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Checar se a condição de retorno fica suficientemente clara no convite de Kagetora a quem ainda está começando."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 76,
+      "tarefa_id": "R076-C07",
+      "agente_responsavel": "/root/contexto",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

@@ -1,31 +1,34 @@
 {
   "rodada": 76,
   "contagens": {
-    "formalizacoes": 205,
+    "formalizacoes": 316,
     "por_decisao": {
-      "PENDENCIA_LINGUISTICA": 3,
-      "MANTER_PROVISORIAMENTE": 187,
-      "PENDENCIA_CONTEXTUAL": 7,
-      "PENDENCIA_TECNICA": 4,
-      "PENDENCIA_TERMINOLOGICA": 4
+      "PENDENCIA_LINGUISTICA": 5,
+      "MANTER_PROVISORIAMENTE": 290,
+      "PENDENCIA_CONTEXTUAL": 9,
+      "PENDENCIA_TECNICA": 5,
+      "PENDENCIA_TERMINOLOGICA": 6,
+      "PRESERVAR_TECNICO": 1
     },
     "por_banco": {
       "story_text/377/0": 58,
       "story_text/378/0": 34,
       "story_text/379/0": 33,
-      "story_text/426/0": 80
+      "story_text/426/0": 80,
+      "story_text/427/0": 39,
+      "story_text/428/0": 72
     },
-    "documentados": 39486,
-    "restantes": 4556,
+    "documentados": 39597,
+    "restantes": 4445,
     "aprovacoes_definitivas": 0,
     "implementadas": 0,
     "testes_em_jogo": 0
   },
-  "novos": 205,
-  "segunda_leitura": 37,
-  "validacoes_estruturais_novas": 205,
-  "ressalvas_de_quebra_novas": 4,
-  "preservacoes_tecnicas_novas": 0,
+  "novos": 316,
+  "segunda_leitura": 56,
+  "validacoes_estruturais_novas": 316,
+  "ressalvas_de_quebra_novas": 5,
+  "preservacoes_tecnicas_novas": 1,
   "lotes": [
     {
       "tarefa": "R076-L01",
@@ -71,7 +74,34 @@
       "segunda_leitura": 6,
       "sha256_lote_lf": "2ab65bda18c5b57d5538df6947b33a8e429fc8c2573b2c91727fdd4afca1000e",
       "sha256_auditoria_lf": "b4bfacdedf5bb082bd088da3bb71fa35f8ef46c1c978585cf6e5a11999537f18"
+    },
+    {
+      "tarefa": "R076-L06",
+      "produtor": "/root/linguistica",
+      "auditor": "/root",
+      "quantidade": 39,
+      "segunda_leitura": 7,
+      "sha256_lote_lf": "ed0d6ef504c44ff051aa011c5542c6fd7a46395cc9e289b1aa0af0636bc47e04",
+      "sha256_auditoria_lf": "337986775a73adb602cbca7700616129dc8d81bc2062e386f90f08ebdba1e171"
+    },
+    {
+      "tarefa": "R076-L07",
+      "produtor": "/root/linguistica",
+      "auditor": "/root",
+      "quantidade": 36,
+      "segunda_leitura": 5,
+      "sha256_lote_lf": "b2450bf620669f623552db67d50e71833219960dabdcb22638df34a185520d9a",
+      "sha256_auditoria_lf": "22e78771686e996cd248886aa2f2c83555ae41059d858d9ce448db7b38c42403"
+    },
+    {
+      "tarefa": "R076-L08",
+      "produtor": "/root/linguistica",
+      "auditor": "/root",
+      "quantidade": 36,
+      "segunda_leitura": 7,
+      "sha256_lote_lf": "74eefc73f35fe7cc3bb67639aef0e8452a08326d73b1556801cb53643f807f4b",
+      "sha256_auditoria_lf": "f2dbe15cae40bf1e95925a8ef3ec9b9fc26a4f22759d1b6e39794d980d74bd75"
     }
   ],
-  "cobertura_documental_percentual": 89.6553
+  "cobertura_documental_percentual": 89.9074
 }

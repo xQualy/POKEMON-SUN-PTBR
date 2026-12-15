@@ -88,7 +88,10 @@ const fresh=indexMap(idx),done=decisoes.length,closed=done===q.total,documentado
 assert(done>0);
 assert.equal(documentados,prev.size+done);
 for(const [k,v] of indexMap())assert.equal(fresh.get(k),v,k);
-const data='2026-12-14',metricas=dir+'metricas.json';
+const data=check ? read(dir+'registro.json').data :
+ (process.env.EDITORIAL_DATE || new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo'}).format(new Date()));
+const metricas=dir+'metricas.json';
+assert(/^\d{4}-\d{2}-\d{2}$/.test(data),'Data editorial inválida');
 const cp={ultima_rodada:rodada,proxima_rodada:closed?rodada+1:rodada,total:corpus.size,enderecos_documentados:documentados,pendentes_sem_formalizacao:restantes,novas_formalizacoes_rodada:done,manutencoes_provisorias:por_decisao.MANTER_PROVISORIAMENTE||0,preservacoes_tecnicas:por_decisao.PRESERVAR_TECNICO||0,pendencias:Object.entries(por_decisao).reduce((s,[k,v])=>s+(k.startsWith('PENDENCIA')?v:0),0),propostas_nao_liberadas:0,aprovacoes_definitivas_rodada:0,estado_rodada:closed?'CONCLUIDA_DOCUMENTALMENTE':'PARCIAL',restantes_nos_bancos_priorizados:delta,triagem_nao_formalizada:delta,meta_minima_restante:delta,meta_formalizacoes:q.total};
 q.concluidos=done;
 idx.checkpoint=cp;

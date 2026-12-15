@@ -1,0 +1,2968 @@
+{
+  "schema": 1,
+  "tarefa_id": "R076-M06",
+  "agente": "/root/auditoria_m",
+  "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/61/0/0",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "72c58cd5c74077c38374c667dfa39fd590f44572be99066668c2527becef38c4",
+      "sha256_alvo_utf8": "656e80f35c73d46c22c560530298f29f06a05b5beb68db2276235ad585df6f66",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 0",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "A saudação chama o jogador por TRNAME e agradece a Lílian por trazê-lo. Ele e ela são as alternativas completas do GENDBR português.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6442",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/0",
+        "sha256_original_utf8": "72c58cd5c74077c38374c667dfa39fd590f44572be99066668c2527becef38c4",
+        "sha256_alvo_utf8": "656e80f35c73d46c22c560530298f29f06a05b5beb68db2276235ad585df6f66",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 37,
+            "code": 4352,
+            "selector": 0,
+            "lengths": [
+              2,
+              2
+            ],
+            "alternatives": [
+              "im",
+              "er"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 29,
+            "code": 4352,
+            "selector": 0,
+            "lengths": [
+              3,
+              3
+            ],
+            "alternatives": [
+              "ele",
+              "ela"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/1",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0ebd028f089613a2ca54d6f7f1b0d0b6b97420e1f9dda17b6398695d6e38dd00",
+      "sha256_alvo_utf8": "a60cd75167cf24f8232db45de2c2ac98fa398a9726fb48ca9b3a1fab91a373b9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 1",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Lílian se dispõe a ajudar e lembra sua condição de assistente, em pergunta que busca confirmação e conserva o comando de sua fala.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/0",
+        "story_text/61/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6443",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/1",
+        "sha256_original_utf8": "0ebd028f089613a2ca54d6f7f1b0d0b6b97420e1f9dda17b6398695d6e38dd00",
+        "sha256_alvo_utf8": "a60cd75167cf24f8232db45de2c2ac98fa398a9726fb48ca9b3a1fab91a373b9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/2",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a7738978cc60ce335c50ef45fe85a1bcc1759b1261f390ee4b495fe75e71479c",
+      "sha256_alvo_utf8": "7757da76fccb9eb14d6ede52bf7374a1e84f047f258f7874bb0c4211581910fb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 2",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "O entusiasmo com os golpes de Rockruff precede o avanço da pesquisa. O pedido informal de emprestar a Pokédex mantém o nome do jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/1",
+        "story_text/61/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6444",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/2",
+        "sha256_original_utf8": "a7738978cc60ce335c50ef45fe85a1bcc1759b1261f390ee4b495fe75e71479c",
+        "sha256_alvo_utf8": "7757da76fccb9eb14d6ede52bf7374a1e84f047f258f7874bb0c4211581910fb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/3",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "18413872b789b445e7f1cd22a961decc108a5f68740f1e1e8a35bb81149a941e",
+      "sha256_alvo_utf8": "3668ed63fa0ce1471905c058608a9a80e57ee179cc16547b3348d8a43a3944b5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 3",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "A pergunta pede a impressão do jogador sobre o local, e Nada mal, né preserva o convite informal à concordância na segunda linha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/2",
+        "story_text/61/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6445",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/3",
+        "sha256_original_utf8": "18413872b789b445e7f1cd22a961decc108a5f68740f1e1e8a35bb81149a941e",
+        "sha256_alvo_utf8": "3668ed63fa0ce1471905c058608a9a80e57ee179cc16547b3348d8a43a3944b5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/4",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "64f6acb5937c6ab6a37d458bf5ddbfdf50eac72dc78b6977f63549380013b55d",
+      "sha256_alvo_utf8": "65701dd782afca674a380feb855f81a8d6d81705a5ced928cf767887cd4a7de2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 4",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "O professor separa o motivo da visita da avaliação do lugar. Finalmente chegou introduz o objeto que desperta a dúvida de Lílian em 5.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/3",
+        "story_text/61/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6446",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/4",
+        "sha256_original_utf8": "64f6acb5937c6ab6a37d458bf5ddbfdf50eac72dc78b6977f63549380013b55d",
+        "sha256_alvo_utf8": "65701dd782afca674a380feb855f81a8d6d81705a5ced928cf767887cd4a7de2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/5",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2a25c93422c5430ee1e60a6172f749b8c23ccaf240a90125ec45e08b7883cf24",
+      "sha256_alvo_utf8": "469806d32522fcafeb20d923325ddbe6bf8b20dd41b369b391e9d6a4fba43eac",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 5",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "O que chegou explicita a pergunta curta sobre o referente de It, motivada pela chegada anunciada em 4, sem antecipar a identidade do objeto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/4",
+        "story_text/61/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6447",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/5",
+        "sha256_original_utf8": "2a25c93422c5430ee1e60a6172f749b8c23ccaf240a90125ec45e08b7883cf24",
+        "sha256_alvo_utf8": "469806d32522fcafeb20d923325ddbe6bf8b20dd41b369b391e9d6a4fba43eac",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/6",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "851bb77c9d14346743dd160439d99976034e26fd6a8a979e2b32475c6121d80b",
+      "sha256_alvo_utf8": "380517992c3c5aa1c7700fc6a530aafd18367936a25febf0f4bb242f4f4808c5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 6",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "O professor interpela Lílian e pede participação na explicação. Falar sozinho mantém a queixa informal de ter de dizer tudo por conta própria.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/5",
+        "story_text/61/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6448",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/6",
+        "sha256_original_utf8": "851bb77c9d14346743dd160439d99976034e26fd6a8a979e2b32475c6121d80b",
+        "sha256_alvo_utf8": "380517992c3c5aa1c7700fc6a530aafd18367936a25febf0f4bb242f4f4808c5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/7",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fbb65e83955252ce2953e468f23a22dcb99c10fdaed2a06fff3c85f28982e9b4",
+      "sha256_alvo_utf8": "5df4c5505c2f40a4de0c11ff88e04c55705f7170e5a6e9b5534c3ddfa0c5ad3d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 7",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Rotom é identificado como um Pokémon dentro da Pokédex. A inversão de posição do nome conserva a informação e a suspensão por reticências.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/6",
+        "story_text/61/0/8",
+        "game_text/55/0/479"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6449",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/7",
+        "sha256_original_utf8": "fbb65e83955252ce2953e468f23a22dcb99c10fdaed2a06fff3c85f28982e9b4",
+        "sha256_alvo_utf8": "5df4c5505c2f40a4de0c11ff88e04c55705f7170e5a6e9b5534c3ddfa0c5ad3d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/8",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9eb8cd756595cf24e67f7f24fe58246e94fad2f10e6a957b65e61995c883a71e",
+      "sha256_alvo_utf8": "c3acec5c8e4d86156be8582f5131c6fdedd5f38a838e4727f47667aa4a403f7e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 8",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Sério funciona como resposta de surpresa à revelação de Rotom, em contraste com a pergunta sobre o próprio nome na opção seguinte.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/7",
+        "story_text/61/0/9",
+        "story_text/127/0/2"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/127/0/2"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6450",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/8",
+        "sha256_original_utf8": "9eb8cd756595cf24e67f7f24fe58246e94fad2f10e6a957b65e61995c883a71e",
+        "sha256_alvo_utf8": "c3acec5c8e4d86156be8582f5131c6fdedd5f38a838e4727f47667aa4a403f7e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/9",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "446e9fddbf689220d2f6554cd4f6d5d551e4d2b7c2d7d5867ce57c1546284972",
+      "sha256_alvo_utf8": "446e9fddbf689220d2f6554cd4f6d5d551e4d2b7c2d7d5867ce57c1546284972",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 9",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Rotom seguido de interrogação repete o nome apresentado em 7, permitindo pedir esclarecimento sobre a espécie sem outra informação acrescentada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/8",
+        "story_text/61/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6451",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/9",
+        "sha256_original_utf8": "446e9fddbf689220d2f6554cd4f6d5d551e4d2b7c2d7d5867ce57c1546284972",
+        "sha256_alvo_utf8": "446e9fddbf689220d2f6554cd4f6d5d551e4d2b7c2d7d5867ce57c1546284972",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/10",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1794896673c7728e791bc31b631a0ccace59bf9a2f47ef64001dd817e55dbd98",
+      "sha256_alvo_utf8": "6a87f79e67c215c744a940ba5f2ea8981770fad15b1bf1ffa97426d9e516e8ba",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 10",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Lílian descreve o corpo como algo parecido com eletricidade, sem afirmar composição exata, e mantém a capacidade de morar em máquinas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/9",
+        "story_text/61/0/11",
+        "game_text/55/0/479"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6452",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/10",
+        "sha256_original_utf8": "1794896673c7728e791bc31b631a0ccace59bf9a2f47ef64001dd817e55dbd98",
+        "sha256_alvo_utf8": "6a87f79e67c215c744a940ba5f2ea8981770fad15b1bf1ffa97426d9e516e8ba",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/11",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "999e3ab5ca463611d0070e83ec87facdf3af0d157b97952d70ec38ac70d66edc",
+      "sha256_alvo_utf8": "48159fb7d1b10f09fc77ac949593e2977c73d1ebc7603eb98e39d9e1699c7d77",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 11",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "O professor retoma a capacidade de Rotom como habilidade incrível e deixa a frase suspensa para explicar seu aproveitamento no dispositivo em 12.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/10",
+        "story_text/61/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6453",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/11",
+        "sha256_original_utf8": "999e3ab5ca463611d0070e83ec87facdf3af0d157b97952d70ec38ac70d66edc",
+        "sha256_alvo_utf8": "48159fb7d1b10f09fc77ac949593e2977c73d1ebc7603eb98e39d9e1699c7d77",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/12",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b508d828ed768bbe4113be075a69e2e1591d2bbd2f1baf943bc55bb630684f3e",
+      "sha256_alvo_utf8": "fd7bf8cb5ec93af56122828781262887285e669be97620b83b0e22b8d66494ff",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 12",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "A nova geração de Pokédex só se completa quando Rotom entra no corpo feito para ele. A condição e o retorno antes do corpo são preservados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/11",
+        "story_text/61/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6454",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/12",
+        "sha256_original_utf8": "b508d828ed768bbe4113be075a69e2e1591d2bbd2f1baf943bc55bb630684f3e",
+        "sha256_alvo_utf8": "fd7bf8cb5ec93af56122828781262887285e669be97620b83b0e22b8d66494ff",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/13",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "52560c8223be670f506e019747f3ec90d28322f4ff501d63a346f4440671ff7a",
+      "sha256_alvo_utf8": "a36d34097b5d3a3659bc2f35524226f6e0d8e895264db27f09dc9d10f203360a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 13",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "A comunicação entre pessoas e Pokémon é apresentada como novidade, e o comentário sobre poucas unidades no mundo conserva a restrição temporal.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/12",
+        "story_text/61/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6455",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/13",
+        "sha256_original_utf8": "52560c8223be670f506e019747f3ec90d28322f4ff501d63a346f4440671ff7a",
+        "sha256_alvo_utf8": "a36d34097b5d3a3659bc2f35524226f6e0d8e895264db27f09dc9d10f203360a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/14",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7e2d303590963099bc4681320dc7a617bf43ed09159c3d2e01a3e9ea3100ec0d",
+      "sha256_alvo_utf8": "1b6a580542a7f9738b15e584201d4c9b5633c0a002a12e0487a41c8b73043261",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 14",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "As peças recém-chegadas permitem melhorar a Pokédex. A construção condicional e as reticências mantêm a preparação para a intervenção de Rotom.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/13",
+        "story_text/61/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6456",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/14",
+        "sha256_original_utf8": "7e2d303590963099bc4681320dc7a617bf43ed09159c3d2e01a3e9ea3100ec0d",
+        "sha256_alvo_utf8": "1b6a580542a7f9738b15e584201d4c9b5633c0a002a12e0487a41c8b73043261",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/15",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2322cd1c7d724d1a30a843bc551a654e9a5f814fca385e5abcb43746292f147b",
+      "sha256_alvo_utf8": "2322cd1c7d724d1a30a843bc551a654e9a5f814fca385e5abcb43746292f147b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 15",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "A descarga vocal Kzzzt permanece idêntica ao original, com sua exclamação; a leitura contextual a associa à aparição de Rotom entre 14 e 16.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/14",
+        "story_text/61/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6457",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/15",
+        "sha256_original_utf8": "2322cd1c7d724d1a30a843bc551a654e9a5f814fca385e5abcb43746292f147b",
+        "sha256_alvo_utf8": "2322cd1c7d724d1a30a843bc551a654e9a5f814fca385e5abcb43746292f147b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/16",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3a153683e447e6d056a16d80d5d360bd44f9d4c957562aa3f5462101e5ae76de",
+      "sha256_alvo_utf8": "134fb127271d174add10e8ac1e42ed990af66057b7011b62d0b69195aaf0a7fd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 16",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Foi mal traduz o pedido informal de desculpas dirigido a Rotom, e a pergunta sobre surpresa explica a reação elétrica da fala anterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/15",
+        "story_text/61/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6458",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/16",
+        "sha256_original_utf8": "3a153683e447e6d056a16d80d5d360bd44f9d4c957562aa3f5462101e5ae76de",
+        "sha256_alvo_utf8": "134fb127271d174add10e8ac1e42ed990af66057b7011b62d0b69195aaf0a7fd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/17",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0b3994d3f2f41bf2e7295b2e74abd9022f94665cc8dae123f98d20dd8ca066ed",
+      "sha256_alvo_utf8": "0b3994d3f2f41bf2e7295b2e74abd9022f94665cc8dae123f98d20dd8ca066ed",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 17",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Zzzt conserva a pergunta vocal de Rotom, distinta da exclamação de 15, sem converter o som em fala humana ou alterar a pontuação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/16",
+        "story_text/61/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6459",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/17",
+        "sha256_original_utf8": "0b3994d3f2f41bf2e7295b2e74abd9022f94665cc8dae123f98d20dd8ca066ed",
+        "sha256_alvo_utf8": "0b3994d3f2f41bf2e7295b2e74abd9022f94665cc8dae123f98d20dd8ca066ed",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/18",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3d434b6706ac579b44fa857dcd688f17bebb4a0be60458e8e34ffd2f6c0a44da",
+      "sha256_alvo_utf8": "44b6e5ac0f02cf6ba670a3119197320bc725df158debeff4e31517f70233c9f3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 18",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Mão Amiga reproduz o jogo de palavras com Helping Hand e coincide com o golpe 113/270. O nome do jogador passa à linha seguinte, preservando o pedido.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/17",
+        "story_text/61/0/19",
+        "game_text/113/0/270"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6460",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/18",
+        "sha256_original_utf8": "3d434b6706ac579b44fa857dcd688f17bebb4a0be60458e8e34ffd2f6c0a44da",
+        "sha256_alvo_utf8": "44b6e5ac0f02cf6ba670a3119197320bc725df158debeff4e31517f70233c9f3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/19",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f8a724f2079e5f6498c737761d1a5e61d33029873fca9b2b5cdcb60fc1b07062",
+      "sha256_alvo_utf8": "f8a724f2079e5f6498c737761d1a5e61d33029873fca9b2b5cdcb60fc1b07062",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 19",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Kzzzttt mantém a descarga vocal alongada e as duas exclamações, sinalizando resposta entusiasmada ao convite do professor em 18.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/18",
+        "story_text/61/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6461",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/19",
+        "sha256_original_utf8": "f8a724f2079e5f6498c737761d1a5e61d33029873fca9b2b5cdcb60fc1b07062",
+        "sha256_alvo_utf8": "f8a724f2079e5f6498c737761d1a5e61d33029873fca9b2b5cdcb60fc1b07062",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/20",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "03eb678a5f6ce134786f210022e4eaa8c44193153f2c71191bee031d00ef64eb",
+      "sha256_alvo_utf8": "e65947212b255c452ce4752271354f91cdaf2dd1cb6e1d4a58dcafb1ee4bedd4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 20",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "O professor informa que Rotom pode falar com o jogador e interpreta sua reação como simpatia. Foi com a sua cara conserva esse juízo coloquial.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6462",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/20",
+        "sha256_original_utf8": "03eb678a5f6ce134786f210022e4eaa8c44193153f2c71191bee031d00ef64eb",
+        "sha256_alvo_utf8": "e65947212b255c452ce4752271354f91cdaf2dd1cb6e1d4a58dcafb1ee4bedd4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/22",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 22,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c81df3e3e378f582f5fef11edf0a9dd83285ee6b078afc3cc95a41d8cbb04715",
+      "sha256_alvo_utf8": "d605df822d3b003cfafb8964664d1bde7b1f502caf5136bad3bfb1287d286703",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 22",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Lílian pergunta pela utilidade concreta do recurso. Exatamente mantém a exigência de uma explicação prática para além do entusiasmo de 20.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6463",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/22",
+        "sha256_original_utf8": "c81df3e3e378f582f5fef11edf0a9dd83285ee6b078afc3cc95a41d8cbb04715",
+        "sha256_alvo_utf8": "d605df822d3b003cfafb8964664d1bde7b1f502caf5136bad3bfb1287d286703",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/23",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 23,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2d8322cd540481d9f581d3db78a2280fdad6efcf314f7c5247c00f7e7cf23e8e",
+      "sha256_alvo_utf8": "57627e57bf25301e54b41e5b95a9c5a19971b9e35e1be1d67afc3634bf5b8a05",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 23",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "A chegada recente a Alola motiva a entrega da Rotom Dex para orientação. Os dois pronomes usam GENDBR, mas a primeira página perdeu uma quebra.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/22",
+        "story_text/61/0/24"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6464",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/23",
+        "sha256_original_utf8": "2d8322cd540481d9f581d3db78a2280fdad6efcf314f7c5247c00f7e7cf23e8e",
+        "sha256_alvo_utf8": "57627e57bf25301e54b41e5b95a9c5a19971b9e35e1be1d67afc3634bf5b8a05",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 70,
+            "code": 4352,
+            "selector": 0,
+            "lengths": [
+              2,
+              2
+            ],
+            "alternatives": [
+              "im",
+              "er"
+            ]
+          },
+          {
+            "offset": 112,
+            "code": 4352,
+            "selector": 0,
+            "lengths": [
+              2,
+              2
+            ],
+            "alternatives": [
+              "im",
+              "er"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 78,
+            "code": 4352,
+            "selector": 0,
+            "lengths": [
+              3,
+              3
+            ],
+            "alternatives": [
+              "ele",
+              "ela"
+            ]
+          },
+          {
+            "offset": 97,
+            "code": 4352,
+            "selector": 0,
+            "lengths": [
+              3,
+              3
+            ],
+            "alternatives": [
+              "ele",
+              "ela"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 2,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir visualmente a alteração de quebras no jogo."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/24",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 24,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9ac90c1ed977d582831093e05d16ab6206b7b68024e0756f32517da266331ebe",
+      "sha256_alvo_utf8": "8e101fd0e4508e49eb64a6e5b254df7490062765ecb367ae21046ede083978f2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 24",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Agradeço muito oferece uma resposta breve de gratidão à entrega da Pokédex, sem marca de gênero e sem pontuação inexistente no original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/23",
+        "story_text/61/0/25"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6465",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/24",
+        "sha256_original_utf8": "9ac90c1ed977d582831093e05d16ab6206b7b68024e0756f32517da266331ebe",
+        "sha256_alvo_utf8": "8e101fd0e4508e49eb64a6e5b254df7490062765ecb367ae21046ede083978f2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/25",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 25,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "13744c5e9ae1fb2a5cbc259ac9dfe10cf45d06639fee5ad3c9bd364831690ff2",
+      "sha256_alvo_utf8": "65b8137889ceda9bd55d2260640ae3c5bed139c88beea0ceebdabdf5c7d4473d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 25",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Prazer, Rotom adapta a saudação de apresentação como alternativa à gratidão de 24 e mantém o destinatário expresso e a exclamação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/24",
+        "story_text/61/0/26"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6466",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/25",
+        "sha256_original_utf8": "13744c5e9ae1fb2a5cbc259ac9dfe10cf45d06639fee5ad3c9bd364831690ff2",
+        "sha256_alvo_utf8": "65b8137889ceda9bd55d2260640ae3c5bed139c88beea0ceebdabdf5c7d4473d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/26",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 26,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f3db07349f2e420efe937f4e6821aea2dc0e859674b661001294f51a74bdb357",
+      "sha256_alvo_utf8": "a47d58644b4a77d050c40495dd02d459949584df6e1d99f2b76b2887e7b53a28",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 26",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Olhar o Rotom mostra o destino e tocar permite consultar o mapa. Mapa da Região continua destacado entre os mesmos comandos COLOR de abertura e fechamento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/25",
+        "story_text/61/0/27"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6467",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/26",
+        "sha256_original_utf8": "f3db07349f2e420efe937f4e6821aea2dc0e859674b661001294f51a74bdb357",
+        "sha256_alvo_utf8": "a47d58644b4a77d050c40495dd02d459949584df6e1d99f2b76b2887e7b53a28",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/27",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 27,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bac1510628f57640208815c7c884a475ec9ca210accb0569d9841f486cca4b23",
+      "sha256_alvo_utf8": "bac1510628f57640208815c7c884a475ec9ca210accb0569d9841f486cca4b23",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 27",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "A saudação silabada A-lo-la permanece idêntica, com o comando de fala 0007 que distingue a entrada do novo interlocutor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/26",
+        "story_text/61/0/28",
+        "story_text/356/0/1"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/356/0/1"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6468",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/27",
+        "sha256_original_utf8": "bac1510628f57640208815c7c884a475ec9ca210accb0569d9841f486cca4b23",
+        "sha256_alvo_utf8": "bac1510628f57640208815c7c884a475ec9ca210accb0569d9841f486cca4b23",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/28",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 28,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cc1fbac3ea08e5b814be48245494f71d40ee38a618fc89e014ded12808c71c96",
+      "sha256_alvo_utf8": "285badd3d09c80b1d93cea6019b07ba9fba9de7b21e7192d7ce23c6994468ab0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 28",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "A brisa do mar personificada canta e conduz o falante ao grupo. Vocês explicita o destinatário coletivo presente na conversa do laboratório.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/27",
+        "story_text/61/0/29"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6469",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/28",
+        "sha256_original_utf8": "cc1fbac3ea08e5b814be48245494f71d40ee38a618fc89e014ded12808c71c96",
+        "sha256_alvo_utf8": "285badd3d09c80b1d93cea6019b07ba9fba9de7b21e7192d7ce23c6994468ab0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/29",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 29,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c9b55550c268a4e18694af0d3e620ed870262e9e168a8206bcf3f3384c90b9b0",
+      "sha256_alvo_utf8": "32fb23486aee4d30b49c303b5455e2e9d30a24d8742f9de2337093081ac6e307",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 29",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Uau-au-au recria a exclamação prolongada de espanto e mantém a segmentação por hífens, preparando a reação ao espaço superior em 30.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/28",
+        "story_text/61/0/30"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6470",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/29",
+        "sha256_original_utf8": "c9b55550c268a4e18694af0d3e620ed870262e9e168a8206bcf3f3384c90b9b0",
+        "sha256_alvo_utf8": "32fb23486aee4d30b49c303b5455e2e9d30a24d8742f9de2337093081ac6e307",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/30",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 30,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "63c58d09db7df175842636a441045439a95326daf2835f68321a89d9d1151d6b",
+      "sha256_alvo_utf8": "60d6fafd773ba4cecb1341e9c7dea9a09a8bfec82f277fce51cbfa76223240bd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 30",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "A pergunta de surpresa identifica o sótão e é seguida de entusiasmo. O referente se mantém nas explicações de privacidade e hospedagem em 31 e 33.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/29",
+        "story_text/61/0/31"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6471",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/30",
+        "sha256_original_utf8": "63c58d09db7df175842636a441045439a95326daf2835f68321a89d9d1151d6b",
+        "sha256_alvo_utf8": "60d6fafd773ba4cecb1341e9c7dea9a09a8bfec82f277fce51cbfa76223240bd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/31",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 31,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d50670e2badb66e052382eb8637d18c90fd6ae7ebb1f92a55e1d614694d2116a",
+      "sha256_alvo_utf8": "c5bc717e1eee8c5a1dfdda0e4f21b10f59b24320e6a0ab5af2d71ba0faefaa54",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 31",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "Lílian insiste no caráter particular do espaço e agradece a gentileza do professor em deixá-la ficar ali. As reticências mantêm a hesitação final.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/30",
+        "story_text/61/0/32"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6472",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/31",
+        "sha256_original_utf8": "d50670e2badb66e052382eb8637d18c90fd6ae7ebb1f92a55e1d614694d2116a",
+        "sha256_alvo_utf8": "c5bc717e1eee8c5a1dfdda0e4f21b10f59b24320e6a0ab5af2d71ba0faefaa54",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/32",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 32,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "51bf74b7e1dd64c5c04df29a9203bdf80d2dc8d160bcb62ad628dd97f616bcfe",
+      "sha256_alvo_utf8": "e9350584ea01a78e8fcae2beaeca72acc0fe50a0020a813532001f9e0bb7b408",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 32",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "A máxima pede ajuda a pessoas ou Pokémon que precisem e busca concordância do jogador e de Hau, conservando TRNAME e o retorno antes dos vocativos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/31",
+        "story_text/61/0/33"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6473",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/32",
+        "sha256_original_utf8": "51bf74b7e1dd64c5c04df29a9203bdf80d2dc8d160bcb62ad628dd97f616bcfe",
+        "sha256_alvo_utf8": "e9350584ea01a78e8fcae2beaeca72acc0fe50a0020a813532001f9e0bb7b408",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/61/0/33",
+      "categoria": "story_text",
+      "banco": 61,
+      "subindice": 0,
+      "id": 33,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2976229828603fd0422b095de3ee57be4bcd671a25e824600b9c3bf4d9e69984",
+      "sha256_alvo_utf8": "85235fbfaa6780251a044e511f2c206114fa9fa6239f6a8bd1c93c3bf648a928",
+      "sha256_proposta_utf8": null,
+      "commit_base": "37ab50ab945e24a1ed772e53bcc8e948398f73b1",
+      "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9",
+      "conceito": "Apresentação da Rotom Dex e acolhida no laboratório · 33",
+      "contexto": "Conversa de Kukui, Lílian, jogador, Rotom e chegada de Hau; banco 61, com identidade de falante marcada por 0114 quando presente.",
+      "justificativa": "O professor liga a hospedagem de Lílian no sótão ao princípio de ajudar exposto em 32. Estou deixando mantém a decisão em vigor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0061_00.json",
+          "blob_sha": "5d7c1bcf4cf1e3e31bd2c1476b9a3e62959591f9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/61/0/32"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6474",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/61/0/33",
+        "sha256_original_utf8": "2976229828603fd0422b095de3ee57be4bcd671a25e824600b9c3bf4d9e69984",
+        "sha256_alvo_utf8": "85235fbfaa6780251a044e511f2c206114fa9fa6239f6a8bd1c93c3bf648a928",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 76,
+      "tarefa_id": "R076-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

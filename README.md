@@ -13,7 +13,7 @@
 
 <div align="center">
 
-![BLUE — Etapas do projeto e datas dos marcos](assets/blue-r74-37781.svg)
+![BLUE — Etapas do projeto e datas dos marcos](assets/blue-r76-39597.svg)
 
 </div>
 
@@ -29,13 +29,13 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 <div align="center">
 
-![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso-r74-37781.svg)
+![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso-r76-39597.svg)
 
 </div>
 
 <!-- PROGRESSO:START -->
 
-**Última atualização: 14/12/2026 · rodada 74.**
+**Última atualização: 15/12/2026 · rodada 76.**
 
 <!-- PROGRESSO:END -->
 
@@ -51,17 +51,19 @@ Esse é meu presentinho de Natal para a comunidade brasileira. Não precisa espe
 
 <div align="center">
 
-![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial-r74-37781.svg)
+![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial-r76-39597.svg)
 
-[Visualizar gráfico atualizado](assets/evolucao-editorial-r74-37781.svg)
+[Visualizar gráfico atualizado](assets/evolucao-editorial-r76-39597.svg)
 
 </div>
 
 **Descrições de golpes: 720/720 registros documentados (100%).** Banco 112 integralmente coberto; aprovação final e testes em jogo ainda pendentes.
 
-Os gráficos acompanham a cobertura documentada por endereço e a evolução acumulada de cada rodada. Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. A rodada 70 consolidou o índice sem novos endereços; as rodadas 71 e 72 acrescentaram 317 e 1.500 endereços únicos, respectivamente. A rodada 72 foi encerrada documentalmente com 1.500 validações pelo codec, sem falhas de parsing ou incompatibilidade de comandos, e 73 diferenças de quebra de linha a conferir visualmente. Permanecem 624 pendências editoriais e duas propostas não liberadas nessa rodada. Não houve nova reconstrução GARC nem teste em jogo neste ciclo.
+Os gráficos refletem os **endereços únicos documentados**, incluindo decisões provisórias, pendências e preservações técnicas. Cobertura documental não é aprovação final da tradução.
 
-**Rodadas 73 e 74 concluídas documentalmente:** foram consolidados 3.000 novos endereços únicos (1.500 em cada rodada), com 437 e 495 segundas leituras, respectivamente. A rodada 73 registrou 158 pendências e 55 diferenças de quebra de linha; a rodada 74 registrou 77 pendências e 18 diferenças de quebra de linha. Ambas passaram pela validação textual de 1.500 registros sem falhas de parsing. A cobertura acumulada chegou a 37.781 de 44.042 endereços (85,78%), restando 6.261 sem decisão documentada. Não houve aprovação definitiva, implementação de correções ou novos testes em jogo nessas rodadas. As barras por frente incluem entradas técnicas e pendências, não aprovação definitiva.
+**Rodadas 73, 74 e 75 concluídas documentalmente:** cada uma acrescentou 1.500 registros. A rodada 75 fechou com 547 segundas leituras e 39 diferenças de quebra de linha sinalizadas para conferência.
+
+**Rodada 76 em andamento:** 316 novos registros consolidados, 56 segundas leituras e 25 pendências editoriais registradas até 15/12/2026. O checkpoint totaliza **39.597/44.042 registros (89,91%)**, com **4.445 ainda sem formalização**. Existem também 1.199 pareceres produzidos na rodada 76, mas os não consolidados **não entram no percentual**. Não foram registradas aprovações definitivas, implementação das correções ou novos testes em jogo nessa rodada.
 
 A pesquisa contextual e a revisão linguística são realizadas em conjunto, com verificações específicas das mecânicas de Pokémon Sun e da terminologia brasileira. As correções ainda precisam ser consolidadas, implementadas e testadas no jogo antes da próxima distribuição.
 

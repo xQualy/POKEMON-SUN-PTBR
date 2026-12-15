@@ -27,14 +27,14 @@ A tradução inicial atingiu 100% dos registros traduzíveis (32.780/32.780), de
 
 <!-- PROGRESSO:START -->
 
-Atualização: **14/12/2026 · rodada 74**.
+Atualização: **15/12/2026 · rodada 76**.
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão documentada | 37.781 / 44.042 | 85,78% |
-| Textos gerais | 32.678 / 33.689 | 97,00% |
-| Textos narrativos | 5.103 / 10.353 | 49,29% |
-| Registros sem decisão documentada | 6.261 | 14,22% |
+| Registros com decisão documentada | 39.597 / 44.042 | 89,91% |
+| Textos gerais | 33.689 / 33.689 | 100,00% |
+| Textos narrativos | 5.908 / 10.353 | 57,07% |
+| Registros sem decisão documentada | 4.445 | 10,09% |
 
 | Rodada | Novos endereços | Cobertura acumulada |
 |---|---:|---:|
@@ -89,14 +89,18 @@ Atualização: **14/12/2026 · rodada 74**.
 | 72 | 1.500 | 34.781 (78,97%) |
 | 73 | 1.500 | 36.281 (82,38%) |
 | 74 | 1.500 | 37.781 (85,78%) |
+| 75 | 1.500 | 39.281 (89,19%) |
+| 76 | 316 | 39.597 (89,91%) |
 
 <!-- PROGRESSO:END -->
 
 A cobertura contabiliza a união de endereços únicos por categoria, banco, subíndice e ID. Inclui decisões provisórias, pendências e preservações técnicas, não apenas textos aprovados. A rodada 25 inclui 4.911 classificações técnicas de marcadores reservados e entradas vazias. A revisão de medidas na rodada 41 preserva os valores e unidades originais; formas alternativas e diferenças de arredondamento permanecem separadas para análise. A leitura de um banco ou o confronto de nomes não equivale à aprovação integral de suas descrições. Não há percentual aferido de aprovação linguística definitiva ou teste integral da campanha.
 
-Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. O gráfico mantém a cobertura documentada constante nesse intervalo; zero novos endereços consolidados não significa ausência de trabalho. A rodada 70 consolidou o índice sem novos endereços; as rodadas 71 e 72 acrescentaram 317 e 1.500 endereços únicos, respectivamente. A rodada 72 foi encerrada documentalmente com 1.500 validações pelo codec, sem falhas de parsing ou incompatibilidade de comandos, e 73 diferenças de quebra de linha a conferir visualmente. Permanecem 624 pendências editoriais e duas propostas não liberadas nessa rodada. Não houve nova reconstrução GARC nem teste em jogo neste ciclo.
+Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas ao registro cumulativo. A série fica estável nesse intervalo; zero novos endereços formalizados não significa ausência de trabalho. A rodada 70 consolidou o índice sem acrescentar endereços únicos.
 
-**Rodadas 73 e 74 concluídas documentalmente:** foram consolidados 3.000 novos endereços únicos (1.500 em cada rodada), com 437 e 495 segundas leituras, respectivamente. A rodada 73 registrou 158 pendências e 55 diferenças de quebra de linha; a rodada 74 registrou 77 pendências e 18 diferenças de quebra de linha. Ambas passaram pela validação textual de 1.500 registros sem falhas de parsing. A cobertura acumulada chegou a 37.781 de 44.042 endereços (85,78%), restando 6.261 sem decisão documentada. Não houve aprovação definitiva, implementação de correções ou novos testes em jogo nessas rodadas. As barras por frente incluem entradas técnicas e pendências, não aprovação definitiva.
+**Rodadas 73–75:** cada rodada fechou documentalmente com 1.500 novos endereços; na rodada 75 houve 547 segundas leituras, 149 pendências e 39 diferenças de quebra de linha para conferência visual. **Rodada 76 (parcial, em 15/12/2026):** 316 novos endereços, 56 segundas leituras, 25 pendências e 5 ressalvas de quebra de linha. A fila da rodada prevê 1.500 endereços e ainda restam 1.184 para cumprir essa meta; pareceres produzidos mas não formalizados não contam na cobertura.
+
+Até este checkpoint, a revisão aprofundada documentou **39.597 de 44.042 registros (89,91%)**; faltam **4.445**. Não houve aprovação linguística definitiva, implementação cumulativa no mod ou teste em jogo neste ciclo. A validação estrutural dos textos e dos comandos não substitui testes visuais de renderização e interface.
 
 ### Marcos do projeto
 

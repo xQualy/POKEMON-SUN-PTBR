@@ -2,115 +2,36 @@
   "ultima_rodada": 75,
   "proxima_rodada": 75,
   "total": 44042,
-  "enderecos_documentados": 37923,
-  "pendentes_sem_formalizacao": 6119,
-  "novas_formalizacoes_rodada": 142,
-  "manutencoes_provisorias": 128,
-  "preservacoes_tecnicas": 0,
-  "pendencias": 14,
+  "enderecos_documentados": 38614,
+  "pendentes_sem_formalizacao": 5428,
+  "novas_formalizacoes_rodada": 833,
+  "manutencoes_provisorias": 734,
+  "preservacoes_tecnicas": 17,
+  "pendencias": 82,
   "propostas_nao_liberadas": 0,
   "aprovacoes_definitivas_rodada": 0,
   "estado_rodada": "PARCIAL",
-  "restantes_nos_bancos_priorizados": 1358,
-  "triagem_nao_formalizada": 1358,
-  "meta_minima_restante": 1358,
+  "restantes_nos_bancos_priorizados": 667,
+  "triagem_nao_formalizada": 667,
+  "meta_minima_restante": 667,
   "meta_formalizacoes": 1500,
   "commit_base": "16b7efc242c1def536f251dbd7fa3c8a19058212",
   "fila": ".editorial/filas/rodada075.json",
   "codec": ".editorial/validacoes/codec_075.json",
   "metricas": ".editorial/rodadas/075/metricas.json",
   "validacao": "node tools/editorial/consolidar_rodada.mjs 75 --check",
-  "proxima_acao": "Auditar independentemente os 12 lotes produzidos sem auditoria; depois retomar os nove lotes ainda sem produção. Preservar pendências e não alterar a tradução jogável.",
+  "proxima_acao": "Concluir as tarefas restantes na fila ativa.",
   "aguardando": [
-    "R075-R01",
-    "R075-R02",
-    "R075-R03",
     "R075-R04",
     "R075-R05",
     "R075-R06",
-    "R075-M01",
-    "R075-M02",
-    "R075-M03",
     "R075-M04",
     "R075-M05",
     "R075-M06",
     "R075-M07",
-    "R075-C01",
-    "R075-C02",
     "R075-C03",
     "R075-C04",
     "R075-C05",
-    "R075-L03",
-    "R075-L04",
     "R075-L05"
-  ],
-  "retomada_rodada_75": {
-    "ponto_interrupcao_codex": {
-      "estado": "Sessão interrompida por esgotamento de tokens, conforme informado pelo usuário.",
-      "ultimo_lote_salvo": "R075-R04",
-      "ultima_verificacao": "Confirmou cinco lotes locais completos e encontrou somente as auditorias publicadas de R075-L01 e R075-L02.",
-      "lotes_locais_completos": {
-        "R075-R04": 64,
-        "R075-M03": 65,
-        "R075-C03": 80,
-        "R075-L03": 71,
-        "R075-L04": 71
-      },
-      "auditorias_existentes": [
-        "R075-L01",
-        "R075-L02"
-      ]
-    },
-    "checkpoint_antes_da_recuperacao": {
-      "commit_base": "16b7efc242c1def536f251dbd7fa3c8a19058212",
-      "pareceres_publicados": 626,
-      "lotes_publicados": [
-        "R075-R01",
-        "R075-R02",
-        "R075-R03",
-        "R075-M01",
-        "R075-M02",
-        "R075-C01",
-        "R075-C02",
-        "R075-L01",
-        "R075-L02"
-      ]
-    },
-    "resultado_recuperacao": {
-      "lotes_recuperados": 5,
-      "pareceres_recuperados": 351,
-      "lotes_consolidados": [
-        "R075-L01",
-        "R075-L02"
-      ],
-      "pareceres_consolidados": 142,
-      "lotes_aguardando_auditoria": [
-        "R075-R01",
-        "R075-R02",
-        "R075-R03",
-        "R075-R04",
-        "R075-M01",
-        "R075-M02",
-        "R075-M03",
-        "R075-C01",
-        "R075-C02",
-        "R075-C03",
-        "R075-L03",
-        "R075-L04"
-      ],
-      "pareceres_aguardando_auditoria": 835,
-      "lotes_sem_producao": [
-        "R075-R05",
-        "R075-R06",
-        "R075-M04",
-        "R075-M05",
-        "R075-M06",
-        "R075-M07",
-        "R075-C04",
-        "R075-C05",
-        "R075-L05"
-      ],
-      "pareceres_sem_producao": 523
-    }
-  }
+  ]
 }

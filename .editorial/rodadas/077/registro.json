@@ -5,13 +5,14 @@
   "data": "2026-12-15",
   "commit_base": "233238e983a62693661177218d615bda172dce8a",
   "contagens": {
-    "formalizacoes": 227,
+    "formalizacoes": 347,
     "por_decisao": {
-      "MANTER_PROVISORIAMENTE": 212,
-      "PRESERVAR_TECNICO": 1,
-      "PENDENCIA_CONTEXTUAL": 11,
+      "MANTER_PROVISORIAMENTE": 321,
+      "PRESERVAR_TECNICO": 4,
+      "PENDENCIA_CONTEXTUAL": 15,
       "PENDENCIA_TERMINOLOGICA": 1,
-      "PENDENCIA_LINGUISTICA": 2
+      "PENDENCIA_LINGUISTICA": 2,
+      "PENDENCIA_TECNICA": 4
     },
     "por_banco": {
       "story_text/17/0": 19,
@@ -34,10 +35,25 @@
       "story_text/52/0": 14,
       "story_text/57/0": 5,
       "story_text/60/0": 10,
-      "story_text/62/0": 24
+      "story_text/62/0": 24,
+      "story_text/63/0": 1,
+      "story_text/64/0": 10,
+      "story_text/66/0": 16,
+      "story_text/67/0": 26,
+      "story_text/70/0": 4,
+      "story_text/71/0": 15,
+      "story_text/73/0": 1,
+      "story_text/76/0": 9,
+      "story_text/80/0": 4,
+      "story_text/81/0": 12,
+      "story_text/280/0": 1,
+      "story_text/281/0": 1,
+      "story_text/286/0": 1,
+      "story_text/317/0": 9,
+      "story_text/318/0": 10
     },
-    "documentados": 41008,
-    "restantes": 3034,
+    "documentados": 41128,
+    "restantes": 2914,
     "aprovacoes_definitivas": 0,
     "implementadas": 0,
     "testes_em_jogo": 0
@@ -2085,6 +2101,1086 @@
       "detalhes": ".editorial/rodadas/077/tarefas/R077-C03.json#/decisoes/33",
       "auditoria": ".editorial/rodadas/077/auditoria_R077-C03.json",
       "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/63/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A interrupção pede que o jogador espere antes de conhecer o Centro Pokémon, conservando a prioridade expressa por primeiro.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A mulher no balcão continua responsável por recuperar a saúde dos Pokémon, sem acrescentar custo ou condição ao serviço descrito.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A admiração pelo atendimento precede a aversão de Lílian ao sofrimento dos Pokémon, com a mesma pausa entre os dois comentários.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Guardar e retirar preservam as duas operações do PC, distinguindo o armazenamento de Pokémon da recuperação de saúde no balcão.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O PokéMercado oferece itens para ajudar nas provas e a recomendação mantém a hipótese pessoal de Lílian sobre visitar a loja.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/4",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ali indica a localização da cafeteria de forma breve, sem antecipar a preferência de bebida apresentada na fala seguinte.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O relaxamento ocasional inclui um copo de Leite Moomoo gelado, mantendo a temperatura e o caráter pessoal da preferência.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A seleção diferente de bebidas é informação atribuída ao guia e apresentada com parece. A pergunta final mantém a curiosidade sobre a escolha.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O relato conserva guloseimas e dicas aos participantes das provas. Ouvi dizer mantém a atribuição indireta, sem confirmar externamente a venda mencionada.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/8",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Pew conserva a vocalização breve e exclamativa, sem atribuir palavras humanas ou espécie não explicitada ao chamado.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/9",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A Escola de Treinadores é o próximo destino, mas cuidar dos Pokémon continua prioritário se o jogador julgar necessária a ajuda.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Kukui chama o jogador por TRNAME e supõe ter passado pelo grupo sem percebê-lo. Devo ter preserva a natureza inferida do encontro anterior.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "As boas-vindas apresentam a escola como lugar para aprender a ser Treinador Pokémon, mantendo a função educativa da instituição.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/4",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A professora identifica a criança por referência ao relato de Kukui. Desta criança mantém a pergunta sem fixar o gênero do jogador.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Não dê moleza adapta a exigência de um treinamento rigoroso. GENDBR separa ele e ela, enquanto professora identifica a destinatária do pedido.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Quatro Treinadores mantém a quantidade e a exclamação que introduzem o objetivo da atividade, sem acrescentar condições de vitória.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O desafio exige vencer quatro Treinadores na escola. A repetição de experiência liga o fortalecimento da equipe à entrega anunciada no fim.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/8",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O Compart. Exp. precisa estar ligado e permite Pontos de Exp. para toda a equipe. O texto não especifica proporções nem amplia a condição do original.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/9",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Os participantes podem estar dentro ou fora da escola. A alternativa espacial permanece sem sugerir uma ordem obrigatória de busca.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/10",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A visita às salas é recomendada pelo aprendizado esperado, com certeza preservando a confiança da afirmação sobre aprender bastante.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/13",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Vamos começar a aula conserva o convite coletivo para iniciar a atividade, mantendo a transição depois das instruções e recomendações.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/14",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A aparência pouco intimidadora contrasta com o treinamento eficaz da professora. O aluno Capitão continua como exemplo concreto de seu trabalho.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/15",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A dica relaciona enfrentar uma espécie à visualização dos tipos de golpes mais eficazes na próxima batalha, sem acrescentar números de dano.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/16",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A variedade de encontros na grama alta reforça a dica de reconhecer espécies. O entusiasmo final recomenda batalhar com frequência.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/17",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O sofrimento dos Pokémon provoca aperto no coração em Lílian, que oferece recuperar a saúde da equipe sempre que o jogador falar com ela.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/18",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "O nome por PKNAME identifica o Pokémon que desperta compaixão. A tradução acrescenta uma quebra à oferta de cuidado e precisa de teste visual. Cuide disso pode retomar a situação em vez do Pokémon, tornando menos direto o objeto do cuidado.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/19",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A recomendação de não exigir demais dos Pokémon mantém as reticências e a hesitação de Lílian ao suavizar o pedido com se não se importar.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/26",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ei substitui a interjeição Boy sem marcar gênero do jogador. A reclamação continua dirigida à proximidade física excessiva.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/27",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A proximidade desperta vontade de batalhar e as perguntas repetidas mantêm a provocação insistente, distinguindo desafio de conversa casual.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/28",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A pergunta de confirmação lembra a obrigação de vencer os estudantes como lição. Ou algo assim conserva a imprecisão do relato ouvido.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/29",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Bem de pertinho preserva o jogo com proximidade física e combate direto, com reticências preparando a revelação do estilo de luta.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/30",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/4",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O elogio ao jeito de batalhar mantém a pausa de avaliação e a pergunta final de aproximação, em contraste com a provocação inicial.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/31",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A nova reação à proximidade continua associada à vontade de batalhar, preservando o tom animado em duas exclamações.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/32",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/6",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "O jogo entre aproximação afetiva e distância para desafiar permanece, mas a primeira passagem foi condensada em uma linha e requer conferência visual.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/33",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A oferta de cura antecede a expressão de empatia, invertendo a ordem da fala 66/17 sem perder a disponibilidade de ajuda à equipe.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/34",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/8",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "Esta repetição da oferta de cuidar do Pokémon nomeado mantém a compaixão, mas também a quebra acrescentada em relação à linha única inglesa. Cuide disso pode retomar a situação em vez do Pokémon, tornando menos direto o objeto do cuidado.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/35",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/9",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A repetição da advertência de Lílian conserva a suavização final e as pausas hesitantes, sem converter o pedido em proibição categórica.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/36",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/10",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O estudante promete ensinar as táticas da escola por meio de uma vitória sobre o jogador, mantendo a bravata e a pausa antes da conclusão.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/37",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/11",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Envenenamento reduz PS gradualmente e paralisia pode impedir ataques. O modal pode evita transformar o impedimento eventual em certeza.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/38",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/12",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A espera decorre da ordem da professora e a lição importante é condicionada à vitória sobre os Pokémon do estudante, mantendo as duas partes.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/39",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/13",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "O efeito dos atributos sobre dano causado e recebido permanece. Campeão dirigido ao jogador sem seletor exige conferir o tratamento da protagonista.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/40",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/14",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A alegação de ser o mais forte fundamenta a exigência de vencer os demais antes do desafio, preservando o bloqueio narrativo do confronto.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/41",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/15",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O desejo de ser o mais forte é justificado pelo prestígio da força. Ué mantém o tom de resposta óbvia e impaciente do estudante.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/42",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/16",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A derrota frustra a tentativa de parecer legal e leva à alternativa de ser bonito. A flexão descreve o próprio estudante, não o jogador.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/43",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/17",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O estudante admite a derrota e entrega uma Máquina Técnica como recompensa. A progressão entre concessão, reconhecimento e presente é preservada.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/44",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/18",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "As MTs ensinam golpes compatíveis e podem ser reutilizadas sem consumo. O alvo conserva a limitação de aprendizado e a explicação em duas partes.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/45",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/19",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Lílian reconhece o sinal da escola em uma frase breve. O comando 0114 continua identificando a fala, sem acrescentar instrução ao jogador.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/46",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/20",
+      "decisao": "PENDENCIA_TECNICA",
+      "justificativa": "O anúncio chama TRNAME duas vezes ao segundo piso, mas a repetição final ganhou uma quebra. Sala dos professores explicita office e requer contexto do local.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/47",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/21",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A pergunta sobre o que o jogador aprontou mantém o espanto pela chamada precoce. Sala dos professores retoma a destinação do anúncio anterior.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/48",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/22",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Nada responde de forma enfática à suspeita de ter aprontado algo, preservando a brevidade e a exclamação da alternativa.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-M03.json#/decisoes/49",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-M03.json",
+      "auditor": "/root/auditoria_c",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/23",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Bem com reticências mantém a resposta hesitante à suspeita de ter aprontado algo, em contraste com a negativa categórica de 22.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": "/root/auditoria_m",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/24",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Sei com reticências funciona como reação cética à negativa do jogador; a ironia substitui a formulação explícita isso é o que você diz.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/25",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A pergunta surpresa conclui que houve alguma travessura após a hesitação, mantendo a combinação de interrogação e exclamação.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/70/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O nome do jogador inicia o chamado e Por aqui indica a direção sugerida por Lílian, preservando o comando de identificação da fala.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/70/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A admiração recai no modo de batalhar com os Pokémon na Escola de Treinadores; as pausas mantêm o comentário cuidadoso de Lílian.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/70/0/2",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "O resgate de Nebby antecede a condição de Treinador e explica a escolha rápida pelo Pokémon; um Treinador exige verificar apresentação para a protagonista.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": "/root/auditoria_m",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/70/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A lembrança repentina de Tauros interrompe o elogio anterior com duas exclamações breves, mantendo a mudança de assunto.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O chamado Moo-aaarrr preserva o prolongamento e a exclamação, anunciando Tauros sem atribuir palavras humanas à vocalização.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": "/root/auditoria_m",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Hala reconhece os dois visitantes, pede desculpas pelo susto e anuncia levar Tauros para casa; o nome do jogador permanece variável.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O convite para acariciar Tauros vem antes de levá-lo embora, e o nome do jogador conserva a posição de vocativo na segunda linha.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Bwoh mantém a resposta vocal curta de Tauros e a exclamação, distinta do chamado prolongado que abriu o encontro.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/4",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Danadinho preserva o afeto de Hala; carinho continua destacado por cor e ligado à felicidade dos Pokémon depois do contato.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Você ainda vai longe conserva a previsão otimista dirigida à criança e a relaciona aos encontros que enriquecerão sua vida.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Hau admira a capacidade de acalmar Pokémon sem lutar, mas admite medo de montar Tauros; os dois sentimentos permanecem distintos.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Aonde vocês vão pergunta pelo destino dos dois interlocutores, mantendo a mudança da conversa sobre Tauros para o passeio.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": "/root/auditoria_m",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/8",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O plano de mostrar Hau’oli ao jogador mantém o nome variável como destinatário do passeio e a cidade como destino.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/9",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Hau elogia a atenção de Lílian e pede para acompanhar o grupo em busca de comida, preservando sua motivação informal.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/10",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A aceitação de ir todos juntos confirma o pedido de Hau e mantém a inclusão coletiva no passeio que se inicia.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/11",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Vamos logo substitui a pergunta retórica sobre esperar por um incentivo urgente; Venham permanece no plural dirigido ao grupo.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/12",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A pressa de acompanhar Hau é justificada por ele se afastar; o comentário seguinte mantém Hau’oli como a maior cidade de Alola.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/13",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A reflexão sobre Tauros valoriza a energia dos Pokémon e sua presença no cotidiano, mantendo o contraponto positivo depois do susto.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/71/0/14",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A pergunta sobre a escola é dirigida pelo nome ao jogador e termina em risada breve, conservando a familiaridade de Hau.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": "/root/auditoria_m",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/73/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Aêêê adapta a comemoração prolongada de Hau ao anunciar a praia, mantendo a intensidade e a brevidade da fala.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/76/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Hau pergunta à atendente pelo presente especial destinado a quem tem Rotom Dex; o vocativo moça identifica a interlocutora.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/76/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A raridade da Rotom Dex antecede a entrega do Pokévisor; o nome do recurso permanece destacado pelas duas mudanças de cor.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/76/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Demais mantém a reação entusiasmada de Hau à entrega do acessório, sem acrescentar explicação sobre sua função.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/76/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A comemoração é dirigida ao jogador pelo nome e confirma o recebimento do Pokévisor, usando a mesma denominação da atendente.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/26",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/76/0/4",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A pergunta tardia sobre o que é o Pokévisor cria humor depois do entusiasmo; Mas, assim mantém a hesitação informal.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/27",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/76/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A explicação liga o Pokévisor a fotos e à indicação de locais pelo Rotom; o manual conserva tocar no Rotom ou apertar o glifo U+E005.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/28",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": "/root/auditoria_m",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/76/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A Rotom Dex é comparada a um parceiro adicional ao Pokémon já acompanhado, mantendo a distinção que Hau reconsidera em seguida.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/29",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/76/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A presença de Rotom dentro do aparelho justifica chamá-lo de parceiro Pokémon; o encontro seguinte fica combinado do lado de fora.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/30",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/76/0/8",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A avaliação das fotos como irresistivelmente fofas conserva o elogio ao resultado do Pokévisor, com a suspensão entre os dois blocos.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-R03.json#/decisoes/31",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-R03.json",
+      "auditor": "/root/auditoria_m",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/80/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Cabeças-ocas adapta o insulto numskulls e a denúncia ao Capitão segue o avistamento da Equipe Skull na Marina.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/0",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/80/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A crítica atribui o comportamento da juventude ao excesso de tempo livre e à falta de ocupação, preservando a censura.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/1",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/80/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Arruaceiros inúteis mantém o insulto e a explicação conserva batalhas forçadas e tentativas de roubo dos Pokémon alheios.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/2",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/80/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O relato continua indireto e descreve tentativas frustradas de entrar na prova para roubar Pokémon destinados à venda.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/3",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A sequência Ei conserva a entrada ritmada, e escutar com cumprimentar recria a rima do desafio verbal da Equipe Skull.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/4",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Passa logo os Pokémon conserva a exigência ameaçadora ao Capitão e mantém o controle de voz associado ao membro da equipe.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/5",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ilima se apresenta formalmente por Saudações e Capitão, em contraste com as ordens informais dos agressores.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/6",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A lembrança da Escola de Treinadores identifica o interlocutor antes da surpresa por já ter chegado a Hau’oli.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/7",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/4",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Bancar o durão e osso duro de roer recriam a imagem de dureza. A quebra precede osso; parceiro dirige-se a Ilima no confronto.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/8",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Bora e otários mantêm o registro agressivo do convite a enfrentar os adversários, sem suavizar o insulto do grupo.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/9",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ora, ora e Que medo preservam a reação afetadamente assustada de Ilima, com reticências que permitem a leitura irônica.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/10",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ilima condena o roubo e distribui dois adversários entre si e o jogador; aquele e este mantêm a oposição demonstrativa.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/11",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/10",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Viro o jogo adapta a bravata e mando muito com Pokémon conserva a alegação de habilidade no registro informal.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/12",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/11",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A desculpa de estar jogando outro jogo responde à bravata anterior e mantém a reclamação infantil de que a derrota não vale.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/13",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/12",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A retirada do porto deve permanecer em segredo e a desqualificação dos Pokémon de Ilima serve de justificativa à fuga.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/14",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/81/0/13",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "De novo retoma a reação anterior de Ilima, repetindo a ironia de Ora, ora e Que medo sem substituir o controle de voz.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/15",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/280/0/0",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O marcador n/a permanece idêntico no banco 280 e não apresenta frase traduzível; preservar como conteúdo técnico.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/16",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/281/0/0",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O banco 281 contém n/a sem comandos adicionais ou tradução divergente; a conservação não constitui revisão de diálogo.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/17",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/286/0/0",
+      "decisao": "PRESERVAR_TECNICO",
+      "justificativa": "O valor n/a do banco 286 foi mantido literalmente, sem deduzir função de cena nem acrescentar texto ao marcador.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/18",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/317/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A composição visual inspira a oferta de pintar o visitante de Poni; quadro seu conserva a pessoa como assunto da pintura.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/19",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/317/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Mina reconhece que não se apresentou e se identifica como Capitã, com a flexão feminina sustentada pela própria apresentação.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/20",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/317/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Mais ou menos relativiza o título e a explicação afirma que Mina anda fazendo arte sem ter uma prova de verdade neste contexto.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/21",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/317/0/3",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O elogio ao Grande Cânion de Poni conserva a pergunta de concordância e coincide com o nome do local no banco 67.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/22",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/317/0/4",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A experiência de atravessar o local explica a concepção da prova de Ilima; o garoto continua identificado pelo nome.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/23",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/317/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A lembrança súbita é marcada por Ah e Aaah, seguida da entrega de algo como recordação do encontro com o jogador.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/24",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/317/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Fairium Z conserva o nome do item nos registros 36/793 e 824; Mostre seu Poder Z adapta o incentivo curto após a entrega.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/25",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/317/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Mina liga o dever de Capitã à necessidade de criar uma prova e considera pintura e colheita de flores como possibilidades.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/26",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/317/0/8",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A despedida mantém até mais e a repetição de Alola como saudação, com o controle de voz de Mina no encerramento.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/27",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/318/0/0",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O chamado consiste no nome variável do jogador seguido de exclamação e controle de voz; preservar ambos sem inferir o nome exibido.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/28",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/318/0/1",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O relato histórico atribui ao Grande Cânion de Poni a primeira prova realizada, preservando a atribuição à história local.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/29",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/318/0/2",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "O elogio à conclusão da prova confirma uma expectativa anterior e conserva TRNAME para identificar quem a completou.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/30",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/318/0/3",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "As sete provas e a cura permanecem, mas um grande Treinador marca o jogador no masculino apesar do seletor ele ou ela seguinte.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/31",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/318/0/4",
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "justificativa": "Vocês dois pode marcar no masculino o par observado; confirmar os participantes e a aplicação à protagonista antes de liberar a fala.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/32",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/318/0/5",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "A certeza substitui a possibilidade de dar certo da fala anterior, com a exclamação reforçando a mudança de confiança.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/33",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/318/0/6",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Flauta do Sol e Flauta da Lua coincidem com os nomes dos itens e a condição exige tocar ambas juntas, mantendo as reticências.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/34",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/318/0/7",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Vamos chama o jogador à próxima ação por TRNAME, preservando o caráter inclusivo e a exclamação do convite.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/35",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/318/0/8",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Pais e filhos são apresentados como pessoas e o conselho defende expressão recíproca de sentimentos entre as duas partes.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/36",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/318/0/9",
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "justificativa": "Ni-hiiiiii conserva a vocalização prolongada e a exclamação final, sem converter o chamado em fala humana ou marcador técnico.",
+      "detalhes": ".editorial/rodadas/077/tarefas/R077-C04.json#/decisoes/37",
+      "auditoria": ".editorial/rodadas/077/auditoria_R077-C04.json",
+      "auditor": "/root/auditoria_r",
       "liberada": false
     }
   ],

@@ -1,13 +1,14 @@
 {
   "rodada": 77,
   "contagens": {
-    "formalizacoes": 227,
+    "formalizacoes": 347,
     "por_decisao": {
-      "MANTER_PROVISORIAMENTE": 212,
-      "PRESERVAR_TECNICO": 1,
-      "PENDENCIA_CONTEXTUAL": 11,
+      "MANTER_PROVISORIAMENTE": 321,
+      "PRESERVAR_TECNICO": 4,
+      "PENDENCIA_CONTEXTUAL": 15,
       "PENDENCIA_TERMINOLOGICA": 1,
-      "PENDENCIA_LINGUISTICA": 2
+      "PENDENCIA_LINGUISTICA": 2,
+      "PENDENCIA_TECNICA": 4
     },
     "por_banco": {
       "story_text/17/0": 19,
@@ -30,19 +31,34 @@
       "story_text/52/0": 14,
       "story_text/57/0": 5,
       "story_text/60/0": 10,
-      "story_text/62/0": 24
+      "story_text/62/0": 24,
+      "story_text/63/0": 1,
+      "story_text/64/0": 10,
+      "story_text/66/0": 16,
+      "story_text/67/0": 26,
+      "story_text/70/0": 4,
+      "story_text/71/0": 15,
+      "story_text/73/0": 1,
+      "story_text/76/0": 9,
+      "story_text/80/0": 4,
+      "story_text/81/0": 12,
+      "story_text/280/0": 1,
+      "story_text/281/0": 1,
+      "story_text/286/0": 1,
+      "story_text/317/0": 9,
+      "story_text/318/0": 10
     },
-    "documentados": 41008,
-    "restantes": 3034,
+    "documentados": 41128,
+    "restantes": 2914,
     "aprovacoes_definitivas": 0,
     "implementadas": 0,
     "testes_em_jogo": 0
   },
-  "novos": 227,
-  "segunda_leitura": 75,
-  "validacoes_estruturais_novas": 227,
-  "ressalvas_de_quebra_novas": 0,
-  "preservacoes_tecnicas_novas": 1,
+  "novos": 347,
+  "segunda_leitura": 112,
+  "validacoes_estruturais_novas": 347,
+  "ressalvas_de_quebra_novas": 4,
+  "preservacoes_tecnicas_novas": 4,
   "lotes": [
     {
       "tarefa": "R077-C01",
@@ -106,7 +122,34 @@
       "segunda_leitura": 9,
       "sha256_lote_lf": "f9f5cd7b91cef3aab353897677c091239d5ff0896e90290c67bd6494e539b276",
       "sha256_auditoria_lf": "cf3d09bf40a3ba0bf025b30d48e3a12303fd285970162ba1f437006641951658"
+    },
+    {
+      "tarefa": "R077-M03",
+      "produtor": "/root/auditoria_m",
+      "auditor": "/root/auditoria_c",
+      "quantidade": 50,
+      "segunda_leitura": 15,
+      "sha256_lote_lf": "60bb86fa64150e97c6ea3ac6fb96ce84eac9b3003b67880b73cb1cd7cf23a057",
+      "sha256_auditoria_lf": "86db28e01372a2f0d3238f6eb34765920c0f499ce363cb5877665b884dec30fd"
+    },
+    {
+      "tarefa": "R077-R03",
+      "produtor": "/root/auditoria_r",
+      "auditor": "/root/auditoria_m",
+      "quantidade": 32,
+      "segunda_leitura": 7,
+      "sha256_lote_lf": "d04fa59dab4769cb2181b7ff610e0365a10e7de974b9bff16d3159bf954f996d",
+      "sha256_auditoria_lf": "82a3b557d106acf8e752f754ecefccb137a02ec7bea26d8204e866b06c2c411b"
+    },
+    {
+      "tarefa": "R077-C04",
+      "produtor": "/root/auditoria_c",
+      "auditor": "/root/auditoria_r",
+      "quantidade": 38,
+      "segunda_leitura": 15,
+      "sha256_lote_lf": "68b5db68951b2d3f49a36a770b1c814ee083f4d5bcd38c62fba920df05355f02",
+      "sha256_auditoria_lf": "9f08e4d1d10e4493e95bf175ee38ff933797d8ea097195ffe174ee5c0380d694"
     }
   ],
-  "cobertura_documental_percentual": 93.1111
+  "cobertura_documental_percentual": 93.3836
 }

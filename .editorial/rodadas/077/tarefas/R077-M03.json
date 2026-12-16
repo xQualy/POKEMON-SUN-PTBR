@@ -1,0 +1,4451 @@
+{
+  "schema": 1,
+  "tarefa_id": "R077-M03",
+  "agente": "/root/auditoria_m",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/63/0/0",
+      "categoria": "story_text",
+      "banco": 63,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0063_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6dcaefa299e364f2a65b87b61148e9274b572317c6dbb6f9ded9112443193c19",
+      "sha256_alvo_utf8": "93b95fb1c17744bd67f536aca385f2a95daffcc03d808fed9b72e4de414d39f0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d61335dab911d791e2edd385211af6cbf1b68ab4",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 63/0",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A interrupção pede que o jogador espere antes de conhecer o Centro Pokémon, conservando a prioridade expressa por primeiro.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0063_00.json",
+          "blob_sha": "d61335dab911d791e2edd385211af6cbf1b68ab4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/64/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6499",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/63/0/0",
+        "sha256_original_utf8": "6dcaefa299e364f2a65b87b61148e9274b572317c6dbb6f9ded9112443193c19",
+        "sha256_alvo_utf8": "93b95fb1c17744bd67f536aca385f2a95daffcc03d808fed9b72e4de414d39f0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/0",
+      "categoria": "story_text",
+      "banco": 64,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "159830b9928e1bb6e0d4b73bb16e4837b9fc71ed2926faabdb57f4cdeafd9235",
+      "sha256_alvo_utf8": "0733b088c45d7deb02f0c06a7dfd78e00cd8f78a9654cca51f470d27e335ad66",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 64/0",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A mulher no balcão continua responsável por recuperar a saúde dos Pokémon, sem acrescentar custo ou condição ao serviço descrito.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+          "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/63/0/0",
+        "story_text/64/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6500",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/64/0/0",
+        "sha256_original_utf8": "159830b9928e1bb6e0d4b73bb16e4837b9fc71ed2926faabdb57f4cdeafd9235",
+        "sha256_alvo_utf8": "0733b088c45d7deb02f0c06a7dfd78e00cd8f78a9654cca51f470d27e335ad66",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/1",
+      "categoria": "story_text",
+      "banco": 64,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "613aa5affa04bce2bf4bc62dd2e948e2e875dcc7bf769faa2547ccad65c05f37",
+      "sha256_alvo_utf8": "4da49ad21e8c248be200ab8baec2b0f7445f9ee6638dc7181d2763d1ea5d9e43",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 64/1",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A admiração pelo atendimento precede a aversão de Lílian ao sofrimento dos Pokémon, com a mesma pausa entre os dois comentários.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+          "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/64/0/0",
+        "story_text/64/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6501",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/64/0/1",
+        "sha256_original_utf8": "613aa5affa04bce2bf4bc62dd2e948e2e875dcc7bf769faa2547ccad65c05f37",
+        "sha256_alvo_utf8": "4da49ad21e8c248be200ab8baec2b0f7445f9ee6638dc7181d2763d1ea5d9e43",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/2",
+      "categoria": "story_text",
+      "banco": 64,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b30b4dafc457f866058b43057ec4614825222fd9452087fc0e01d51f3c52a9d7",
+      "sha256_alvo_utf8": "5580a3eecd552d33814b2b511e39dd4d5ba6a5f8a674ef0dabe598dc0c8300f1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 64/2",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Guardar e retirar preservam as duas operações do PC, distinguindo o armazenamento de Pokémon da recuperação de saúde no balcão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+          "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/64/0/1",
+        "story_text/64/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6502",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/64/0/2",
+        "sha256_original_utf8": "b30b4dafc457f866058b43057ec4614825222fd9452087fc0e01d51f3c52a9d7",
+        "sha256_alvo_utf8": "5580a3eecd552d33814b2b511e39dd4d5ba6a5f8a674ef0dabe598dc0c8300f1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/3",
+      "categoria": "story_text",
+      "banco": 64,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f97e67cde4ef176fbf8704163c8b903490a3d20123e9166bc134b57601c1e97e",
+      "sha256_alvo_utf8": "9ac0f9f9a415153168e1f87f4619c3ea759a5eba79aaa6268c5093319f04aaf1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 64/3",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O PokéMercado oferece itens para ajudar nas provas e a recomendação mantém a hipótese pessoal de Lílian sobre visitar a loja.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+          "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/64/0/2",
+        "story_text/64/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6503",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/64/0/3",
+        "sha256_original_utf8": "f97e67cde4ef176fbf8704163c8b903490a3d20123e9166bc134b57601c1e97e",
+        "sha256_alvo_utf8": "9ac0f9f9a415153168e1f87f4619c3ea759a5eba79aaa6268c5093319f04aaf1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/4",
+      "categoria": "story_text",
+      "banco": 64,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dc1165c3d5010ceabf35978eebce7792fc580fb265939968e197faf4296e0dae",
+      "sha256_alvo_utf8": "26c0fe7d242c720e4ca3ad18a411fc5d1cdb93bd616449d902cce1f183a00d46",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 64/4",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Ali indica a localização da cafeteria de forma breve, sem antecipar a preferência de bebida apresentada na fala seguinte.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+          "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/64/0/3",
+        "story_text/64/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6504",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/64/0/4",
+        "sha256_original_utf8": "dc1165c3d5010ceabf35978eebce7792fc580fb265939968e197faf4296e0dae",
+        "sha256_alvo_utf8": "26c0fe7d242c720e4ca3ad18a411fc5d1cdb93bd616449d902cce1f183a00d46",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/5",
+      "categoria": "story_text",
+      "banco": 64,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e15769705bad72da99d9c32c55b8933f916616aab2361a553358cc6eadfef21a",
+      "sha256_alvo_utf8": "58d24fcf2fdb8a90b0b4f512e888f8951c2cda4e738ebbefce09ff3c2ab3b8da",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 64/5",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O relaxamento ocasional inclui um copo de Leite Moomoo gelado, mantendo a temperatura e o caráter pessoal da preferência.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+          "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/64/0/4",
+        "story_text/64/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6505",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/64/0/5",
+        "sha256_original_utf8": "e15769705bad72da99d9c32c55b8933f916616aab2361a553358cc6eadfef21a",
+        "sha256_alvo_utf8": "58d24fcf2fdb8a90b0b4f512e888f8951c2cda4e738ebbefce09ff3c2ab3b8da",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/6",
+      "categoria": "story_text",
+      "banco": 64,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0db376628ad79c4e3ef57ca4585737d5e6400867e9c0ae606ea31c04e6f8aae0",
+      "sha256_alvo_utf8": "c3a1793e3fda6abf995e8e2ffb2da276cb28f8b626807fd7679c89d433a0dda5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 64/6",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A seleção diferente de bebidas é informação atribuída ao guia e apresentada com parece. A pergunta final mantém a curiosidade sobre a escolha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+          "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/64/0/5",
+        "story_text/64/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6506",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/64/0/6",
+        "sha256_original_utf8": "0db376628ad79c4e3ef57ca4585737d5e6400867e9c0ae606ea31c04e6f8aae0",
+        "sha256_alvo_utf8": "c3a1793e3fda6abf995e8e2ffb2da276cb28f8b626807fd7679c89d433a0dda5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/7",
+      "categoria": "story_text",
+      "banco": 64,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c00aa63a3a0d4984bdc224f1b760d4605ebaddacbb778f2e70679c7a1e09938f",
+      "sha256_alvo_utf8": "e1453b31591712ced8be78d1d8ab337f484107e53378618602f5fe3c17c4e98b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 64/7",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O relato conserva guloseimas e dicas aos participantes das provas. Ouvi dizer mantém a atribuição indireta, sem confirmar externamente a venda mencionada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+          "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/64/0/6",
+        "story_text/64/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6507",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/64/0/7",
+        "sha256_original_utf8": "c00aa63a3a0d4984bdc224f1b760d4605ebaddacbb778f2e70679c7a1e09938f",
+        "sha256_alvo_utf8": "e1453b31591712ced8be78d1d8ab337f484107e53378618602f5fe3c17c4e98b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/8",
+      "categoria": "story_text",
+      "banco": 64,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "31a5aa25ed5553fa1416cc1925f6658f51798d3f79a25a0bfadac1be341ad23d",
+      "sha256_alvo_utf8": "31a5aa25ed5553fa1416cc1925f6658f51798d3f79a25a0bfadac1be341ad23d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 64/8",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Pew conserva a vocalização breve e exclamativa, sem atribuir palavras humanas ou espécie não explicitada ao chamado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+          "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/64/0/7",
+        "story_text/64/0/9",
+        "story_text/38/0/0",
+        "story_text/38/0/4",
+        "story_text/39/0/5",
+        "story_text/42/0/1",
+        "story_text/47/0/18",
+        "story_text/52/0/8",
+        "story_text/54/0/1",
+        "story_text/59/0/3",
+        "story_text/83/0/3",
+        "story_text/104/0/6",
+        "story_text/104/0/12",
+        "story_text/107/0/2",
+        "story_text/111/0/17",
+        "story_text/111/0/19",
+        "story_text/112/0/3",
+        "story_text/116/0/10",
+        "story_text/171/0/3",
+        "story_text/173/0/0",
+        "story_text/193/0/14",
+        "story_text/232/0/10",
+        "story_text/485/0/25",
+        "story_text/485/0/30"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/38/0/0",
+        "story_text/38/0/4",
+        "story_text/39/0/5",
+        "story_text/42/0/1",
+        "story_text/47/0/18",
+        "story_text/52/0/8",
+        "story_text/54/0/1",
+        "story_text/59/0/3",
+        "story_text/83/0/3",
+        "story_text/104/0/6",
+        "story_text/104/0/12",
+        "story_text/107/0/2",
+        "story_text/111/0/17",
+        "story_text/111/0/19",
+        "story_text/112/0/3",
+        "story_text/116/0/10",
+        "story_text/171/0/3",
+        "story_text/173/0/0",
+        "story_text/193/0/14",
+        "story_text/232/0/10",
+        "story_text/485/0/25",
+        "story_text/485/0/30"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6508",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/64/0/8",
+        "sha256_original_utf8": "31a5aa25ed5553fa1416cc1925f6658f51798d3f79a25a0bfadac1be341ad23d",
+        "sha256_alvo_utf8": "31a5aa25ed5553fa1416cc1925f6658f51798d3f79a25a0bfadac1be341ad23d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/64/0/9",
+      "categoria": "story_text",
+      "banco": 64,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "331c561ce3594917aa13d553349b66f2c46e2883ff21da8a3d7b12f964cb9d94",
+      "sha256_alvo_utf8": "2060b4ed1d473f3e09dec55d204bec3beff498ed3ba457a55ea9a083637202e8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 64/9",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A Escola de Treinadores é o próximo destino, mas cuidar dos Pokémon continua prioritário se o jogador julgar necessária a ajuda.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0064_00.json",
+          "blob_sha": "bec75b3d28de233cb55aa69e0c411f339322e4fd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/64/0/8",
+        "story_text/66/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6509",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/64/0/9",
+        "sha256_original_utf8": "331c561ce3594917aa13d553349b66f2c46e2883ff21da8a3d7b12f964cb9d94",
+        "sha256_alvo_utf8": "2060b4ed1d473f3e09dec55d204bec3beff498ed3ba457a55ea9a083637202e8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/0",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c289c1a5250fb5ecfc79c015dc776bb91193d9bd2af14e6327c6bc6a8b7380f3",
+      "sha256_alvo_utf8": "3ae53d2d91626d3b570348877761640e6e04757e97b0ca72c790eb32ae1875ca",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/0",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Kukui chama o jogador por TRNAME e supõe ter passado pelo grupo sem percebê-lo. Devo ter preserva a natureza inferida do encontro anterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/64/0/9",
+        "story_text/66/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6510",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/0",
+        "sha256_original_utf8": "c289c1a5250fb5ecfc79c015dc776bb91193d9bd2af14e6327c6bc6a8b7380f3",
+        "sha256_alvo_utf8": "3ae53d2d91626d3b570348877761640e6e04757e97b0ca72c790eb32ae1875ca",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/1",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "89b85a34525c0e4b3b5fd82c8de0adba249936c7891bdf4b9f6230d9b788d64e",
+      "sha256_alvo_utf8": "d6df54824e835246e98a9c08cdccde2bf011f4eca4b744987ed172b5c929c4dd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/1",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "As boas-vindas apresentam a escola como lugar para aprender a ser Treinador Pokémon, mantendo a função educativa da instituição.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/0",
+        "story_text/66/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6511",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/1",
+        "sha256_original_utf8": "89b85a34525c0e4b3b5fd82c8de0adba249936c7891bdf4b9f6230d9b788d64e",
+        "sha256_alvo_utf8": "d6df54824e835246e98a9c08cdccde2bf011f4eca4b744987ed172b5c929c4dd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/4",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "abc1e240c9b828987009c0c7d4d06be62d874b308207255f60b2272fcf37cfec",
+      "sha256_alvo_utf8": "6b301577f60eed8edc76879b678f0c363ed668d3c2f890004a282fb389c12128",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/4",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A professora identifica a criança por referência ao relato de Kukui. Desta criança mantém a pergunta sem fixar o gênero do jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/1",
+        "story_text/66/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6512",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/4",
+        "sha256_original_utf8": "abc1e240c9b828987009c0c7d4d06be62d874b308207255f60b2272fcf37cfec",
+        "sha256_alvo_utf8": "6b301577f60eed8edc76879b678f0c363ed668d3c2f890004a282fb389c12128",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/5",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f0850a30adf0b80db0aff8613d488bc8598af623494679c4b30fdff7fc052d6c",
+      "sha256_alvo_utf8": "30535909c5c47f73d4005820cd41f520e2c0c77b2d958480743cdab18e435ef9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/5",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Não dê moleza adapta a exigência de um treinamento rigoroso. GENDBR separa ele e ela, enquanto professora identifica a destinatária do pedido.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/4",
+        "story_text/66/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6513",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/5",
+        "sha256_original_utf8": "f0850a30adf0b80db0aff8613d488bc8598af623494679c4b30fdff7fc052d6c",
+        "sha256_alvo_utf8": "30535909c5c47f73d4005820cd41f520e2c0c77b2d958480743cdab18e435ef9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 11,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              2,
+              2
+            ],
+            "alternatives": [
+              "im",
+              "er"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 26,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              3,
+              3
+            ],
+            "alternatives": [
+              "ele",
+              "ela"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/6",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "486e8d6b91d0ecd0a0aad99b22ea9c1e12c35381ffeafec213b355e4708d910d",
+      "sha256_alvo_utf8": "308b8ed6e6d1d62e5a8b81b09515ad9011166c39cf19fa2ba691b108eee1f0dc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/6",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Quatro Treinadores mantém a quantidade e a exclamação que introduzem o objetivo da atividade, sem acrescentar condições de vitória.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/5",
+        "story_text/66/0/7",
+        "story_text/340/0/0"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/340/0/0"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6514",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/6",
+        "sha256_original_utf8": "486e8d6b91d0ecd0a0aad99b22ea9c1e12c35381ffeafec213b355e4708d910d",
+        "sha256_alvo_utf8": "308b8ed6e6d1d62e5a8b81b09515ad9011166c39cf19fa2ba691b108eee1f0dc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/7",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e4ec16a35e3b58780cd9120f770fa62ac512c3fd2e7e0b5ad7289d3b2af11334",
+      "sha256_alvo_utf8": "fe72a26fd198009483391b38e9aee0c500f74029d380961ad897a33b244c791f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/7",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O desafio exige vencer quatro Treinadores na escola. A repetição de experiência liga o fortalecimento da equipe à entrega anunciada no fim.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/6",
+        "story_text/66/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6515",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/7",
+        "sha256_original_utf8": "e4ec16a35e3b58780cd9120f770fa62ac512c3fd2e7e0b5ad7289d3b2af11334",
+        "sha256_alvo_utf8": "fe72a26fd198009483391b38e9aee0c500f74029d380961ad897a33b244c791f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/8",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "433a93395169a11b4812508cbaef94dbb3e896e55b7d84935d147765368b7275",
+      "sha256_alvo_utf8": "b77d0fca5572d206507582defcda4b3f68f6517978f25d651efa19d04bbc28b8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/8",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O Compart. Exp. precisa estar ligado e permite Pontos de Exp. para toda a equipe. O texto não especifica proporções nem amplia a condição do original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/7",
+        "story_text/66/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6516",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/8",
+        "sha256_original_utf8": "433a93395169a11b4812508cbaef94dbb3e896e55b7d84935d147765368b7275",
+        "sha256_alvo_utf8": "b77d0fca5572d206507582defcda4b3f68f6517978f25d651efa19d04bbc28b8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/9",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f35480c27b61977c5df2c9890fed20a8507e2556d3f57d0f554cd69d4a7209e5",
+      "sha256_alvo_utf8": "c163fb9d56fe4b53f4d1d3f2f1e3ae3155616c500a688b674ed9e8e00f10a929",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/9",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Os participantes podem estar dentro ou fora da escola. A alternativa espacial permanece sem sugerir uma ordem obrigatória de busca.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/8",
+        "story_text/66/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6517",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/9",
+        "sha256_original_utf8": "f35480c27b61977c5df2c9890fed20a8507e2556d3f57d0f554cd69d4a7209e5",
+        "sha256_alvo_utf8": "c163fb9d56fe4b53f4d1d3f2f1e3ae3155616c500a688b674ed9e8e00f10a929",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/10",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1b7543d7b12bccd14a75684b31155dc82ca78f79b9b2b0646b9273d1ba4b84cd",
+      "sha256_alvo_utf8": "8ec6dc9e9280fa0488692149065d581d4fa7d94e3ac4ab10bba86cd7c6bbadc0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/10",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A visita às salas é recomendada pelo aprendizado esperado, com certeza preservando a confiança da afirmação sobre aprender bastante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/9",
+        "story_text/66/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6518",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/10",
+        "sha256_original_utf8": "1b7543d7b12bccd14a75684b31155dc82ca78f79b9b2b0646b9273d1ba4b84cd",
+        "sha256_alvo_utf8": "8ec6dc9e9280fa0488692149065d581d4fa7d94e3ac4ab10bba86cd7c6bbadc0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/13",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a5cf74b471c8622ed4efbaa74f732c9107062d68ad1641d6d43e3b8b3250cb2e",
+      "sha256_alvo_utf8": "cb404e582401cbe1e63685865b94ccac95038fd6fd09b4e5309c768299173f61",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/13",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Vamos começar a aula conserva o convite coletivo para iniciar a atividade, mantendo a transição depois das instruções e recomendações.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/10",
+        "story_text/66/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6519",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/13",
+        "sha256_original_utf8": "a5cf74b471c8622ed4efbaa74f732c9107062d68ad1641d6d43e3b8b3250cb2e",
+        "sha256_alvo_utf8": "cb404e582401cbe1e63685865b94ccac95038fd6fd09b4e5309c768299173f61",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/14",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "488d1b7c372b503fb8b90028d75b23f14a5aeec461415f45b848c5646a3f978e",
+      "sha256_alvo_utf8": "56ea6bce7b7eb1c90da1f03ae0eba634ca40ba75731f145026abc483bbff9858",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/14",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A aparência pouco intimidadora contrasta com o treinamento eficaz da professora. O aluno Capitão continua como exemplo concreto de seu trabalho.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/13",
+        "story_text/66/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6520",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/14",
+        "sha256_original_utf8": "488d1b7c372b503fb8b90028d75b23f14a5aeec461415f45b848c5646a3f978e",
+        "sha256_alvo_utf8": "56ea6bce7b7eb1c90da1f03ae0eba634ca40ba75731f145026abc483bbff9858",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/15",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7e3258a7840576c75c63089857bf23509df5b6966b75a361a451ec92545c19f2",
+      "sha256_alvo_utf8": "2aea7059e7ddb15d646226e7579eb171c1f8eeb1425842728970dd6daf17ad08",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/15",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A dica relaciona enfrentar uma espécie à visualização dos tipos de golpes mais eficazes na próxima batalha, sem acrescentar números de dano.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/14",
+        "story_text/66/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6521",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/15",
+        "sha256_original_utf8": "7e3258a7840576c75c63089857bf23509df5b6966b75a361a451ec92545c19f2",
+        "sha256_alvo_utf8": "2aea7059e7ddb15d646226e7579eb171c1f8eeb1425842728970dd6daf17ad08",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/16",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9e948db5d69317e2b77786597965f0c64d72f9cc0ca5fd359d7b6fad66c816b8",
+      "sha256_alvo_utf8": "04a46cadb44fa626e3f6ae1226c2fe9d749e99aeef180cc4bffa294123f1447c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/16",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A variedade de encontros na grama alta reforça a dica de reconhecer espécies. O entusiasmo final recomenda batalhar com frequência.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/15",
+        "story_text/66/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6522",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/16",
+        "sha256_original_utf8": "9e948db5d69317e2b77786597965f0c64d72f9cc0ca5fd359d7b6fad66c816b8",
+        "sha256_alvo_utf8": "04a46cadb44fa626e3f6ae1226c2fe9d749e99aeef180cc4bffa294123f1447c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/17",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fc498cf93d3d330e78a92a32dfc8fdc2ad2e395a0f51397004064ddb7bcfe1d0",
+      "sha256_alvo_utf8": "97f484f4028a98995e0fe113fb398360272378297106775e8d686954c0fbd0ac",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/17",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O sofrimento dos Pokémon provoca aperto no coração em Lílian, que oferece recuperar a saúde da equipe sempre que o jogador falar com ela.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/16",
+        "story_text/66/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6523",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/17",
+        "sha256_original_utf8": "fc498cf93d3d330e78a92a32dfc8fdc2ad2e395a0f51397004064ddb7bcfe1d0",
+        "sha256_alvo_utf8": "97f484f4028a98995e0fe113fb398360272378297106775e8d686954c0fbd0ac",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/18",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "660fba754ded41e3bfa6556ef0242398a94d80acb4e8389226874e7abb03d616",
+      "sha256_alvo_utf8": "891bdf288e109c956ae60ecc1793cca586c1c364f975e79f3d68f17f1bcac80d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/18",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O nome por PKNAME identifica o Pokémon que desperta compaixão. A tradução acrescenta uma quebra à oferta de cuidado e precisa de teste visual. Cuide disso pode retomar a situação em vez do Pokémon, tornando menos direto o objeto do cuidado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/17",
+        "story_text/66/0/19",
+        "story_text/67/0/8"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/67/0/8"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6524",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/18",
+        "sha256_original_utf8": "660fba754ded41e3bfa6556ef0242398a94d80acb4e8389226874e7abb03d616",
+        "sha256_alvo_utf8": "891bdf288e109c956ae60ecc1793cca586c1c364f975e79f3d68f17f1bcac80d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 1,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir quebras e apresentação visual no jogo.",
+        "Conferir a referência de disso na oferta de cuidado ao Pokémon."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/66/0/19",
+      "categoria": "story_text",
+      "banco": 66,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c98d2aad909dc8415f99184dd429874c5a1c974d470b41f8d5957859258eb2e2",
+      "sha256_alvo_utf8": "56b2cdc2e7f74023448d12af291ab2a81f4e219f1b10166a9d2804214846be00",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 66/19",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A recomendação de não exigir demais dos Pokémon mantém as reticências e a hesitação de Lílian ao suavizar o pedido com se não se importar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0066_00.json",
+          "blob_sha": "eeea7c3c966485c3d339f83e0c80269350310100"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/18",
+        "story_text/67/0/0",
+        "story_text/67/0/9"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/67/0/9"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6525",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/66/0/19",
+        "sha256_original_utf8": "c98d2aad909dc8415f99184dd429874c5a1c974d470b41f8d5957859258eb2e2",
+        "sha256_alvo_utf8": "56b2cdc2e7f74023448d12af291ab2a81f4e219f1b10166a9d2804214846be00",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/0",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3ea5abbf58bc5e17735ce7644341f32c2d26889d3b0660a60ca11fbb5d5a59e8",
+      "sha256_alvo_utf8": "2284bdf76c5d5327e7d1e38c0cd574ab64c12f08e3ccfdda0d1d187f6a247ef5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/0",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Ei substitui a interjeição Boy sem marcar gênero do jogador. A reclamação continua dirigida à proximidade física excessiva.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/66/0/19",
+        "story_text/67/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6526",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/0",
+        "sha256_original_utf8": "3ea5abbf58bc5e17735ce7644341f32c2d26889d3b0660a60ca11fbb5d5a59e8",
+        "sha256_alvo_utf8": "2284bdf76c5d5327e7d1e38c0cd574ab64c12f08e3ccfdda0d1d187f6a247ef5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/1",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5eed07c1573608393ddcb1e5686f23bc4b4797fed84d45f3077a1bf0652761b7",
+      "sha256_alvo_utf8": "b11dcc1bf6eb46e0d772a578f2b0e9c210a4108e0620a1d25845319c3a563bd1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/1",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A proximidade desperta vontade de batalhar e as perguntas repetidas mantêm a provocação insistente, distinguindo desafio de conversa casual.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/0",
+        "story_text/67/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6527",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/1",
+        "sha256_original_utf8": "5eed07c1573608393ddcb1e5686f23bc4b4797fed84d45f3077a1bf0652761b7",
+        "sha256_alvo_utf8": "b11dcc1bf6eb46e0d772a578f2b0e9c210a4108e0620a1d25845319c3a563bd1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/2",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "66cf623c3e04a31fb31b0b21985b767c97f7305ce45bcc6ebc73951944e9d151",
+      "sha256_alvo_utf8": "a7cf50e6f1803904c3f81b2b853a4747ae79bea7c4acbdf64f32b408458d8971",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/2",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A pergunta de confirmação lembra a obrigação de vencer os estudantes como lição. Ou algo assim conserva a imprecisão do relato ouvido.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/1",
+        "story_text/67/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6528",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/2",
+        "sha256_original_utf8": "66cf623c3e04a31fb31b0b21985b767c97f7305ce45bcc6ebc73951944e9d151",
+        "sha256_alvo_utf8": "a7cf50e6f1803904c3f81b2b853a4747ae79bea7c4acbdf64f32b408458d8971",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/3",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b4f0b827ac7867b6050205539f3c1bc09f175b09344ba95d68e95bee8841fa04",
+      "sha256_alvo_utf8": "216ec53f8542a64ba4e89300b3d50f94295521c4a67dd791733b6c13ca7f2e7b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/3",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Bem de pertinho preserva o jogo com proximidade física e combate direto, com reticências preparando a revelação do estilo de luta.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/2",
+        "story_text/67/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6529",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/3",
+        "sha256_original_utf8": "b4f0b827ac7867b6050205539f3c1bc09f175b09344ba95d68e95bee8841fa04",
+        "sha256_alvo_utf8": "216ec53f8542a64ba4e89300b3d50f94295521c4a67dd791733b6c13ca7f2e7b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/4",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8f25566f430eeb2ffb092939f930e8d9c4474f48ef8ce1ae8d85f6eb0f8aa04d",
+      "sha256_alvo_utf8": "5764f8917b680442ff4d1e3a1e404bc3e18006cfd0a9f60476bf370ead918743",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/4",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O elogio ao jeito de batalhar mantém a pausa de avaliação e a pergunta final de aproximação, em contraste com a provocação inicial.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/3",
+        "story_text/67/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6530",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/4",
+        "sha256_original_utf8": "8f25566f430eeb2ffb092939f930e8d9c4474f48ef8ce1ae8d85f6eb0f8aa04d",
+        "sha256_alvo_utf8": "5764f8917b680442ff4d1e3a1e404bc3e18006cfd0a9f60476bf370ead918743",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/5",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8882d9ee16199a4ecfefa6c928ea88984394da340ffaccf0be6ee90a49bf7e41",
+      "sha256_alvo_utf8": "6cdc4acbf4d8c66813aa3dca337dcbe5cc1cf54c0cafae70015efaa01cb5ed3d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/5",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A nova reação à proximidade continua associada à vontade de batalhar, preservando o tom animado em duas exclamações.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/4",
+        "story_text/67/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6531",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/5",
+        "sha256_original_utf8": "8882d9ee16199a4ecfefa6c928ea88984394da340ffaccf0be6ee90a49bf7e41",
+        "sha256_alvo_utf8": "6cdc4acbf4d8c66813aa3dca337dcbe5cc1cf54c0cafae70015efaa01cb5ed3d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/6",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c5b8460357d1168dd4ab5707671383363d5cf1f6e1dab933b1adb525073de0b9",
+      "sha256_alvo_utf8": "ffa37bd90d6baab81455a52711c129b0d9d445201287540e956db6762a7f99cf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/6",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O jogo entre aproximação afetiva e distância para desafiar permanece, mas a primeira passagem foi condensada em uma linha e requer conferência visual.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/5",
+        "story_text/67/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6532",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/6",
+        "sha256_original_utf8": "c5b8460357d1168dd4ab5707671383363d5cf1f6e1dab933b1adb525073de0b9",
+        "sha256_alvo_utf8": "ffa37bd90d6baab81455a52711c129b0d9d445201287540e956db6762a7f99cf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 3,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir quebras e apresentação visual no jogo."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/7",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "17023a484ce87c9443659b0fff007e4ab0e08ed40c9425019723b10f4da25b9c",
+      "sha256_alvo_utf8": "ea528d82f860aed786d523ae885e1dbc2062dba51681ae024ee499803f4eb321",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/7",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A oferta de cura antecede a expressão de empatia, invertendo a ordem da fala 66/17 sem perder a disponibilidade de ajuda à equipe.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/6",
+        "story_text/67/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6533",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/7",
+        "sha256_original_utf8": "17023a484ce87c9443659b0fff007e4ab0e08ed40c9425019723b10f4da25b9c",
+        "sha256_alvo_utf8": "ea528d82f860aed786d523ae885e1dbc2062dba51681ae024ee499803f4eb321",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/8",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "660fba754ded41e3bfa6556ef0242398a94d80acb4e8389226874e7abb03d616",
+      "sha256_alvo_utf8": "891bdf288e109c956ae60ecc1793cca586c1c364f975e79f3d68f17f1bcac80d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/8",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Esta repetição da oferta de cuidar do Pokémon nomeado mantém a compaixão, mas também a quebra acrescentada em relação à linha única inglesa. Cuide disso pode retomar a situação em vez do Pokémon, tornando menos direto o objeto do cuidado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/7",
+        "story_text/67/0/9",
+        "story_text/66/0/18"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/66/0/18"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6534",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/8",
+        "sha256_original_utf8": "660fba754ded41e3bfa6556ef0242398a94d80acb4e8389226874e7abb03d616",
+        "sha256_alvo_utf8": "891bdf288e109c956ae60ecc1793cca586c1c364f975e79f3d68f17f1bcac80d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 1,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir quebras e apresentação visual no jogo.",
+        "Conferir a referência de disso na oferta de cuidado ao Pokémon."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/9",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c98d2aad909dc8415f99184dd429874c5a1c974d470b41f8d5957859258eb2e2",
+      "sha256_alvo_utf8": "56b2cdc2e7f74023448d12af291ab2a81f4e219f1b10166a9d2804214846be00",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/9",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A repetição da advertência de Lílian conserva a suavização final e as pausas hesitantes, sem converter o pedido em proibição categórica.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/8",
+        "story_text/67/0/10",
+        "story_text/66/0/19"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/66/0/19"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6535",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/9",
+        "sha256_original_utf8": "c98d2aad909dc8415f99184dd429874c5a1c974d470b41f8d5957859258eb2e2",
+        "sha256_alvo_utf8": "56b2cdc2e7f74023448d12af291ab2a81f4e219f1b10166a9d2804214846be00",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/10",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "954c59063a2a581b0200f692b725f2f34315b9fdad04540603231d180307484b",
+      "sha256_alvo_utf8": "5d53617331f312904eb40a48f6b2aba4fa81a261474aed0ca015e2fbe279e17a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/10",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O estudante promete ensinar as táticas da escola por meio de uma vitória sobre o jogador, mantendo a bravata e a pausa antes da conclusão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/9",
+        "story_text/67/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6536",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/10",
+        "sha256_original_utf8": "954c59063a2a581b0200f692b725f2f34315b9fdad04540603231d180307484b",
+        "sha256_alvo_utf8": "5d53617331f312904eb40a48f6b2aba4fa81a261474aed0ca015e2fbe279e17a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/11",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1a6169144f9e0f7b9936e5df44d2af0df2f697939cc8d30bf6bd9d6f0c8515b0",
+      "sha256_alvo_utf8": "d0af2e58379c13fa5c5ada1a707ab9b5ddc1cce7e9175dd2065405f330555304",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/11",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Envenenamento reduz PS gradualmente e paralisia pode impedir ataques. O modal pode evita transformar o impedimento eventual em certeza.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/10",
+        "story_text/67/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6537",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/11",
+        "sha256_original_utf8": "1a6169144f9e0f7b9936e5df44d2af0df2f697939cc8d30bf6bd9d6f0c8515b0",
+        "sha256_alvo_utf8": "d0af2e58379c13fa5c5ada1a707ab9b5ddc1cce7e9175dd2065405f330555304",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/12",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f9036b9c0297c1bfa18846bd141d3e90e2f0712417ea53fdd5c474c932ad5d80",
+      "sha256_alvo_utf8": "d5a00be54e0934397a1196022e2177e5e13c6511fd34a2f315b91b92b1c28955",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/12",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A espera decorre da ordem da professora e a lição importante é condicionada à vitória sobre os Pokémon do estudante, mantendo as duas partes.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/11",
+        "story_text/67/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6538",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/12",
+        "sha256_original_utf8": "f9036b9c0297c1bfa18846bd141d3e90e2f0712417ea53fdd5c474c932ad5d80",
+        "sha256_alvo_utf8": "d5a00be54e0934397a1196022e2177e5e13c6511fd34a2f315b91b92b1c28955",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/13",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ad4ed46c7eb57882b3c4b02c1f2f29043a2dca5f5469c81d72ffaa11224163be",
+      "sha256_alvo_utf8": "71f88f92cd8a49f00ed52e83ebc856676c783f9cad9a64276e1fc65f491dfcea",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/13",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O efeito dos atributos sobre dano causado e recebido permanece. Campeão dirigido ao jogador sem seletor exige conferir o tratamento da protagonista.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/12",
+        "story_text/67/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6539",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/13",
+        "sha256_original_utf8": "ad4ed46c7eb57882b3c4b02c1f2f29043a2dca5f5469c81d72ffaa11224163be",
+        "sha256_alvo_utf8": "71f88f92cd8a49f00ed52e83ebc856676c783f9cad9a64276e1fc65f491dfcea",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar campeão para a protagonista e harmonizar a política de gênero."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/14",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "001b29bd5ba18f3f27188619beed2e8ff7adc8071ae73bc45baf435453b070df",
+      "sha256_alvo_utf8": "76ceae207bd4550f2c689a2c00d8d3e0f5ca1c8be4a17ae27d015ea7196c4910",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/14",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A alegação de ser o mais forte fundamenta a exigência de vencer os demais antes do desafio, preservando o bloqueio narrativo do confronto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/13",
+        "story_text/67/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6540",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/14",
+        "sha256_original_utf8": "001b29bd5ba18f3f27188619beed2e8ff7adc8071ae73bc45baf435453b070df",
+        "sha256_alvo_utf8": "76ceae207bd4550f2c689a2c00d8d3e0f5ca1c8be4a17ae27d015ea7196c4910",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/15",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "945495d6e4b9574a6e63072a9880843d33ad20dab34cfac5c06315baa3748373",
+      "sha256_alvo_utf8": "fdcd381adc6623788436484eaa2d97576f448fd3912313516e2a9430a0a41e90",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/15",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O desejo de ser o mais forte é justificado pelo prestígio da força. Ué mantém o tom de resposta óbvia e impaciente do estudante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/14",
+        "story_text/67/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6541",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/15",
+        "sha256_original_utf8": "945495d6e4b9574a6e63072a9880843d33ad20dab34cfac5c06315baa3748373",
+        "sha256_alvo_utf8": "fdcd381adc6623788436484eaa2d97576f448fd3912313516e2a9430a0a41e90",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/16",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5bd6b27ab68f5bd2a359bef87b7d36de8323ebde6cd7f95505cc07da03f6b766",
+      "sha256_alvo_utf8": "49977f0130d6509c6a948231aa0c7cdade9bff32913aa2aa56745c517e0c5969",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/16",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A derrota frustra a tentativa de parecer legal e leva à alternativa de ser bonito. A flexão descreve o próprio estudante, não o jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/15",
+        "story_text/67/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6542",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/16",
+        "sha256_original_utf8": "5bd6b27ab68f5bd2a359bef87b7d36de8323ebde6cd7f95505cc07da03f6b766",
+        "sha256_alvo_utf8": "49977f0130d6509c6a948231aa0c7cdade9bff32913aa2aa56745c517e0c5969",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/17",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1f5f8397881ce79e5d41e8ecc4d2a0dab51e4070457308d664f1be4c8358c488",
+      "sha256_alvo_utf8": "9bbf78e6b6f06f0ffa481056018680d6212bf429a4e58531813537a60a319d5d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/17",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O estudante admite a derrota e entrega uma Máquina Técnica como recompensa. A progressão entre concessão, reconhecimento e presente é preservada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/16",
+        "story_text/67/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6543",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/17",
+        "sha256_original_utf8": "1f5f8397881ce79e5d41e8ecc4d2a0dab51e4070457308d664f1be4c8358c488",
+        "sha256_alvo_utf8": "9bbf78e6b6f06f0ffa481056018680d6212bf429a4e58531813537a60a319d5d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/18",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6ebdea560d3a9f52e817bd1f8be529b5b8864a481c5b3e3deaec881c44f27389",
+      "sha256_alvo_utf8": "dc5d3acaa91c32f22e6c2de6380e2e487785d6af14a4fb375f36385965ed418c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/18",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "As MTs ensinam golpes compatíveis e podem ser reutilizadas sem consumo. O alvo conserva a limitação de aprendizado e a explicação em duas partes.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/17",
+        "story_text/67/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6544",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/18",
+        "sha256_original_utf8": "6ebdea560d3a9f52e817bd1f8be529b5b8864a481c5b3e3deaec881c44f27389",
+        "sha256_alvo_utf8": "dc5d3acaa91c32f22e6c2de6380e2e487785d6af14a4fb375f36385965ed418c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 9,
+        "quebras_alvo": 9,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/19",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3f6ab7f33b16e2e8fd8f58345ceb447abbae40eb8c7ccab4b1efbdfa27733509",
+      "sha256_alvo_utf8": "98ab52f240d6ad841a63bb746dbf3dcfe5f9a274a85529b97935209a5a3f05ca",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/19",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Lílian reconhece o sinal da escola em uma frase breve. O comando 0114 continua identificando a fala, sem acrescentar instrução ao jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/18",
+        "story_text/67/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6545",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/19",
+        "sha256_original_utf8": "3f6ab7f33b16e2e8fd8f58345ceb447abbae40eb8c7ccab4b1efbdfa27733509",
+        "sha256_alvo_utf8": "98ab52f240d6ad841a63bb746dbf3dcfe5f9a274a85529b97935209a5a3f05ca",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/20",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0e96b4dbb9070e5ed43a2e1e8ef8a209d3f1c8eb6871958a42e511c7671ddb38",
+      "sha256_alvo_utf8": "9166ceed4ca03f6d2006bca216095b05fc132ddf7416b7d89e55e77a7d7336e2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/20",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "O anúncio chama TRNAME duas vezes ao segundo piso, mas a repetição final ganhou uma quebra. Sala dos professores explicita office e requer contexto do local.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/19",
+        "story_text/67/0/21"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6546",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/20",
+        "sha256_original_utf8": "0e96b4dbb9070e5ed43a2e1e8ef8a209d3f1c8eb6871958a42e511c7671ddb38",
+        "sha256_alvo_utf8": "9166ceed4ca03f6d2006bca216095b05fc132ddf7416b7d89e55e77a7d7336e2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 4,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir quebras e apresentação visual no jogo."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/21",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7c4288c3ec5c7382f01e7c5031fc90f3df4e4a88570e44091d376264d8436ee0",
+      "sha256_alvo_utf8": "d5bb4378b80d4e1effa4a080a2f8e8fb89d41e431940211f7c7940937e1894e3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/21",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "A pergunta sobre o que o jogador aprontou mantém o espanto pela chamada precoce. Sala dos professores retoma a destinação do anúncio anterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/20",
+        "story_text/67/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6547",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/21",
+        "sha256_original_utf8": "7c4288c3ec5c7382f01e7c5031fc90f3df4e4a88570e44091d376264d8436ee0",
+        "sha256_alvo_utf8": "d5bb4378b80d4e1effa4a080a2f8e8fb89d41e431940211f7c7940937e1894e3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/67/0/22",
+      "categoria": "story_text",
+      "banco": 67,
+      "subindice": 0,
+      "id": 22,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dee83595acc16580d8d465978601d811ec9f6916549c4ad3bd93e8e88b3921b8",
+      "sha256_alvo_utf8": "5b1b317a0122ee0383a26f085f62f699a77268f84ada5a391c4ed10c5f94186d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "13253b289915336601fc0e49e4064033f1347225",
+      "conceito": "Centro Pokémon e Escola de Treinadores · 67/22",
+      "contexto": "Visita guiada por Lílian, apresentação de Kukui e conversas com estudantes; ver registros vizinhos nas dependências.",
+      "justificativa": "Nada responde de forma enfática à suspeita de ter aprontado algo, preservando a brevidade e a exclamação da alternativa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0067_00.json",
+          "blob_sha": "13253b289915336601fc0e49e4064033f1347225"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/67/0/21",
+        "game_text/104/0/212"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/104/0/212"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6548",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/67/0/22",
+        "sha256_original_utf8": "dee83595acc16580d8d465978601d811ec9f6916549c4ad3bd93e8e88b3921b8",
+        "sha256_alvo_utf8": "5b1b317a0122ee0383a26f085f62f699a77268f84ada5a391c4ed10c5f94186d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

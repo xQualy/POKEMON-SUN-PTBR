@@ -1,0 +1,4108 @@
+{
+  "schema": 1,
+  "tarefa_id": "R077-M02",
+  "agente": "/root/auditoria_m",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/41/0/0",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dceb2a958c59e548b252c158054c922e5fc0a78500c5de176845f83750e7c7d4",
+      "sha256_alvo_utf8": "c6e083539075c3398e73f3c9f26cb12bc99853498c695d7fb30d829837cc98ef",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/0",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "A pergunta solicita a escolha do Pokémon parceiro. O masculino concorda com Pokémon e não funciona como vocativo dirigido ao jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6353",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/0",
+        "sha256_original_utf8": "dceb2a958c59e548b252c158054c922e5fc0a78500c5de176845f83750e7c7d4",
+        "sha256_alvo_utf8": "c6e083539075c3398e73f3c9f26cb12bc99853498c695d7fb30d829837cc98ef",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/1",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cad8cc666fe03553fca2c3460651167a4c76a7dd0aa29689a1c4b9775477de7b",
+      "sha256_alvo_utf8": "3a3edd0932810fe3db50c6fd3c67603c37c1d60ddc286b2835c9728d6d361074",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/1",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "A opção identifica Rowlet e o tipo Planta, mantendo a ordem nome e especificação adequada a uma escolha de menu sem alterar a espécie.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/0",
+        "story_text/41/0/2",
+        "game_text/55/0/722"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6354",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/1",
+        "sha256_original_utf8": "cad8cc666fe03553fca2c3460651167a4c76a7dd0aa29689a1c4b9775477de7b",
+        "sha256_alvo_utf8": "3a3edd0932810fe3db50c6fd3c67603c37c1d60ddc286b2835c9728d6d361074",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/2",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6451f99a53e758ff163e0bd749844abda5983e9e0836d1d55a453eeb39df85f0",
+      "sha256_alvo_utf8": "2be19576334b357fb239d1d5cd29356541c6c26a311461efa81fc7433cdcd1c7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/2",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Litten é apresentado como opção do tipo Fogo. A inversão do inglês para nome seguido de tipo segue o mesmo formato das opções vizinhas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/1",
+        "story_text/41/0/3",
+        "game_text/55/0/725"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6355",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/2",
+        "sha256_original_utf8": "6451f99a53e758ff163e0bd749844abda5983e9e0836d1d55a453eeb39df85f0",
+        "sha256_alvo_utf8": "2be19576334b357fb239d1d5cd29356541c6c26a311461efa81fc7433cdcd1c7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/3",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b313f50c17b3c7cd8995a6b152c3dddb960cd95b566afb793f35dbb659a8938b",
+      "sha256_alvo_utf8": "e8eafc768f6eb801c4af6ff02dddc7efca96b51f2cf263edddf19145c8858087",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/3",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Popplio permanece a alternativa do tipo Água. O nome coincide com 55/728 e o rótulo preserva a distinção em relação a Planta e Fogo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/2",
+        "story_text/41/0/4",
+        "game_text/55/0/728"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6356",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/3",
+        "sha256_original_utf8": "b313f50c17b3c7cd8995a6b152c3dddb960cd95b566afb793f35dbb659a8938b",
+        "sha256_alvo_utf8": "e8eafc768f6eb801c4af6ff02dddc7efca96b51f2cf263edddf19145c8858087",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/4",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9169492dad529433d4a765f7cd6c77c12be2226dad9b5f00b420204c506f07aa",
+      "sha256_alvo_utf8": "0dff946429716e585a5539fe523d8ec0b0069ff422a42926e359af92b8e575da",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/4",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "A confirmação retoma o tipo Planta e usa PKNAME com seletor 0001 para o nome. A pergunta continua dirigida ao jogador antes da escolha definitiva.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/3",
+        "story_text/41/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6357",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/4",
+        "sha256_original_utf8": "9169492dad529433d4a765f7cd6c77c12be2226dad9b5f00b420204c506f07aa",
+        "sha256_alvo_utf8": "0dff946429716e585a5539fe523d8ec0b0069ff422a42926e359af92b8e575da",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/5",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c46d96543c47e27ca48bf629e17eb0a37ed53e3ca0798580e3d9394d20699da8",
+      "sha256_alvo_utf8": "61e43f2ecf2ad4c9e87cb87cab40adc42b09bc35fbf3b510ec21a128aedcf41f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/5",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "A confirmação do Pokémon de Fogo conserva o seletor 0002, distinto do usado na alternativa Planta, e mantém o nome na segunda linha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/4",
+        "story_text/41/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6358",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/5",
+        "sha256_original_utf8": "c46d96543c47e27ca48bf629e17eb0a37ed53e3ca0798580e3d9394d20699da8",
+        "sha256_alvo_utf8": "61e43f2ecf2ad4c9e87cb87cab40adc42b09bc35fbf3b510ec21a128aedcf41f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/6",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "71d8358366251860dc347f5a422d52be32da163a01dbfe4dc5e09dde9f52d1f6",
+      "sha256_alvo_utf8": "8932b0e7c1705635c5510fe566c4a22ac41e3ac4a4e3819d716fb43b7e18e0b4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/6",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "A confirmação de Água usa PKNAME 0003 e segue a mesma construção interrogativa das outras escolhas, sem trocar os seletores das espécies.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/5",
+        "story_text/41/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6359",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/6",
+        "sha256_original_utf8": "71d8358366251860dc347f5a422d52be32da163a01dbfe4dc5e09dde9f52d1f6",
+        "sha256_alvo_utf8": "8932b0e7c1705635c5510fe566c4a22ac41e3ac4a4e3819d716fb43b7e18e0b4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/7",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "61d8e4fa92b67529144f820699856c4cda4fbfebb5acb427ec2629d0d3a61bb6",
+      "sha256_alvo_utf8": "246aacac6168bfa9b68a72ea9d43a284c0fcb753ef66b6c68cff1ea484e0f67d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/7",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "O anúncio confirma a escolha concluída e insere o nome por PKNAME zero. A exclamação marca o resultado, sem comando de falante adicional.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/6",
+        "story_text/41/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6360",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/7",
+        "sha256_original_utf8": "61d8e4fa92b67529144f820699856c4cda4fbfebb5acb427ec2629d0d3a61bb6",
+        "sha256_alvo_utf8": "246aacac6168bfa9b68a72ea9d43a284c0fcb753ef66b6c68cff1ea484e0f67d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/8",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "97fc3443b9bd1caa6cac403d040222856acea1b12bd66c35305d6d871315d55e",
+      "sha256_alvo_utf8": "1a4c358684b3aebbe4d54318c47d629f1a87f754504c4edf338362ac50f21bb3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/8",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "A reciprocidade da escolha condiciona a parceria verdadeira. Um escolhe o outro mantém o vínculo entre jogador e Pokémon, em vez de apenas uma decisão unilateral.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/7",
+        "story_text/41/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6361",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/8",
+        "sha256_original_utf8": "97fc3443b9bd1caa6cac403d040222856acea1b12bd66c35305d6d871315d55e",
+        "sha256_alvo_utf8": "1a4c358684b3aebbe4d54318c47d629f1a87f754504c4edf338362ac50f21bb3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/9",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c05f42bfb7acf6b97aba4eba057649f2682f54a15ed926dd507c0aea6c94fda6",
+      "sha256_alvo_utf8": "4091ef2072f085d2bd319fc61499e5674ae7b820e5c57cfd2670e6bd26d192d3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/9",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Hala propõe verificar se o Pokémon também escolhe o jogador. Pequeno qualifica o Pokémon e a decisão continua apresentada como expectativa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/8",
+        "story_text/41/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6362",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/9",
+        "sha256_original_utf8": "c05f42bfb7acf6b97aba4eba057649f2682f54a15ed926dd507c0aea6c94fda6",
+        "sha256_alvo_utf8": "4091ef2072f085d2bd319fc61499e5674ae7b820e5c57cfd2670e6bd26d192d3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/11",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9d79dca604b1bee97dc133823946385fd6daa59fc6237a34118f3370b94a7c8a",
+      "sha256_alvo_utf8": "d2d5ef3fde193336362cda685baea48db2f603fa6e6b5187587e794c93cef3f0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/11",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Rowlet mantém o olhar fixo no jogador, com reticências que prolongam a observação durante a avaliação da parceria.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/9",
+        "story_text/41/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6363",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/11",
+        "sha256_original_utf8": "9d79dca604b1bee97dc133823946385fd6daa59fc6237a34118f3370b94a7c8a",
+        "sha256_alvo_utf8": "d2d5ef3fde193336362cda685baea48db2f603fa6e6b5187587e794c93cef3f0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/12",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3151a88e03a313aa258ebb37a104c9d7ab43818da4e6bb965a8dfc72fedc7dfd",
+      "sha256_alvo_utf8": "3e3c4cf5c82178bd5318db25ca665537264b5fb691ad6c5ac82e47a377926af6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/12",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "A curiosidade caracteriza o olhar de Litten e o diferencia do olhar fixo de Rowlet. Certa preserva o grau moderado de some curiosity.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/11",
+        "story_text/41/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6364",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/12",
+        "sha256_original_utf8": "3151a88e03a313aa258ebb37a104c9d7ab43818da4e6bb965a8dfc72fedc7dfd",
+        "sha256_alvo_utf8": "3e3c4cf5c82178bd5318db25ca665537264b5fb691ad6c5ac82e47a377926af6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/13",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "58c9841777ca122ae769e68e88ff3643e2fefe742d31eeb35b09d97f30e61cf4",
+      "sha256_alvo_utf8": "b53d766d9bd66a5ec6239858ac42f9c43e78dce1aea928a2d2a512fe98d27552",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/13",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "A doçura caracteriza o olhar de Popplio. Muita doçura conserva o tom afetuoso e as reticências mantêm a pausa de expectativa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/12",
+        "story_text/41/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6365",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/13",
+        "sha256_original_utf8": "58c9841777ca122ae769e68e88ff3643e2fefe742d31eeb35b09d97f30e61cf4",
+        "sha256_alvo_utf8": "b53d766d9bd66a5ec6239858ac42f9c43e78dce1aea928a2d2a512fe98d27552",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/14",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ad2e5405ccdb329365f7bc289ec5b0ae81d93c5057f9dad99a7b74c42635b460",
+      "sha256_alvo_utf8": "ad2e5405ccdb329365f7bc289ec5b0ae81d93c5057f9dad99a7b74c42635b460",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/14",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Koo permanece a vocalização curta e suspensa de Rowlet, distinta da resposta repetida e exclamativa de 17, sem tradução lexical acrescentada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/13",
+        "story_text/41/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6366",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/14",
+        "sha256_original_utf8": "ad2e5405ccdb329365f7bc289ec5b0ae81d93c5057f9dad99a7b74c42635b460",
+        "sha256_alvo_utf8": "ad2e5405ccdb329365f7bc289ec5b0ae81d93c5057f9dad99a7b74c42635b460",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/15",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dc759975d664a49b3a4e1b32c1222a8e0bf4fd11014a3c3689c0fa18c52a86dc",
+      "sha256_alvo_utf8": "dc759975d664a49b3a4e1b32c1222a8e0bf4fd11014a3c3689c0fa18c52a86dc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/15",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Mrr conserva o murmúrio felino com reticências. A vocalização antecede a resposta mais enfática de Litten em 18.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/14",
+        "story_text/41/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6367",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/15",
+        "sha256_original_utf8": "dc759975d664a49b3a4e1b32c1222a8e0bf4fd11014a3c3689c0fa18c52a86dc",
+        "sha256_alvo_utf8": "dc759975d664a49b3a4e1b32c1222a8e0bf4fd11014a3c3689c0fa18c52a86dc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/16",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "058ad3be26bf899d1f4e8e97ae7fd6db5dbaa2c8af3645c627d7cf00b3d4b81f",
+      "sha256_alvo_utf8": "058ad3be26bf899d1f4e8e97ae7fd6db5dbaa2c8af3645c627d7cf00b3d4b81f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/16",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Bwark com reticências mantém a vocalização inicial de Popplio, contrastando com a repetição animada de 19.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/15",
+        "story_text/41/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6368",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/16",
+        "sha256_original_utf8": "058ad3be26bf899d1f4e8e97ae7fd6db5dbaa2c8af3645c627d7cf00b3d4b81f",
+        "sha256_alvo_utf8": "058ad3be26bf899d1f4e8e97ae7fd6db5dbaa2c8af3645c627d7cf00b3d4b81f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/17",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "31ff49746241570a327709fce84df225e1811ac9e67a5c56311cc37a05173371",
+      "sha256_alvo_utf8": "31ff49746241570a327709fce84df225e1811ac9e67a5c56311cc37a05173371",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/17",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Koo-koo mantém a duplicação com hífen e a exclamação, marcando a mudança da vocalização suspensa de Rowlet para uma resposta afirmativa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/16",
+        "story_text/41/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6369",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/17",
+        "sha256_original_utf8": "31ff49746241570a327709fce84df225e1811ac9e67a5c56311cc37a05173371",
+        "sha256_alvo_utf8": "31ff49746241570a327709fce84df225e1811ac9e67a5c56311cc37a05173371",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/18",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d15fd39965318d82f74c059a06f3ca7e13386fea70152e5997a865a6dfd21451",
+      "sha256_alvo_utf8": "a8dd0f66c35c26ada32a4aff2c4c691eca296c48c2ea4bc570459c122af7737f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/18",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Miau adapta Mrawr à onomatopeia felina portuguesa e conserva a exclamação. O som pertence à reação de Litten, não a fala humana.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/17",
+        "story_text/41/0/19",
+        "story_text/56/0/1"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/56/0/1"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6370",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/18",
+        "sha256_original_utf8": "d15fd39965318d82f74c059a06f3ca7e13386fea70152e5997a865a6dfd21451",
+        "sha256_alvo_utf8": "a8dd0f66c35c26ada32a4aff2c4c691eca296c48c2ea4bc570459c122af7737f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/19",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b1ca95bfbbab422176d1f2019b9b759733e01c9994b91c8a154e21e21c089578",
+      "sha256_alvo_utf8": "b1ca95bfbbab422176d1f2019b9b759733e01c9994b91c8a154e21e21c089578",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/19",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Bwark bwark conserva as duas unidades vocais e a exclamação de Popplio. Não substitui a identidade sonora por uma resposta verbal.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/18",
+        "story_text/41/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6371",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/19",
+        "sha256_original_utf8": "b1ca95bfbbab422176d1f2019b9b759733e01c9994b91c8a154e21e21c089578",
+        "sha256_alvo_utf8": "b1ca95bfbbab422176d1f2019b9b759733e01c9994b91c8a154e21e21c089578",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/20",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9d42866b9e772e6e15df2abde0939675a0f959ebfd790d60fad0f0cd145904ab",
+      "sha256_alvo_utf8": "23acffbdb5ce5ab2ef57b6246cf09978a813a9437ad7bb4b85da0861f3ad4d51",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/20",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Hala confirma a aceitação recíproca. PKNAME 0001 identifica o Pokémon e TRNAME zero identifica o jogador, preservando funções distintas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/19",
+        "story_text/41/0/21"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6372",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/20",
+        "sha256_original_utf8": "9d42866b9e772e6e15df2abde0939675a0f959ebfd790d60fad0f0cd145904ab",
+        "sha256_alvo_utf8": "23acffbdb5ce5ab2ef57b6246cf09978a813a9437ad7bb4b85da0861f3ad4d51",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/21",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0fd812ad0a46c40a5b94754388aa8fd552840ad92d5168737234e668df03abd4",
+      "sha256_alvo_utf8": "1a3ce086916c6531500b27c503a4c89e2e46a60fc3c04a5f36a8f247456696b0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/21",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "A aceitação mútua é apresentada como fundamento da amizade duradoura. Pra vida toda mantém a promessa afetiva do professor sem definir um atributo mecânico.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/20",
+        "story_text/41/0/35"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6373",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/21",
+        "sha256_original_utf8": "0fd812ad0a46c40a5b94754388aa8fd552840ad92d5168737234e668df03abd4",
+        "sha256_alvo_utf8": "1a3ce086916c6531500b27c503a4c89e2e46a60fc3c04a5f36a8f247456696b0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/35",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 35,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "eef0c86cd029ce983e4904e095db998bda90d9678e065d246a47336fed49bbc9",
+      "sha256_alvo_utf8": "7c3ce288c90a5bb832fb8a4681278382f2a4ad5e42a83ef9e40f04939dbd9c48",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/35",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Tickled pode descrever cócegas ou contentamento. O alvo escolhe a sensação física; a interação visual de pegar o Pokémon no colo deve confirmar essa interpretação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/21",
+        "story_text/41/0/36",
+        "story_text/41/0/47"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6374",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/35",
+        "sha256_original_utf8": "eef0c86cd029ce983e4904e095db998bda90d9678e065d246a47336fed49bbc9",
+        "sha256_alvo_utf8": "7c3ce288c90a5bb832fb8a4681278382f2a4ad5e42a83ef9e40f04939dbd9c48",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir a animação e a interação da cena para resolver o sentido do verbo inglês.",
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/36",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 36,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b9b1287c19cf0581d6aca24d363c9e1caa4e04a8b981a3b90f7b8dc21f1a4e03",
+      "sha256_alvo_utf8": "713f638340ab82ebf017494d14dc84b8c6d3df02bbcd5f99f3e33755e13e7327",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/36",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "O Pokémon de Fogo cheira o jogador com curiosidade, mantendo ação, direção e atitude. PKNAME zero continua fornecendo o nome da criatura.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/35",
+        "story_text/41/0/37"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6375",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/36",
+        "sha256_original_utf8": "b9b1287c19cf0581d6aca24d363c9e1caa4e04a8b981a3b90f7b8dc21f1a4e03",
+        "sha256_alvo_utf8": "713f638340ab82ebf017494d14dc84b8c6d3df02bbcd5f99f3e33755e13e7327",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/37",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 37,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4a2a837f607e4572013224bce20dbe0b33c318a1e64519ddb46df7585a67718a",
+      "sha256_alvo_utf8": "801b7c7f289c8933c568d5a10a53d23352d9826927536846cf1951a373d9c55d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/37",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "Preening foi interpretado como exibição vaidosa, mas também pode indicar cuidado corporal. Conferir a animação de Popplio antes de fixar se exibindo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/36",
+        "story_text/41/0/47"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6376",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/37",
+        "sha256_original_utf8": "4a2a837f607e4572013224bce20dbe0b33c318a1e64519ddb46df7585a67718a",
+        "sha256_alvo_utf8": "801b7c7f289c8933c568d5a10a53d23352d9826927536846cf1951a373d9c55d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir a animação e a interação da cena para resolver o sentido do verbo inglês.",
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/41/0/47",
+      "categoria": "story_text",
+      "banco": 41,
+      "subindice": 0,
+      "id": 47,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8bd6cb69d6500388b7da32090a2401a549950c2969fe07d37950eefe7d3219e1",
+      "sha256_alvo_utf8": "83f65c4cadc864b5d0a14cbbb5bdb4343be1710a79c582b3b2f64efabe05523b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3",
+      "conceito": "Escolha do parceiro e primeira batalha · 41/47",
+      "contexto": "Escolha dos três iniciais diante de Hala, aceitação recíproca e reação ao colo; falas de Hala e Kukui e mensagens narrativas.",
+      "justificativa": "O jogador ergue o Pokémon delicadamente nos braços. Pegar no colo adapta a ação com naturalidade, preservando a delicadeza e PKNAME zero.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0041_00.json",
+          "blob_sha": "3657d96b9e0a3611c39186c158a7baff585898e3"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/41/0/37"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6377",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/41/0/47",
+        "sha256_original_utf8": "8bd6cb69d6500388b7da32090a2401a549950c2969fe07d37950eefe7d3219e1",
+        "sha256_alvo_utf8": "83f65c4cadc864b5d0a14cbbb5bdb4343be1710a79c582b3b2f64efabe05523b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/10",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7a0418f6160e4c0b68db90814d796bf20879e75003f3b163b0dee911cc5702c4",
+      "sha256_alvo_utf8": "5f556cc97fedc4094582194a1065e85a4607a7df19d722daea147334389df930",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/10",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "O convite direto para uma batalha mantém a abordagem súbita de Hau. Você e eu conserva a identificação dos participantes antes da apresentação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6378",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/10",
+        "sha256_original_utf8": "7a0418f6160e4c0b68db90814d796bf20879e75003f3b163b0dee911cc5702c4",
+        "sha256_alvo_utf8": "5f556cc97fedc4094582194a1065e85a4607a7df19d722daea147334389df930",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/11",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "94a6d49ea5b340b3cb92b18b53426789677742d96e2bb0ff2eec5d2fd3ebe396",
+      "sha256_alvo_utf8": "7c3d9200e6ee0388c2fe38edcf9adc73a776d599a822aa0f6c0701c360cc51c7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/11",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "Pra que tanta pressa adapta Where’s the fire como repreensão à urgência de Hau. Garoto refere-se a ele, e a exigência de apresentação permanece.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/10",
+        "story_text/43/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6379",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/11",
+        "sha256_original_utf8": "94a6d49ea5b340b3cb92b18b53426789677742d96e2bb0ff2eec5d2fd3ebe396",
+        "sha256_alvo_utf8": "7c3d9200e6ee0388c2fe38edcf9adc73a776d599a822aa0f6c0701c360cc51c7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/12",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9be3e763c56fe4623b3672be03667229b84b0dff042d8ba088270b2203eb2082",
+      "sha256_alvo_utf8": "d46c0de0d34dc1ed1976d7d2c7765ad6ba40aa786ccca78c08ea329dbacf33d1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/12",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "Hau aceita a correção, dá seu nome e apresenta o Pokémon por PKNAME zero. Parceiro refere-se à criatura, sem vocativo masculino ao jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/11",
+        "story_text/43/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6380",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/12",
+        "sha256_original_utf8": "9be3e763c56fe4623b3672be03667229b84b0dff042d8ba088270b2203eb2082",
+        "sha256_alvo_utf8": "d46c0de0d34dc1ed1976d7d2c7765ad6ba40aa786ccca78c08ea329dbacf33d1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/13",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c127a4b304b8fa2bfcc6c79eee73c6743f67469551364d6e6d39c5ce6d66abdb",
+      "sha256_alvo_utf8": "510ae2c55f6416b8899e0fddb6858629bea548590a61d875b7489f91cd29fbdc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/13",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "O elogio de Hau recai no Pokémon do jogador, identificado pelo seletor PKNAME 0001. Também preserva a comparação com o parceiro já apresentado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/12",
+        "story_text/43/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6381",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/13",
+        "sha256_original_utf8": "c127a4b304b8fa2bfcc6c79eee73c6743f67469551364d6e6d39c5ce6d66abdb",
+        "sha256_alvo_utf8": "510ae2c55f6416b8899e0fddb6858629bea548590a61d875b7489f91cd29fbdc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/14",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "243dce7d1fd9071efcac6ba5c7a73f86df27ee553a0236df38ab584b9a9c2ddc",
+      "sha256_alvo_utf8": "7ba3e4cb8b51bc8c9e71800f1a51054053a70e5d512de28c62b9d6beb92de3c5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/14",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "Valeu com interrogação mantém o agradecimento hesitante à abordagem de Hau. A pontuação distingue a opção de uma resposta simplesmente entusiasmada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/13",
+        "story_text/43/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6382",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/14",
+        "sha256_original_utf8": "243dce7d1fd9071efcac6ba5c7a73f86df27ee553a0236df38ab584b9a9c2ddc",
+        "sha256_alvo_utf8": "7ba3e4cb8b51bc8c9e71800f1a51054053a70e5d512de28c62b9d6beb92de3c5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/15",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "043af5faa64641709dc3949879299d9314f65c76d1cb3e777d08a1304b940d30",
+      "sha256_alvo_utf8": "f9519c0486fde4e085ded23a166c8e66b200dfc3cee193ee8ed383452705f6ba",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/15",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "A alternativa pergunta se Hau gosta de Pokémon, retomando o elogio anterior. O plural genérico permanece sem restringir a pergunta a uma espécie.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/14",
+        "story_text/43/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6383",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/15",
+        "sha256_original_utf8": "043af5faa64641709dc3949879299d9314f65c76d1cb3e777d08a1304b940d30",
+        "sha256_alvo_utf8": "f9519c0486fde4e085ded23a166c8e66b200dfc3cee193ee8ed383452705f6ba",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/16",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7959237b317e541eaf4a7951648d28000d79f896b61e93e54779d36b0ebfa743",
+      "sha256_alvo_utf8": "b6afed009ee6b97f9a094d28645fe3522b486fafe047fac65c0d9f75b4aeadde",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/16",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "Hau reafirma o convite e explica que procurou o jogador por não conseguir esperar sua chegada à Vila Iki, nome coincidente com 67/24.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/15",
+        "story_text/43/0/17",
+        "game_text/67/0/24"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6384",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/16",
+        "sha256_original_utf8": "7959237b317e541eaf4a7951648d28000d79f896b61e93e54779d36b0ebfa743",
+        "sha256_alvo_utf8": "b6afed009ee6b97f9a094d28645fe3522b486fafe047fac65c0d9f75b4aeadde",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/17",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dbc2e22394a9f3404bc6e02b29801f3d596d0465a94c2164f1cf7a826b5b80da",
+      "sha256_alvo_utf8": "49ef31c7fdddd932d01fcbaf605a6589f7ced2aa01b0d151ae682710d96f2b87",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/17",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "Lílian expressa aversão a ver Pokémon feridos, mas aceita assistir pelo jogador. As reticências mantêm a hesitação antes da concessão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/16",
+        "story_text/43/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6385",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/17",
+        "sha256_original_utf8": "dbc2e22394a9f3404bc6e02b29801f3d596d0465a94c2164f1cf7a826b5b80da",
+        "sha256_alvo_utf8": "49ef31c7fdddd932d01fcbaf605a6589f7ced2aa01b0d151ae682710d96f2b87",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/18",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0980fe7fceb46d513c97fa380a9923af0e9e7800080ef12d5b835e4d5ebabf87",
+      "sha256_alvo_utf8": "0e3a865a715106cf96fcc35cf3dd841ec56828e24757f2b477ef9afbfb490244",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/18",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "Kukui celebra a primeira batalha e recomenda usar golpes para descobrir o vencedor. Uhu conserva o entusiasmo sem adicionar uma estratégia específica.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/17",
+        "story_text/43/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6386",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/18",
+        "sha256_original_utf8": "0980fe7fceb46d513c97fa380a9923af0e9e7800080ef12d5b835e4d5ebabf87",
+        "sha256_alvo_utf8": "0e3a865a715106cf96fcc35cf3dd841ec56828e24757f2b477ef9afbfb490244",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/19",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cbcbbbda68c5b23b6d909f99256621248bd562f8f37dfc15974fa5c43387c443",
+      "sha256_alvo_utf8": "d063f8ba2b79001f4d5e4e3484aae60e391c2107d4db52b0053fb6e94e67c637",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/19",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "Hala agradece a disposição de enfrentar seu neto e espera empenho dos dois participantes. Dar tudo de si preserva a ideia de combate sem se poupar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/18",
+        "story_text/43/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6387",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/19",
+        "sha256_original_utf8": "cbcbbbda68c5b23b6d909f99256621248bd562f8f37dfc15974fa5c43387c443",
+        "sha256_alvo_utf8": "d063f8ba2b79001f4d5e4e3484aae60e391c2107d4db52b0053fb6e94e67c637",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/20",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4963df8a2a5a78854589f3fdff2f060d21c488ae62a4598e01b7e19dfa380315",
+      "sha256_alvo_utf8": "610aa0f7e1d5cab30d0060f8dab0ebdd3061b9c02f3a625dfca1082f90ff9f61",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/20",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "O procedimento abre o menu X pelo glifo E002 e seleciona Salvar. A finalidade de continuar depois permanece, com a pergunta final de confirmação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/19",
+        "story_text/43/0/21"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6388",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/20",
+        "sha256_original_utf8": "4963df8a2a5a78854589f3fdff2f060d21c488ae62a4598e01b7e19dfa380315",
+        "sha256_alvo_utf8": "610aa0f7e1d5cab30d0060f8dab0ebdd3061b9c02f3a625dfca1082f90ff9f61",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/21",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ad5c9d4c75460a9f04b2b128fd270e6fb746487ce16db4e35751424499721475",
+      "sha256_alvo_utf8": "b6508d2eb49609037556e4e61ca02454121de29b971746a34751d0fa2930fcb8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/21",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "Guardar lembranças por escrito conserva o jogo semântico de save como registrar memórias, em contraste com salvar progresso na fala de 20.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/20",
+        "story_text/43/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6389",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/21",
+        "sha256_original_utf8": "ad5c9d4c75460a9f04b2b128fd270e6fb746487ce16db4e35751424499721475",
+        "sha256_alvo_utf8": "b6508d2eb49609037556e4e61ca02454121de29b971746a34751d0fa2930fcb8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/22",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 22,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "641ae58108cb9b308c3c7bb06b502f05381ce5ebf0b191c0e3581453235c0b9f",
+      "sha256_alvo_utf8": "e3e4ccab24bd4c37baf894c614c1f2c460aa2230cf3385b2d7884895887bc2cf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/22",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "A afeição de Rockruff se expressa ao esfregar as pedras do pescoço no interlocutor. A ressalva de dor leve mantém o humor e o retorno antes de Mas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/21",
+        "story_text/43/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6390",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/22",
+        "sha256_original_utf8": "641ae58108cb9b308c3c7bb06b502f05381ce5ebf0b191c0e3581453235c0b9f",
+        "sha256_alvo_utf8": "e3e4ccab24bd4c37baf894c614c1f2c460aa2230cf3385b2d7884895887bc2cf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/23",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 23,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "34195f8104911b26141b768a44a27de07eb02677ed0ff6992cf83eca94a066f7",
+      "sha256_alvo_utf8": "cd147e7c625ad546daa27c3c45160d388d627aa5917635262d2e7d187a06f7b9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/23",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "Hau é descrito afetuosamente como um amor em contraste com o avô Hala. Durão adapta fearsome como severidade intimidante no comentário familiar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/22",
+        "story_text/43/0/24"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6391",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/23",
+        "sha256_original_utf8": "34195f8104911b26141b768a44a27de07eb02677ed0ff6992cf83eca94a066f7",
+        "sha256_alvo_utf8": "cd147e7c625ad546daa27c3c45160d388d627aa5917635262d2e7d187a06f7b9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/24",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 24,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "08a86dbce85fbe3caa800bc1e8e086f76a7defcd90cd1a6d71a0b7e4bd499cbe",
+      "sha256_alvo_utf8": "a5b44dfc1a528a8ca81f7b7de195d5c8af224e01fa22d844f4d0a83f02e642a1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/24",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "A ameaça de castigo por raio está na fala sobre maltratar Pokémon; a risada das crianças mantém o distanciamento narrativo, sem afirmar uma regra mecânica.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/23",
+        "story_text/43/0/25"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6392",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/24",
+        "sha256_original_utf8": "08a86dbce85fbe3caa800bc1e8e086f76a7defcd90cd1a6d71a0b7e4bd499cbe",
+        "sha256_alvo_utf8": "a5b44dfc1a528a8ca81f7b7de195d5c8af224e01fa22d844f4d0a83f02e642a1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/25",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 25,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3e5b81f9f04e6d10f6961f057dc12ed6ebbfa25a03075c7173d4f3188af61ecb",
+      "sha256_alvo_utf8": "e364fdaf1efd6779cb1164fddd42f61b33b8e9370e57df4853a163524f377a88",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/25",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "A expectativa de empenho inclui os Pokémon dos dois lados da batalha. Dar tudo de si mantém o entusiasmo da torcida sem garantir vitória.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/24",
+        "story_text/43/0/26",
+        "story_text/485/0/15"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/485/0/15"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6393",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/25",
+        "sha256_original_utf8": "3e5b81f9f04e6d10f6961f057dc12ed6ebbfa25a03075c7173d4f3188af61ecb",
+        "sha256_alvo_utf8": "e364fdaf1efd6779cb1164fddd42f61b33b8e9370e57df4853a163524f377a88",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/26",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 26,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "111af44489dd27eddb2b6e7099e3c3a4819fdeba7c1104d93ae18e2ea2c2ef61",
+      "sha256_alvo_utf8": "2bdb80f8dcb883e14c9130db689ebed1c198a9944bed5f16cf4f8b6a0cd45f68",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/26",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "O falante liga a presença dos Pokémon ao próprio nascimento e espera companhia por toda a vida. Acho conserva a expectativa da segunda parte.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/25",
+        "story_text/43/0/27"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6394",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/26",
+        "sha256_original_utf8": "111af44489dd27eddb2b6e7099e3c3a4819fdeba7c1104d93ae18e2ea2c2ef61",
+        "sha256_alvo_utf8": "2bdb80f8dcb883e14c9130db689ebed1c198a9944bed5f16cf4f8b6a0cd45f68",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/27",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 27,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6977df27d35d30e26d7560727cc36733b94491dc619331b9a4653a439f9b897f",
+      "sha256_alvo_utf8": "44db520fa2c9930e7eebb52108d43c75c588b14b6af918ebb637a7ca276cf2f0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/27",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "O parentesco de Hau com o kahuna motiva a expectativa de uma boa batalha. Tomara mantém o desejo, sem convertê-lo em certeza sobre o resultado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/26",
+        "story_text/43/0/28"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6395",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/27",
+        "sha256_original_utf8": "6977df27d35d30e26d7560727cc36733b94491dc619331b9a4653a439f9b897f",
+        "sha256_alvo_utf8": "44db520fa2c9930e7eebb52108d43c75c588b14b6af918ebb637a7ca276cf2f0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/28",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 28,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9eca5db0f3cf47d0e379331724869db644b53afefc3f5420b275884bc0080eee",
+      "sha256_alvo_utf8": "c816f1b913bd0b3946b6afe77ff64d4e3387bdc57e6c5faf6820714688abf864",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/28",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "A comparação do mato alto com um tesouro preserva a ideia de descobrir diversos Pokémon. A fala não especifica espécies nem garante encontros particulares.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/27",
+        "story_text/43/0/29"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6396",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/28",
+        "sha256_original_utf8": "9eca5db0f3cf47d0e379331724869db644b53afefc3f5420b275884bc0080eee",
+        "sha256_alvo_utf8": "c816f1b913bd0b3946b6afe77ff64d4e3387bdc57e6c5faf6820714688abf864",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/29",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 29,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3c1d7e98ec77e9e911d8390b7afa4f2504f34fecb99e8431658a1a6c15d3d068",
+      "sha256_alvo_utf8": "be56b033ce1bfa401283a6eda8d9b31b116ce254f831ddc62a9360597bbaf90d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/29",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "A torcida se dirige primeiro a Hau e depois ao Pokémon indicado por PKNAME zero. Também mantém o encorajamento para os dois destinatários.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/28",
+        "story_text/43/0/30"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6397",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/29",
+        "sha256_original_utf8": "3c1d7e98ec77e9e911d8390b7afa4f2504f34fecb99e8431658a1a6c15d3d068",
+        "sha256_alvo_utf8": "be56b033ce1bfa401283a6eda8d9b31b116ce254f831ddc62a9360597bbaf90d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/30",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 30,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ec86f1537233b0783bc980fd4833d8b8f18ba21d628579d79f57da4810b891da",
+      "sha256_alvo_utf8": "b45fdc8dfdab9740dcd731f6396fad731a884cbe9884b5b5580531bc273a80ae",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/30",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "Au au adapta a repetição de Ruff ruff como latido português. A exclamação única e a ausência de comandos adicionais seguem a estrutura original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/29",
+        "story_text/43/0/31"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6398",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/30",
+        "sha256_original_utf8": "ec86f1537233b0783bc980fd4833d8b8f18ba21d628579d79f57da4810b891da",
+        "sha256_alvo_utf8": "b45fdc8dfdab9740dcd731f6396fad731a884cbe9884b5b5580531bc273a80ae",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/43/0/31",
+      "categoria": "story_text",
+      "banco": 43,
+      "subindice": 0,
+      "id": 31,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cd744e75431810df991203d80571bc99c962914e9d331a8e1c283ebf8bc1358a",
+      "sha256_alvo_utf8": "b1900a74e86c3cfccf87bef39fdf849b12955dfb86dd370979fffc36f0dc3b63",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f",
+      "conceito": "Escolha do parceiro e primeira batalha · 43/31",
+      "contexto": "Apresentação de Hau e convite para a primeira batalha; comentários de Hala, Lílian, Kukui e moradores da Vila Iki.",
+      "justificativa": "Au! Au! adapta os latidos separados de Raff! Raff!, conservando duas exclamações e distinguindo o ritmo da vocalização contínua de 30.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0043_00.json",
+          "blob_sha": "5419df48cb71cd933234d0a6f8d1946816fd484f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/43/0/30"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6399",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/43/0/31",
+        "sha256_original_utf8": "cd744e75431810df991203d80571bc99c962914e9d331a8e1c283ebf8bc1358a",
+        "sha256_alvo_utf8": "b1900a74e86c3cfccf87bef39fdf849b12955dfb86dd370979fffc36f0dc3b63",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo e auditoria independente."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

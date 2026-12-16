@@ -1,0 +1,3021 @@
+{
+  "schema": 1,
+  "tarefa_id": "R077-R04",
+  "agente": "/root",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/327/0/0",
+      "categoria": "story_text",
+      "banco": 327,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7fbc990dc2cdd26617e68c18f0c38cfc9491220106f49ba0cb6895310bc8e7c0",
+      "sha256_alvo_utf8": "2b3203ebeadba571ee93f9a4f73ee39d5084cfdb271e863845849e8f358f0eaf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4",
+      "conceito": "Guzma relata a possessão e adverte Lílian. 0",
+      "contexto": "Guzma relata a possessão e adverte Lílian.",
+      "justificativa": "O chefe se gaba de causar medo e enfatiza MIM em maiúsculas. O anúncio do temido Guzma prepara a confissão de 5.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+          "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/327/0/1",
+        "game_text/58/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6662",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/327/0/0",
+        "sha256_original_utf8": "7fbc990dc2cdd26617e68c18f0c38cfc9491220106f49ba0cb6895310bc8e7c0",
+        "sha256_alvo_utf8": "2b3203ebeadba571ee93f9a4f73ee39d5084cfdb271e863845849e8f358f0eaf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/327/0/1",
+      "categoria": "story_text",
+      "banco": 327,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "38a1e3d534ed61e95a1f3205fc1d39233016a499b4415b1f1d412798c0318569",
+      "sha256_alvo_utf8": "0e626568fd8ee30b2d3d5b12fd8ea98651797ff2cda321e38e6ab009a4e96e05",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4",
+      "conceito": "Guzma relata a possessão e adverte Lílian. 1",
+      "contexto": "Guzma relata a possessão e adverte Lílian.",
+      "justificativa": "O insulto breve mantém o plural de y’all e o impacto da exclamação depois da apresentação pomposa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+          "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/327/0/0",
+        "story_text/327/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6663",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/327/0/1",
+        "sha256_original_utf8": "38a1e3d534ed61e95a1f3205fc1d39233016a499b4415b1f1d412798c0318569",
+        "sha256_alvo_utf8": "0e626568fd8ee30b2d3d5b12fd8ea98651797ff2cda321e38e6ab009a4e96e05",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/327/0/2",
+      "categoria": "story_text",
+      "banco": 327,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dce8e95b059d2a4c06dda55289c685b386db370c0f6985a8fd2c6781bbe18719",
+      "sha256_alvo_utf8": "14827c5fc569fef851e7a9b720fbbbd268230b0379ef3d784dd4d13cbff846c6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4",
+      "conceito": "Guzma relata a possessão e adverte Lílian. 2",
+      "contexto": "Guzma relata a possessão e adverte Lílian.",
+      "justificativa": "A pergunta sobre como chegaram ao local continua sem resposta. Aqui estão vocês confirma a presença do grupo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+          "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/327/0/1",
+        "story_text/327/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6664",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/327/0/2",
+        "sha256_original_utf8": "dce8e95b059d2a4c06dda55289c685b386db370c0f6985a8fd2c6781bbe18719",
+        "sha256_alvo_utf8": "14827c5fc569fef851e7a9b720fbbbd268230b0379ef3d784dd4d13cbff846c6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/327/0/3",
+      "categoria": "story_text",
+      "banco": 327,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d797ea4747877905bb2dff000353c6da3ef43a8f674b11fe7d1b90587bb10bc1",
+      "sha256_alvo_utf8": "7c0dcf544979481a76e26ca7320753a88e1195f1d7ce17076e2d775ae2c36d39",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4",
+      "conceito": "Guzma relata a possessão e adverte Lílian. 3",
+      "contexto": "Guzma relata a possessão e adverte Lílian.",
+      "justificativa": "A escuridão e a quantidade de criaturas explicam a desorientação. A tentativa de captura fica suspensa até a fala seguinte.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+          "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/327/0/2",
+        "story_text/327/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6665",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/327/0/3",
+        "sha256_original_utf8": "d797ea4747877905bb2dff000353c6da3ef43a8f674b11fe7d1b90587bb10bc1",
+        "sha256_alvo_utf8": "7c0dcf544979481a76e26ca7320753a88e1195f1d7ce17076e2d775ae2c36d39",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/327/0/4",
+      "categoria": "story_text",
+      "banco": 327,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "696783731cf980b3d8db1f0e45442cee6f6f0a0cda59715549d0131b4520a99e",
+      "sha256_alvo_utf8": "02809338c894c98b39eb971ee7c150a745d2b80285dafadb37e8d69be61c5b5d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4",
+      "conceito": "Guzma relata a possessão e adverte Lílian. 4",
+      "contexto": "Guzma relata a possessão e adverte Lílian.",
+      "justificativa": "Ela retoma uma daquelas coisas em 3. A reação involuntária atinge corpo e mente e deixa Guzma impotente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+          "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/327/0/3",
+        "story_text/327/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6666",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/327/0/4",
+        "sha256_original_utf8": "696783731cf980b3d8db1f0e45442cee6f6f0a0cda59715549d0131b4520a99e",
+        "sha256_alvo_utf8": "02809338c894c98b39eb971ee7c150a745d2b80285dafadb37e8d69be61c5b5d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/327/0/5",
+      "categoria": "story_text",
+      "banco": 327,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "440b09b42ff30c9c3973f54d525a38871867076e546d60b54d6629020b4724e4",
+      "sha256_alvo_utf8": "10198179965bb97e04896926e8bc5068e6613f970d25b0ba4af837e94e677a7c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4",
+      "conceito": "Guzma relata a possessão e adverte Lílian. 5",
+      "contexto": "Guzma relata a possessão e adverte Lílian.",
+      "justificativa": "Parecia mantém a comparação com virar outra pessoa. A admissão do medo contradiz de propósito a bravata inicial.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+          "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/327/0/4",
+        "story_text/327/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6667",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/327/0/5",
+        "sha256_original_utf8": "440b09b42ff30c9c3973f54d525a38871867076e546d60b54d6629020b4724e4",
+        "sha256_alvo_utf8": "10198179965bb97e04896926e8bc5068e6613f970d25b0ba4af837e94e677a7c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/327/0/6",
+      "categoria": "story_text",
+      "banco": 327,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3bd6b5ef1746f28e2ab8a1edc50e0dd7a68a41a56ff54d071a6e07dd021d6d3d",
+      "sha256_alvo_utf8": "0500fd0baf90a4c861cfbce02c40467ffce41b993d2ed7943c12c2ba7be16261",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4",
+      "conceito": "Guzma relata a possessão e adverte Lílian. 6",
+      "contexto": "Guzma relata a possessão e adverte Lílian.",
+      "justificativa": "A repetição do título e da negação de medo prepara uma ressalva com mas e reticências, completada em 7.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+          "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/327/0/5",
+        "story_text/327/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6668",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/327/0/6",
+        "sha256_original_utf8": "3bd6b5ef1746f28e2ab8a1edc50e0dd7a68a41a56ff54d071a6e07dd021d6d3d",
+        "sha256_alvo_utf8": "0500fd0baf90a4c861cfbce02c40467ffce41b993d2ed7943c12c2ba7be16261",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/327/0/7",
+      "categoria": "story_text",
+      "banco": 327,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4bbf11090af302325b159706a34bb02089895620615458f7134732ea53194a37",
+      "sha256_alvo_utf8": "c3914baf237ec4cbe900b1bb9cdb8b1e2a26468de3a8eec33f97238c6c565187",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4",
+      "conceito": "Guzma relata a possessão e adverte Lílian. 7",
+      "contexto": "Guzma relata a possessão e adverte Lílian.",
+      "justificativa": "Passou de todos os limites expressa excesso de conduta. Conferir se perde a ideia de estado irrecuperável de far gone retomada em 8.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+          "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/327/0/6",
+        "story_text/327/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6669",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/327/0/7",
+        "sha256_original_utf8": "4bbf11090af302325b159706a34bb02089895620615458f7134732ea53194a37",
+        "sha256_alvo_utf8": "c3914baf237ec4cbe900b1bb9cdb8b1e2a26468de3a8eec33f97238c6c565187",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferir o sentido de far gone na sequência sobre a perda da razão.",
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/327/0/8",
+      "categoria": "story_text",
+      "banco": 327,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6e52739bd3d4c8775294efff5d1244efe0c1ce204f2dd5e6cf86f86f6c847426",
+      "sha256_alvo_utf8": "df10fd615a453f20ca4cf5ac56bda6333768c6a12a15561d3b0f7c48be470533",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4",
+      "conceito": "Guzma relata a possessão e adverte Lílian. 8",
+      "contexto": "Guzma relata a possessão e adverte Lílian.",
+      "justificativa": "Perdeu a cabeça e já era enquadram a obsessão pelas Ultracriaturas como perda de razão que a conversa não consegue reverter.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+          "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/327/0/7",
+        "story_text/327/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6670",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/327/0/8",
+        "sha256_original_utf8": "6e52739bd3d4c8775294efff5d1244efe0c1ce204f2dd5e6cf86f86f6c847426",
+        "sha256_alvo_utf8": "df10fd615a453f20ca4cf5ac56bda6333768c6a12a15561d3b0f7c48be470533",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/327/0/9",
+      "categoria": "story_text",
+      "banco": 327,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8586dca8d84222b9e5afbfb25894b60f19094e5f393fc5fc4d829c0721066675",
+      "sha256_alvo_utf8": "6880ed188d44c77cd0c6c0ca6da73ed9d21d6d01ff2febcb3787b2a1960dbebe",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4",
+      "conceito": "Guzma relata a possessão e adverte Lílian. 9",
+      "contexto": "Guzma relata a possessão e adverte Lílian.",
+      "justificativa": "A voz muda para Lílian. Ainda preciso ir reafirma a decisão apesar do aviso de Guzma, em duas linhas curtas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0327_00.json",
+          "blob_sha": "af0029d1b8f799b9796592661d001a04260746c4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/327/0/8",
+        "story_text/328/0/0",
+        "game_text/58/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6671",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/327/0/9",
+        "sha256_original_utf8": "8586dca8d84222b9e5afbfb25894b60f19094e5f393fc5fc4d829c0721066675",
+        "sha256_alvo_utf8": "6880ed188d44c77cd0c6c0ca6da73ed9d21d6d01ff2febcb3787b2a1960dbebe",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/0",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "beb62006beb7835a9107d88275b0e0cbe23e5d1ec0fc51563f20f42bbe071ced",
+      "sha256_alvo_utf8": "06bbfd621e47a111ce623ff4d79e04da79113f42af7483c8afb0c78fbfabd657",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 0",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "A posse em minhas Ultracriaturas e o amor exclusivo por Nihilego explicam o paraíso idealizado. A pausa depois de delicioso dispensa o espaço final inglês.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/2",
+          "consultada_em": "2026-12-15",
+          "evidencia": "Identificação de Nihilego, espécie 793.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/327/0/9",
+        "story_text/328/0/1",
+        "game_text/55/0/793"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6672",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/0",
+        "sha256_original_utf8": "beb62006beb7835a9107d88275b0e0cbe23e5d1ec0fc51563f20f42bbe071ced",
+        "sha256_alvo_utf8": "06bbfd621e47a111ce623ff4d79e04da79113f42af7483c8afb0c78fbfabd657",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/1",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9cdad9bb0cb2477640411c57f64200b9116b4dc706b2af4f9a30e4a39d71e729",
+      "sha256_alvo_utf8": "9d2d96d241a34fff0665f54471eadf443a2eb364f9b5f71580e9d7c25df25ae9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 1",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "O tratamento plural aponta para os visitantes. Completamente farta intensifica a rejeição antes da pergunta sobre quem permitiu a entrada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/0",
+        "story_text/328/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6673",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/1",
+        "sha256_original_utf8": "9cdad9bb0cb2477640411c57f64200b9116b4dc706b2af4f9a30e4a39d71e729",
+        "sha256_alvo_utf8": "9d2d96d241a34fff0665f54471eadf443a2eb364f9b5f71580e9d7c25df25ae9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/2",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5435a73f89bf7bac1b9e008e36ca18315c3dfccb5535bf787dba27ba01feb7d1",
+      "sha256_alvo_utf8": "544566faad271a48b07f9f2b2e63d82d6db79205efdb268a9ff3ec05953510e0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 2",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "Lílian menciona o senhor Guzma pelo nome e questiona se a mãe se preocupa com ele, preservando a pergunta após o retorno.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/1",
+        "story_text/328/0/3",
+        "game_text/58/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6674",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/2",
+        "sha256_original_utf8": "5435a73f89bf7bac1b9e008e36ca18315c3dfccb5535bf787dba27ba01feb7d1",
+        "sha256_alvo_utf8": "544566faad271a48b07f9f2b2e63d82d6db79205efdb268a9ff3ec05953510e0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/3",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0c3c9654e87fa7c27cef5afa604fe437bf5f66d4a38744ed586013f21c9d23b9",
+      "sha256_alvo_utf8": "f03990c2effa35744750f34845d108f6072c53753c53b548164d92692466a5d5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 3",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "A ordem singular de saída antecede duas negativas. A segunda troca a referência ao local pela rejeição definitiva expressa por mais.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/2",
+        "story_text/328/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6675",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/3",
+        "sha256_original_utf8": "0c3c9654e87fa7c27cef5afa604fe437bf5f66d4a38744ed586013f21c9d23b9",
+        "sha256_alvo_utf8": "f03990c2effa35744750f34845d108f6072c53753c53b548164d92692466a5d5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/4",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0b090c81d1add6a8b97497978eb76478040db43f5fef3f904bfcb65ea18b461b",
+      "sha256_alvo_utf8": "1c39bbc4357062fe7eabaf5f852d349bb5f332cf6f134aa50c6897fd4d44c721",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 4",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "O contraste entre este mundo e aquele sustenta a recusa em voltar. Burra se refere à filha que acabou de interpelar a mãe.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/3",
+        "story_text/328/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6676",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/4",
+        "sha256_original_utf8": "0b090c81d1add6a8b97497978eb76478040db43f5fef3f904bfcb65ea18b461b",
+        "sha256_alvo_utf8": "1c39bbc4357062fe7eabaf5f852d349bb5f332cf6f134aa50c6897fd4d44c721",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/5",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "13e93b2ade3d070cd02bbdc2799b738c65e065e7ce01f33e87ba69a0c935e361",
+      "sha256_alvo_utf8": "b56489751ce59d7b09f920f76890c4eb34e4eab1b42b4bcc9b076578947884a0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 5",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "A acusação de egoísmo remete ao Paraíso Aether pelo mesmo nome do banco de locais e mantém a concordância com a mãe.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/4",
+        "story_text/328/0/6",
+        "game_text/100/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6677",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/5",
+        "sha256_original_utf8": "13e93b2ade3d070cd02bbdc2799b738c65e065e7ce01f33e87ba69a0c935e361",
+        "sha256_alvo_utf8": "b56489751ce59d7b09f920f76890c4eb34e4eab1b42b4bcc9b076578947884a0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/6",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0a78e26c5a89354d459d76987236500358427f75308295909b9bcb643e8d5df4",
+      "sha256_alvo_utf8": "196829f3b8c6bf8b370363451aac301d23d5ae3b0fac7b5446364c623fede29e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 6",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "A pergunta indignada de volta deixa implícita a ação de pensar só em si mesma, recuperável em 5.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/5",
+        "story_text/328/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6678",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/6",
+        "sha256_original_utf8": "0a78e26c5a89354d459d76987236500358427f75308295909b9bcb643e8d5df4",
+        "sha256_alvo_utf8": "196829f3b8c6bf8b370363451aac301d23d5ae3b0fac7b5446364c623fede29e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/7",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f6e1020657ab6d0beadf8e4cd44929815286eaf236f40abe8e31f2917eac36fb",
+      "sha256_alvo_utf8": "43ba8ec7e0bf76b12d40a022646c25fa572da8b02b2ec374a21f28fd71d8b2ba",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 7",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "A primeira página afirma a possibilidade de viver apenas com o que ama. A segunda converte essa possibilidade em decisão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/6",
+        "story_text/328/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6679",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/7",
+        "sha256_original_utf8": "f6e1020657ab6d0beadf8e4cd44929815286eaf236f40abe8e31f2917eac36fb",
+        "sha256_alvo_utf8": "43ba8ec7e0bf76b12d40a022646c25fa572da8b02b2ec374a21f28fd71d8b2ba",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/8",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0b9b2bfab7a9bd3ba212fe6bbcc607a656e8f77e88469895316c45b934372004",
+      "sha256_alvo_utf8": "de7863b30458349598d18263da248ffe3f951cdc772f3373b06472603077ccbb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 8",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "Minha filha especifica o vínculo com Lílian, confirmado pelo vocativo mãe na réplica e pelo nome em 21.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/7",
+        "story_text/328/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6680",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/8",
+        "sha256_original_utf8": "0b9b2bfab7a9bd3ba212fe6bbcc607a656e8f77e88469895316c45b934372004",
+        "sha256_alvo_utf8": "de7863b30458349598d18263da248ffe3f951cdc772f3373b06472603077ccbb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/9",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e4155eb0cbde53381005983734f9cde1cbdf3b5e14dc2b1599c4b55db82e2ebe",
+      "sha256_alvo_utf8": "c385e642165318a4b4401c050a1d804e05b582b05010d10ec856bd463414c0bc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 9",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "Foi leal mantém a lealdade no passado e evita atribuir gênero ao destinatário desta segunda negativa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/8",
+        "story_text/328/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6681",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/9",
+        "sha256_original_utf8": "e4155eb0cbde53381005983734f9cde1cbdf3b5e14dc2b1599c4b55db82e2ebe",
+        "sha256_alvo_utf8": "c385e642165318a4b4401c050a1d804e05b582b05010d10ec856bd463414c0bc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/10",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "67af1305c7f652518595b0436a16c5c3d2dceeb3c6d99351bcaa22e464d5bcb7",
+      "sha256_alvo_utf8": "c30fa854c44f660cf5869110b8030af7a0e45be3e64ef4e07e7f3e30827660c2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 10",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "A terceira negativa preserva o superlativo de raridade mundial e muda o referente para um Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/9",
+        "story_text/328/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6682",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/10",
+        "sha256_original_utf8": "67af1305c7f652518595b0436a16c5c3d2dceeb3c6d99351bcaa22e464d5bcb7",
+        "sha256_alvo_utf8": "c30fa854c44f660cf5869110b8030af7a0e45be3e64ef4e07e7f3e30827660c2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/11",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8ac73ecae4035e62d8bb19216becd256d897c1062db7c1adc575ed4c9e0dfdd8",
+      "sha256_alvo_utf8": "c3c9534c44c95447a6a6a4129dba65d8dd4291ff2d88505e53016eeda2635e27",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 11",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "O destaque em PRECISO retoma a rejeição das três falas anteriores. A beleza é apresentada como condição para merecer amor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/10",
+        "story_text/328/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6683",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/11",
+        "sha256_original_utf8": "8ac73ecae4035e62d8bb19216becd256d897c1062db7c1adc575ed4c9e0dfdd8",
+        "sha256_alvo_utf8": "c3c9534c44c95447a6a6a4129dba65d8dd4291ff2d88505e53016eeda2635e27",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/12",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5bb63dd4eaf626733d4df1bc6e3f7c44e099f0cb21c662d0635cf2c2f93dcabe",
+      "sha256_alvo_utf8": "e2364b4846fd4272acd55d55a1a9be2d39ca591c25bc1f74ba1d525c56a9e25f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Confronto de Lílian com a mãe no mundo de Nihilego. 12",
+      "contexto": "Confronto de Lílian com a mãe no mundo de Nihilego.",
+      "justificativa": "A oposição entre o que deseja ter por perto e todo o resto explica o uso de coisas que Lílian contestará em 14.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/11",
+        "story_text/328/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6684",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/12",
+        "sha256_original_utf8": "5bb63dd4eaf626733d4df1bc6e3f7c44e099f0cb21c662d0635cf2c2f93dcabe",
+        "sha256_alvo_utf8": "e2364b4846fd4272acd55d55a1a9be2d39ca591c25bc1f74ba1d525c56a9e25f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/13",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f82b8d3173b3d7c694a5a2e112d70a8767eb51871559416e5e40fa75d807be0c",
+      "sha256_alvo_utf8": "53a7b558341d9aaba3f2fdb495701f851a8bd7f9f6c6d4ba7fc0de30a905fbb0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Lílian rejeita a comparação com objetos de coleção e a mãe responde. 13",
+      "contexto": "Lílian rejeita a comparação com objetos de coleção e a mãe responde.",
+      "justificativa": "Eu é que inverte a acusação de estar farta feita em 1. O vocativo mãe identifica o alvo da resposta de Lílian.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/12",
+        "story_text/328/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6685",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/13",
+        "sha256_original_utf8": "f82b8d3173b3d7c694a5a2e112d70a8767eb51871559416e5e40fa75d807be0c",
+        "sha256_alvo_utf8": "53a7b558341d9aaba3f2fdb495701f851a8bd7f9f6c6d4ba7fc0de30a905fbb0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/14",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "914c334e5dc0dae41b0453b6f20cb7e7bf7a2365ee9bf710f48ebd0f18d572a9",
+      "sha256_alvo_utf8": "7a29f972abcf77c0ee3d85f3cfc67a8c78fb0abc11fd32dcde3b1ec021e49f00",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Lílian rejeita a comparação com objetos de coleção e a mãe responde. 14",
+      "contexto": "Lílian rejeita a comparação com objetos de coleção e a mãe responde.",
+      "justificativa": "COISAS em maiúsculas une as duas objeções paralelas, contra a posse dos filhos e o poder irrestrito sobre Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/13",
+        "story_text/328/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6686",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/14",
+        "sha256_original_utf8": "914c334e5dc0dae41b0453b6f20cb7e7bf7a2365ee9bf710f48ebd0f18d572a9",
+        "sha256_alvo_utf8": "7a29f972abcf77c0ee3d85f3cfc67a8c78fb0abc11fd32dcde3b1ec021e49f00",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/15",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "12ec94b73f47e95a5612efd4f17d5e93bf276d4019f8ece4d04bb0c1d0a67813",
+      "sha256_alvo_utf8": "9c63f6707728900cecc73cf5fb165f2736b26ff33021fd4d005738f2aa425662",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Lílian rejeita a comparação com objetos de coleção e a mãe responde. 15",
+      "contexto": "Lílian rejeita a comparação com objetos de coleção e a mãe responde.",
+      "justificativa": "Viva concorda com Lílian e a frase isolada dá à afirmação pessoal o peso da exclamação inglesa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/14",
+        "story_text/328/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6687",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/15",
+        "sha256_original_utf8": "12ec94b73f47e95a5612efd4f17d5e93bf276d4019f8ece4d04bb0c1d0a67813",
+        "sha256_alvo_utf8": "9c63f6707728900cecc73cf5fb165f2736b26ff33021fd4d005738f2aa425662",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/16",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "422de20a01ec8b0eee1dad4de51aa6f78def4d9093205e4c93c4adad730f966b",
+      "sha256_alvo_utf8": "30d7e4dd3d5b9f6f7a7d15c29b0ed9e22eec33707eeb28fdb84f13fdc6452088",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Lílian rejeita a comparação com objetos de coleção e a mãe responde. 16",
+      "contexto": "Lílian rejeita a comparação com objetos de coleção e a mãe responde.",
+      "justificativa": "A segunda afirmação de vida nomeia Cosmog sem trocar pelo apelido. Prepara o plural que inclui ambos em 17.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/15",
+        "story_text/328/0/17",
+        "game_text/55/0/789"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6688",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/16",
+        "sha256_original_utf8": "422de20a01ec8b0eee1dad4de51aa6f78def4d9093205e4c93c4adad730f966b",
+        "sha256_alvo_utf8": "30d7e4dd3d5b9f6f7a7d15c29b0ed9e22eec33707eeb28fdb84f13fdc6452088",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/17",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "effa0725dbf7543ae0e5b640d8589fec14b64a6bc30f0588cb6d1a15f3dde0c6",
+      "sha256_alvo_utf8": "a49ab576bfd727704325f1d79a06b68631902b7457c18159606c12a503494320",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Lílian rejeita a comparação com objetos de coleção e a mãe responde. 17",
+      "contexto": "Lílian rejeita a comparação com objetos de coleção e a mãe responde.",
+      "justificativa": "O plural somos reúne Lílian e Cosmog na recusa de serem tratados como objetos de coleção.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/16",
+        "story_text/328/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6689",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/17",
+        "sha256_original_utf8": "effa0725dbf7543ae0e5b640d8589fec14b64a6bc30f0588cb6d1a15f3dde0c6",
+        "sha256_alvo_utf8": "a49ab576bfd727704325f1d79a06b68631902b7457c18159606c12a503494320",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/18",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "86bccc46be21a488ea13dcb15f0fe957ac2ed9249764c6d32802e5354cf6e5c1",
+      "sha256_alvo_utf8": "11481121b1936394d529b1fb645a83692a319712b135c58477ac5711f8cdcb38",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Lílian rejeita a comparação com objetos de coleção e a mãe responde. 18",
+      "contexto": "Lílian rejeita a comparação com objetos de coleção e a mãe responde.",
+      "justificativa": "Jogar fora preserva a imagem do descarte. Quando se cansar de nós mantém o tédio da mãe como motivo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/17",
+        "story_text/328/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6690",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/18",
+        "sha256_original_utf8": "86bccc46be21a488ea13dcb15f0fe957ac2ed9249764c6d32802e5354cf6e5c1",
+        "sha256_alvo_utf8": "11481121b1936394d529b1fb645a83692a319712b135c58477ac5711f8cdcb38",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/19",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3c96e5d2b58da6fa9916650921ce22751a20d6464aeeed3367ecf268e0357e26",
+      "sha256_alvo_utf8": "a7d87403bb160dd86a30fd5e5a73798ec9abfcd5a803d0b080ddf726ebb1094d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Lílian rejeita a comparação com objetos de coleção e a mãe responde. 19",
+      "contexto": "Lílian rejeita a comparação com objetos de coleção e a mãe responde.",
+      "justificativa": "A repetição de terrível transfere a condenação do comportamento para a própria mãe, uma frase por linha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/18",
+        "story_text/328/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6691",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/19",
+        "sha256_original_utf8": "3c96e5d2b58da6fa9916650921ce22751a20d6464aeeed3367ecf268e0357e26",
+        "sha256_alvo_utf8": "a7d87403bb160dd86a30fd5e5a73798ec9abfcd5a803d0b080ddf726ebb1094d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/20",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1e131c7e53755c39950f3b286220bc9b05c2937d616e7f72e1156146dd228edc",
+      "sha256_alvo_utf8": "ff43905868ec94a84bb86a9f5b57b903956186ec6d89477de42f6376ca5e315c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Lílian rejeita a comparação com objetos de coleção e a mãe responde. 20",
+      "contexto": "Lílian rejeita a comparação com objetos de coleção e a mãe responde.",
+      "justificativa": "Companhia entre aspas evita marcar o gênero do jogador, mas enfraquece a referência à amizade e o tom depreciativo de little friend.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/19",
+        "story_text/328/0/21"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6692",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/20",
+        "sha256_original_utf8": "1e131c7e53755c39950f3b286220bc9b05c2937d616e7f72e1156146dd228edc",
+        "sha256_alvo_utf8": "ff43905868ec94a84bb86a9f5b57b903956186ec6d89477de42f6376ca5e315c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Revisar a ironia da referência à amizade.",
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/21",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7da4815766e6dfbe6bf3f042a44f0b54852516fec9ef7a35d1800ac3e7eccf37",
+      "sha256_alvo_utf8": "aa40f6834d65b5c39c210cd6af6fa1f6c06a7c4163676bc63df7fbb8c605783a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Lílian rejeita a comparação com objetos de coleção e a mãe responde. 21",
+      "contexto": "Lílian rejeita a comparação com objetos de coleção e a mãe responde.",
+      "justificativa": "A interrupção chama Lílian pelo nome. A repetição de nunca reforça a recusa em perdoar o roubo de Cosmog.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/20",
+        "story_text/328/0/22",
+        "game_text/58/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6693",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/21",
+        "sha256_original_utf8": "7da4815766e6dfbe6bf3f042a44f0b54852516fec9ef7a35d1800ac3e7eccf37",
+        "sha256_alvo_utf8": "aa40f6834d65b5c39c210cd6af6fa1f6c06a7c4163676bc63df7fbb8c605783a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/22",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 22,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ccb620295da0123d913fa8ff2ad07a29146a6925381e2c1d541728e7453ff3b5",
+      "sha256_alvo_utf8": "3ab1ad928572abf074b13f5fb210c36b5aacffaad507ae500c42d6583aa6d157",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Lílian rejeita a comparação com objetos de coleção e a mãe responde. 22",
+      "contexto": "Lílian rejeita a comparação com objetos de coleção e a mãe responde.",
+      "justificativa": "Pequena e adorável retomam a infância de Lílian. Até você conserva a condescendência associada à antiga obediência.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/21",
+        "story_text/328/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6694",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/22",
+        "sha256_original_utf8": "ccb620295da0123d913fa8ff2ad07a29146a6925381e2c1d541728e7453ff3b5",
+        "sha256_alvo_utf8": "3ab1ad928572abf074b13f5fb210c36b5aacffaad507ae500c42d6583aa6d157",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/328/0/23",
+      "categoria": "story_text",
+      "banco": 328,
+      "subindice": 0,
+      "id": 23,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f8daea50d31f4f7647152c81d9df52e6571a7f6f8bd86f708e38bcdd18fb055e",
+      "sha256_alvo_utf8": "aa14882b1c36cad80e5ec19b2899e94acc6b2112b863ded3eb83e6c428265b07",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268",
+      "conceito": "Lílian rejeita a comparação com objetos de coleção e a mãe responde. 23",
+      "contexto": "Lílian rejeita a comparação com objetos de coleção e a mãe responde.",
+      "justificativa": "Os ramos esse garoto e essa garota e os dois nomes estão preservados. Como eu detesto você perde o vocativo depreciativo dirigido ao Treinador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0328_00.json",
+          "blob_sha": "c6aa0771f59f80030035afde7313c29f546a0268"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/2",
+          "consultada_em": "2026-12-15",
+          "evidencia": "Identificação de Nihilego, espécie 793.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/328/0/22",
+        "game_text/55/0/793"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6695",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/328/0/23",
+        "sha256_original_utf8": "f8daea50d31f4f7647152c81d9df52e6571a7f6f8bd86f708e38bcdd18fb055e",
+        "sha256_alvo_utf8": "aa14882b1c36cad80e5ec19b2899e94acc6b2112b863ded3eb83e6c428265b07",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 64,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              3,
+              4
+            ],
+            "alternatives": [
+              "boy",
+              "girl"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 50,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              11,
+              11
+            ],
+            "alternatives": [
+              "esse garoto",
+              "essa garota"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 10,
+        "quebras_alvo": 10,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar a perda do título e do tom condescendente no insulto.",
+        "Verificar apresentação em jogo."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 77,
+      "tarefa_id": "R077-R04",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

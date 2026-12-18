@@ -27,14 +27,14 @@ A tradução inicial atingiu 100% dos registros traduzíveis (32.780/32.780), de
 
 <!-- PROGRESSO:START -->
 
-Atualização: **15/12/2026 · rodada 77**.
+Atualização: **18/12/2026 · rodada 77**.
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão documentada | 41.128 / 44.042 | 93,38% |
+| Registros com decisão documentada | 41.377 / 44.042 | 93,95% |
 | Textos gerais | 33.689 / 33.689 | 100,00% |
-| Textos narrativos | 7.439 / 10.353 | 71,85% |
-| Registros sem decisão documentada | 2.914 | 6,62% |
+| Textos narrativos | 7.688 / 10.353 | 74,26% |
+| Registros sem decisão documentada | 2.665 | 6,05% |
 
 | Rodada | Novos endereços | Cobertura acumulada |
 |---|---:|---:|
@@ -91,7 +91,7 @@ Atualização: **15/12/2026 · rodada 77**.
 | 74 | 1.500 | 37.781 (85,78%) |
 | 75 | 1.500 | 39.281 (89,19%) |
 | 76 | 1.500 | 40.781 (92,60%) |
-| 77 | 347 | 41.128 (93,38%) |
+| 77 | 596 | 41.377 (93,95%) |
 
 <!-- PROGRESSO:END -->
 
@@ -101,7 +101,7 @@ Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas 
 
 **Rodadas 73–75:** cada rodada fechou documentalmente com 1.500 novos endereços; na rodada 75 houve 547 segundas leituras, 149 pendências e 39 diferenças de quebra de linha para conferência visual. **A rodada 76 foi concluída documentalmente em 15/12/2026.** Foram consolidados 1.500 registros, com 326 segundas leituras e 147 pendências editoriais. Há 28 diferenças de quebra de linha para conferir em tela.
 
-**A rodada 77 está em andamento.** Dos 1.500 diálogos verificados pelo codec, 347 já têm decisão documentada. A auditoria incluiu 112 segundas leituras. A cobertura acumulada chegou a 41.128 de 44.042 registros (93,38%). Restam 2.914 sem decisão documentada. A conferência visual e os testes em jogo continuam pendentes.
+**A rodada 77 está em andamento.** Dos 1.500 diálogos verificados pelo codec, 596 já têm decisão documentada. A auditoria incluiu 222 segundas leituras, com 45 pendências editoriais e 7 diferenças de quebra de linha sinalizadas para conferência visual. A cobertura acumulada chegou a 41.377 de 44.042 registros (93,95%). Restam 2.665 sem decisão documentada. A conferência visual e os testes em jogo continuam pendentes.
 
 
 ### Marcos do projeto

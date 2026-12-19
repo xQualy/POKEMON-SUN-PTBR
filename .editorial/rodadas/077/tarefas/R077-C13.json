@@ -1,0 +1,4762 @@
+{
+  "schema": 1,
+  "tarefa_id": "R077-C13",
+  "agente": "/root",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/422/0/0",
+      "categoria": "story_text",
+      "banco": 422,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "897a9efc23ac29e4270b9b492187677132bdffc68c922986166cc35d556ee04e",
+      "sha256_alvo_utf8": "da71166d2ea84f606a32d9cd3563c843bd41e60d713b3e481f9a03ecc36aeeff",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169",
+      "conceito": "Aprendizado sobre Frutas e pedido de Persim · 0",
+      "contexto": "Aprendizado sobre Frutas e pedido de Persim",
+      "justificativa": "Dominar a arte das Frutas transforma a ideia de se tornar mestre em uma habilidade e evita marcar o gênero de quem responde ao convite.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+          "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/422/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8540",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/422/0/0",
+        "sha256_original_utf8": "897a9efc23ac29e4270b9b492187677132bdffc68c922986166cc35d556ee04e",
+        "sha256_alvo_utf8": "da71166d2ea84f606a32d9cd3563c843bd41e60d713b3e481f9a03ecc36aeeff",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/422/0/1",
+      "categoria": "story_text",
+      "banco": 422,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0faea9e1aa7fd613b533549a589c6198c9c16bdb62f340af3b461fd1d4dc7af6",
+      "sha256_alvo_utf8": "f3dd581c878b78997f33fe930de19094fa2a5c6b650054997806b9f62f7b93f2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169",
+      "conceito": "Aprendizado sobre Frutas e pedido de Persim · 1",
+      "contexto": "Aprendizado sobre Frutas e pedido de Persim",
+      "justificativa": "O elogio ao talento antecede a primeira tarefa. Consiga uma Fruta Persim pede uma unidade do item 156, sem impor a forma de obtenção.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+          "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/156",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 156 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/422/0/0",
+        "story_text/422/0/2",
+        "game_text/36/0/156"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8541",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/422/0/1",
+        "sha256_original_utf8": "0faea9e1aa7fd613b533549a589c6198c9c16bdb62f340af3b461fd1d4dc7af6",
+        "sha256_alvo_utf8": "f3dd581c878b78997f33fe930de19094fa2a5c6b650054997806b9f62f7b93f2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/422/0/2",
+      "categoria": "story_text",
+      "banco": 422,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "edaf31bce21f11fb5c81b9298ff8c70105efd40b13d59f7fabf8d831c0b05d53",
+      "sha256_alvo_utf8": "c984a429b0246189e8873e95bdeb2ae57831884cdb256d947daed1fc7d0194b5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169",
+      "conceito": "Aprendizado sobre Frutas e pedido de Persim · 2",
+      "contexto": "Aprendizado sobre Frutas e pedido de Persim",
+      "justificativa": "A pergunta sobre vergonha e o convite para voltar a falar mantêm a insistência cordial. A arte das Frutas retoma a formulação de 0.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+          "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/422/0/1",
+        "story_text/422/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8542",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/422/0/2",
+        "sha256_original_utf8": "edaf31bce21f11fb5c81b9298ff8c70105efd40b13d59f7fabf8d831c0b05d53",
+        "sha256_alvo_utf8": "c984a429b0246189e8873e95bdeb2ae57831884cdb256d947daed1fc7d0194b5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/422/0/5",
+      "categoria": "story_text",
+      "banco": 422,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e921e591eb6775c192499718240857ae7577b840795d1d480c9806b0a080c724",
+      "sha256_alvo_utf8": "8c676f4c0de765db7993ea8d5d04031c258dbdd5d0758b1cad416a70fcfe561e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169",
+      "conceito": "Aprendizado sobre Frutas e pedido de Persim · 5",
+      "contexto": "Aprendizado sobre Frutas e pedido de Persim",
+      "justificativa": "A pergunta verifica se o jogador já conseguiu a Fruta Persim. Deixe eu ver mantém o tom de conversa antes da verificação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+          "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/156",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 156 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/422/0/2",
+        "story_text/422/0/6",
+        "game_text/36/0/156"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8543",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/422/0/5",
+        "sha256_original_utf8": "e921e591eb6775c192499718240857ae7577b840795d1d480c9806b0a080c724",
+        "sha256_alvo_utf8": "8c676f4c0de765db7993ea8d5d04031c258dbdd5d0758b1cad416a70fcfe561e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/422/0/6",
+      "categoria": "story_text",
+      "banco": 422,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cf3d3962e38eb5d3a6587262a6abd74c99b4c3d1019ccd31dbb8d263f2f37c53",
+      "sha256_alvo_utf8": "27ca48a33ec4c4cd3e60a1d1d385417ef81d1e12947629fb79fb9fea7ea6c575",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169",
+      "conceito": "Aprendizado sobre Frutas e pedido de Persim · 6",
+      "contexto": "Aprendizado sobre Frutas e pedido de Persim",
+      "justificativa": "A posse da Persim basta para receber a recompensa. Colher da árvore ou obter do Pokémon são hipóteses, não duas etapas obrigatórias.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+          "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/156",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 156 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/422/0/5",
+        "story_text/422/0/7",
+        "game_text/36/0/156"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8544",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/422/0/6",
+        "sha256_original_utf8": "cf3d3962e38eb5d3a6587262a6abd74c99b4c3d1019ccd31dbb8d263f2f37c53",
+        "sha256_alvo_utf8": "27ca48a33ec4c4cd3e60a1d1d385417ef81d1e12947629fb79fb9fea7ea6c575",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/422/0/7",
+      "categoria": "story_text",
+      "banco": 422,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "595b580d82de6b4a58df5d3f066013ce6ad7adf1633d59028d693ba34aec60e3",
+      "sha256_alvo_utf8": "ea4160d6f88ac6ad166d3bc4c32177489c74da52d471f78778426a3bd68e9c15",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169",
+      "conceito": "Aprendizado sobre Frutas e pedido de Persim · 7",
+      "contexto": "Aprendizado sobre Frutas e pedido de Persim",
+      "justificativa": "Persim e Pecha continuam associadas a confusão e envenenamento. A comparação de PS entre Sitrus e Oran vem do inglês e não define uma quantidade fixa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+          "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/156",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 156 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/151",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 151 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/158",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 158 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/155",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 155 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/422/0/6",
+        "story_text/422/0/8",
+        "game_text/36/0/156",
+        "game_text/36/0/151",
+        "game_text/36/0/158",
+        "game_text/36/0/155"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8545",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/422/0/7",
+        "sha256_original_utf8": "595b580d82de6b4a58df5d3f066013ce6ad7adf1633d59028d693ba34aec60e3",
+        "sha256_alvo_utf8": "ea4160d6f88ac6ad166d3bc4c32177489c74da52d471f78778426a3bd68e9c15",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/422/0/8",
+      "categoria": "story_text",
+      "banco": 422,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8a376e11ef2eefd8e8bfceb9386ba8918bc576c8741a7bf86f29ce4b575934b9",
+      "sha256_alvo_utf8": "f998e5fe898c4aa873eabf91eed0a165a0decd227213dba0250bf999615d01d0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169",
+      "conceito": "Aprendizado sobre Frutas e pedido de Persim · 8",
+      "contexto": "Aprendizado sobre Frutas e pedido de Persim",
+      "justificativa": "O elogio a Alola liga a abundância de Frutas à dispensa do plantio. A ressalva mantém os Pokémon como outros interessados nas árvores.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+          "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/422/0/7",
+        "story_text/422/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8546",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/422/0/8",
+        "sha256_original_utf8": "8a376e11ef2eefd8e8bfceb9386ba8918bc576c8741a7bf86f29ce4b575934b9",
+        "sha256_alvo_utf8": "f998e5fe898c4aa873eabf91eed0a165a0decd227213dba0250bf999615d01d0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/422/0/9",
+      "categoria": "story_text",
+      "banco": 422,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c8d20d5ed7d74afd828ce2221fa12cc79a0daa222996aa818598b29308798891",
+      "sha256_alvo_utf8": "d46faa4e03212277aa4cb94794156b1ee038b14228453349e61dae76d9a13620",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169",
+      "conceito": "Aprendizado sobre Frutas e pedido de Persim · 9",
+      "contexto": "Aprendizado sobre Frutas e pedido de Persim",
+      "justificativa": "A risada precede um pedido condicional. Mostrar a Persim não significa entregar a fruta, distinção importante para a tarefa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0422_00.json",
+          "blob_sha": "3b41c267a436120168ca5cc6f35fbcdbdb0e9169"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/156",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 156 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/422/0/8",
+        "game_text/36/0/156"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8547",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/422/0/9",
+        "sha256_original_utf8": "c8d20d5ed7d74afd828ce2221fa12cc79a0daa222996aa818598b29308798891",
+        "sha256_alvo_utf8": "d46faa4e03212277aa4cb94794156b1ee038b14228453349e61dae76d9a13620",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/0",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0173c0cb662ae7dc9e28c36acee2e31458687ec0bf6a31b50301c17937d6384b",
+      "sha256_alvo_utf8": "8b39d9f8d37b866020b75b86f2289313c39e8d0a78476e0f5edf9f8f0968a1d4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 0",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "As perguntas iniciais de Looker separam notícia de incidente e consulta de informações, preparando tanto o relatório quanto as opções de ajuda.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8614",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/0",
+        "sha256_original_utf8": "0173c0cb662ae7dc9e28c36acee2e31458687ec0bf6a31b50301c17937d6384b",
+        "sha256_alvo_utf8": "8b39d9f8d37b866020b75b86f2289313c39e8d0a78476e0f5edf9f8f0968a1d4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/1",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "64f518fd2524ee880c350b55f4634074e633518b929b8c00e4764c5794af5bce",
+      "sha256_alvo_utf8": "e22cde1eee4cde6bd5d1b2a0a4a9a9cd4021a9a79615e3276c541f018f74a57b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 1",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "A opção usa Ultracriatura no singular no lugar da sigla UB. O pedido se refere à espécie da missão em curso.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/0",
+        "story_text/424/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8615",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/1",
+        "sha256_original_utf8": "64f518fd2524ee880c350b55f4634074e633518b929b8c00e4764c5794af5bce",
+        "sha256_alvo_utf8": "e22cde1eee4cde6bd5d1b2a0a4a9a9cd4021a9a79615e3276c541f018f74a57b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/2",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5ea4a324bbdc001aefc51e7b090e0d05b26defe7fcebccf40545bd3418c5924c",
+      "sha256_alvo_utf8": "e5422b78dd42be7fd5e9f803365e6ae001b2df78aa4be8f43d944890bdde40a4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 2",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "Bolas Criatura mantém o plural de 37/851. Fale sobre pede informação e não aciona por si só uma entrega de itens.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/851",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 851 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/1",
+        "story_text/424/0/3",
+        "game_text/37/0/851",
+        "story_text/424/0/26"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/424/0/26"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8616",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/2",
+        "sha256_original_utf8": "5ea4a324bbdc001aefc51e7b090e0d05b26defe7fcebccf40545bd3418c5924c",
+        "sha256_alvo_utf8": "e5422b78dd42be7fd5e9f803365e6ae001b2df78aa4be8f43d944890bdde40a4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/3",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a65dda893374a5c01858e9a96b0609ef156a2651b357a1ae9c9fecc700ab6f58",
+      "sha256_alvo_utf8": "2429224fcfc0e7fe81a067ba2c10b41e18ef2c2ea014278860b040786ce59fbb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 3",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "A primeira pessoa e a exclamação apresentam a conclusão como declaração do jogador, sujeita à verificação nas respostas de 15 a 17.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/2",
+        "story_text/424/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8617",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/3",
+        "sha256_original_utf8": "a65dda893374a5c01858e9a96b0609ef156a2651b357a1ae9c9fecc700ab6f58",
+        "sha256_alvo_utf8": "2429224fcfc0e7fe81a067ba2c10b41e18ef2c2ea014278860b040786ce59fbb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/4",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8f262a081444175add7537cc60967652ba07773dc0ad83a37d989b9f7a644b78",
+      "sha256_alvo_utf8": "714df62aacde462d37989a3220e2b3d9252ca1d143a40c1b65d3029bd351f66e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 4",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "Deixa pra lá abandona a consulta de modo informal e combina com a despedida de Looker, sem sugerir cancelamento da missão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/3",
+        "story_text/424/0/5",
+        "story_text/5/0/16",
+        "story_text/8/0/15",
+        "story_text/420/0/80",
+        "story_text/424/0/36",
+        "story_text/470/0/15",
+        "story_text/506/0/18"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/5/0/16",
+        "story_text/8/0/15",
+        "story_text/420/0/80",
+        "story_text/424/0/36",
+        "story_text/470/0/15",
+        "story_text/506/0/18"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8618",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/4",
+        "sha256_original_utf8": "8f262a081444175add7537cc60967652ba07773dc0ad83a37d989b9f7a644b78",
+        "sha256_alvo_utf8": "714df62aacde462d37989a3220e2b3d9252ca1d143a40c1b65d3029bd351f66e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/5",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e975f9ec697762a94f08c06801a7ed19a82de53f283467e9415fedf69b93f0a4",
+      "sha256_alvo_utf8": "bffb2df54c736952a76f7f64e1f32a8edb4168aa36c3b17c23a70cb71c3c037f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 5",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "O relatório distingue um Nihilego de dois locais de avistamento em Akala. Symbiont se repete em 41 e requer decisão comum para o codinome e a sigla.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/2",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 793 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/4",
+        "story_text/424/0/6",
+        "game_text/67/0/82",
+        "game_text/67/0/100",
+        "game_text/55/0/793"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8619",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/5",
+        "sha256_original_utf8": "e975f9ec697762a94f08c06801a7ed19a82de53f283467e9415fedf69b93f0a4",
+        "sha256_alvo_utf8": "bffb2df54c736952a76f7f64e1f32a8edb4168aa36c3b17c23a70cb71c3c037f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 8,
+        "quebras_alvo": 8,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar Symbiont e a sigla UB.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/6",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e9290365e264cee81dab05fdbaa1791d454feb3e2ec81617d73b79cf0518a6e4",
+      "sha256_alvo_utf8": "b21b7d1d726a4a616c2d5ca6372dc3c6c9b0dfd8cc4560fdedef67d3ca056f4b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 6",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "O ramo Absorption preserva dois exemplares e o Prado de Melemele. A referência à musculatura corresponde ao perfil de Buzzwole, pendente a política de codinomes.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/3",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 794 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/5",
+        "story_text/424/0/7",
+        "game_text/67/0/40",
+        "game_text/55/0/794"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8620",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/6",
+        "sha256_original_utf8": "e9290365e264cee81dab05fdbaa1791d454feb3e2ec81617d73b79cf0518a6e4",
+        "sha256_alvo_utf8": "b21b7d1d726a4a616c2d5ca6372dc3c6c9b0dfd8cc4560fdedef67d3ca056f4b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 7,
+        "quebras_alvo": 7,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar Absorption e a sigla UB.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/7",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "681fe5d1ba87a0608d2b8c1bf43ac2f7eccd25a27e3b4bd3523d03dfdceab40f",
+      "sha256_alvo_utf8": "b7a287dc8ad98e89d0f87e876455798bdf8723c794345b474491b8e1d7921e4e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 7",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "Beauty aponta para quatro indivíduos e a Caverna Verdant. Além do codinome inglês, o topônimo híbrido precisa ser tratado junto a 485/16.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/4",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 795 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/6",
+        "story_text/424/0/8",
+        "game_text/67/0/46",
+        "story_text/485/0/16",
+        "game_text/55/0/795"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8621",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/7",
+        "sha256_original_utf8": "681fe5d1ba87a0608d2b8c1bf43ac2f7eccd25a27e3b4bd3523d03dfdceab40f",
+        "sha256_alvo_utf8": "b7a287dc8ad98e89d0f87e876455798bdf8723c794345b474491b8e1d7921e4e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 7,
+        "quebras_alvo": 7,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar Beauty e Caverna Verdant.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/8",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "05a819f4563518ca2be67ae02785e3b3b88160935f62774f8ce45b8c5f163ddf",
+      "sha256_alvo_utf8": "e711f43a5c6154ac4c1b8f62c9d50c9811074b143c668d644e378cc6ed35ec1a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 8",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "Lighting é a grafia do original. A menção à eletricidade e os dois locais de Akala mantêm a pista para os dois exemplares, sem corrigir o codinome por inferência.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/5",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 796 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/7",
+        "story_text/424/0/9",
+        "game_text/67/0/90",
+        "game_text/67/0/76",
+        "game_text/55/0/796"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8622",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/8",
+        "sha256_original_utf8": "05a819f4563518ca2be67ae02785e3b3b88160935f62774f8ce45b8c5f163ddf",
+        "sha256_alvo_utf8": "e711f43a5c6154ac4c1b8f62c9d50c9811074b143c668d644e378cc6ed35ec1a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 10,
+        "quebras_alvo": 10,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar Lighting e o topônimo Selva Lush.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/9",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4b26b20ba31539b9ca548bacc85679741d9f4725364d5c1238a98a0278670afd",
+      "sha256_alvo_utf8": "2d2b7bee8aabceb73f4066b13240812560a38de2b9f478bddf30d7d8038bca4b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 9",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "Blade associa a capacidade de cortar à busca de quatro indivíduos na Rota 17 e no Jardim de Malie. Resolver com UB Blade na apresentação de Kartana.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/7",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 798 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/8",
+        "story_text/424/0/10",
+        "game_text/67/0/120",
+        "game_text/67/0/134",
+        "story_text/430/0/19",
+        "game_text/55/0/798"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8623",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/9",
+        "sha256_original_utf8": "4b26b20ba31539b9ca548bacc85679741d9f4725364d5c1238a98a0278670afd",
+        "sha256_alvo_utf8": "2d2b7bee8aabceb73f4066b13240812560a38de2b9f478bddf30d7d8038bca4b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 10,
+        "quebras_alvo": 10,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar Blade e UB Blade.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/10",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c7c9ae30e1d342c3cd6ffcfbcea683a0510e245d42f6b12b47a0418bfded9d06",
+      "sha256_alvo_utf8": "6eb24cfea6329d83425fcd0c38c5d78b11f65b040e88df97867bc422509ce971",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 10",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "Blaster distingue a energia que queima do corte de Blade. A missão cita dois exemplares e troca a Rota 17 pelo Deserto de Haina. Vincular a 430/20.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/6",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 797 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/9",
+        "story_text/424/0/11",
+        "game_text/67/0/124",
+        "game_text/67/0/134",
+        "story_text/430/0/20",
+        "game_text/55/0/797"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8624",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/10",
+        "sha256_original_utf8": "c7c9ae30e1d342c3cd6ffcfbcea683a0510e245d42f6b12b47a0418bfded9d06",
+        "sha256_alvo_utf8": "6eb24cfea6329d83425fcd0c38c5d78b11f65b040e88df97867bc422509ce971",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 10,
+        "quebras_alvo": 10,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar Blaster e UB Blaster.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/11",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "642e1ff217695acdbed242afeef57746a1cf0cdcdd49badc3ba4c323a7300fd9",
+      "sha256_alvo_utf8": "24c84d623ab857f8e9473d390fec6809bad73f83be9addf2bc5514d646678d83",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 11",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "O único exemplar segue com Nanu para a Caverna da Determinação. Siga pelo Caminho altera a orientação de afastar-se dele. Conferir rota e a pontuação do codinome Glutton.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/8",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 799 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/10",
+        "story_text/424/0/12",
+        "game_text/67/0/182",
+        "game_text/67/0/156",
+        "game_text/67/0/160",
+        "game_text/55/0/799"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8625",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/11",
+        "sha256_original_utf8": "642e1ff217695acdbed242afeef57746a1cf0cdcdd49badc3ba4c323a7300fd9",
+        "sha256_alvo_utf8": "24c84d623ab857f8e9473d390fec6809bad73f83be9addf2bc5514d646678d83",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 12,
+        "quebras_alvo": 12,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar sentido da rota e codinome Glutton.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/12",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e790684a1f768133a9926a6ad3fc3130e54c2fc802853c89758c44312d82189f",
+      "sha256_alvo_utf8": "683ef0db2f18b143897baf8f9b9553246d5622807112e49ba10083400ce01a3c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 12",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "O ceticismo final permanece, mas que vi é mais assertivo que thought I saw. Conferir se o avistamento deve continuar explicitamente incerto antes de ser atribuído à imaginação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/11",
+        "story_text/424/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8626",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/12",
+        "sha256_original_utf8": "e790684a1f768133a9926a6ad3fc3130e54c2fc802853c89758c44312d82189f",
+        "sha256_alvo_utf8": "683ef0db2f18b143897baf8f9b9553246d5622807112e49ba10083400ce01a3c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar grau de certeza do avistamento.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/13",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "34e51be1638eb8eef42c74237da95e8a7636b65e97c69602aa00097ce1f3a5cd",
+      "sha256_alvo_utf8": "6c0e141acb4f1011bae9a1ab2c99780ccbb667a456139f81a6d005eb1da5e347",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 13",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "Lara corresponde a Wicke no banco de nomes. O custo de milhões vale para uma única bola e ainda ter algumas motiva a advertência de economia.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/851",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 851 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/12",
+        "story_text/424/0/14",
+        "game_text/58/0/22",
+        "game_text/37/0/851"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8627",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/13",
+        "sha256_original_utf8": "34e51be1638eb8eef42c74237da95e8a7636b65e97c69602aa00097ce1f3a5cd",
+        "sha256_alvo_utf8": "6c0e141acb4f1011bae9a1ab2c99780ccbb667a456139f81a6d005eb1da5e347",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/14",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "04238e012dc4c2ce1a513846c0fb4fbc7fdbb8c248fbaa6447438069d9fbcb6c",
+      "sha256_alvo_utf8": "d717549a3682382ed495bcd89f5abf2bd7531bd3c7c56d9f3d52b2767d6e5517",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 14",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "A surpresa decorre do estoque esgotado. Uma das extras deixa claro que Looker entrega uma única Bola Criatura da reserva.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/851",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 851 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/13",
+        "story_text/424/0/15",
+        "game_text/37/0/851"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8628",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/14",
+        "sha256_original_utf8": "04238e012dc4c2ce1a513846c0fb4fbc7fdbb8c248fbaa6447438069d9fbcb6c",
+        "sha256_alvo_utf8": "d717549a3682382ed495bcd89f5abf2bd7531bd3c7c56d9f3d52b2767d6e5517",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/15",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1d3bacf4d3d2f72f7d59f1e968f6686564898b36d3062ac03076d39639ec7456",
+      "sha256_alvo_utf8": "02b205498f275650155d03ce5e2a92305075cd037c5f016ff3635ce034ba5a68",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 15",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "NUM1 fornece a quantidade e NUMBRNCH alterna Ultracriatura e Ultracriaturas por extenso. Está quase lá ainda indica progresso parcial.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/14",
+        "story_text/424/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8629",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/15",
+        "sha256_original_utf8": "1d3bacf4d3d2f72f7d59f1e968f6686564898b36d3062ac03076d39639ec7456",
+        "sha256_alvo_utf8": "02b205498f275650155d03ce5e2a92305075cd037c5f016ff3635ce034ba5a68",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 46,
+            "code": 4353,
+            "selector": 1,
+            "lengths": [
+              0,
+              1
+            ],
+            "alternatives": [
+              "",
+              "s"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 31,
+            "code": 4353,
+            "selector": 1,
+            "lengths": [
+              13,
+              14
+            ],
+            "alternatives": [
+              "Ultracriatura",
+              "Ultracriaturas"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/16",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a37b14f77fff76c0773bc84133eda5f3a97f43b2681ff5482118a6142ef1c2bf",
+      "sha256_alvo_utf8": "e6994554b7e6aeddeacca8e177146c0f3d2e718848c2744cfdd307afd63308df",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 16",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "A proibição de mentir à Polícia Internacional e a concessão limitada a desta vez preservam a advertência após o relato indevido.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/15",
+        "story_text/424/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8630",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/16",
+        "sha256_original_utf8": "a37b14f77fff76c0773bc84133eda5f3a97f43b2681ff5482118a6142ef1c2bf",
+        "sha256_alvo_utf8": "e6994554b7e6aeddeacca8e177146c0f3d2e718848c2744cfdd307afd63308df",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/17",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "005520be213371e5e95f7d8b612cc95c2c408627be959bd04059942e05fe99a7",
+      "sha256_alvo_utf8": "4d08d4943e9832f9b4cf6d044efe32203c88d92e81302e2337c6bb89bdd67091",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 17",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "A sequência de elogios confirma o sucesso. A chefe deve ser chamada de volta imediatamente e a flexão concorda com Anabel.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/16",
+        "story_text/424/0/18",
+        "game_text/58/0/41"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8631",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/17",
+        "sha256_original_utf8": "005520be213371e5e95f7d8b612cc95c2c408627be959bd04059942e05fe99a7",
+        "sha256_alvo_utf8": "4d08d4943e9832f9b4cf6d044efe32203c88d92e81302e2337c6bb89bdd67091",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/18",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bb6733b748cca6acbbb84786d7df6274819bc0e6de65a13e5c0918d4ffdcab06",
+      "sha256_alvo_utf8": "a56daac54e67de55e48362f75a38281c7337eaf38e896472fd5486adf1cb4da7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Consulta de missão e relatório a Looker · 18",
+      "contexto": "Consulta de missão e relatório a Looker",
+      "justificativa": "Entendido reproduz a confirmação de Looker. Jovem dispensa a flexão de gênero e o pedido de cautela funciona como despedida.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/17",
+        "story_text/424/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8632",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/18",
+        "sha256_original_utf8": "bb6733b748cca6acbbb84786d7df6274819bc0e6de65a13e5c0918d4ffdcab06",
+        "sha256_alvo_utf8": "a56daac54e67de55e48362f75a38281c7337eaf38e896472fd5486adf1cb4da7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/19",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "382263fb43afd6349a86d5e524274239fd018d746df58b8455f13cff24160f8d",
+      "sha256_alvo_utf8": "7deca37673384fac27ae21c50d45c9fae381a1fd0cb28c2f08f32e071a3d2a42",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Lara explica a pesquisa da Fundação Aether · 19",
+      "contexto": "Lara explica a pesquisa da Fundação Aether",
+      "justificativa": "O pedido de sigilo conserva a proibição de divulgar informações. Isto reúne os objetos da entrega cuja pluralidade reaparece nas perguntas seguintes.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/851",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 851 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/18",
+        "story_text/424/0/20",
+        "game_text/37/0/851"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8633",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/19",
+        "sha256_original_utf8": "382263fb43afd6349a86d5e524274239fd018d746df58b8455f13cff24160f8d",
+        "sha256_alvo_utf8": "7deca37673384fac27ae21c50d45c9fae381a1fd0cb28c2f08f32e071a3d2a42",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/20",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "514dbd92b659d9109199f64767f864edd31a15ab20e5bbc920c3cbdfbaed58a6",
+      "sha256_alvo_utf8": "68fc95c8817c78a825c48397226df0a4d6fd9d4f6a0cb22847f1c1e9549e24c5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Lara explica a pesquisa da Fundação Aether · 20",
+      "contexto": "Lara explica a pesquisa da Fundação Aether",
+      "justificativa": "A Polícia Internacional continua sendo a origem da solicitação. O objeto omitido em entregasse é recuperável pelas bolas apresentadas antes e identificadas em 23.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/851",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 851 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/19",
+        "story_text/424/0/21",
+        "game_text/37/0/851"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8634",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/20",
+        "sha256_original_utf8": "514dbd92b659d9109199f64767f864edd31a15ab20e5bbc920c3cbdfbaed58a6",
+        "sha256_alvo_utf8": "68fc95c8817c78a825c48397226df0a4d6fd9d4f6a0cb22847f1c1e9549e24c5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/21",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "00fc4914c10923187067aa2c4a583c0572d6a7d237d1c9424af14af2da263ddd",
+      "sha256_alvo_utf8": "016e4ea62f18e5d282ed19027298ad499722050d0fb50caff33fad5fcb430a4a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Lara explica a pesquisa da Fundação Aether · 21",
+      "contexto": "Lara explica a pesquisa da Fundação Aether",
+      "justificativa": "O plural de são pede identificação dos objetos entregues. A pergunta aberta contrasta com a hipótese específica da opção 22.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/851",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 851 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/20",
+        "story_text/424/0/22",
+        "game_text/37/0/851"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8635",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/21",
+        "sha256_original_utf8": "00fc4914c10923187067aa2c4a583c0572d6a7d237d1c9424af14af2da263ddd",
+        "sha256_alvo_utf8": "016e4ea62f18e5d282ed19027298ad499722050d0fb50caff33fad5fcb430a4a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/22",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 22,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "66e36c2d82a663a5cef0010f2315924c4b225d3e7f18a9a494e485655863704b",
+      "sha256_alvo_utf8": "510f400ad94e6b054927459250fc033da8cc1ba6a822d028e80884459f64f1e9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Lara explica a pesquisa da Fundação Aether · 22",
+      "contexto": "Lara explica a pesquisa da Fundação Aether",
+      "justificativa": "A pergunta curta sugere a classe de item antes da explicação de Lara. Poké Bolas corresponde ao plural do banco 37.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/21",
+        "story_text/424/0/23",
+        "game_text/37/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8636",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/22",
+        "sha256_original_utf8": "66e36c2d82a663a5cef0010f2315924c4b225d3e7f18a9a494e485655863704b",
+        "sha256_alvo_utf8": "510f400ad94e6b054927459250fc033da8cc1ba6a822d028e80884459f64f1e9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/23",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 23,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8b47bad33192bad2fd0567b7c21e590a244d58d41c4ec64ec676f2614c89aa73",
+      "sha256_alvo_utf8": "5162de051c37d35c4e925fc3c4bcee11f793e5141cd804cb75647c34c90e43dc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Lara explica a pesquisa da Fundação Aether · 23",
+      "contexto": "Lara explica a pesquisa da Fundação Aether",
+      "justificativa": "O desenvolvimento secreto pela Fundação Aether e a especialização em Ultracriaturas explicam o custo e a escassez. A orientação final trata do momento de uso.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/851",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 851 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/22",
+        "story_text/424/0/24",
+        "game_text/37/0/851"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8637",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/23",
+        "sha256_original_utf8": "8b47bad33192bad2fd0567b7c21e590a244d58d41c4ec64ec676f2614c89aa73",
+        "sha256_alvo_utf8": "5162de051c37d35c4e925fc3c4bcee11f793e5141cd804cb75647c34c90e43dc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 7,
+        "quebras_alvo": 7,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/24",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 24,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "be4f703fd18b06a1c656de83982739fbc1a0cb235eb54deeb032fd26705e3bc4",
+      "sha256_alvo_utf8": "8d10ff7679d58d20402085ea31b1cf8b4f15f32b152dcf654271c3d55a1a2add",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Lara explica a pesquisa da Fundação Aether · 24",
+      "contexto": "Lara explica a pesquisa da Fundação Aether",
+      "justificativa": "A responsabilidade da fundação motiva a oferta de ajuda. A pousada de Akala e Anabel são o destino sugerido, com informação nova ainda incerta.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/23",
+        "story_text/424/0/25",
+        "game_text/58/0/41"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8638",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/24",
+        "sha256_original_utf8": "be4f703fd18b06a1c656de83982739fbc1a0cb235eb54deeb032fd26705e3bc4",
+        "sha256_alvo_utf8": "8d10ff7679d58d20402085ea31b1cf8b4f15f32b152dcf654271c3d55a1a2add",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/25",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 25,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "204a0a27d445ea353d019dfa236752d64be45be168358faeaa6c2eaac3bfe567",
+      "sha256_alvo_utf8": "43af091bb42c13347ffced735d6bf45c6af29d829820a0f72d05a5c023a86c17",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Lara explica a pesquisa da Fundação Aether · 25",
+      "contexto": "Lara explica a pesquisa da Fundação Aether",
+      "justificativa": "É só perguntar torna natural a oferta de esclarecimentos. O nome variável permanece no fecho e se refere a quem pode consultar os dados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/24",
+        "story_text/424/0/26"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8639",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/25",
+        "sha256_original_utf8": "204a0a27d445ea353d019dfa236752d64be45be168358faeaa6c2eaac3bfe567",
+        "sha256_alvo_utf8": "43af091bb42c13347ffced735d6bf45c6af29d829820a0f72d05a5c023a86c17",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/26",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 26,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5ea4a324bbdc001aefc51e7b090e0d05b26defe7fcebccf40545bd3418c5924c",
+      "sha256_alvo_utf8": "e5422b78dd42be7fd5e9f803365e6ae001b2df78aa4be8f43d944890bdde40a4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Lara explica a pesquisa da Fundação Aether · 26",
+      "contexto": "Lara explica a pesquisa da Fundação Aether",
+      "justificativa": "O segundo menu repete a opção de Looker com o mesmo plural de Bola Criatura, agora para pedir a explicação técnica da fundação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/851",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 851 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/25",
+        "story_text/424/0/27",
+        "game_text/37/0/851",
+        "story_text/424/0/2"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/424/0/2"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8640",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/26",
+        "sha256_original_utf8": "5ea4a324bbdc001aefc51e7b090e0d05b26defe7fcebccf40545bd3418c5924c",
+        "sha256_alvo_utf8": "e5422b78dd42be7fd5e9f803365e6ae001b2df78aa4be8f43d944890bdde40a4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/27",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 27,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "477c58c106eee6882a9509ca350cedbe0a6b2efa8bf81db29b745fb7d4da018f",
+      "sha256_alvo_utf8": "319539d46652fe8a0837c530932e5e4f42660f4b6ba909486df58c778346ebb8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Lara explica a pesquisa da Fundação Aether · 27",
+      "contexto": "Lara explica a pesquisa da Fundação Aether",
+      "justificativa": "A pergunta pede a particularidade das Ultracriaturas como grupo e mantém a concordância plural em têm antes da explicação da aura.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/26",
+        "story_text/424/0/28"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8641",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/27",
+        "sha256_original_utf8": "477c58c106eee6882a9509ca350cedbe0a6b2efa8bf81db29b745fb7d4da018f",
+        "sha256_alvo_utf8": "319539d46652fe8a0837c530932e5e4f42660f4b6ba909486df58c778346ebb8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/28",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 28,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "abe14befbfce0e0969999706f7733f5ece26ab7be8f279be312cd2cb411c5403",
+      "sha256_alvo_utf8": "f5b00eae5dbf15d2167591b9857dbd24dfd9dccc2238f198a8b7b5f5257a49df",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Lara explica a pesquisa da Fundação Aether · 28",
+      "contexto": "Lara explica a pesquisa da Fundação Aether",
+      "justificativa": "Mostre os dados pede acesso às fichas de espécies e não uma atualização do andamento da captura. A lista de nomes vem em seguida.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/27",
+        "story_text/424/0/29"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8642",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/28",
+        "sha256_original_utf8": "abe14befbfce0e0969999706f7733f5ece26ab7be8f279be312cd2cb411c5403",
+        "sha256_alvo_utf8": "f5b00eae5dbf15d2167591b9857dbd24dfd9dccc2238f198a8b7b5f5257a49df",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/29",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 29,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d77185214fa4d067b52e62f57cebdd5fb23d3bee739af246a5dbd0765c8625db",
+      "sha256_alvo_utf8": "d77185214fa4d067b52e62f57cebdd5fb23d3bee739af246a5dbd0765c8625db",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Menu de dados das Ultracriaturas · 29",
+      "contexto": "Menu de dados das Ultracriaturas",
+      "justificativa": "Nihilego coincide com a espécie 793 e abre a lista. A ficha de 41 retoma o mesmo nome e o codinome Symbiont.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/2",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 793 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/28",
+        "story_text/424/0/30",
+        "game_text/55/0/793"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/55/0/793"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8643",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/29",
+        "sha256_original_utf8": "d77185214fa4d067b52e62f57cebdd5fb23d3bee739af246a5dbd0765c8625db",
+        "sha256_alvo_utf8": "d77185214fa4d067b52e62f57cebdd5fb23d3bee739af246a5dbd0765c8625db",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/30",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 30,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "baba76327bf5f211320e0d923552b2aa9428c37eb399fbea4a5f1e007c4cf1d0",
+      "sha256_alvo_utf8": "baba76327bf5f211320e0d923552b2aa9428c37eb399fbea4a5f1e007c4cf1d0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Menu de dados das Ultracriaturas · 30",
+      "contexto": "Menu de dados das Ultracriaturas",
+      "justificativa": "Buzzwole corresponde à espécie 794. É a escolha ligada ao fortalecimento muscular de 43 e 44, distinta do outro ramo UB-02.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/3",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 794 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/29",
+        "story_text/424/0/31",
+        "game_text/55/0/794"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/55/0/794"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8644",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/30",
+        "sha256_original_utf8": "baba76327bf5f211320e0d923552b2aa9428c37eb399fbea4a5f1e007c4cf1d0",
+        "sha256_alvo_utf8": "baba76327bf5f211320e0d923552b2aa9428c37eb399fbea4a5f1e007c4cf1d0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/31",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 31,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4763dc9fed48d21a18d0e45dcb2f2a6d794c24853f383c128e8e71d6b01522c6",
+      "sha256_alvo_utf8": "4763dc9fed48d21a18d0e45dcb2f2a6d794c24853f383c128e8e71d6b01522c6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Menu de dados das Ultracriaturas · 31",
+      "contexto": "Menu de dados das Ultracriaturas",
+      "justificativa": "Pheromosa é o nome da espécie 795 e da ficha Beauty em 45. A presença no menu não demonstra disponibilidade de captura em Sun.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/4",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 795 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/30",
+        "story_text/424/0/32",
+        "story_text/424/0/45",
+        "game_text/55/0/795"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/55/0/795"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8645",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/31",
+        "sha256_original_utf8": "4763dc9fed48d21a18d0e45dcb2f2a6d794c24853f383c128e8e71d6b01522c6",
+        "sha256_alvo_utf8": "4763dc9fed48d21a18d0e45dcb2f2a6d794c24853f383c128e8e71d6b01522c6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/32",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 32,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "622a748c4be572caefe55254023c671a2fc24d96e6aab1074640066f3033aa2a",
+      "sha256_alvo_utf8": "622a748c4be572caefe55254023c671a2fc24d96e6aab1074640066f3033aa2a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Menu de dados das Ultracriaturas · 32",
+      "contexto": "Menu de dados das Ultracriaturas",
+      "justificativa": "Xurkitree conserva a grafia da espécie 796. O rótulo é um nome próprio e não deve ser substituído pelo codinome elétrico do relatório.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/5",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 796 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/31",
+        "story_text/424/0/33",
+        "game_text/55/0/796"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/55/0/796"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8646",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/32",
+        "sha256_original_utf8": "622a748c4be572caefe55254023c671a2fc24d96e6aab1074640066f3033aa2a",
+        "sha256_alvo_utf8": "622a748c4be572caefe55254023c671a2fc24d96e6aab1074640066f3033aa2a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/33",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 33,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "913b1e919d4e585e4851335f80f128bd4829e53957c52258f639662f2213778e",
+      "sha256_alvo_utf8": "913b1e919d4e585e4851335f80f128bd4829e53957c52258f639662f2213778e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Menu de dados das Ultracriaturas · 33",
+      "contexto": "Menu de dados das Ultracriaturas",
+      "justificativa": "Kartana corresponde à espécie 798. O menu coloca esta opção antes de Celesteela, apesar da ordem numérica inversa no banco de nomes.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/7",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 798 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/32",
+        "story_text/424/0/34",
+        "story_text/430/0/19",
+        "game_text/55/0/798"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/55/0/798"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8647",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/33",
+        "sha256_original_utf8": "913b1e919d4e585e4851335f80f128bd4829e53957c52258f639662f2213778e",
+        "sha256_alvo_utf8": "913b1e919d4e585e4851335f80f128bd4829e53957c52258f639662f2213778e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/34",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 34,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "26f97ec275f4c3e39bb141021e3ea6ca94db6bff017a1a727580f6527d44bec6",
+      "sha256_alvo_utf8": "26f97ec275f4c3e39bb141021e3ea6ca94db6bff017a1a727580f6527d44bec6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Menu de dados das Ultracriaturas · 34",
+      "contexto": "Menu de dados das Ultracriaturas",
+      "justificativa": "Celesteela mantém a grafia da espécie 797 e fica depois de Kartana. O pareamento com Blaster é confirmado na fala de 430/20.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/6",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 797 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/33",
+        "story_text/424/0/35",
+        "story_text/430/0/20",
+        "game_text/55/0/797"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/55/0/797"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8648",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/34",
+        "sha256_original_utf8": "26f97ec275f4c3e39bb141021e3ea6ca94db6bff017a1a727580f6527d44bec6",
+        "sha256_alvo_utf8": "26f97ec275f4c3e39bb141021e3ea6ca94db6bff017a1a727580f6527d44bec6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/35",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 35,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1011a2d6ac557cafc7d514217cba896676ff04630e4428b895b7e3df5a45cd88",
+      "sha256_alvo_utf8": "1011a2d6ac557cafc7d514217cba896676ff04630e4428b895b7e3df5a45cd88",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Menu de dados das Ultracriaturas · 35",
+      "contexto": "Menu de dados das Ultracriaturas",
+      "justificativa": "Guzzlord corresponde à espécie 799 e fecha as escolhas de espécie. A referência ao apetite na missão não substitui o nome de menu.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/8",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 799 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/34",
+        "story_text/424/0/36",
+        "game_text/55/0/799"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/55/0/799"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8649",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/35",
+        "sha256_original_utf8": "1011a2d6ac557cafc7d514217cba896676ff04630e4428b895b7e3df5a45cd88",
+        "sha256_alvo_utf8": "1011a2d6ac557cafc7d514217cba896676ff04630e4428b895b7e3df5a45cd88",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/36",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 36,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8f262a081444175add7537cc60967652ba07773dc0ad83a37d989b9f7a644b78",
+      "sha256_alvo_utf8": "714df62aacde462d37989a3220e2b3d9252ca1d143a40c1b65d3029bd351f66e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Menu de dados das Ultracriaturas · 36",
+      "contexto": "Menu de dados das Ultracriaturas",
+      "justificativa": "Deixa pra lá encerra a escolha de ficha. Repete a saída do primeiro menu em 4 sem dar a entender que os dados seriam apagados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/35",
+        "story_text/424/0/37",
+        "story_text/5/0/16",
+        "story_text/8/0/15",
+        "story_text/420/0/80",
+        "story_text/424/0/4",
+        "story_text/470/0/15",
+        "story_text/506/0/18"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/5/0/16",
+        "story_text/8/0/15",
+        "story_text/420/0/80",
+        "story_text/424/0/4",
+        "story_text/470/0/15",
+        "story_text/506/0/18"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8650",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/36",
+        "sha256_original_utf8": "8f262a081444175add7537cc60967652ba07773dc0ad83a37d989b9f7a644b78",
+        "sha256_alvo_utf8": "714df62aacde462d37989a3220e2b3d9252ca1d143a40c1b65d3029bd351f66e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/37",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 37,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4d7ece93d5b775b6e144565310e45b70e576b7b51ba161a29798ad2ec46fe7a3",
+      "sha256_alvo_utf8": "563124320d0658722f5b2d1d7106a8eb81cde589436933bc89ef4ecbff7e0a80",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Explicação da aura e fichas narrativas da fundação · 37",
+      "contexto": "Explicação da aura e fichas narrativas da fundação",
+      "justificativa": "A dificuldade de reconhecimento pela Poké Bola comum e a vantagem das especiais permanecem. Legado negativo interpreta negative assets como herança, nuance a conferir na fala da fundação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "05_itens_921_ids.tsv",
+          "json_pointer": "/rows/851",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome e descrição do item 851 no inventário.",
+          "sha256": "2b51864d4b88ccbdebfb1bcae1542c28b05ffbfcaa88a90b5a17dd7a24291e49"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/36",
+        "story_text/424/0/38",
+        "game_text/37/0/851"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8651",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/37",
+        "sha256_original_utf8": "4d7ece93d5b775b6e144565310e45b70e576b7b51ba161a29798ad2ec46fe7a3",
+        "sha256_alvo_utf8": "563124320d0658722f5b2d1d7106a8eb81cde589436933bc89ef4ecbff7e0a80",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 8,
+        "quebras_alvo": 8,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar sentido de negative assets.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/38",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 38,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d3eee2d5e4d76f4e763bd92c7b764916cb19aa4c3a66f0d648639e6f2261bb62",
+      "sha256_alvo_utf8": "beef98ede2aa29395ee965436c562f86242cbdc85cb7c299802a172065a24166",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Explicação da aura e fichas narrativas da fundação · 38",
+      "contexto": "Explicação da aura e fichas narrativas da fundação",
+      "justificativa": "Ultraimpulso coincide com a habilidade 224. A fala explica a aura pelo trânsito nas Ultrafendas e mantém como hipótese o armazenamento de energia.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "07_habilidades_232.tsv",
+          "json_pointer": "/rows/223",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Nome da habilidade 224 no corpus.",
+          "sha256": "d6528df0fba2b0508eb8da638025799a32c1116c508be02555938f9af431097d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/37",
+        "story_text/424/0/39",
+        "game_text/96/0/224"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8652",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/38",
+        "sha256_original_utf8": "d3eee2d5e4d76f4e763bd92c7b764916cb19aa4c3a66f0d648639e6f2261bb62",
+        "sha256_alvo_utf8": "beef98ede2aa29395ee965436c562f86242cbdc85cb7c299802a172065a24166",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/39",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 39,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0c45e58627b5030a16c19b284b11f4351f7267032dd7bfb0fb9d5bd18ee6d598",
+      "sha256_alvo_utf8": "5f4bddee1694ef852918283c06efbeaff8fd42f92d98fc8aad6216038a92ba5b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Explicação da aura e fichas narrativas da fundação · 39",
+      "contexto": "Explicação da aura e fichas narrativas da fundação",
+      "justificativa": "A comparação com Pokémon Totem é sobre a energia recebida quando as fendas se abrem. O texto não afirma que todos possuam a habilidade Ultraimpulso.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/38",
+        "story_text/424/0/40"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8653",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/39",
+        "sha256_original_utf8": "0c45e58627b5030a16c19b284b11f4351f7267032dd7bfb0fb9d5bd18ee6d598",
+        "sha256_alvo_utf8": "5f4bddee1694ef852918283c06efbeaff8fd42f92d98fc8aad6216038a92ba5b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/40",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 40,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9e967fca4a1c29b630b0e8074b2aff58bc6bfd1e5b2316ceeb342b483858671d",
+      "sha256_alvo_utf8": "a1f4345924c11e58397fd1499bdc49bd23fad3b090236a0eb4f677f2396e53ed",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Explicação da aura e fichas narrativas da fundação · 40",
+      "contexto": "Explicação da aura e fichas narrativas da fundação",
+      "justificativa": "A pergunta pede uma Ultracriatura de cada vez. O singular combina com a escolha de uma ficha entre os nomes de 29 a 35.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/39",
+        "story_text/424/0/41"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8654",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/40",
+        "sha256_original_utf8": "9e967fca4a1c29b630b0e8074b2aff58bc6bfd1e5b2316ceeb342b483858671d",
+        "sha256_alvo_utf8": "a1f4345924c11e58397fd1499bdc49bd23fad3b090236a0eb4f677f2396e53ed",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Conferência visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/424/0/41",
+      "categoria": "story_text",
+      "banco": 424,
+      "subindice": 0,
+      "id": 41,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "65e5ca69687bb52a549f08a2c4232d28ce860e1d8ae1e61fb2e6010e34ce4827",
+      "sha256_alvo_utf8": "4c3db48ac4717881fd61cc6335c9fe8a30c0a4db5e806b902838a169406a4b5b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa",
+      "conceito": "Explicação da aura e fichas narrativas da fundação · 41",
+      "contexto": "Explicação da aura e fichas narrativas da fundação",
+      "justificativa": "A ficha distingue amplificar capacidades de controlar diretamente o hospedeiro. O codinome Symbiont permanece em inglês e depende da mesma decisão de 5.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0424_00.json",
+          "blob_sha": "2b0a9ac4cd5c6e971eecf2f385746f01b19e87aa"
+        },
+        {
+          "classe": "C",
+          "arquivo": "01_fichas_especies_791_802.json",
+          "json_pointer": "/2",
+          "consultada_em": "2026-12-18",
+          "evidencia": "Ficha de espécie 793 para identificação, sem presumir disponibilidade do ramo.",
+          "sha256": "b4457df83cef1f5f467e987c72f87d36f849fe7e5b36e0072112cc81334fe707"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/424/0/40",
+        "story_text/424/0/42",
+        "story_text/424/0/5",
+        "game_text/55/0/793"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8655",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/424/0/41",
+        "sha256_original_utf8": "65e5ca69687bb52a549f08a2c4232d28ce860e1d8ae1e61fb2e6010e34ce4827",
+        "sha256_alvo_utf8": "4c3db48ac4717881fd61cc6335c9fe8a30c0a4db5e806b902838a169406a4b5b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 10,
+        "quebras_alvo": 10,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Verificar codinome Symbiont.",
+        "Conferência visual em jogo."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C13",
+      "agente_responsavel": "/root",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

@@ -1,0 +1,4338 @@
+{
+  "schema": 1,
+  "tarefa_id": "R077-C07",
+  "agente": "/root/auditoria_c",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/358/0/0",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f6345832eb0f24d90c8444bdf674293e5d31454bcac3c0e1fb3c790db33f85b3",
+      "sha256_alvo_utf8": "c7f90b33b20c79005d010be2ce569df4e49ab01fa335c0fa676d2818ed682835",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/0",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A distância até Kanto fundamenta o aviso, mas diferença de horário simplifica jet lag e não explicita o efeito físico da viagem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6949",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/0",
+        "sha256_original_utf8": "f6345832eb0f24d90c8444bdf674293e5d31454bcac3c0e1fb3c790db33f85b3",
+        "sha256_alvo_utf8": "c7f90b33b20c79005d010be2ce569df4e49ab01fa335c0fa676d2818ed682835",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/1",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4dc7740b2dd40575c5bd5400e5cede5a1e43a273608baa25b55fac665f4929b7",
+      "sha256_alvo_utf8": "a8cc10e79f952c6bd39233969721045e4037ee91887b64ede39914ef86efb1c5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/1",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A tristeza explica a ausência de Burnet e o pedido de desculpa, enquanto a disponibilidade contínua do sótão mantém a oferta de acolhimento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6950",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/1",
+        "sha256_original_utf8": "4dc7740b2dd40575c5bd5400e5cede5a1e43a273608baa25b55fac665f4929b7",
+        "sha256_alvo_utf8": "a8cc10e79f952c6bd39233969721045e4037ee91887b64ede39914ef86efb1c5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/2",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7ca1493d31aefe64de5586d943a65a811bc48251ab6f768592b185e9ebb15f26",
+      "sha256_alvo_utf8": "4262fbbc791f19247530e7122f1dfc5b4b44193bf86dc04278dde984e96e6de6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/2",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O convite autoriza Lílian a voltar e se hospedar quando quiser, conservando a abertura temporal da oferta do laboratório.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6951",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/2",
+        "sha256_original_utf8": "7ca1493d31aefe64de5586d943a65a811bc48251ab6f768592b185e9ebb15f26",
+        "sha256_alvo_utf8": "4262fbbc791f19247530e7122f1dfc5b4b44193bf86dc04278dde984e96e6de6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/3",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b02015759ae6e421c1af5ee52b135fa737046d3beb3f7ddd85073bc1867a7386",
+      "sha256_alvo_utf8": "af54caf8e562569c3d3b27c62d4d3a8b5ff21c8cb2234f5291f33f30d96a4d87",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/3",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A censura de Hau é direta e exclamativa: Lílian não informou o grupo sobre a partida, preparando sua explicação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6952",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/3",
+        "sha256_original_utf8": "b02015759ae6e421c1af5ee52b135fa737046d3beb3f7ddd85073bc1867a7386",
+        "sha256_alvo_utf8": "af54caf8e562569c3d3b27c62d4d3a8b5ff21c8cb2234f5291f33f30d96a4d87",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/4",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0532a5ff08a33b42f5b773acec9fbed1528ce9496d3c33132260347abe2e8ddb",
+      "sha256_alvo_utf8": "25a968f300cc457a5150649605dafbb16f7779ec4f7ee1331af8de48329d9232",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/4",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A decisão de ir a Kanto serve à recuperação da mãe e ao fortalecimento pessoal de Lílian, com a prioridade adicional preservada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6953",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/4",
+        "sha256_original_utf8": "0532a5ff08a33b42f5b773acec9fbed1528ce9496d3c33132260347abe2e8ddb",
+        "sha256_alvo_utf8": "25a968f300cc457a5150649605dafbb16f7779ec4f7ee1331af8de48329d9232",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/5",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d45c455884f823065f6acb83d8363ca15b9e9386c3e4095d11c8ee9ca71663d3",
+      "sha256_alvo_utf8": "ccc581b8f50b48dbb4fd7cb6e18d148068b1de9167f08f0d27ea50691e1de9e4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/5",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A tristeza por deixar Alola permanece explícita e as reticências permitem o contraste com o entusiasmo do trecho seguinte.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6954",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/5",
+        "sha256_original_utf8": "d45c455884f823065f6acb83d8363ca15b9e9386c3e4095d11c8ee9ca71663d3",
+        "sha256_alvo_utf8": "ccc581b8f50b48dbb4fd7cb6e18d148068b1de9167f08f0d27ea50691e1de9e4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/6",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "031fe7a576c770477f0067f60ac2645b9f3dc3ba9e21b9a6bb97f58a3478fefe",
+      "sha256_alvo_utf8": "a6be788ff091fc9803472791ab0645afe815fdc9959f686f67e7c4bd0c6febfb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/6",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O entusiasmo por Kanto se soma à tristeza de partir, com coração como imagem da emoção e não mudança de decisão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6955",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/6",
+        "sha256_original_utf8": "031fe7a576c770477f0067f60ac2645b9f3dc3ba9e21b9a6bb97f58a3478fefe",
+        "sha256_alvo_utf8": "a6be788ff091fc9803472791ab0645afe815fdc9959f686f67e7c4bd0c6febfb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/7",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ed1f722abdc0c56e6e5927033207cbc06ef9d840bb24ecfc6799dce0057654cf",
+      "sha256_alvo_utf8": "929ca92275b1ce0cffd3ac92de1f6638154382fbf86c578f109bbb769ef4c1db",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/7",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Lílian pretende tornar-se Treinadora e viajar por Kanto, comparando a futura viagem à jornada compartilhada em Alola.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6956",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/7",
+        "sha256_original_utf8": "ed1f722abdc0c56e6e5927033207cbc06ef9d840bb24ecfc6799dce0057654cf",
+        "sha256_alvo_utf8": "929ca92275b1ce0cffd3ac92de1f6638154382fbf86c578f109bbb769ef4c1db",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/8",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c31094101c4319527ab5f06231ead9c4a0e198e18bc7d61e36dc35138baf5af1",
+      "sha256_alvo_utf8": "652915df1445b1173d717d7d286d5888e784cdfa00d8ee4afc69592b118e968d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/8",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A confiança de ficar bem se mantém apesar de qualquer acontecimento futuro, preservando as reticências antes da afirmação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6957",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/8",
+        "sha256_original_utf8": "c31094101c4319527ab5f06231ead9c4a0e198e18bc7d61e36dc35138baf5af1",
+        "sha256_alvo_utf8": "652915df1445b1173d717d7d286d5888e784cdfa00d8ee4afc69592b118e968d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/9",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "97d86765e7d8fdb8681a574b3597d97406d8f4b9ab69701b4c3a411aeef1bf45",
+      "sha256_alvo_utf8": "0c3e1f7506ce966a6b0b6a0deec48156b9f183fce8ec3c6c2d351d682b738cd0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/9",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Os sorrisos do grupo sustentam a confiança e o agradecimento feminino de Lílian inclui Hau, o jogador nomeado e todos os presentes.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6958",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/9",
+        "sha256_original_utf8": "97d86765e7d8fdb8681a574b3597d97406d8f4b9ab69701b4c3a411aeef1bf45",
+        "sha256_alvo_utf8": "0c3e1f7506ce966a6b0b6a0deec48156b9f183fce8ec3c6c2d351d682b738cd0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/10",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "61e5aaf199d17fe69a6169a3d4406c9d0b05967a0ceb3cefea641faf16687a4b",
+      "sha256_alvo_utf8": "b87c64916e613387e8c59efc50e95159d5ea4dc5ea961a7f4b439e31e56c2dd4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/10",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A repetição de um dia preserva a promessa emocionada de retornar a Alola em ocasião ainda indefinida.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6959",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/10",
+        "sha256_original_utf8": "61e5aaf199d17fe69a6169a3d4406c9d0b05967a0ceb3cefea641faf16687a4b",
+        "sha256_alvo_utf8": "b87c64916e613387e8c59efc50e95159d5ea4dc5ea961a7f4b439e31e56c2dd4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/11",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a879b1f73eb297e1dd4b47ab2f37afcf6ded28d39f12838919af184405b5148a",
+      "sha256_alvo_utf8": "b341c3fc4d8f4e8e59c3794200ecaeb36be6c2874191af727316c1034fac01f5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/11",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Hau lamenta não ter dito tudo e promete uma carta muito longa, mantendo repetições, o grito frustrado e a advertência final.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6960",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/11",
+        "sha256_original_utf8": "a879b1f73eb297e1dd4b47ab2f37afcf6ded28d39f12838919af184405b5148a",
+        "sha256_alvo_utf8": "b341c3fc4d8f4e8e59c3794200ecaeb36be6c2874191af727316c1034fac01f5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/12",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bb9784ef06fe69490a6daadc368dc3395fd5c65babb019ff787839aec0016357",
+      "sha256_alvo_utf8": "82b306323a2f1cfa06c4632b546dc311734f05f4752109fc89815c2f14b5f241",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/12",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Vou esperar responde à promessa de carta de Hau; pegue isto conserva a oferta de um objeto sem nomeá-lo indevidamente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6961",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/12",
+        "sha256_original_utf8": "bb9784ef06fe69490a6daadc368dc3395fd5c65babb019ff787839aec0016357",
+        "sha256_alvo_utf8": "82b306323a2f1cfa06c4632b546dc311734f05f4752109fc89815c2f14b5f241",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/13",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "04764cc150bf31900d2cab6d32841f59ddb7f3ecd3b6b28bf2034af2104dc09c",
+      "sha256_alvo_utf8": "6c0dc72e945a4be49c2f45a12c77060f0515909100b3406d5361c05905ee8583",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/13",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O desgaste do objeto é explicado pelo antigo valor afetivo e a fala passa a dirigir-se ao jogador por TRNAME.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6962",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/13",
+        "sha256_original_utf8": "04764cc150bf31900d2cab6d32841f59ddb7f3ecd3b6b28bf2034af2104dc09c",
+        "sha256_alvo_utf8": "6c0dc72e945a4be49c2f45a12c77060f0515909100b3406d5361c05905ee8583",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/358/0/14",
+      "categoria": "story_text",
+      "banco": 358,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "432dfceaec08d53360fd0d1715e96dc908c8ab6498954a8e82094066ebdde166",
+      "sha256_alvo_utf8": "65b9f60121ae9cf582dfe6ce80b6cee39ae2a17cb2ea0489d135200e1c8b946e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15",
+      "conceito": "Despedida e desafiantes do título · 358/14",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A hesitação antecede o adeus, e está na hora de dizer explicita a transição para a despedida sem trocar seu sentido.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0358_00.json",
+          "blob_sha": "1155be6598822c653b7cc3f9c91e7b6401a9dc15"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6963",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/358/0/14",
+        "sha256_original_utf8": "432dfceaec08d53360fd0d1715e96dc908c8ab6498954a8e82094066ebdde166",
+        "sha256_alvo_utf8": "65b9f60121ae9cf582dfe6ce80b6cee39ae2a17cb2ea0489d135200e1c8b946e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/360/0/0",
+      "categoria": "story_text",
+      "banco": 360,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0360_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5e2ef27f949ed90d0e86286d875c957e3a3dabf4612f9867dad8d760a959adec",
+      "sha256_alvo_utf8": "53a3fe9babead8667df825c77810e58ec67d1e18042f340c3123e319aa64b37d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "72b241acde2773b2dbd9697ce62d30d28c2796c9",
+      "conceito": "Despedida e desafiantes do título · 360/0",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Ah e snif adaptam a reação chorosa de Hau, mantendo a indicação entre asteriscos e a pausa na primeira linha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0360_00.json",
+          "blob_sha": "72b241acde2773b2dbd9697ce62d30d28c2796c9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/358/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6964",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/360/0/0",
+        "sha256_original_utf8": "5e2ef27f949ed90d0e86286d875c957e3a3dabf4612f9867dad8d760a959adec",
+        "sha256_alvo_utf8": "53a3fe9babead8667df825c77810e58ec67d1e18042f340c3123e319aa64b37d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/360/0/1",
+      "categoria": "story_text",
+      "banco": 360,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0360_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "023bae7bdc7a244973ca3dd01f038a0e0e7aa1ad4631c07498749fb90757d6bb",
+      "sha256_alvo_utf8": "4b9467eecb5f182272da62d1d4c32baaca0d6dd77fc15c2e077e96191a38ca0c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "72b241acde2773b2dbd9697ce62d30d28c2796c9",
+      "conceito": "Despedida e desafiantes do título · 360/1",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Kukui reconhece a dificuldade de segurar o choro antes de introduzir um conselho, preservando a pausa de página.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0360_00.json",
+          "blob_sha": "72b241acde2773b2dbd9697ce62d30d28c2796c9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/360/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6965",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/360/0/1",
+        "sha256_original_utf8": "023bae7bdc7a244973ca3dd01f038a0e0e7aa1ad4631c07498749fb90757d6bb",
+        "sha256_alvo_utf8": "4b9467eecb5f182272da62d1d4c32baaca0d6dd77fc15c2e077e96191a38ca0c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/360/0/2",
+      "categoria": "story_text",
+      "banco": 360,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0360_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ec73b3a2ff619a8db7e523a298a1727506189b37eb0ef24213b8cdfa6b8d6c3a",
+      "sha256_alvo_utf8": "b3dcbed78a06778a5ab19750855893e1a81576933b50c8a9fb6ceb6e67782a31",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "72b241acde2773b2dbd9697ce62d30d28c2796c9",
+      "conceito": "Despedida e desafiantes do título · 360/2",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O último sorriso deve acompanhar a despedida de alguém amado; a pergunta final conserva a busca de concordância do conselho.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0360_00.json",
+          "blob_sha": "72b241acde2773b2dbd9697ce62d30d28c2796c9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/360/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6966",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/360/0/2",
+        "sha256_original_utf8": "ec73b3a2ff619a8db7e523a298a1727506189b37eb0ef24213b8cdfa6b8d6c3a",
+        "sha256_alvo_utf8": "b3dcbed78a06778a5ab19750855893e1a81576933b50c8a9fb6ceb6e67782a31",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/360/0/3",
+      "categoria": "story_text",
+      "banco": 360,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0360_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5498d719608f4dabebbc2fbd2acacfcd0c7c1adaa11f668f230a9fbd43c6880a",
+      "sha256_alvo_utf8": "8deed4ac123de7630e866859527f58741dd2b7508cb6e6b9f82d18472c1e5d40",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "72b241acde2773b2dbd9697ce62d30d28c2796c9",
+      "conceito": "Despedida e desafiantes do título · 360/3",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "S-sim preserva a hesitação de Hau e o desejo de procurar o avô, sem transformar o pedido em decisão de batalha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0360_00.json",
+          "blob_sha": "72b241acde2773b2dbd9697ce62d30d28c2796c9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/360/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6967",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/360/0/3",
+        "sha256_original_utf8": "5498d719608f4dabebbc2fbd2acacfcd0c7c1adaa11f668f230a9fbd43c6880a",
+        "sha256_alvo_utf8": "8deed4ac123de7630e866859527f58741dd2b7508cb6e6b9f82d18472c1e5d40",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/360/0/4",
+      "categoria": "story_text",
+      "banco": 360,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0360_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bef28a49ab94f93806dec5dc2e8c1763b870c9fd0f94894c5a446870afb73bf5",
+      "sha256_alvo_utf8": "f961d6b768a5f611551d0242e3da0e2ce4ff4b3142a240aacf80132f2e23296d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "72b241acde2773b2dbd9697ce62d30d28c2796c9",
+      "conceito": "Despedida e desafiantes do título · 360/4",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O retorno coletivo para casa é motivado pelas pessoas que esperam, especificadas como famílias após o retorno de texto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0360_00.json",
+          "blob_sha": "72b241acde2773b2dbd9697ce62d30d28c2796c9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/360/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6968",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/360/0/4",
+        "sha256_original_utf8": "bef28a49ab94f93806dec5dc2e8c1763b870c9fd0f94894c5a446870afb73bf5",
+        "sha256_alvo_utf8": "f961d6b768a5f611551d0242e3da0e2ce4ff4b3142a240aacf80132f2e23296d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/0",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "af28dc69c863e15ac0e5ba0db30d7e7d3ffaa5606c8517e4a87f68d13c0679ac",
+      "sha256_alvo_utf8": "ad47de976f6fa5a2476f2c624cbe7481df61a37b42de2a52485186c50c428a47",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/0",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Hau reconhece seu progresso, mas um Treinador aponta ao jogador no masculino sem ramificação; verificar apresentação à protagonista.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/360/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6969",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/0",
+        "sha256_original_utf8": "af28dc69c863e15ac0e5ba0db30d7e7d3ffaa5606c8517e4a87f68d13c0679ac",
+        "sha256_alvo_utf8": "ad47de976f6fa5a2476f2c624cbe7481df61a37b42de2a52485186c50c428a47",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Hau reconhece seu progresso, mas um Treinador aponta ao jogador no masculino sem ramificação; verificar apresentação à protagonista.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/1",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "caf22632eaa8799720624f915e404e8636be6f302b3442f5f5576513427fd286",
+      "sha256_alvo_utf8": "b3eb57801bf50f63bfe115cfc362f2a9e118839d73b810fdae546ec70f0099b1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/1",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A frustração pela derrota convive com a diversão de dar tudo de si e termina no agradecimento masculino de Hau ao jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6970",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/1",
+        "sha256_original_utf8": "caf22632eaa8799720624f915e404e8636be6f302b3442f5f5576513427fd286",
+        "sha256_alvo_utf8": "b3eb57801bf50f63bfe115cfc362f2a9e118839d73b810fdae546ec70f0099b1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/2",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "93654fc6f6f2e008ff66b89c5629bec5b0a5aa3ebe18e13e2b7d08bbfe54c0f6",
+      "sha256_alvo_utf8": "d084f62777bce19c2b27bfadc1bf963c1909be055f50fdd06c761f346ba1d89c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/2",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A alegria de batalhar com força leva à promessa de vitória da equipe de Hau, preservando TRNAME e o desafio enfático.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6971",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/2",
+        "sha256_original_utf8": "93654fc6f6f2e008ff66b89c5629bec5b0a5aa3ebe18e13e2b7d08bbfe54c0f6",
+        "sha256_alvo_utf8": "d084f62777bce19c2b27bfadc1bf963c1909be055f50fdd06c761f346ba1d89c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/3",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ae3740cae71607462c454404573d395fa636cc9c7bd836b5f9e253e077e222c3",
+      "sha256_alvo_utf8": "f5e5b4c52525617cbff6018dc51054c12e3a8a2c173dba9dc7a00e3dbeeb2764",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/3",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Hau relata vencer o avô em força total e mira o Campeão mais forte; o título masculino se refere diretamente ao jogador sem seletor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6972",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/3",
+        "sha256_original_utf8": "ae3740cae71607462c454404573d395fa636cc9c7bd836b5f9e253e077e222c3",
+        "sha256_alvo_utf8": "f5e5b4c52525617cbff6018dc51054c12e3a8a2c173dba9dc7a00e3dbeeb2764",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Hau relata vencer o avô em força total e mira o Campeão mais forte; o título masculino se refere diretamente ao jogador sem seletor.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/4",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f9a920ec271f1f3a0e4052b4f99e6fa09b0877f0750f00e3ee7f71d5eaa2fca2",
+      "sha256_alvo_utf8": "3ec6dbfdc888d78919fba0cea3266b18ebfc09b41b8949dc9fdaa07163458ec3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/4",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A dificuldade de vencer a Elite inteira é comparada à disputa do título, evitando flexão do jogador em quem tem o título.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6973",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/4",
+        "sha256_original_utf8": "f9a920ec271f1f3a0e4052b4f99e6fa09b0877f0750f00e3ee7f71d5eaa2fca2",
+        "sha256_alvo_utf8": "3ec6dbfdc888d78919fba0cea3266b18ebfc09b41b8949dc9fdaa07163458ec3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/5",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f6195b7fe3ec15e5dc45399d218814e51d28c45f149ff52dd6b649d3c2b02560",
+      "sha256_alvo_utf8": "4e7032178e45ede4026e9c5591e2f11c937afffc99cb9f63d56707b17b44f07a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/5",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A construção de uma história digna como kahuna é ligada à história futura do jogador, preservando a metáfora sem vocativo masculino.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6974",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/5",
+        "sha256_original_utf8": "f6195b7fe3ec15e5dc45399d218814e51d28c45f149ff52dd6b649d3c2b02560",
+        "sha256_alvo_utf8": "4e7032178e45ede4026e9c5591e2f11c937afffc99cb9f63d56707b17b44f07a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/6",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c56caf67a3f6e56166d39e27c1684d3816c8cf3f117af88d4b676b3119ae68cb",
+      "sha256_alvo_utf8": "77d187d870274f8f921ce49fbf0df9aba7842964cc5186422ee1bdee51badfda",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/6",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Levar a sério o papel de kahuna justifica disputar o título, tornando explícita a seriedade antes da conclusão sobre o confronto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6975",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/6",
+        "sha256_original_utf8": "c56caf67a3f6e56166d39e27c1684d3816c8cf3f117af88d4b676b3119ae68cb",
+        "sha256_alvo_utf8": "77d187d870274f8f921ce49fbf0df9aba7842964cc5186422ee1bdee51badfda",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/7",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "22accde62b1390359b99ed5a48b52d0297995c46ebc85532fa5a58f68b95431f",
+      "sha256_alvo_utf8": "4a2f35b840819610de0814f6dc3bcfafcb0621b0cbf9a56b417c052c318fd036",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/7",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A escolha de kahunas pelos Pokémon e do Campeão pelas pessoas permanece como contraste institucional, seguida da alegria com a nova era.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6976",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/7",
+        "sha256_original_utf8": "22accde62b1390359b99ed5a48b52d0297995c46ebc85532fa5a58f68b95431f",
+        "sha256_alvo_utf8": "4a2f35b840819610de0814f6dc3bcfafcb0621b0cbf9a56b417c052c318fd036",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/8",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0110ba42545d66fab03766e9d3960c621d7b6209b571fa43c33a87e4e314e1ef",
+      "sha256_alvo_utf8": "c81ff2ff98fea5151b2540aaeaf8268305b58d5805d1b89b378db0cc8aa99a38",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/8",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A pergunta sobre sucesso leva ao desejo do rival mais forte, mas a reflexão de cada resposta foi reunida com Eu e perdeu uma quebra.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6977",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/8",
+        "sha256_original_utf8": "0110ba42545d66fab03766e9d3960c621d7b6209b571fa43c33a87e4e314e1ef",
+        "sha256_alvo_utf8": "c81ff2ff98fea5151b2540aaeaf8268305b58d5805d1b89b378db0cc8aa99a38",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 3,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A pergunta sobre sucesso leva ao desejo do rival mais forte, mas a reflexão de cada resposta foi reunida com Eu e perdeu uma quebra.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/9",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2e4c7044418b7171a1d4db87376e629cec56a09bcc8105c959679a90bb5becec",
+      "sha256_alvo_utf8": "94154569807aced74c1faed2387bffe613435997f4aa590d99ee5c3dbf4ce369",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/9",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O aprendizado com derrotas fundamenta o agradecimento, mas do Campeão trata o jogador no masculino sem alternativa de gênero.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6978",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/9",
+        "sha256_original_utf8": "2e4c7044418b7171a1d4db87376e629cec56a09bcc8105c959679a90bb5becec",
+        "sha256_alvo_utf8": "94154569807aced74c1faed2387bffe613435997f4aa590d99ee5c3dbf4ce369",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O aprendizado com derrotas fundamenta o agradecimento, mas do Campeão trata o jogador no masculino sem alternativa de gênero.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/10",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d7fb668a90526815414e727ae4bfca65dd0c91c48bad74427aafe4c7b3e7b018",
+      "sha256_alvo_utf8": "a3c9380f4b065b23370e9507356702e265751c470e8904933ff1aaa4bac52784",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/10",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A escolha dos melhores golpes e a verificação de quem fica de pé mantêm a apresentação simples do confronto e a pergunta final.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6979",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/10",
+        "sha256_original_utf8": "d7fb668a90526815414e727ae4bfca65dd0c91c48bad74427aafe4c7b3e7b018",
+        "sha256_alvo_utf8": "a3c9380f4b065b23370e9507356702e265751c470e8904933ff1aaa4bac52784",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/11",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "80b5baee70ea0c53e90c01f67f4c19dccd318dc69ebb8124e6b3da4b46c9ea17",
+      "sha256_alvo_utf8": "655ddacd8e2d2d9ad0215520ec06d7901509faa8cff0a7e164d1df9b8a4c2c6b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/11",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A promessa de retornar inclui o vocativo campeão no masculino; falta seletor para a versão dirigida à protagonista.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6980",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/11",
+        "sha256_original_utf8": "80b5baee70ea0c53e90c01f67f4c19dccd318dc69ebb8124e6b3da4b46c9ea17",
+        "sha256_alvo_utf8": "655ddacd8e2d2d9ad0215520ec06d7901509faa8cff0a7e164d1df9b8a4c2c6b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A promessa de retornar inclui o vocativo campeão no masculino; falta seletor para a versão dirigida à protagonista.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/12",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "308cf3e9589272aaa9cf1c7c45aea8bacad132ce47ff09220875afd3611a856e",
+      "sha256_alvo_utf8": "9a91fed4fca50d8d5119a277ccb3701fc8c77c52956c7578ad7afc1bf42e3450",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/12",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O falante se diz campeão de poder e prestígio e considera o título sua recompensa merecida, preservando a arrogância da comparação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6981",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/12",
+        "sha256_original_utf8": "308cf3e9589272aaa9cf1c7c45aea8bacad132ce47ff09220875afd3611a856e",
+        "sha256_alvo_utf8": "9a91fed4fca50d8d5119a277ccb3701fc8c77c52956c7578ad7afc1bf42e3450",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/13",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0152492234d84976c655d5fe480e6f3b483bfbabf809c478d0c6d4ab1d7404ed",
+      "sha256_alvo_utf8": "0274671ca98497f1c60cd522a219590210485ae62f134e38b27322263431142e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/13",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O elogio confirma o julgamento supostamente impecável do falante, mas Campeão no título dirigido ao jogador exige política de gênero.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6982",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/13",
+        "sha256_original_utf8": "0152492234d84976c655d5fe480e6f3b483bfbabf809c478d0c6d4ab1d7404ed",
+        "sha256_alvo_utf8": "0274671ca98497f1c60cd522a219590210485ae62f134e38b27322263431142e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O elogio confirma o julgamento supostamente impecável do falante, mas Campeão no título dirigido ao jogador exige política de gênero.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/14",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b547839fe0797912c86929e01f80234d7f2fd0c5c7d5d9b51387e4258b0876bb",
+      "sha256_alvo_utf8": "86b2d3316db9f124b6b08ab7f4cbfffb1f768f44c587e8e5d50611aae3830c54",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/14",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A insistência em voltar mira retirar o título de Campeão da Liga, preservando a ameaça; conferir o tratamento masculino da protagonista.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6983",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/14",
+        "sha256_original_utf8": "b547839fe0797912c86929e01f80234d7f2fd0c5c7d5d9b51387e4258b0876bb",
+        "sha256_alvo_utf8": "86b2d3316db9f124b6b08ab7f4cbfffb1f768f44c587e8e5d50611aae3830c54",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A insistência em voltar mira retirar o título de Campeão da Liga, preservando a ameaça; conferir o tratamento masculino da protagonista.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/15",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "260efdadf53121c4aeaaf1efff6779ae26ba225de2ee1f2ce5ee80be7156c68c",
+      "sha256_alvo_utf8": "97e5a144931e994d7cc5b4c4cbf66bd42266d6673419a59da35538b791ba2a77",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/15",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O falante promete voltar e elogia a própria generosidade, mas meu adversário identifica o jogador no masculino sem ramificação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6984",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/15",
+        "sha256_original_utf8": "260efdadf53121c4aeaaf1efff6779ae26ba225de2ee1f2ce5ee80be7156c68c",
+        "sha256_alvo_utf8": "97e5a144931e994d7cc5b4c4cbf66bd42266d6673419a59da35538b791ba2a77",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O falante promete voltar e elogia a própria generosidade, mas meu adversário identifica o jogador no masculino sem ramificação.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/16",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1512c10f35bd4349d80e253592308b6c11a2d98970f1d9b7cc5ad0109c6e56d9",
+      "sha256_alvo_utf8": "a7ac9026ab202e56e955572f15903c1326c40fe1c897d53e4d41ddcc149db3f6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/16",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Ryuki se apresenta como estrela que atravessou o mar para ampliar sua fama, atribuindo a condição também aos parceiros Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6985",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/16",
+        "sha256_original_utf8": "1512c10f35bd4349d80e253592308b6c11a2d98970f1d9b7cc5ad0109c6e56d9",
+        "sha256_alvo_utf8": "a7ac9026ab202e56e955572f15903c1326c40fe1c897d53e4d41ddcc149db3f6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/17",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "60399267e4f58e5fbe2d03a07551069c4813df7343e383e8cc54bc68c10accd0",
+      "sha256_alvo_utf8": "cc4dd7b59581170701d3aa1f5fe582ea8ac689ae248a1670e27c6a54242ea4f3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/17",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O contraste entre elogio crítico e poucas vendas conserva a identidade roqueira; campeão como vocativo ao jogador requer alternativa feminina.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6986",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/17",
+        "sha256_original_utf8": "60399267e4f58e5fbe2d03a07551069c4813df7343e383e8cc54bc68c10accd0",
+        "sha256_alvo_utf8": "cc4dd7b59581170701d3aa1f5fe582ea8ac689ae248a1670e27c6a54242ea4f3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O contraste entre elogio crítico e poucas vendas conserva a identidade roqueira; campeão como vocativo ao jogador requer alternativa feminina.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/18",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4ee24549b7cbc40f89e595af17c6319ff895dfd52281c94a03dbe90ca3466e7b",
+      "sha256_alvo_utf8": "076bb651e6800eabc9903f334558251e2bb4727de79406bae6458af8b08740f0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/18",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Os Pokémon são colegas de banda e queridinhos ansiosos por tocar; o palco do Campeão conserva a metáfora, com título masculino a conferir.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6987",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/18",
+        "sha256_original_utf8": "4ee24549b7cbc40f89e595af17c6319ff895dfd52281c94a03dbe90ca3466e7b",
+        "sha256_alvo_utf8": "076bb651e6800eabc9903f334558251e2bb4727de79406bae6458af8b08740f0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Os Pokémon são colegas de banda e queridinhos ansiosos por tocar; o palco do Campeão conserva a metáfora, com título masculino a conferir.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/19",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f970f529688fe2404faaa4e3ea3426f763b33cc4d5cacfb5e1335cb2f2540e66",
+      "sha256_alvo_utf8": "40a255a858902d18473c5f9ce5f8db32654aba9bd7c5db9927a6a6de83e4dad1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/19",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A inveja ardente vira motivação de força e retorno para outro show; campeão no vocativo final marca o gênero do jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6988",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/19",
+        "sha256_original_utf8": "f970f529688fe2404faaa4e3ea3426f763b33cc4d5cacfb5e1335cb2f2540e66",
+        "sha256_alvo_utf8": "40a255a858902d18473c5f9ce5f8db32654aba9bd7c5db9927a6a6de83e4dad1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A inveja ardente vira motivação de força e retorno para outro show; campeão no vocativo final marca o gênero do jogador.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/20",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f395d4fc7e5b8a5faec0b120af84236b426fa41e331938aadbbb724215df208a",
+      "sha256_alvo_utf8": "8cf08d68f49b1d5f69c8801410712a611b0648f23f6698dd94313b985b8f5683",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/20",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A visita cumpre a promessa de batalha feita após a prova no observatório, com o retorno preservando o complemento de lugar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6989",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/20",
+        "sha256_original_utf8": "f395d4fc7e5b8a5faec0b120af84236b426fa41e331938aadbbb724215df208a",
+        "sha256_alvo_utf8": "8cf08d68f49b1d5f69c8801410712a611b0648f23f6698dd94313b985b8f5683",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/21",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "16aeae019199bde70ef11845f202dd87920468805778c0fd38bc349fbab00bfd",
+      "sha256_alvo_utf8": "1b8d0d4e046c09c0d42bfd7aa9a9ef6f85a43b6512ae5f68b47821457a06cb89",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/21",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O elogio ao conhecimento do jogador leva à diversão de planejar como derrotar quem tem o título, evitando flexão direta de Campeão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6990",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/21",
+        "sha256_original_utf8": "16aeae019199bde70ef11845f202dd87920468805778c0fd38bc349fbab00bfd",
+        "sha256_alvo_utf8": "1b8d0d4e046c09c0d42bfd7aa9a9ef6f85a43b6512ae5f68b47821457a06cb89",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/22",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 22,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "53121e010c6ba2c333be88027e7b76c2ba4157b8391725322705a31623230b4a",
+      "sha256_alvo_utf8": "118caf90150c234b8b2541b6e73c542c62b425958aacf05bfd11bf71be8b235a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/22",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Jogos, Praça Festival e animes contrastam com batalhar; o plano envolve Ilima. Mozão como apelido de Big Mo requer conciliação terminológica.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/21"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6991",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/22",
+        "sha256_original_utf8": "53121e010c6ba2c333be88027e7b76c2ba4157b8391725322705a31623230b4a",
+        "sha256_alvo_utf8": "118caf90150c234b8b2541b6e73c542c62b425958aacf05bfd11bf71be8b235a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Jogos, Praça Festival e animes contrastam com batalhar; o plano envolve Ilima. Mozão como apelido de Big Mo requer conciliação terminológica.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/23",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 23,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "27e3ed8bcf9f827ac26a0c56d69bc8c7e081e826558efe2f5f5b20f90a405a2d",
+      "sha256_alvo_utf8": "09bbd246e4addd34abe3b9fcb1742fe7ae03737989d70f7b624a115acfc3d9c9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/23",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O funcionamento do Chama-Pokémon Totem 2.0 motiva aprimorar Sophocles; conferir a correspondência desse nome de programa com outras falas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6992",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/23",
+        "sha256_original_utf8": "27e3ed8bcf9f827ac26a0c56d69bc8c7e081e826558efe2f5f5b20f90a405a2d",
+        "sha256_alvo_utf8": "09bbd246e4addd34abe3b9fcb1742fe7ae03737989d70f7b624a115acfc3d9c9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O funcionamento do Chama-Pokémon Totem 2.0 motiva aprimorar Sophocles; conferir a correspondência desse nome de programa com outras falas.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/24",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 24,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "25708d74f4ff6656ad13f13201aa2e6f04529c1da7cc0c48453efea7325de0bb",
+      "sha256_alvo_utf8": "3ab4236c8baf32c8c9005354dbe9c76b0a88236e841c398bed52ec481962025a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/24",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A Liga apresenta Alola ao mundo e destaca a importância de quem ocupa o posto; Treinador e Campeão mantêm o masculino genérico a avaliar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6993",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/24",
+        "sha256_original_utf8": "25708d74f4ff6656ad13f13201aa2e6f04529c1da7cc0c48453efea7325de0bb",
+        "sha256_alvo_utf8": "3ab4236c8baf32c8c9005354dbe9c76b0a88236e841c398bed52ec481962025a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A Liga apresenta Alola ao mundo e destaca a importância de quem ocupa o posto; Treinador e Campeão mantêm o masculino genérico a avaliar.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/25",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 25,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "25365481dc640bb513b4459b296598fcbb66b11dcd4b4942c14072b9a2b4f2d4",
+      "sha256_alvo_utf8": "07430246e29eae28350f15b8c9078b2550d31ee40fd2c19f2974fb938f84e69b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/25",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "O orgulho por conhecer Kukui leva ao elogio do jogador como o Treinador mais forte, com gênero masculino sem seletor para a protagonista.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/24"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6994",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/25",
+        "sha256_original_utf8": "25365481dc640bb513b4459b296598fcbb66b11dcd4b4942c14072b9a2b4f2d4",
+        "sha256_alvo_utf8": "07430246e29eae28350f15b8c9078b2550d31ee40fd2c19f2974fb938f84e69b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O orgulho por conhecer Kukui leva ao elogio do jogador como o Treinador mais forte, com gênero masculino sem seletor para a protagonista.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/26",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 26,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "62f0b39680b93319c52e02b561b186b1ea8f9b77d3a0bb289c22cfe3b641c743",
+      "sha256_alvo_utf8": "21a0076e4c68ece4ca84c7bcacd42e97faeefc641da219a34967114afa8992f7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/26",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A cessão do posto de Capitão ao primo Sophocles não reduz a confiança do falante, cuja força é comparada a uma supernova.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/25"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6995",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/26",
+        "sha256_original_utf8": "62f0b39680b93319c52e02b561b186b1ea8f9b77d3a0bb289c22cfe3b641c743",
+        "sha256_alvo_utf8": "21a0076e4c68ece4ca84c7bcacd42e97faeefc641da219a34967114afa8992f7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/27",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 27,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dc5b302f80c83662a00cec7155c950e9e78f55b806bc557386ccdf3a3663dc18",
+      "sha256_alvo_utf8": "438351ffe29012ba8d796c5d04c69c2ec4957713421af9d452959534af1d86a6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/27",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "A escolha de golpes e itens motiva o plano de duplas com Sophocles contra jogador e Kukui, seguido da alternativa de Batalha Real.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/26"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6996",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/27",
+        "sha256_original_utf8": "dc5b302f80c83662a00cec7155c950e9e78f55b806bc557386ccdf3a3663dc18",
+        "sha256_alvo_utf8": "438351ffe29012ba8d796c5d04c69c2ec4957713421af9d452959534af1d86a6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 7,
+        "quebras_alvo": 7,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/28",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 28,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a3b229e03f0d1f955a527c424dc663955d025be3eb3e7c9d8f635861a32c6c26",
+      "sha256_alvo_utf8": "60031a6495cfc550edd30db3d2f004599ec35daf026c5cc1cec98058c5cfa535",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/28",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Kukui dispensa o título da própria Liga mas deseja enfrentar o maior Treinador; a referência direta ao jogador merece conferir gênero.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/27"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6997",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/28",
+        "sha256_original_utf8": "a3b229e03f0d1f955a527c424dc663955d025be3eb3e7c9d8f635861a32c6c26",
+        "sha256_alvo_utf8": "60031a6495cfc550edd30db3d2f004599ec35daf026c5cc1cec98058c5cfa535",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Kukui dispensa o título da própria Liga mas deseja enfrentar o maior Treinador; a referência direta ao jogador merece conferir gênero.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/361/0/29",
+      "categoria": "story_text",
+      "banco": 361,
+      "subindice": 0,
+      "id": 29,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cabe094df51af734d49245b9db336b8afef7132cf33564ebfd9864f7b8a931b6",
+      "sha256_alvo_utf8": "1f41f1c0eacd1b36ac6e3a76b77649bdabc075a2e194fa416840fc11d631b931",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd",
+      "conceito": "Despedida e desafiantes do título · 361/29",
+      "contexto": "Despedida de Lílian em358, consolo de Hau em360 e falas de desafiantes em361. Comparados pares e contextos vizinhos; tratamento do jogador avaliado separadamente dos títulos institucionais.",
+      "justificativa": "Kukui mantém alegria pela batalha e gratidão, mas o alvo omite o vocativo Champ; a mesma omissão em 361/31 exige decisão linguística conjunta.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0361_00.json",
+          "blob_sha": "2f75da310a0f10811b3c801201deb1671fa9a9cd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/361/0/28",
+        "story_text/361/0/31"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/361/0/31"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/6998",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual revisada: omissão do vocativo."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/361/0/29",
+        "sha256_original_utf8": "cabe094df51af734d49245b9db336b8afef7132cf33564ebfd9864f7b8a931b6",
+        "sha256_alvo_utf8": "1f41f1c0eacd1b36ac6e3a76b77649bdabc075a2e194fa416840fc11d631b931",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Kukui mantém alegria pela batalha e gratidão, mas o alvo omite o vocativo Champ; a mesma omissão em 361/31 exige decisão linguística conjunta.",
+        "Validação visual em jogo."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false,
+      "reavaliacoes": [
+        {
+          "decisao": "MANTER_PROVISORIAMENTE",
+          "justificativa": "A derrota prevista não impede alegria pela batalha e gratidão por conhecer jogador e Pokémon, com grato coerente com Kukui.",
+          "motivo_reavaliacao": "Omissão do vocativo Champ, também presente na repetição 361/31.",
+          "sha256_tarefa_anterior_lf": "5fd2370f7831d683789acaea555288b9d06f807f0f886dcfe0b390d4582724ef"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4036 @@
+{
+  "schema": 1,
+  "tarefa_id": "R077-C08",
+  "agente": "/root/auditoria_c",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/367/0/0",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7a46c77ef43b076fc749bbbecac326f67c5997882af23e58ee2897b8a5652c8b",
+      "sha256_alvo_utf8": "1eadd618607a4f338cd6277148ddb2843840f0cd5d45376b833583e423ccb1a3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/0",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O tutor adivinha o pedido de ensinar Ascensão do Dragão e solicita confirmação, mantendo o golpe e o destinatário Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7084",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/0",
+        "sha256_original_utf8": "7a46c77ef43b076fc749bbbecac326f67c5997882af23e58ee2897b8a5652c8b",
+        "sha256_alvo_utf8": "1eadd618607a4f338cd6277148ddb2843840f0cd5d45376b833583e423ccb1a3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/1",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "293d65773aa29beccd71fc540eafbcb42d9ab3cef0102835d432e00b07b74aee",
+      "sha256_alvo_utf8": "0b4b52b28a370b9e9f252b5ca4c92b4579228c787d32887cbb0f49e1d62415b5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/1",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A ausência aparente de Rayquaza impede o ensino; a exclusividade declarada é preservada como conteúdo da fala do tutor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7085",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/1",
+        "sha256_original_utf8": "293d65773aa29beccd71fc540eafbcb42d9ab3cef0102835d432e00b07b74aee",
+        "sha256_alvo_utf8": "0b4b52b28a370b9e9f252b5ca4c92b4579228c787d32887cbb0f49e1d62415b5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/2",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "abc27b8498bd4b7b66491e7a664551694a1eb2070525623e809fc7c0c3604854",
+      "sha256_alvo_utf8": "7214cfd70be70e4f8c7a9f57bf32b283d81ae7641fbe0e6d401ce0173b50fe8a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/2",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O convite de retorno fica condicionado à necessidade de ajuda e mantém a disponibilidade contínua do serviço.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7086",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/2",
+        "sha256_original_utf8": "abc27b8498bd4b7b66491e7a664551694a1eb2070525623e809fc7c0c3604854",
+        "sha256_alvo_utf8": "7214cfd70be70e4f8c7a9f57bf32b283d81ae7641fbe0e6d401ce0173b50fe8a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/3",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "85342e09cb6ff7679e29bd62fcdc16246db2d24c699bc65211b641dabb956c57",
+      "sha256_alvo_utf8": "6ff8033f9f76e22602ac1be7c1f9029e017d87c957f6b0da1401e1ae3652ddb4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/3",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A pergunta seleciona o Pokémon destinatário do golpe, sem confundir a seleção da criatura com a seleção do golpe a esquecer.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7087",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/3",
+        "sha256_original_utf8": "85342e09cb6ff7679e29bd62fcdc16246db2d24c699bc65211b641dabb956c57",
+        "sha256_alvo_utf8": "6ff8033f9f76e22602ac1be7c1f9029e017d87c957f6b0da1401e1ae3652ddb4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/4",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8dea8f5425af41c774a1fe67644f35efc66e80c561e3e886f8a7856e796d2eab",
+      "sha256_alvo_utf8": "4563ce53ea37c7fa3839bb80e127b4d22a0d742375b69978b9b9cb4dd7553e3c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/4",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A recusa distingue o Pokémon selecionado de Rayquaza, único destinatário admitido pelo tutor para Ascensão do Dragão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7088",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/4",
+        "sha256_original_utf8": "8dea8f5425af41c774a1fe67644f35efc66e80c561e3e886f8a7856e796d2eab",
+        "sha256_alvo_utf8": "4563ce53ea37c7fa3839bb80e127b4d22a0d742375b69978b9b9cb4dd7553e3c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/5",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "82940b8050209a4fd7b95ac177a2a5a18f4dbe0350b62efb7af821ebacc0fc11",
+      "sha256_alvo_utf8": "df2aee3fb6bc0ac6937dbf7eafc77543070ad5da512f3ce904ef822c773174ec",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/5",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A surpresa por um Ovo usar Ascensão do Dragão conserva o tom de impossibilidade e não afirma que o Ovo conhece o golpe.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7089",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/5",
+        "sha256_original_utf8": "82940b8050209a4fd7b95ac177a2a5a18f4dbe0350b62efb7af821ebacc0fc11",
+        "sha256_alvo_utf8": "df2aee3fb6bc0ac6937dbf7eafc77543070ad5da512f3ce904ef822c773174ec",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/6",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d834fd13a4c6c1dfa02181719dcf21b96db844c9597a7cb2813478a5059e9fcc",
+      "sha256_alvo_utf8": "5917876fd5df1d91028a66b47971bd95b708dedba85948245c28d20a469953c1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/6",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O aviso informa que o Rayquaza selecionado já aprendeu Ascensão do Dragão, evitando nova tentativa desnecessária.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7090",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/6",
+        "sha256_original_utf8": "d834fd13a4c6c1dfa02181719dcf21b96db844c9597a7cb2813478a5059e9fcc",
+        "sha256_alvo_utf8": "5917876fd5df1d91028a66b47971bd95b708dedba85948245c28d20a469953c1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/7",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "76b6413dc0f55089f9ecd4066dc5d65d010f7d6e837a21f47ad9b7104f114975",
+      "sha256_alvo_utf8": "a665377cac742e2f8fecb85604af2d9de02d60eb395029b377de55ffcd8e34e2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/7",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A confirmação liga Ascensão do Dragão ao nome dinâmico PKNAME(0000), preservando a pergunta antes de ensinar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7091",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/7",
+        "sha256_original_utf8": "76b6413dc0f55089f9ecd4066dc5d65d010f7d6e837a21f47ad9b7104f114975",
+        "sha256_alvo_utf8": "a665377cac742e2f8fecb85604af2d9de02d60eb395029b377de55ffcd8e34e2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/8",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "13012ca52dc1fdb3ba9e32d0056e59b60909199d0180a5800015802742a0eb67",
+      "sha256_alvo_utf8": "59178fd12b55eac6a3696db4fac6837e784f17dd2a9140965e9c6ebedeeeea1b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/8",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O poder de destruir um meteoroide com um ataque continua atribuído a dizem, preservando a distinção entre relato e explicação mecânica.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7092",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/8",
+        "sha256_original_utf8": "13012ca52dc1fdb3ba9e32d0056e59b60909199d0180a5800015802742a0eb67",
+        "sha256_alvo_utf8": "59178fd12b55eac6a3696db4fac6837e784f17dd2a9140965e9c6ebedeeeea1b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/9",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "87c23cbe50c43f7443cc1a8cf112ff86560531674109c1538213f71b07e732f3",
+      "sha256_alvo_utf8": "e1f7f6857f60bf510a08265f75d2a82bd7d2434bcf3d28cb6dac544e45744dcb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/9",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A seleção deve escolher o golpe antigo que será substituído por MOVE(0000), sem inverter o sentido da troca.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/8",
+        "story_text/364/0/26",
+        "story_text/368/0/12"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/364/0/26",
+        "story_text/368/0/12"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7093",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/9",
+        "sha256_original_utf8": "87c23cbe50c43f7443cc1a8cf112ff86560531674109c1538213f71b07e732f3",
+        "sha256_alvo_utf8": "e1f7f6857f60bf510a08265f75d2a82bd7d2434bcf3d28cb6dac544e45744dcb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/10",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a634498ffb0f2f57c063fbffbe1ee78118eb9c5d152940fdeba62512fb8375e3",
+      "sha256_alvo_utf8": "f97ffdbe504408d6abab65549d1516dcbfbcf5989eaaae8a5c21f2c7c5332603",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/10",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O aviso associa PKNICK(0000) ao golpe aprendido MOVE(0001) e conserva ambos os controles BE05 de conclusão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/9",
+        "game_text/1/0/117",
+        "game_text/89/0/3",
+        "story_text/364/0/27",
+        "story_text/365/0/12",
+        "story_text/366/0/10",
+        "story_text/368/0/13",
+        "story_text/369/0/12"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/1/0/117",
+        "game_text/89/0/3",
+        "story_text/364/0/27",
+        "story_text/365/0/12",
+        "story_text/366/0/10",
+        "story_text/368/0/13",
+        "story_text/369/0/12"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7094",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/10",
+        "sha256_original_utf8": "a634498ffb0f2f57c063fbffbe1ee78118eb9c5d152940fdeba62512fb8375e3",
+        "sha256_alvo_utf8": "f97ffdbe504408d6abab65549d1516dcbfbcf5989eaaae8a5c21f2c7c5332603",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/11",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d5e7c099d515bc5cbd12d493c850d2adab730921df1b17340a9f3c5fec884184",
+      "sha256_alvo_utf8": "5345dca60a16987164233867494d151bdc82afa11909f3ec6dbbc0576c3a5788",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/11",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A contagem conserva quatro esperas20; MOVE(0001) é esquecido antes de MOVE(0002) ser aprendido, com páginas e controles de som mantidos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/10",
+        "game_text/1/0/118",
+        "story_text/364/0/28",
+        "story_text/365/0/13",
+        "story_text/366/0/11",
+        "story_text/368/0/14",
+        "story_text/369/0/13"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/1/0/118",
+        "story_text/364/0/28",
+        "story_text/365/0/13",
+        "story_text/366/0/11",
+        "story_text/368/0/14",
+        "story_text/369/0/13"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7095",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/11",
+        "sha256_original_utf8": "d5e7c099d515bc5cbd12d493c850d2adab730921df1b17340a9f3c5fec884184",
+        "sha256_alvo_utf8": "5345dca60a16987164233867494d151bdc82afa11909f3ec6dbbc0576c3a5788",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/367/0/12",
+      "categoria": "story_text",
+      "banco": 367,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "128125fab033f2a37fcd0a0413f7e7f3cc21dff85b76cbb90255c70fb546fe9a",
+      "sha256_alvo_utf8": "d59a16942154ab926271d9cee7297ba35b461eff0b32e88c37467d8c33b904ee",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be",
+      "conceito": "Tutores de golpes · 367/12",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A negação de aprendizado mantém apelido e golpe nos mesmos parâmetros, diferenciando o cancelamento da mensagem de sucesso.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0367_00.json",
+          "blob_sha": "996d227e94d627a7e7431dbb7c82c1df6f2b24be"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/11",
+        "game_text/1/0/119",
+        "game_text/89/0/5",
+        "story_text/364/0/29",
+        "story_text/365/0/14",
+        "story_text/366/0/12",
+        "story_text/368/0/15",
+        "story_text/369/0/14"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/1/0/119",
+        "game_text/89/0/5",
+        "story_text/364/0/29",
+        "story_text/365/0/14",
+        "story_text/366/0/12",
+        "story_text/368/0/15",
+        "story_text/369/0/14"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7096",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/367/0/12",
+        "sha256_original_utf8": "128125fab033f2a37fcd0a0413f7e7f3cc21dff85b76cbb90255c70fb546fe9a",
+        "sha256_alvo_utf8": "d59a16942154ab926271d9cee7297ba35b461eff0b32e88c37467d8c33b904ee",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/0",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c2dfe53b7ec08debb744bfc7e7c2e0d5c0edcb90b61368bbfc637a1d71c769bf",
+      "sha256_alvo_utf8": "b8a9f24ad1c530c60ff386a58d4d35071e56444556edf4ecfebda8be787e5c09",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/0",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O dever de ensinar Pokémon Míticos persiste durante as férias e a pergunta final oferece o serviço ao interlocutor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/367/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7097",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/0",
+        "sha256_original_utf8": "c2dfe53b7ec08debb744bfc7e7c2e0d5c0edcb90b61368bbfc637a1d71c769bf",
+        "sha256_alvo_utf8": "b8a9f24ad1c530c60ff386a58d4d35071e56444556edf4ecfebda8be787e5c09",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/1",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0a7523b4bfba2b63b899f3aaa54bfdc3fa5070084295b3a238a9a3fd0db084c6",
+      "sha256_alvo_utf8": "1aeda8b4c840e0436743a64f67f979719a79458a13d28a814ce6ef56f0206cd5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/1",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A surpresa anuncia conhecimento prévio do golpe ensinável e impede confundir o aviso com aprendizado novo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7098",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/1",
+        "sha256_original_utf8": "0a7523b4bfba2b63b899f3aaa54bfdc3fa5070084295b3a238a9a3fd0db084c6",
+        "sha256_alvo_utf8": "1aeda8b4c840e0436743a64f67f979719a79458a13d28a814ce6ef56f0206cd5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/2",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "af6d7ec71b21a3d7931fe3b4621675d590751c83fdad29833e8737680ab25db7",
+      "sha256_alvo_utf8": "10ae1946bc065a8750221dfc8057bb59e35cb59a1d4bb938e163b4e8cd48fcb1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/2",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A ausência de Keldeo ou Meloetta fundamenta a recusa; os dois nomes permanecem alternativas e não uma exigência simultânea.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7099",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/2",
+        "sha256_original_utf8": "af6d7ec71b21a3d7931fe3b4621675d590751c83fdad29833e8737680ab25db7",
+        "sha256_alvo_utf8": "10ae1946bc065a8750221dfc8057bb59e35cb59a1d4bb938e163b4e8cd48fcb1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/3",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0281018d7ed196b89e5cdee5ba60f6762422fdf5f4a06f5500521b731e5d3423",
+      "sha256_alvo_utf8": "c7afe8f480aecf783e46c2aedc6fd5287a081cbf52b9c3486966b09167368223",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/3",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A oferta breve repete a possibilidade de ensinar ao Pokémon Mítico e pede consentimento antes da seleção.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7100",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/3",
+        "sha256_original_utf8": "0281018d7ed196b89e5cdee5ba60f6762422fdf5f4a06f5500521b731e5d3423",
+        "sha256_alvo_utf8": "c7afe8f480aecf783e46c2aedc6fd5287a081cbf52b9c3486966b09167368223",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/4",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "006e3bd80844ad7b67935ca3d357a914d7ad5c1a6cb03e1d59f956f3564e751f",
+      "sha256_alvo_utf8": "ed376ce9164f7cb4d1de78f685fb58ce96e2a6dbbc06045c80a0c026822b35d8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/4",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O convite para falar novamente depende de mudar de ideia, mantendo aberta a possibilidade de aceitar o ensino depois.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7101",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/4",
+        "sha256_original_utf8": "006e3bd80844ad7b67935ca3d357a914d7ad5c1a6cb03e1d59f956f3564e751f",
+        "sha256_alvo_utf8": "ed376ce9164f7cb4d1de78f685fb58ce96e2a6dbbc06045c80a0c026822b35d8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/5",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "538ed84fa39c8528e33692bb565989bea304f7da44ff97b42b1a8285e39b9c17",
+      "sha256_alvo_utf8": "8a01dfce35fe88f7e5b0fa46b8cce841f122cb541b51b25bb021d1ab3ad1237c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/5",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A impossibilidade de ensinar a um Ovo é enfatizada por Nem eu, conservando o tom de autoridade do tutor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7102",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/5",
+        "sha256_original_utf8": "538ed84fa39c8528e33692bb565989bea304f7da44ff97b42b1a8285e39b9c17",
+        "sha256_alvo_utf8": "8a01dfce35fe88f7e5b0fa46b8cce841f122cb541b51b25bb021d1ab3ad1237c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/6",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "00ed7dc67a9678388d60915040596025fc05b3b86d26fd2ee2c2f29ba61bf35a",
+      "sha256_alvo_utf8": "89d46cf3f2e79cf413da9a5940fb667e0f5211ff4fce5db134254bfdc91d6468",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/6",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A seleção é recusada porque o Pokémon não aprende os golpes disponíveis, sem declarar incapacidade de aprender qualquer golpe.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7103",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/6",
+        "sha256_original_utf8": "00ed7dc67a9678388d60915040596025fc05b3b86d26fd2ee2c2f29ba61bf35a",
+        "sha256_alvo_utf8": "89d46cf3f2e79cf413da9a5940fb667e0f5211ff4fce5db134254bfdc91d6468",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/7",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "93b54e6c8aa5b872189566ef47673a1b5b085fe06a0cb59121e4827fbe33fbbd",
+      "sha256_alvo_utf8": "e4fa23b5fa53041fe211b965092503fec68fbaa0bb60f638ad91870225bb312f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/7",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "Hum introduz o reconhecimento de que o Pokémon já sabe o golpe, equivalente à condição de conhecimento prévio do outro aviso.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7104",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/7",
+        "sha256_original_utf8": "93b54e6c8aa5b872189566ef47673a1b5b085fe06a0cb59121e4827fbe33fbbd",
+        "sha256_alvo_utf8": "e4fa23b5fa53041fe211b965092503fec68fbaa0bb60f638ad91870225bb312f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/8",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "25e759afc4217f9a55f5eab80bafa9e6c7e0063773001b8b4bba79b2ccb7cd94",
+      "sha256_alvo_utf8": "e30054c4c8728c761d1aa7b7352a67b28e91133e2eb5c70bef8a2b04be84f710",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/8",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A aparente falta de energia para batalhar é preservada sem substituir a descrição por diagnóstico mecânico não demonstrado nesta linha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7105",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/8",
+        "sha256_original_utf8": "25e759afc4217f9a55f5eab80bafa9e6c7e0063773001b8b4bba79b2ccb7cd94",
+        "sha256_alvo_utf8": "e30054c4c8728c761d1aa7b7352a67b28e91133e2eb5c70bef8a2b04be84f710",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/9",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1acb348de8299cb1a7f24f862a88ff9cbcb5697c3d0af8faed2664dfc690ec06",
+      "sha256_alvo_utf8": "7d13573f3256dd6be84f2f90b0bd3f693492f0a271c5700ecde81e23c34068d0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/9",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O aviso simples informa aprendizado com PKNICK(0000) e MOVE(0001), sem acrescentar controles BE05 ausentes neste ramo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/8",
+        "story_text/7/0/19"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/7/0/19"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7106",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/9",
+        "sha256_original_utf8": "1acb348de8299cb1a7f24f862a88ff9cbcb5697c3d0af8faed2664dfc690ec06",
+        "sha256_alvo_utf8": "7d13573f3256dd6be84f2f90b0bd3f693492f0a271c5700ecde81e23c34068d0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/10",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f5953d0443723f3f59487081ab44c8416040736ac16e9800b501c4d10dd284b3",
+      "sha256_alvo_utf8": "f3085f51124c61b61c9132d44dfb5257afd3615f6e7c6082eb849569400f7cfd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/10",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A pergunta de surpresa e o apelido com está deixam a transformação em suspenso, antes da mensagem que identifica a forma.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7107",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/10",
+        "sha256_original_utf8": "f5953d0443723f3f59487081ab44c8416040736ac16e9800b501c4d10dd284b3",
+        "sha256_alvo_utf8": "f3085f51124c61b61c9132d44dfb5257afd3615f6e7c6082eb849569400f7cfd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/11",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e5f75ed9400654618b97e79a084753a565d71cf56ea40413920666d39ed03325",
+      "sha256_alvo_utf8": "cee4d233c6a25593d2e37a132307220738900911d9da195c9ffe2a93bdee204f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/11",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A decisão de batalhar conduz à Forma Resoluta; a tradução do nome da forma exige conciliação com os registros terminológicos antes de liberação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7108",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/11",
+        "sha256_original_utf8": "e5f75ed9400654618b97e79a084753a565d71cf56ea40413920666d39ed03325",
+        "sha256_alvo_utf8": "cee4d233c6a25593d2e37a132307220738900911d9da195c9ffe2a93bdee204f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A decisão de batalhar conduz à Forma Resoluta; a tradução do nome da forma exige conciliação com os registros terminológicos antes de liberação.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/12",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "87c23cbe50c43f7443cc1a8cf112ff86560531674109c1538213f71b07e732f3",
+      "sha256_alvo_utf8": "e1f7f6857f60bf510a08265f75d2a82bd7d2434bcf3d28cb6dac544e45744dcb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/12",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A escolha de um golpe a substituir por MOVE(0000) conserva o fluxo da troca no tutor de Pokémon Míticos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/11",
+        "story_text/364/0/26",
+        "story_text/367/0/9"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/364/0/26",
+        "story_text/367/0/9"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7109",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/12",
+        "sha256_original_utf8": "87c23cbe50c43f7443cc1a8cf112ff86560531674109c1538213f71b07e732f3",
+        "sha256_alvo_utf8": "e1f7f6857f60bf510a08265f75d2a82bd7d2434bcf3d28cb6dac544e45744dcb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/13",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a634498ffb0f2f57c063fbffbe1ee78118eb9c5d152940fdeba62512fb8375e3",
+      "sha256_alvo_utf8": "f97ffdbe504408d6abab65549d1516dcbfbcf5989eaaae8a5c21f2c7c5332603",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/13",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O aprendizado com som usa apelido0000 e golpe0001, mantendo BE05(0004) e BE05(0001) na ordem do original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/12",
+        "game_text/1/0/117",
+        "game_text/89/0/3",
+        "story_text/364/0/27",
+        "story_text/365/0/12",
+        "story_text/366/0/10",
+        "story_text/367/0/10",
+        "story_text/369/0/12"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/1/0/117",
+        "game_text/89/0/3",
+        "story_text/364/0/27",
+        "story_text/365/0/12",
+        "story_text/366/0/10",
+        "story_text/367/0/10",
+        "story_text/369/0/12"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7110",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/13",
+        "sha256_original_utf8": "a634498ffb0f2f57c063fbffbe1ee78118eb9c5d152940fdeba62512fb8375e3",
+        "sha256_alvo_utf8": "f97ffdbe504408d6abab65549d1516dcbfbcf5989eaaae8a5c21f2c7c5332603",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/14",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d5e7c099d515bc5cbd12d493c850d2adab730921df1b17340a9f3c5fec884184",
+      "sha256_alvo_utf8": "5345dca60a16987164233867494d151bdc82afa11909f3ec6dbbc0576c3a5788",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/14",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "Neste tutor, a contagem e quatro esperas antecedem esquecimento de MOVE(0001) e aprendizado de MOVE(0002), sem trocar os parâmetros.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/13",
+        "game_text/1/0/118",
+        "story_text/364/0/28",
+        "story_text/365/0/13",
+        "story_text/366/0/11",
+        "story_text/367/0/11",
+        "story_text/369/0/13"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/1/0/118",
+        "story_text/364/0/28",
+        "story_text/365/0/13",
+        "story_text/366/0/11",
+        "story_text/367/0/11",
+        "story_text/369/0/13"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7111",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/14",
+        "sha256_original_utf8": "d5e7c099d515bc5cbd12d493c850d2adab730921df1b17340a9f3c5fec884184",
+        "sha256_alvo_utf8": "5345dca60a16987164233867494d151bdc82afa11909f3ec6dbbc0576c3a5788",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/15",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "128125fab033f2a37fcd0a0413f7e7f3cc21dff85b76cbb90255c70fb546fe9a",
+      "sha256_alvo_utf8": "d59a16942154ab926271d9cee7297ba35b461eff0b32e88c37467d8c33b904ee",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/15",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O cancelamento conserva a negação não aprendeu e os parâmetros de apelido e golpe, distinto do sucesso de 13.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/14",
+        "game_text/1/0/119",
+        "game_text/89/0/5",
+        "story_text/364/0/29",
+        "story_text/365/0/14",
+        "story_text/366/0/12",
+        "story_text/367/0/12",
+        "story_text/369/0/14"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/1/0/119",
+        "game_text/89/0/5",
+        "story_text/364/0/29",
+        "story_text/365/0/14",
+        "story_text/366/0/12",
+        "story_text/367/0/12",
+        "story_text/369/0/14"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7112",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/15",
+        "sha256_original_utf8": "128125fab033f2a37fcd0a0413f7e7f3cc21dff85b76cbb90255c70fb546fe9a",
+        "sha256_alvo_utf8": "d59a16942154ab926271d9cee7297ba35b461eff0b32e88c37467d8c33b904ee",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/368/0/16",
+      "categoria": "story_text",
+      "banco": 368,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "78c7aed871ea5f158f4203766ba5d6b4add0f92f68711e16d7e9aa828b0b29c9",
+      "sha256_alvo_utf8": "0d2b777a8fb95acceb6e488f84eb0b34434476cf41478f29e35bb847d5f5cb66",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7",
+      "conceito": "Tutores de golpes · 368/16",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A pergunta escolhe a qual Pokémon ensinar um golpe, mantendo o artigo indefinido do serviço antes da confirmação específica.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0368_00.json",
+          "blob_sha": "8bcc4d4823d5d60cc9dc400c238b3c7445dfd8e7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7113",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/368/0/16",
+        "sha256_original_utf8": "78c7aed871ea5f158f4203766ba5d6b4add0f92f68711e16d7e9aa828b0b29c9",
+        "sha256_alvo_utf8": "0d2b777a8fb95acceb6e488f84eb0b34434476cf41478f29e35bb847d5f5cb66",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/0",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1bd43492c2b46c86d0ce653100d71aa923351ae608a3ffaa6102e28488ddb7d4",
+      "sha256_alvo_utf8": "ea0e27f0cbebcfe49fe8a3eea3bc56ee368dc1a2c2f23c5c3ddfff0332e8d152",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/0",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O tutor dedica o restante da vida aos jovens e deseja transmitir golpes supremos a sucessores, terminando no pedido de permissão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/368/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7114",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/0",
+        "sha256_original_utf8": "1bd43492c2b46c86d0ce653100d71aa923351ae608a3ffaa6102e28488ddb7d4",
+        "sha256_alvo_utf8": "ea0e27f0cbebcfe49fe8a3eea3bc56ee368dc1a2c2f23c5c3ddfff0332e8d152",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/1",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3a28aa802e17cb7cb4e304bebe890cdc0fdb16e9c090fe5d10ec04ab7ed30c45",
+      "sha256_alvo_utf8": "2e1dc6fad6207f431f0ea244756754f97bf9feaeae509a0bfd0bcbfd1db99d02",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/1",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A oferta curta pergunta se pode ensinar golpes supremos aos Pokémon do jogador, sem acrescentar exigência de pagamento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7115",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/1",
+        "sha256_original_utf8": "3a28aa802e17cb7cb4e304bebe890cdc0fdb16e9c090fe5d10ec04ab7ed30c45",
+        "sha256_alvo_utf8": "2e1dc6fad6207f431f0ea244756754f97bf9feaeae509a0bfd0bcbfd1db99d02",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/2",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b08a12bc150063b3852883d6263583091fffb7753fee92c7321a8ae64e3f8329",
+      "sha256_alvo_utf8": "fcf982e9e9611d87ad4558a26969b94a0f049c66d1396b82b378f555c27f27ea",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/2",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O grupo não pode aprender os golpes e deve-se consultar a lista; Jovem Treinador é vocativo masculino ao jogador sem seletor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7116",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/2",
+        "sha256_original_utf8": "b08a12bc150063b3852883d6263583091fffb7753fee92c7321a8ae64e3f8329",
+        "sha256_alvo_utf8": "fcf982e9e9611d87ad4558a26969b94a0f049c66d1396b82b378f555c27f27ea",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O grupo não pode aprender os golpes e deve-se consultar a lista; Jovem Treinador é vocativo masculino ao jogador sem seletor.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/3",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "992f2d2b685e77f9e2f8e02ba0acc21e0be1508cfe8ea3fe5b42aef72d6115ff",
+      "sha256_alvo_utf8": "22dd28b8ae72dfdc2025e0ce70803a208c4b6d45cad5f92791030edf14aa9758",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/3",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O convite para visitar quando quiser mantém a disponibilidade, mas Jovem Treinador marca o destinatário masculino e requer tratamento da protagonista.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7117",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/3",
+        "sha256_original_utf8": "992f2d2b685e77f9e2f8e02ba0acc21e0be1508cfe8ea3fe5b42aef72d6115ff",
+        "sha256_alvo_utf8": "22dd28b8ae72dfdc2025e0ce70803a208c4b6d45cad5f92791030edf14aa9758",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O convite para visitar quando quiser mantém a disponibilidade, mas Jovem Treinador marca o destinatário masculino e requer tratamento da protagonista.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/4",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "39a924c41bb8c622a13a399b25b89689a24b564d4a0cd28b0c099033047dd9a0",
+      "sha256_alvo_utf8": "9ef1a4a0ae77a7dee931c4db94e7b60f5f3c115a2d72b86625a10d1983858017",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/4",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A pergunta solicita a identificação do Pokémon que receberá o ensino, sem mencionar golpe específico antes da escolha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7118",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/4",
+        "sha256_original_utf8": "39a924c41bb8c622a13a399b25b89689a24b564d4a0cd28b0c099033047dd9a0",
+        "sha256_alvo_utf8": "9ef1a4a0ae77a7dee931c4db94e7b60f5f3c115a2d72b86625a10d1983858017",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/5",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "61ba21a381d041e96cf6d51000690792cc9790953d9b64929bc62abed673ecf1",
+      "sha256_alvo_utf8": "195b3fc7e472f0d4cb3fd9a839b0f984f92410138e50185d0b6704a9f16f9367",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/5",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A recusa se aplica ao Pokémon selecionado e remete à lista; o tratamento Jovem Treinador fixa gênero do jogador sem ramificação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7119",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/5",
+        "sha256_original_utf8": "61ba21a381d041e96cf6d51000690792cc9790953d9b64929bc62abed673ecf1",
+        "sha256_alvo_utf8": "195b3fc7e472f0d4cb3fd9a839b0f984f92410138e50185d0b6704a9f16f9367",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A recusa se aplica ao Pokémon selecionado e remete à lista; o tratamento Jovem Treinador fixa gênero do jogador sem ramificação.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/6",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7d051aacab5bfbf92b918654b524454828261f3a74b083deed34c7a565e50181",
+      "sha256_alvo_utf8": "b9237861a7afed2d467771d79a00f34f9952c768a6d2b68ad4466acbe1aaf244",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/6",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A impossibilidade de ensinar a um Ovo é preservada, mas o vocativo Jovem Treinador requer avaliação para ambos os gêneros do jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7120",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/6",
+        "sha256_original_utf8": "7d051aacab5bfbf92b918654b524454828261f3a74b083deed34c7a565e50181",
+        "sha256_alvo_utf8": "b9237861a7afed2d467771d79a00f34f9952c768a6d2b68ad4466acbe1aaf244",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A impossibilidade de ensinar a um Ovo é preservada, mas o vocativo Jovem Treinador requer avaliação para ambos os gêneros do jogador.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/7",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "80e24c6ea1307bc29bdddb1e97d4003e203182139b0302c274dfa90d102b019b",
+      "sha256_alvo_utf8": "bea73e10ac81577bf68f284a0bfed4ee61766cf0eba776f93e604744b985206d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/7",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O laço insuficiente é condição temporária para aprender, sem quantificar amizade; o tratamento masculino do jogador permanece pendente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7121",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/7",
+        "sha256_original_utf8": "80e24c6ea1307bc29bdddb1e97d4003e203182139b0302c274dfa90d102b019b",
+        "sha256_alvo_utf8": "bea73e10ac81577bf68f284a0bfed4ee61766cf0eba776f93e604744b985206d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O laço insuficiente é condição temporária para aprender, sem quantificar amizade; o tratamento masculino do jogador permanece pendente.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/8",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "14f445362625a99c527aa9315db3e61bf9bd54592fe1504440445f3f9a2f4fd3",
+      "sha256_alvo_utf8": "267764b44319e525acbba4f9f8a94aa444a059cb858c654c87fb2e0fca5ed7a0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/8",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O conhecimento prévio do golpe supremo justifica o aviso, enquanto Jovem Treinador continua uma forma masculina sem seletor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7122",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/8",
+        "sha256_original_utf8": "14f445362625a99c527aa9315db3e61bf9bd54592fe1504440445f3f9a2f4fd3",
+        "sha256_alvo_utf8": "267764b44319e525acbba4f9f8a94aa444a059cb858c654c87fb2e0fca5ed7a0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O conhecimento prévio do golpe supremo justifica o aviso, enquanto Jovem Treinador continua uma forma masculina sem seletor.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/9",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c9868a5f028f3e36b4a7177c6c96a1d60ef6e0fc1c473e342e4bdfbd87f0cf9e",
+      "sha256_alvo_utf8": "02f5c20dc5ca5d534f569b470a192e9c2e04daa36cb1b0503c353b31826e0c3a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/9",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A confirmação conserva MOVE(0001) como golpe e PKNAME(0000) como destinatário, na mesma ordem da pergunta original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7123",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/9",
+        "sha256_original_utf8": "c9868a5f028f3e36b4a7177c6c96a1d60ef6e0fc1c473e342e4bdfbd87f0cf9e",
+        "sha256_alvo_utf8": "02f5c20dc5ca5d534f569b470a192e9c2e04daa36cb1b0503c353b31826e0c3a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/10",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "89eb51cee678539ec29f114fdd2b777b7ea227828146670b150b42b3a0063d80",
+      "sha256_alvo_utf8": "f358a0dea2b4946ea4733a9385f9a7569f7cff8419f7aee1940b60e1cf8ca99d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/10",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "As três listas mantêm sete espécies cada e os tipos Fogo, Água e Planta, incluindo Incineroar, Primarina e Decidueye; a quebra final permanece.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7124",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/10",
+        "sha256_original_utf8": "89eb51cee678539ec29f114fdd2b777b7ea227828146670b150b42b3a0063d80",
+        "sha256_alvo_utf8": "f358a0dea2b4946ea4733a9385f9a7569f7cff8419f7aee1940b60e1cf8ca99d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 11,
+        "quebras_alvo": 11,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/11",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f5bc8433eb0e4cf28e7c1871a1cdadda5f40dc0e94370daebc447714cd8c4186",
+      "sha256_alvo_utf8": "e1f7f6857f60bf510a08265f75d2a82bd7d2434bcf3d28cb6dac544e45744dcb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/11",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A instrução seleciona o golpe substituído e preserva MOVE(0000) como novo golpe, consistente com o fluxo do tutor supremo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/10",
+        "game_text/1/0/116",
+        "story_text/365/0/11",
+        "story_text/366/0/9"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/1/0/116",
+        "story_text/365/0/11",
+        "story_text/366/0/9"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7125",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/11",
+        "sha256_original_utf8": "f5bc8433eb0e4cf28e7c1871a1cdadda5f40dc0e94370daebc447714cd8c4186",
+        "sha256_alvo_utf8": "e1f7f6857f60bf510a08265f75d2a82bd7d2434bcf3d28cb6dac544e45744dcb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/12",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a634498ffb0f2f57c063fbffbe1ee78118eb9c5d152940fdeba62512fb8375e3",
+      "sha256_alvo_utf8": "f97ffdbe504408d6abab65549d1516dcbfbcf5989eaaae8a5c21f2c7c5332603",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/12",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "O sucesso neste banco conserva apelido0000, golpe0001 e os dois BE05 finais, sem confundir nome da espécie com apelido.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/11",
+        "game_text/1/0/117",
+        "game_text/89/0/3",
+        "story_text/364/0/27",
+        "story_text/365/0/12",
+        "story_text/366/0/10",
+        "story_text/367/0/10",
+        "story_text/368/0/13"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/1/0/117",
+        "game_text/89/0/3",
+        "story_text/364/0/27",
+        "story_text/365/0/12",
+        "story_text/366/0/10",
+        "story_text/367/0/10",
+        "story_text/368/0/13"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7126",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/12",
+        "sha256_original_utf8": "a634498ffb0f2f57c063fbffbe1ee78118eb9c5d152940fdeba62512fb8375e3",
+        "sha256_alvo_utf8": "f97ffdbe504408d6abab65549d1516dcbfbcf5989eaaae8a5c21f2c7c5332603",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/13",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d5e7c099d515bc5cbd12d493c850d2adab730921df1b17340a9f3c5fec884184",
+      "sha256_alvo_utf8": "5345dca60a16987164233867494d151bdc82afa11909f3ec6dbbc0576c3a5788",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/13",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A troca mantém quatro WAIT20, esquece MOVE(0001) e aprende MOVE(0002), preservando as quatro páginas e a sequência dos BE05.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/12",
+        "game_text/1/0/118",
+        "story_text/364/0/28",
+        "story_text/365/0/13",
+        "story_text/366/0/11",
+        "story_text/367/0/11",
+        "story_text/368/0/14"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/1/0/118",
+        "story_text/364/0/28",
+        "story_text/365/0/13",
+        "story_text/366/0/11",
+        "story_text/367/0/11",
+        "story_text/368/0/14"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7127",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/13",
+        "sha256_original_utf8": "d5e7c099d515bc5cbd12d493c850d2adab730921df1b17340a9f3c5fec884184",
+        "sha256_alvo_utf8": "5345dca60a16987164233867494d151bdc82afa11909f3ec6dbbc0576c3a5788",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/369/0/14",
+      "categoria": "story_text",
+      "banco": 369,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "128125fab033f2a37fcd0a0413f7e7f3cc21dff85b76cbb90255c70fb546fe9a",
+      "sha256_alvo_utf8": "d59a16942154ab926271d9cee7297ba35b461eff0b32e88c37467d8c33b904ee",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1",
+      "conceito": "Tutores de golpes · 369/14",
+      "contexto": "367 ensina Ascensão do Dragão;368 atende Pokémon Míticos;369 lista destinatários dos golpes supremos. Pares e opções vizinhas examinados sem inferir disponibilidade de captura.",
+      "justificativa": "A mensagem final nega o aprendizado de MOVE(0001) pelo apelido indicado, mantendo a alternativa de cancelamento deste tutor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0369_00.json",
+          "blob_sha": "756c6a2c78f65c138afd238ff77c9b2a19203df1"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/369/0/13",
+        "game_text/1/0/119",
+        "game_text/89/0/5",
+        "story_text/364/0/29",
+        "story_text/365/0/14",
+        "story_text/366/0/12",
+        "story_text/367/0/12",
+        "story_text/368/0/15"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/1/0/119",
+        "game_text/89/0/5",
+        "story_text/364/0/29",
+        "story_text/365/0/14",
+        "story_text/366/0/12",
+        "story_text/367/0/12",
+        "story_text/368/0/15"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7128",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/369/0/14",
+        "sha256_original_utf8": "128125fab033f2a37fcd0a0413f7e7f3cc21dff85b76cbb90255c70fb546fe9a",
+        "sha256_alvo_utf8": "d59a16942154ab926271d9cee7297ba35b461eff0b32e88c37467d8c33b904ee",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C08",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

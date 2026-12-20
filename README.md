@@ -35,7 +35,9 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 <!-- PROGRESSO:START -->
 
-**Última atualização: 18/12/2026 · rodada 77.**
+**Última atualização: 20/12/2026 · rodada 77 concluída.**
+
+**Cobertura documental: 42.281 / 44.042 registros (96,00%). Restam 1.761 registros sem formalização.**
 
 <!-- PROGRESSO:END -->
 
@@ -63,7 +65,7 @@ Os gráficos refletem os **endereços únicos documentados**, incluindo decisõe
 
 **A rodada 76 foi concluída documentalmente em 15/12/2026.** Foram consolidados 1.500 registros, com 326 segundas leituras e 147 pendências editoriais. Há 28 diferenças de quebra de linha para conferir em tela.
 
-**A rodada 77 está em andamento.** Dos 1.500 diálogos verificados pelo codec, 596 já têm decisão documentada. A auditoria incluiu 222 segundas leituras, com 45 pendências editoriais e 7 diferenças de quebra de linha sinalizadas para conferência visual. A cobertura acumulada chegou a 41.377 de 44.042 registros (93,95%). Restam 2.665 sem decisão documentada. A conferência visual e os testes em jogo continuam pendentes.
+**A rodada 77 foi concluída documentalmente em 20/12/2026.** Foram consolidados 1.500 registros: 1.347 manutenções provisórias, 10 preservações técnicas e 143 pendências editoriais. Nenhuma aprovação definitiva foi registrada nesta rodada. A cobertura acumulada chegou a 42.281 de 44.042 registros (96,00%). Restam 1.761 sem formalização, destinados à rodada 78. A conferência visual e os testes em jogo continuam pendentes.
 
 A pesquisa contextual e a revisão linguística são realizadas em conjunto, com verificações específicas das mecânicas de Pokémon Sun e da terminologia brasileira. As correções ainda precisam ser consolidadas, implementadas e testadas no jogo antes da próxima distribuição.
 
@@ -102,7 +104,7 @@ Os números representam registros ou relações, não necessariamente entidades 
 
 O painel acima é a referência de acompanhamento do ciclo atual. A contagem usa endereços únicos do corpus e inclui decisões provisórias, pendências e preservações técnicas; não equivale a um percentual de aprovação linguística final.
 
-Os gráficos são gerados a partir de [dados consolidados](docs/progresso.json). A metodologia e o histórico atualizado estão em [Progresso](docs/PROGRESSO.md).
+Os gráficos exibem o checkpoint anterior (18/12/2026); os números textuais acima refletem o fechamento da rodada 77. Os gráficos são gerados a partir de [dados consolidados](docs/progresso.json). A metodologia e o histórico atualizado estão em [Progresso](docs/PROGRESSO.md).
 
 ### Critérios de localização
 

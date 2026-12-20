@@ -3,21 +3,21 @@
   "projeto": "Pokemon Sun PT-BR",
   "base": "source.zip / Alternativa_Acentuada",
   "checkpoint": {
-    "ultima_rodada": 77,
+    "ultima_rodada": 78,
     "proxima_rodada": 78,
     "total": 44042,
-    "enderecos_documentados": 42281,
-    "pendentes_sem_formalizacao": 1761,
-    "novas_formalizacoes_rodada": 1500,
-    "manutencoes_provisorias": 1347,
-    "preservacoes_tecnicas": 10,
-    "pendencias": 143,
+    "enderecos_documentados": 42532,
+    "pendentes_sem_formalizacao": 1510,
+    "novas_formalizacoes_rodada": 251,
+    "manutencoes_provisorias": 221,
+    "preservacoes_tecnicas": 0,
+    "pendencias": 30,
     "propostas_nao_liberadas": 0,
     "aprovacoes_definitivas_rodada": 0,
-    "estado_rodada": "CONCLUIDA_DOCUMENTALMENTE",
-    "restantes_nos_bancos_priorizados": 0,
-    "triagem_nao_formalizada": 0,
-    "meta_minima_restante": 0,
+    "estado_rodada": "PARCIAL",
+    "restantes_nos_bancos_priorizados": 1249,
+    "triagem_nao_formalizada": 1249,
+    "meta_minima_restante": 1249,
     "meta_formalizacoes": 1500
   },
   "procedimento": [
@@ -2240,16 +2240,22 @@
       "76:PENDENCIA_LINGUISTICA": "39,40"
     },
     "story_text/433/0": {
-      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "0"
+      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "0",
+      "78:MANTER_PROVISORIAMENTE": "1,2,3,4,5,6,7,9,11,13,15,16",
+      "78:PENDENCIA_CONTEXTUAL": "8,10,12,14"
     },
     "story_text/442/0": {
       "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "15-19"
     },
     "story_text/443/0": {
-      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "40-43"
+      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "40-43",
+      "78:PENDENCIA_CONTEXTUAL": "13,19,47",
+      "78:MANTER_PROVISORIAMENTE": "14,15,16,17,18,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,37,38,39,44,45,46,48",
+      "78:PENDENCIA_TERMINOLOGICA": "36"
     },
     "story_text/444/0": {
-      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "10-78"
+      "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "10-78",
+      "78:MANTER_PROVISORIAMENTE": "0,1,2,3,4,5,6,7,8,9"
     },
     "story_text/455/0": {
       "25:PRESERVAR_TECNICO_MANIFESTO_HISTORICO": "0-1"
@@ -2922,7 +2928,54 @@
       "77:MANTER_PROVISORIAMENTE": "0,1,2,3,4,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,38,39,40,44",
       "77:PENDENCIA_TERMINOLOGICA": "5,6,7,8,9,10,41,43",
       "77:PENDENCIA_CONTEXTUAL": "11",
-      "77:PENDENCIA_LINGUISTICA": "12,37,42"
+      "77:PENDENCIA_LINGUISTICA": "12,37,42",
+      "78:MANTER_PROVISORIAMENTE": "45,46,47,48,49,50,51,52,53,54,55,56"
+    },
+    "story_text/425/0": {
+      "78:MANTER_PROVISORIAMENTE": "0,1,2,3,4"
+    },
+    "story_text/431/0": {
+      "78:MANTER_PROVISORIAMENTE": "0,1,2,6,7,8,9,10,11,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,34,35,37,38,39,40,42,43,44,45,46,47,48",
+      "78:PENDENCIA_CONTEXTUAL": "3,4,12,32,41,49",
+      "78:PENDENCIA_TECNICA": "5",
+      "78:PENDENCIA_TERMINOLOGICA": "33,36"
+    },
+    "story_text/432/0": {
+      "78:MANTER_PROVISORIAMENTE": "0,1,2,3,5,6,7,8,9,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,31,32,33,34,35,36,37,38",
+      "78:PENDENCIA_CONTEXTUAL": "4",
+      "78:PENDENCIA_LINGUISTICA": "10",
+      "78:PENDENCIA_TERMINOLOGICA": "29,30"
+    },
+    "story_text/434/0": {
+      "78:MANTER_PROVISORIAMENTE": "0,1"
+    },
+    "story_text/435/0": {
+      "78:MANTER_PROVISORIAMENTE": "0,1",
+      "78:PENDENCIA_LINGUISTICA": "2"
+    },
+    "story_text/436/0": {
+      "78:MANTER_PROVISORIAMENTE": "0,1,2,3,4,5,6,7",
+      "78:PENDENCIA_CONTEXTUAL": "8,9"
+    },
+    "story_text/437/0": {
+      "78:MANTER_PROVISORIAMENTE": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16"
+    },
+    "story_text/438/0": {
+      "78:MANTER_PROVISORIAMENTE": "0,1,2,3,4,5,6,7,9",
+      "78:PENDENCIA_CONTEXTUAL": "8"
+    },
+    "story_text/439/0": {
+      "78:MANTER_PROVISORIAMENTE": "0,1,2,3,4,5,6,7,8,9,10,11,12"
+    },
+    "story_text/440/0": {
+      "78:MANTER_PROVISORIAMENTE": "0,1,3,4,7,8,9,10,11,12,14,15,16,18,19",
+      "78:PENDENCIA_CONTEXTUAL": "2,5,6,13,17"
+    },
+    "story_text/693/0": {
+      "78:MANTER_PROVISORIAMENTE": "18,19,20,21,22,23,24,25,26,27,28"
+    },
+    "story_text/694/0": {
+      "78:MANTER_PROVISORIAMENTE": "0"
     }
   },
   "decisoes_rodada_71": [
@@ -7025,6 +7078,7 @@
     "74": ".editorial/rodadas/074/registro.json",
     "75": ".editorial/rodadas/075/registro.json",
     "76": ".editorial/rodadas/076/registro.json",
-    "77": ".editorial/rodadas/077/registro.json"
+    "77": ".editorial/rodadas/077/registro.json",
+    "78": ".editorial/rodadas/078/registro.json"
   }
 }

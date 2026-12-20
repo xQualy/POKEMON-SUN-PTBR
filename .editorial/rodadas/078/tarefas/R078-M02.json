@@ -1,0 +1,4140 @@
+{
+  "schema": 1,
+  "tarefa_id": "R078-M02",
+  "agente": "/root/auditoria_m",
+  "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/437/0/13",
+      "categoria": "story_text",
+      "banco": 437,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0437_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "38d604e04aa4abe5db14c0d3a9b50b59848fd72c30f91f565e5c67ed0c7b729d",
+      "sha256_alvo_utf8": "f1dd2b103a029de3feb663c1fd86223edfda12ee0763fcaa6f73d896afd0abcc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8666402686249030a56e756568d1c963196f4366",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 437/13",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Passou longe rejeita a resposta e recomenda observar o lago com mais atenção, mantendo a pista para uma nova tentativa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0437_00.json",
+          "blob_sha": "8666402686249030a56e756568d1c963196f4366"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/437/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9116",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/437/0/13",
+        "sha256_original_utf8": "38d604e04aa4abe5db14c0d3a9b50b59848fd72c30f91f565e5c67ed0c7b729d",
+        "sha256_alvo_utf8": "f1dd2b103a029de3feb663c1fd86223edfda12ee0763fcaa6f73d896afd0abcc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/437/0/14",
+      "categoria": "story_text",
+      "banco": 437,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0437_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7e0d25c9f4c3c6c9c2a7df574050eb0a3853e883723f5a7e2ee1ad1b80bbdba8",
+      "sha256_alvo_utf8": "2a7a7a6082b9ced9ccb2ed8e410fafea1352acdf92c6d605a4faaefc8e33ba36",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8666402686249030a56e756568d1c963196f4366",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 437/14",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "GENDBR alterna o garoto e a garota no anúncio do prêmio. O acerto identifica o formato de Gyarados e prepara a recompensa sem nomeá-la.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0437_00.json",
+          "blob_sha": "8666402686249030a56e756568d1c963196f4366"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/437/0/13",
+        "story_text/437/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9117",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/437/0/14",
+        "sha256_original_utf8": "7e0d25c9f4c3c6c9c2a7df574050eb0a3853e883723f5a7e2ee1ad1b80bbdba8",
+        "sha256_alvo_utf8": "2a7a7a6082b9ced9ccb2ed8e410fafea1352acdf92c6d605a4faaefc8e33ba36",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 27,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              3,
+              4
+            ],
+            "alternatives": [
+              "boy",
+              "girl"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 30,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              8,
+              8
+            ],
+            "alternatives": [
+              "o garoto",
+              "a garota"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/437/0/15",
+      "categoria": "story_text",
+      "banco": 437,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0437_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "99e266fac005d29dbe7028c40f7c384ccdc4ffd4e9dbddbeb7b091f89ce85ced",
+      "sha256_alvo_utf8": "7f2d46e08fc6a063f1a1f1f11cd8352dc0773b9050fa67e32296cf67abfe0c70",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8666402686249030a56e756568d1c963196f4366",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 437/15",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "O Balão de Ar estourando compara a rapidez do teste. A crítica às alternativas explica a facilidade, sem afirmar mudança efetiva no formato do quiz.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0437_00.json",
+          "blob_sha": "8666402686249030a56e756568d1c963196f4366"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/437/0/14",
+        "story_text/437/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9118",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/437/0/15",
+        "sha256_original_utf8": "99e266fac005d29dbe7028c40f7c384ccdc4ffd4e9dbddbeb7b091f89ce85ced",
+        "sha256_alvo_utf8": "7f2d46e08fc6a063f1a1f1f11cd8352dc0773b9050fa67e32296cf67abfe0c70",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/437/0/16",
+      "categoria": "story_text",
+      "banco": 437,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0437_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6c19b06d63c91392f7570d20df25b10813464d1afb586f2eb10cbb7e786a7a9e",
+      "sha256_alvo_utf8": "62a62e473237216a5acb6260dbe4202ef856c305bee43a32a9c662e6db0c07c7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8666402686249030a56e756568d1c963196f4366",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 437/16",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A preferência de quem projetou o jardim por Gyarados permanece hipótese. Talvez conserva a possibilidade de um significado profundo sem inventar explicação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0437_00.json",
+          "blob_sha": "8666402686249030a56e756568d1c963196f4366"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/437/0/15",
+        "story_text/438/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9119",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/437/0/16",
+        "sha256_original_utf8": "6c19b06d63c91392f7570d20df25b10813464d1afb586f2eb10cbb7e786a7a9e",
+        "sha256_alvo_utf8": "62a62e473237216a5acb6260dbe4202ef856c305bee43a32a9c662e6db0c07c7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/438/0/0",
+      "categoria": "story_text",
+      "banco": 438,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fc2f044562c122b593a61cf2a409b402e300f90e6d7df94234e635a3218d4f04",
+      "sha256_alvo_utf8": "10f9725e4efb70fd175e09afe3505442c4647cf368bf7f782f08fd6eca93f872",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 438/0",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A poeira afeta o falante e os Pokémon, que esfregam os olhos. Os gritos iniciais e a repetição mantêm a irritação física da cena.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+          "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/437/0/16",
+        "story_text/438/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9120",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/438/0/0",
+        "sha256_original_utf8": "fc2f044562c122b593a61cf2a409b402e300f90e6d7df94234e635a3218d4f04",
+        "sha256_alvo_utf8": "10f9725e4efb70fd175e09afe3505442c4647cf368bf7f782f08fd6eca93f872",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/438/0/1",
+      "categoria": "story_text",
+      "banco": 438,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bff47e30c51e2c8e2a515ebd5a8a2ebe238891e0afddfe207df26efc9d78fa96",
+      "sha256_alvo_utf8": "abcf3e904b115deace5bf70efc34ecd7139f406263750c9daad1e24e3b85064e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 438/1",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "O relato dos olhos irritados termina perguntando pela equipe do jogador. A preocupação permanece ligada ao deserto e não a uma doença diagnosticada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+          "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/438/0/0",
+        "story_text/438/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9121",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/438/0/1",
+        "sha256_original_utf8": "bff47e30c51e2c8e2a515ebd5a8a2ebe238891e0afddfe207df26efc9d78fa96",
+        "sha256_alvo_utf8": "abcf3e904b115deace5bf70efc34ecd7139f406263750c9daad1e24e3b85064e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/438/0/2",
+      "categoria": "story_text",
+      "banco": 438,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "170f17aecbd0cdb0cf8fc0344e7bc5a3d0ce90ebc01b081cb1728c47f99e269f",
+      "sha256_alvo_utf8": "085f8be301d7d3b6d1925ce200dabca87fd325408e2f4368193fcc7838caf0f8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 438/2",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Estão brilhando conserva a resposta sobre os olhos em tom positivo, sem interpretar burning como queimadura ou dano mecânico.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+          "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/438/0/1",
+        "story_text/438/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9122",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/438/0/2",
+        "sha256_original_utf8": "170f17aecbd0cdb0cf8fc0344e7bc5a3d0ce90ebc01b081cb1728c47f99e269f",
+        "sha256_alvo_utf8": "085f8be301d7d3b6d1925ce200dabca87fd325408e2f4368193fcc7838caf0f8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/438/0/3",
+      "categoria": "story_text",
+      "banco": 438,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b1982f4ef0510e56b2e59359bbc1068e1df79c5604f1a77e0d8518015099f5ce",
+      "sha256_alvo_utf8": "ae0d3f7681209b80ab9561258c1fa16e5743047594c32ffbc19fa694a9552832",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 438/3",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Não param de fungar mantém a resposta deslocada para o nariz, preparando a correção humorística sobre olhos e narinas em 6.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+          "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/438/0/2",
+        "story_text/438/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9123",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/438/0/3",
+        "sha256_original_utf8": "b1982f4ef0510e56b2e59359bbc1068e1df79c5604f1a77e0d8518015099f5ce",
+        "sha256_alvo_utf8": "ae0d3f7681209b80ab9561258c1fa16e5743047594c32ffbc19fa694a9552832",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/438/0/4",
+      "categoria": "story_text",
+      "banco": 438,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3524fad787e4c2837d2de7f7eb672704ced9e1065b7034180f648d185e8006b2",
+      "sha256_alvo_utf8": "e3ebe68ef9605bb12b1ff2083da2cd81707d307cfeaa1d0695083c8f658c0cbd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 438/4",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Meio embaçados transmite a aparência de olhos cansados ou turvos, conservando o grau moderado da avaliação de bleary.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+          "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/438/0/3",
+        "story_text/438/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9124",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/438/0/4",
+        "sha256_original_utf8": "3524fad787e4c2837d2de7f7eb672704ced9e1065b7034180f648d185e8006b2",
+        "sha256_alvo_utf8": "e3ebe68ef9605bb12b1ff2083da2cd81707d307cfeaa1d0695083c8f658c0cbd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/438/0/5",
+      "categoria": "story_text",
+      "banco": 438,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fa168da90d2bbd41ea0c7ff50648ad85a596d7419cff2fadda3a2ddceb959b76",
+      "sha256_alvo_utf8": "aac419b7beb3c664c9346ddbdcefda9db12f0829df246fb64bb0c9c2db0268dc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 438/5",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A falta de sono é sugerida como possibilidade. Aquecer e descansar permanecem recomendações do personagem, não efeitos de item comprovados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+          "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/438/0/4",
+        "story_text/438/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9125",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/438/0/5",
+        "sha256_original_utf8": "fa168da90d2bbd41ea0c7ff50648ad85a596d7419cff2fadda3a2ddceb959b76",
+        "sha256_alvo_utf8": "aac419b7beb3c664c9346ddbdcefda9db12f0829df246fb64bb0c9c2db0268dc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/438/0/6",
+      "categoria": "story_text",
+      "banco": 438,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "711458ada30d05c850e14baa2fe51e44c1b59858e9d379d750432c2a657957d3",
+      "sha256_alvo_utf8": "85ff1843139163a9036203f2d8048a381839cc409cf5079b21b781e5e4d818a2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 438/6",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A correção distingue nariz de olhos e pede limpeza do focinho. Cuide bem deles evita vocativo masculino mantendo a responsabilidade de cuidado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+          "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/438/0/5",
+        "story_text/438/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9126",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/438/0/6",
+        "sha256_original_utf8": "711458ada30d05c850e14baa2fe51e44c1b59858e9d379d750432c2a657957d3",
+        "sha256_alvo_utf8": "85ff1843139163a9036203f2d8048a381839cc409cf5079b21b781e5e4d818a2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/438/0/7",
+      "categoria": "story_text",
+      "banco": 438,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cc4a329ed229f8704a3d732d63583df21807ea5fd7bde95284c901c954906896",
+      "sha256_alvo_utf8": "2d28a92c598bb7e228e42e16698f664711418d3bbeebfbd35df7c7357b4b4cde",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 438/7",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A reação negativa à condição dos Pokémon motiva a entrega de objetos para equipá-los. O alvo não identifica item ausente no enunciado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+          "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/438/0/6",
+        "story_text/438/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9127",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/438/0/7",
+        "sha256_original_utf8": "cc4a329ed229f8704a3d732d63583df21807ea5fd7bde95284c901c954906896",
+        "sha256_alvo_utf8": "2d28a92c598bb7e228e42e16698f664711418d3bbeebfbd35df7c7357b4b4cde",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/438/0/8",
+      "categoria": "story_text",
+      "banco": 438,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f40a1ba36a724565faef609e41d7a76eac392195c7aa567e0a559800adc88e98",
+      "sha256_alvo_utf8": "d69d164821286e58ca103a47feb5d7ea1b8c7f889b1bce48f5dba07b0ba36b48",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 438/8",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "O falante estima um ano perdido no Deserto de Haina. Perdido marca gênero do personagem e deve ser confirmado visualmente antes da aprovação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+          "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/438/0/7",
+        "story_text/438/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9128",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/438/0/8",
+        "sha256_original_utf8": "f40a1ba36a724565faef609e41d7a76eac392195c7aa567e0a559800adc88e98",
+        "sha256_alvo_utf8": "d69d164821286e58ca103a47feb5d7ea1b8c7f889b1bce48f5dba07b0ba36b48",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmar a ressalva individual de contexto ou apresentação registrada na justificativa."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/438/0/9",
+      "categoria": "story_text",
+      "banco": 438,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "308034d3fbfaade0420c24f16a4d3450f57e60089c2ee20c1edaef5ae1e5b484",
+      "sha256_alvo_utf8": "967c72ce2c35f33131f8ca3f7bcfdf67130c1c112f7aa69edc23e34223014c72",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 438/9",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A nova irritação leva ao desejo de Óculos de Deserto. O que eu não daria conserva o exagero de necessidade sem indicar preço real.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0438_00.json",
+          "blob_sha": "9d34f10c437852d5973eeefa5ce92a6f1f08a773"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/438/0/8",
+        "story_text/439/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9129",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/438/0/9",
+        "sha256_original_utf8": "308034d3fbfaade0420c24f16a4d3450f57e60089c2ee20c1edaef5ae1e5b484",
+        "sha256_alvo_utf8": "967c72ce2c35f33131f8ca3f7bcfdf67130c1c112f7aa69edc23e34223014c72",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/0",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9815771ad9b8b97e377ed9321c158de1a6929ca873a176ae7316bccc0e0aeccb",
+      "sha256_alvo_utf8": "99556da3eb3dd0a0f22e43a7e4ba3d6612556553f76caeb238c45d67376bf666",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/0",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A entrega inesperada é apresentada com cortesia e hesitação. Gostaria que ficasse mantém a oferta sem antecipar o conteúdo dos itens.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/438/0/9",
+        "story_text/439/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9130",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/0",
+        "sha256_original_utf8": "9815771ad9b8b97e377ed9321c158de1a6929ca873a176ae7316bccc0e0aeccb",
+        "sha256_alvo_utf8": "99556da3eb3dd0a0f22e43a7e4ba3d6612556553f76caeb238c45d67376bf666",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/1",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4fcd42472f58fe5d701c636009ea65176e904fa64fcac740800e55cd240aecc3",
+      "sha256_alvo_utf8": "c39e234195f757adabbe804cc9d5b9e0877d65d7ee4cdbb57db7d96ca33c46d0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/1",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Os objetos eram destinados à coleção de Samina. O passado pretendia preserva o plano anterior sem afirmar que a coleção foi concluída.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/0",
+        "story_text/439/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9131",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/1",
+        "sha256_original_utf8": "4fcd42472f58fe5d701c636009ea65176e904fa64fcac740800e55cd240aecc3",
+        "sha256_alvo_utf8": "c39e234195f757adabbe804cc9d5b9e0877d65d7ee4cdbb57db7d96ca33c46d0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/2",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b53949309cb495dbbd567416bc88dfd691af985a56e6bdc1e86aad8d5c2304f8",
+      "sha256_alvo_utf8": "4f78726d470134458958b27298427f72d564822057442c35432cbbf04f2137fb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/2",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "O atendente oferece explicar cada item se o jogador quiser. A condição mantém a consulta opcional em vez de iniciar automaticamente uma explicação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/1",
+        "story_text/439/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9132",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/2",
+        "sha256_original_utf8": "b53949309cb495dbbd567416bc88dfd691af985a56e6bdc1e86aad8d5c2304f8",
+        "sha256_alvo_utf8": "4f78726d470134458958b27298427f72d564822057442c35432cbbf04f2137fb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/3",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ee62cad0523571099620ef309dc15103087435a58e52d5869d3d3d7027607938",
+      "sha256_alvo_utf8": "47522bc79213f30c70a3bb93773c6902379336a96bdfa3adc80380b31e918e36",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/3",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Agulhas de DNA nomeia a opção DNA Splicers, que será explicada como instrumento de fusão no registro 7.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/2",
+        "story_text/439/0/4",
+        "game_text/36/0/628",
+        "game_text/36/0/629",
+        "game_text/37/0/628",
+        "game_text/37/0/629"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/36/0/628",
+        "game_text/36/0/629",
+        "game_text/37/0/628",
+        "game_text/37/0/629"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9133",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/3",
+        "sha256_original_utf8": "ee62cad0523571099620ef309dc15103087435a58e52d5869d3d3d7027607938",
+        "sha256_alvo_utf8": "47522bc79213f30c70a3bb93773c6902379336a96bdfa3adc80380b31e918e36",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/4",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8676fc885a3ecddc782d0f22ccb7b44f17ca11676b7623164017b128f5a58cac",
+      "sha256_alvo_utf8": "a10c3a375522a2272ea54ad0dde172a6f95dc898ca207cb2a66a833bb9d7d5c3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/4",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Garrafa Prisão identifica Prison Bottle na lista, preservando o vínculo com a mudança de aparência de Hoopa descrita depois.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/3",
+        "story_text/439/0/5",
+        "game_text/36/0/765"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/36/0/765"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9134",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/4",
+        "sha256_original_utf8": "8676fc885a3ecddc782d0f22ccb7b44f17ca11676b7623164017b128f5a58cac",
+        "sha256_alvo_utf8": "a10c3a375522a2272ea54ad0dde172a6f95dc898ca207cb2a66a833bb9d7d5c3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/5",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2ed600e51c6029a488a544ac9bc5fb7c9e44b1b190ea2cd13a457fec316d9315",
+      "sha256_alvo_utf8": "ae613e0c16da2ff43e93d40ff7f38ff54b9c0e65ecab759c9e0e954c28cbb54e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/5",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Orvalho da Alma é a opção Soul Dew, distinta dos dois instrumentos de mudança de forma ou fusão das opções anteriores.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/4",
+        "story_text/439/0/6",
+        "game_text/36/0/225"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/36/0/225"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9135",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/5",
+        "sha256_original_utf8": "2ed600e51c6029a488a544ac9bc5fb7c9e44b1b190ea2cd13a457fec316d9315",
+        "sha256_alvo_utf8": "ae613e0c16da2ff43e93d40ff7f38ff54b9c0e65ecab759c9e0e954c28cbb54e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/6",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3fb425fc2fd0f540a473c0639277ef991da6bbfbe0c7ad2440bafbe18a445519",
+      "sha256_alvo_utf8": "14f5056f91469dfeb38b6e3e4ef902e770a4618ea2d799485faf20c9af559035",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/6",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Não precisa recusa explicações adicionais, mantendo a função de encerrar a consulta sem devolver os itens oferecidos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/5",
+        "story_text/439/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9136",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/6",
+        "sha256_original_utf8": "3fb425fc2fd0f540a473c0639277ef991da6bbfbe0c7ad2440bafbe18a445519",
+        "sha256_alvo_utf8": "14f5056f91469dfeb38b6e3e4ef902e770a4618ea2d799485faf20c9af559035",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/7",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b125c3304464de6155e8263e220cd610d20a2f1f06eb340a7bf1d0b065916e4f",
+      "sha256_alvo_utf8": "dd2886a1f15f6870dc936fbf33033cacaff739312a1847e2fdf6a71f137cc9be",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/7",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Dizem que conserva a atribuição indireta da fusão de Kyurem com Reshiram ou Zekrom. As duas possibilidades não são convertidas em fusão simultânea.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/6",
+        "story_text/439/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9137",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/7",
+        "sha256_original_utf8": "b125c3304464de6155e8263e220cd610d20a2f1f06eb340a7bf1d0b065916e4f",
+        "sha256_alvo_utf8": "dd2886a1f15f6870dc936fbf33033cacaff739312a1847e2fdf6a71f137cc9be",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/8",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "107a88520512788b86b4cd1db95e09148464bb80247928b93c6905f32367a6eb",
+      "sha256_alvo_utf8": "e7a93da3b15929618162d6803cf640de55e06b3b0b78f652672b957633fc7f16",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/8",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A mudança de aparência de Hoopa é atribuída à Garrafa Prisão com parece. O texto não especifica duração ou forma resultante ausente no original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/7",
+        "story_text/439/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9138",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/8",
+        "sha256_original_utf8": "107a88520512788b86b4cd1db95e09148464bb80247928b93c6905f32367a6eb",
+        "sha256_alvo_utf8": "e7a93da3b15929618162d6803cf640de55e06b3b0b78f652672b957633fc7f16",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/9",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b486bca366a7b380cf4cf5d9520565d728619e9766504b662389b63c857df9e5",
+      "sha256_alvo_utf8": "bfcf122c045b857e85b0957b2c37fbd38e995b9df0dec1d57c32557bca1120be",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/9",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Orvalho da Alma aumenta em 20% os golpes Psíquico e Dragão quando segurado por Latios ou Latias, mantendo condição e magnitude descritas no corpus Sun.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/8",
+        "story_text/439/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9139",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/9",
+        "sha256_original_utf8": "b486bca366a7b380cf4cf5d9520565d728619e9766504b662389b63c857df9e5",
+        "sha256_alvo_utf8": "bfcf122c045b857e85b0957b2c37fbd38e995b9df0dec1d57c32557bca1120be",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/10",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "df56e992a0848f1abe1ec59f5ea6cd0b0a0c5d23bb92d768d2661c030f32431a",
+      "sha256_alvo_utf8": "cd87b31c6653f27c2690e4dbc5ef0a6c10ba25a08a35985da1c87204e7a58918",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/10",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A Bolsa é indicada como fonte alternativa das explicações dos itens. O alvo conserva a consulta por exame sem criar comando adicional.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/9",
+        "story_text/439/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9140",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/10",
+        "sha256_original_utf8": "df56e992a0848f1abe1ec59f5ea6cd0b0a0c5d23bb92d768d2661c030f32431a",
+        "sha256_alvo_utf8": "cd87b31c6653f27c2690e4dbc5ef0a6c10ba25a08a35985da1c87204e7a58918",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/11",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0b5cea41766a1ce60d9da30e704fd6805286b047d275f858535e0da5bd63a282",
+      "sha256_alvo_utf8": "5068e5115d277ea1d1e7635f7865e95448f848c891d517e0ba22d5e01218048f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/11",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "O desejo de manter Pokémon queridos por perto não justifica sono criogênico. Ir longe demais conserva a censura ao uso dos golpes para esse fim.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/10",
+        "story_text/439/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9141",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/11",
+        "sha256_original_utf8": "0b5cea41766a1ce60d9da30e704fd6805286b047d275f858535e0da5bd63a282",
+        "sha256_alvo_utf8": "5068e5115d277ea1d1e7635f7865e95448f848c891d517e0ba22d5e01218048f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/439/0/12",
+      "categoria": "story_text",
+      "banco": 439,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e3cea920b899e1283a7d26167bd11ab55572003eb148c47622ae6213e3ee0e18",
+      "sha256_alvo_utf8": "6ddeb4c135d1644cca82ab89fa8003c33fc34fffc5b47545c0cbafaa328df527",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 439/12",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "O falante promete proteger os Pokémon adormecidos para possibilitar retorno ao estado anterior. Um dia mantém o horizonte indefinido da recuperação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0439_00.json",
+          "blob_sha": "fcdad88a7b1813048ad2baaf2940adffc527246b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/11",
+        "story_text/440/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9142",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/439/0/12",
+        "sha256_original_utf8": "e3cea920b899e1283a7d26167bd11ab55572003eb148c47622ae6213e3ee0e18",
+        "sha256_alvo_utf8": "6ddeb4c135d1644cca82ab89fa8003c33fc34fffc5b47545c0cbafaa328df527",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/0",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fe75247c18e53a6b49d0a47258f162c3b97b05d73da62a13dadac3eeb4d98f6c",
+      "sha256_alvo_utf8": "411f3299d60a37efd6551732dad4e4ac6b29cb3b9717ef9c7019e36b19c33a24",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/0",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A aproximação da hora de aparecerem fica sem referente explícito nesta fala, antecipando a explicação dos Pyukumuku sem nomeá-los antes.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/439/0/12",
+        "story_text/440/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9143",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/0",
+        "sha256_original_utf8": "fe75247c18e53a6b49d0a47258f162c3b97b05d73da62a13dadac3eeb4d98f6c",
+        "sha256_alvo_utf8": "411f3299d60a37efd6551732dad4e4ac6b29cb3b9717ef9c7019e36b19c33a24",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/1",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6a949fdac5df34f025cfc8a3f7427e4c0d2250ce53416fa5ca3b1e874a343984",
+      "sha256_alvo_utf8": "d2e44fc9c79d8a98f267fafbb8ee7551d2cbc1d7ef67431c00cafff3d85d20e1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/1",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A saudação elogia a praia e depois questiona a impressão do interlocutor. A pergunta final prepara a revelação do segredo noturno.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/0",
+        "story_text/440/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9144",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/1",
+        "sha256_original_utf8": "6a949fdac5df34f025cfc8a3f7427e4c0d2250ce53416fa5ca3b1e874a343984",
+        "sha256_alvo_utf8": "d2e44fc9c79d8a98f267fafbb8ee7551d2cbc1d7ef67431c00cafff3d85d20e1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/2",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6189ca1702806ee592ca6324b285c6814de879bca774b2b0e9b1b2a403faec92",
+      "sha256_alvo_utf8": "bd0553677a32559d62d2db89a3955fabc1c268ba90a84cf836445fca2ce2cdcd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/2",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Enganado dirige masculino ao jogador sem seletor. O contraste entre praia atraente e segredo sombrio permanece, mas requer conferência para a protagonista.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/1",
+        "story_text/440/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9145",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/2",
+        "sha256_original_utf8": "6189ca1702806ee592ca6324b285c6814de879bca774b2b0e9b1b2a403faec92",
+        "sha256_alvo_utf8": "bd0553677a32559d62d2db89a3955fabc1c268ba90a84cf836445fca2ce2cdcd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmar a ressalva individual de contexto ou apresentação registrada na justificativa."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/3",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2ff34ef4a5f0c999c0fa17d5bcf44a4a3fbdffbc5faee26a9a060d6cd79ed2d2",
+      "sha256_alvo_utf8": "2b16c9753253af51c2f09f7b2f01316d59283d4e9798131d5b8465add765f926",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/3",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A resposta reconhece conhecimento prévio e insiste que visitar só de dia não basta. Não mesmo conserva a negação enfática do conhecimento incompleto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/2",
+        "story_text/440/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9146",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/3",
+        "sha256_original_utf8": "2ff34ef4a5f0c999c0fa17d5bcf44a4a3fbdffbc5faee26a9a060d6cd79ed2d2",
+        "sha256_alvo_utf8": "2b16c9753253af51c2f09f7b2f01316d59283d4e9798131d5b8465add765f926",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/4",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "298b8510356cbd325d2ba1ca6ad63c1c62617f60fb042986139c0ac542ec0e38",
+      "sha256_alvo_utf8": "c7803960e877701ca279e114f9b19869d3a08a1ac6c99a646933ace1188171fc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/4",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "O bico ajuda pessoas a aproveitar a praia e Pokémon a viver em paz. As duas finalidades permanecem antes do convite ao trabalho.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/3",
+        "story_text/440/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9147",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/4",
+        "sha256_original_utf8": "298b8510356cbd325d2ba1ca6ad63c1c62617f60fb042986139c0ac542ec0e38",
+        "sha256_alvo_utf8": "c7803960e877701ca279e114f9b19869d3a08a1ac6c99a646933ace1188171fc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/5",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b8b6728f3c86e494fb44490ccfbd066369cbbab7796f5be714c611f5f1218d02",
+      "sha256_alvo_utf8": "9c728c77058c2bf0c9bb7de0892e74c820bd2179db0bd206548769019721c864",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/5",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "O funcionário aceita a recusa sem forçar participação. Sozinho marca a identidade do falante e exige confirmação visual na cena.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/4",
+        "story_text/440/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9148",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/5",
+        "sha256_original_utf8": "b8b6728f3c86e494fb44490ccfbd066369cbbab7796f5be714c611f5f1218d02",
+        "sha256_alvo_utf8": "9c728c77058c2bf0c9bb7de0892e74c820bd2179db0bd206548769019721c864",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmar a ressalva individual de contexto ou apresentação registrada na justificativa."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/6",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9e2b30833e812790fb8bb37dd387232169e13a64d02a0aade2a99f276fd3e12e",
+      "sha256_alvo_utf8": "a01c96bdfbb650888ac93c9688455a5f1a3b1f82370bda280590b10ca97e98df",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/6",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "O agradecimento e o cansaço precedem o pedido para esperar o aparecimento iminente. Obrigado fixa gênero do funcionário a conferir em conjunto com 5.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/5",
+        "story_text/440/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9149",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/6",
+        "sha256_original_utf8": "9e2b30833e812790fb8bb37dd387232169e13a64d02a0aade2a99f276fd3e12e",
+        "sha256_alvo_utf8": "a01c96bdfbb650888ac93c9688455a5f1a3b1f82370bda280590b10ca97e98df",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmar a ressalva individual de contexto ou apresentação registrada na justificativa."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/7",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "68467bb9d5fedd392ddac9a9f336fe2792393b0e3aa29f6155a2e15c9b0e0401",
+      "sha256_alvo_utf8": "ebf357d80aaacb2d6aff9e1e525c81e7abea2638ac230ca6a1241e3d38661586",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/7",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Os Pokémon se enterram e correm risco de ser pisados por turistas. O retorno ao mar toda noite mantém a proteção como finalidade declarada do trabalho.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/6",
+        "story_text/440/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9150",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/7",
+        "sha256_original_utf8": "68467bb9d5fedd392ddac9a9f336fe2792393b0e3aa29f6155a2e15c9b0e0401",
+        "sha256_alvo_utf8": "ebf357d80aaacb2d6aff9e1e525c81e7abea2638ac230ca6a1241e3d38661586",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/8",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "444265d3039b1c9f8ef25e7377d1ef23e687ac09a43cafe01f2b2e224ea84e31",
+      "sha256_alvo_utf8": "a4d6b1871c1aa13fbb0f550ce5d657f1b058854fab4c5afbe6184d827b96d04a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/8",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Segurar bem é a primeira instrução da demonstração. As reticências mantêm a sequência incompleta para o movimento explicado em 9.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/7",
+        "story_text/440/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9151",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/8",
+        "sha256_original_utf8": "444265d3039b1c9f8ef25e7377d1ef23e687ac09a43cafe01f2b2e224ea84e31",
+        "sha256_alvo_utf8": "a4d6b1871c1aa13fbb0f550ce5d657f1b058854fab4c5afbe6184d827b96d04a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/9",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "495aaf42100e77b242873eaa561c5448ffe27d68ade4330819b5253bc0137ba8",
+      "sha256_alvo_utf8": "ef38b79753dea7c5f1e1719ef3647b63512787852418f6c33b0b6cf9878f1bf1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/9",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Girar antes de soltar conserva a ordem necessária ao arremesso ao mar. O alvo mantém o destino sem acrescentar distância ou força quantificada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/8",
+        "story_text/440/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9152",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/9",
+        "sha256_original_utf8": "495aaf42100e77b242873eaa561c5448ffe27d68ade4330819b5253bc0137ba8",
+        "sha256_alvo_utf8": "ef38b79753dea7c5f1e1719ef3647b63512787852418f6c33b0b6cf9878f1bf1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/10",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "595496282eb00fa6a9f6c88a770ea212b8a691250a855e4091849e6079d4ee2b",
+      "sha256_alvo_utf8": "cbea9173d918d2286da62042f2349d8cf2b174ae9f00c0712dd5e1adf79887ea",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/10",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A comparação com lançamento de martelo explica o gesto e o incentivo final pede empenho, sem transformar a analogia em atividade esportiva separada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/9",
+        "story_text/440/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9153",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/10",
+        "sha256_original_utf8": "595496282eb00fa6a9f6c88a770ea212b8a691250a855e4091849e6079d4ee2b",
+        "sha256_alvo_utf8": "cbea9173d918d2286da62042f2349d8cf2b174ae9f00c0712dd5e1adf79887ea",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/11",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4031cf74518917029be147c1b96e2f177c6b106d6971dd1ea58e0bfa5ca0dc65",
+      "sha256_alvo_utf8": "d032fde5e4eb35c1f2bef288a5bb909df3d69e7f02bde9852ac319c46201180e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/11",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A tarefa exige devolver todos os Pyukumuku da praia ao mar. A recompensa continua condicionada à conclusão do trabalho.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/10",
+        "story_text/440/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9154",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/11",
+        "sha256_original_utf8": "4031cf74518917029be147c1b96e2f177c6b106d6971dd1ea58e0bfa5ca0dc65",
+        "sha256_alvo_utf8": "d032fde5e4eb35c1f2bef288a5bb909df3d69e7f02bde9852ac319c46201180e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/12",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b9212006b4910b0cb5a1456e97eb0975e3266b2b56e63935cbd3c09721f766f2",
+      "sha256_alvo_utf8": "26f5f30c47c8432e5b17dc59bb58affce285d2d980c06dc521b322bb02a2972c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/12",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A retirada evita ressecamento e o convite de retorno lembra a rotina noturna. O alvo não afirma que os Pokémon deixarão de voltar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/11",
+        "story_text/440/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9155",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/12",
+        "sha256_original_utf8": "b9212006b4910b0cb5a1456e97eb0975e3266b2b56e63935cbd3c09721f766f2",
+        "sha256_alvo_utf8": "26f5f30c47c8432e5b17dc59bb58affce285d2d980c06dc521b322bb02a2972c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/13",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0b21b37b63f2eb5d8429e8eec205d642365d9b937908a0fe2dad7ca5129f013a",
+      "sha256_alvo_utf8": "5fee52e26d3e9da6149d13bc14797a0d7c38f3c0e9c75670009decb0cf0678a8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/13",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Acabado e sozinho marcam o falante masculino, enquanto a tontura é efeito do esforço narrado. Conferir identidade do funcionário para concordância.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/12",
+        "story_text/440/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9156",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/13",
+        "sha256_original_utf8": "0b21b37b63f2eb5d8429e8eec205d642365d9b937908a0fe2dad7ca5129f013a",
+        "sha256_alvo_utf8": "5fee52e26d3e9da6149d13bc14797a0d7c38f3c0e9c75670009decb0cf0678a8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmar a ressalva individual de contexto ou apresentação registrada na justificativa."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/14",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1460d19ed670ca004df4b9bce665c2b5afb4bafcc6851ee2ea0e44527312ba88",
+      "sha256_alvo_utf8": "1460d19ed670ca004df4b9bce665c2b5afb4bafcc6851ee2ea0e44527312ba88",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/14",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Pyuk e Pyuku conservam duas vocalizações exclamativas sem tradução verbal, mantendo a identidade sonora dos Pokémon encontrados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/13",
+        "story_text/440/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9157",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/14",
+        "sha256_original_utf8": "1460d19ed670ca004df4b9bce665c2b5afb4bafcc6851ee2ea0e44527312ba88",
+        "sha256_alvo_utf8": "1460d19ed670ca004df4b9bce665c2b5afb4bafcc6851ee2ea0e44527312ba88",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/15",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2c505a9e70ef6b2f3fe51d81edcd0565001d3fa6d515ce15967729ee775d96dd",
+      "sha256_alvo_utf8": "215f8409344ebd734583917671283a9da787486e93faaeb5bac11717f2c0c6af",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/15",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Dez giros precedem o arremesso do Pyukumuku. O numeral e a ordem das ações são preservados como resultado narrado ao jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/14",
+        "story_text/440/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9158",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/15",
+        "sha256_original_utf8": "2c505a9e70ef6b2f3fe51d81edcd0565001d3fa6d515ce15967729ee775d96dd",
+        "sha256_alvo_utf8": "215f8409344ebd734583917671283a9da787486e93faaeb5bac11717f2c0c6af",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/16",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4914ccd31c4430b5b7469366b80901c0718a88504bf564c1500cbf39e92ca298",
+      "sha256_alvo_utf8": "582e80a297cc861aa4c3acb7d3701f887f21f3dce5483d97891506110b2144ba",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/16",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "Parece mantém a inferência de que o último arremessado era o último da praia, sem adicionar contagem não exibida pelo texto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/15",
+        "story_text/440/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9159",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/16",
+        "sha256_original_utf8": "4914ccd31c4430b5b7469366b80901c0718a88504bf564c1500cbf39e92ca298",
+        "sha256_alvo_utf8": "582e80a297cc861aa4c3acb7d3701f887f21f3dce5483d97891506110b2144ba",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/17",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "420f63dccfc0fd67ae40862ab1738bda7f51a36821b2a6831ebeac43cf0db0b2",
+      "sha256_alvo_utf8": "529f70eff6e52c0dbf62bd6cf4d05408e18aed770838ce45a310fdfe6b7f5bd9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/17",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "O funcionário agradece, relata tontura e entrega a recompensa. Obrigado e sozinho devem ser conferidos com sua identidade, mantendo a fala coerente com 5 e 13.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/16",
+        "story_text/440/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9160",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/17",
+        "sha256_original_utf8": "420f63dccfc0fd67ae40862ab1738bda7f51a36821b2a6831ebeac43cf0db0b2",
+        "sha256_alvo_utf8": "529f70eff6e52c0dbf62bd6cf4d05408e18aed770838ce45a310fdfe6b7f5bd9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Confirmar a ressalva individual de contexto ou apresentação registrada na justificativa."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/18",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a659c7c152a29b3a77526066d031e5081be225de4da021faafdc98c43ba8f854",
+      "sha256_alvo_utf8": "fe243465b41bd7b281b1b589b48a387a088b540b2d9dde4ebabb3e773be9d2c8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/18",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "O retorno recorrente ao lugar preferido explica a repetição noturna do serviço. O convite de ajuda permanece aberto à vontade do jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/17",
+        "story_text/440/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9161",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/18",
+        "sha256_original_utf8": "a659c7c152a29b3a77526066d031e5081be225de4da021faafdc98c43ba8f854",
+        "sha256_alvo_utf8": "fe243465b41bd7b281b1b589b48a387a088b540b2d9dde4ebabb3e773be9d2c8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/440/0/19",
+      "categoria": "story_text",
+      "banco": 440,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ff6001d20525197ad4b0b6c3302e207e41dd54746f1a935cdfde315f54a74452",
+      "sha256_alvo_utf8": "1300973c40466c06125bb654a83322cec823d1ff6775938d3f5c36277a8b2367",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e",
+      "conceito": "Quiz, deserto, coleção e trabalho na praia · 440/19",
+      "contexto": "Quiz de jardim, poeira no deserto, explicação de itens da coleção e tarefa de devolver Pyukumuku ao mar; diálogos e variantes lidos em sequência.",
+      "justificativa": "A pergunta confirma a decisão de desistir antes de terminar, mantendo a distinção entre abandono do serviço e conclusão recompensada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0440_00.json",
+          "blob_sha": "fe2b87740d1dbd15392fbb62c8d790e04a1f0d1e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/440/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9162",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/440/0/19",
+        "sha256_original_utf8": "ff6001d20525197ad4b0b6c3302e207e41dd54746f1a935cdfde315f54a74452",
+        "sha256_alvo_utf8": "1300973c40466c06125bb654a83322cec823d1ff6775938d3f5c36277a8b2367",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M02",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

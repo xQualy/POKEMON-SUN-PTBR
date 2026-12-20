@@ -35,9 +35,9 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 <!-- PROGRESSO:START -->
 
-**Última atualização: 20/12/2026 · rodada 77 concluída.**
+**Última atualização: 20/12/2026 · rodada 78 em andamento.**
 
-**Cobertura documental: 42.281 / 44.042 registros (96,00%). Restam 1.761 registros sem formalização.**
+**Cobertura documental: 43.225 / 44.042 registros (98,14%). Restam 817 registros sem formalização.**
 
 <!-- PROGRESSO:END -->
 
@@ -104,7 +104,7 @@ Os números representam registros ou relações, não necessariamente entidades 
 
 O painel acima é a referência de acompanhamento do ciclo atual. A contagem usa endereços únicos do corpus e inclui decisões provisórias, pendências e preservações técnicas; não equivale a um percentual de aprovação linguística final.
 
-Os gráficos exibem o checkpoint anterior (18/12/2026); os números textuais acima refletem o fechamento da rodada 77. Os gráficos são gerados a partir de [dados consolidados](docs/progresso.json). A metodologia e o histórico atualizado estão em [Progresso](docs/PROGRESSO.md).
+Os gráficos exibem o checkpoint anterior (18/12/2026); os números textuais acima refletem a consolidação parcial da rodada 78 (944 registros). Os gráficos são gerados a partir de [dados consolidados](docs/progresso.json). A metodologia e o histórico atualizado estão em [Progresso](docs/PROGRESSO.md).
 
 ### Critérios de localização
 

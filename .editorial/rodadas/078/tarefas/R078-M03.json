@@ -1,0 +1,4412 @@
+{
+  "schema": 1,
+  "tarefa_id": "R078-M03",
+  "agente": "/root/auditoria_m",
+  "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/445/0/0",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "309eaad3422de7334cdc0d954bc99bd82e694c4177a1b301993bb5d3947991ad",
+      "sha256_alvo_utf8": "a8602183454af39c1e4ce9dbbe6f364329b595969a8f7441e0c32265548d0233",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/0",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A urgência de encontrar Rocky é reforçada pelas três exclamações. Precisam mantém o apelo plural aos responsáveis pela busca.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9255",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/0",
+        "sha256_original_utf8": "309eaad3422de7334cdc0d954bc99bd82e694c4177a1b301993bb5d3947991ad",
+        "sha256_alvo_utf8": "a8602183454af39c1e4ce9dbbe6f364329b595969a8f7441e0c32265548d0233",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/1",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "913469f105cb65e8a65c98cdb3d7e08fc19a277a6af2476c779ec66adc51dd58",
+      "sha256_alvo_utf8": "c0c012bde701cc598fdf23c19b5fa49d945b3852795548fe3ce19b54e464249c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/1",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A capacidade de Rockruff farejar o Treinador é relatada como crença de todos. O alvo preserva o argumento contra a hipótese de simples perda.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/0",
+        "story_text/445/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9256",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/1",
+        "sha256_original_utf8": "913469f105cb65e8a65c98cdb3d7e08fc19a277a6af2476c779ec66adc51dd58",
+        "sha256_alvo_utf8": "c0c012bde701cc598fdf23c19b5fa49d945b3852795548fe3ce19b54e464249c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/2",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "de993592d945d4c1035fae0d6a08af48b42b2ab30546fee61eb382602a8296b8",
+      "sha256_alvo_utf8": "233f5b39fb8c253d006805498a550203f4f770d3fb5f8af0888aace8ff4ab30e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/2",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Pokésequestrado mantém a criação humorística sobre sequestro. A dona transforma a distração nas compras em suspeita de roubo, conservando deve como inferência.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/1",
+        "story_text/445/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9257",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/2",
+        "sha256_original_utf8": "de993592d945d4c1035fae0d6a08af48b42b2ab30546fee61eb382602a8296b8",
+        "sha256_alvo_utf8": "233f5b39fb8c253d006805498a550203f4f770d3fb5f8af0888aace8ff4ab30e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/3",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b3494ce78c0406689e13b7e733b46d7b2f19a44f2b904d3aa4beb6cf6de1c40c",
+      "sha256_alvo_utf8": "d699bc6ddad9e53fffbcd682b1d40fbd92d2d219bf6fb0d502121d810ef37e41",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/3",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O interlocutor contesta a certeza do sequestro e oferece acidente, perda ou fuga como alternativas. DEVE mantém o destaque da modalidade questionada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/2",
+        "story_text/445/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9258",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/3",
+        "sha256_original_utf8": "b3494ce78c0406689e13b7e733b46d7b2f19a44f2b904d3aa4beb6cf6de1c40c",
+        "sha256_alvo_utf8": "d699bc6ddad9e53fffbcd682b1d40fbd92d2d219bf6fb0d502121d810ef37e41",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/4",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bcd761667914ffb3d3eaffb47494bd571b869276ca9198755e933789d19db57a",
+      "sha256_alvo_utf8": "1c49b2fd262e862243f7cde217e65872690652390b893191952c0379e81e8912",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/4",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A reação à hipótese de fuga é indignada e hiperbólica. Nem em um milhão de anos conserva a negação enfática sem estabelecer duração literal.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/3",
+        "story_text/445/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9259",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/4",
+        "sha256_original_utf8": "bcd761667914ffb3d3eaffb47494bd571b869276ca9198755e933789d19db57a",
+        "sha256_alvo_utf8": "1c49b2fd262e862243f7cde217e65872690652390b893191952c0379e81e8912",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/5",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "87cdc1ad838ee177e7f0d6ba428059692de24bc6fcbc0915b514f9633c8a4c8e",
+      "sha256_alvo_utf8": "c64703ed757182132870c4b6b83d1f2ea09871d0eb257fcbf101313ac4d5f20b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/5",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O desaparecimento é o único fato aceito por todos. A pergunta sobre o próximo passo mantém a investigação aberta, sem confirmar as suspeitas da dona.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/4",
+        "story_text/445/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9260",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/5",
+        "sha256_original_utf8": "87cdc1ad838ee177e7f0d6ba428059692de24bc6fcbc0915b514f9633c8a4c8e",
+        "sha256_alvo_utf8": "c64703ed757182132870c4b6b83d1f2ea09871d0eb257fcbf101313ac4d5f20b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/6",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "94c4b3d7945b5e511e0bb42fb6522bab7bc9b2bd3dc0147c24d75ef1a6d42941",
+      "sha256_alvo_utf8": "bee8dcdbcc0c9273f2d072398827976511bc73deb94e065242094879a32c9704",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/6",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Capitão Ilima anuncia a chegada e pede desculpas pela interrupção. O cargo e o nome identificam o novo participante antes do chamado do Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/5",
+        "story_text/445/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9261",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/6",
+        "sha256_original_utf8": "94c4b3d7945b5e511e0bb42fb6522bab7bc9b2bd3dc0147c24d75ef1a6d42941",
+        "sha256_alvo_utf8": "bee8dcdbcc0c9273f2d072398827976511bc73deb94e065242094879a32c9704",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/7",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+      "sha256_alvo_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/7",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Wuff conserva o latido breve e a exclamação, sem traduzir a vocalização como fala humana ou alterar a identidade sonora de Rocky.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/6",
+        "story_text/445/0/8",
+        "story_text/445/0/11",
+        "story_text/445/0/18"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/445/0/11",
+        "story_text/445/0/18"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9262",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/7",
+        "sha256_original_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+        "sha256_alvo_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/8",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ea6a956f6c3d93983af60bff886611ab7862bf178007cf11ac3641af1c3bffd8",
+      "sha256_alvo_utf8": "3363fe110c574a1e12225b1224976e2b9e154e7028ba7c22e821c68693a2ddb0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/8",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A polícia acolhe Ilima e pergunta se precisa de ajuda. Hau’oli’s finest é explicitado como polícia de Hau’oli, coerente com os agentes da cena.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/7",
+        "story_text/445/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9263",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/8",
+        "sha256_original_utf8": "ea6a956f6c3d93983af60bff886611ab7862bf178007cf11ac3641af1c3bffd8",
+        "sha256_alvo_utf8": "3363fe110c574a1e12225b1224976e2b9e154e7028ba7c22e821c68693a2ddb0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/9",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5e29a3ba940f96f94fec96ccfa1b26a83c0c96985010830e953a12956784b55e",
+      "sha256_alvo_utf8": "85e8857551c3f6dd7af8e5a8d46bfcb215d57950322ec11a8b492d2166c95c12",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/9",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Treinadora explicita o gênero da dona, confirmado por senhora e mãe adiante. Parece mantém a avaliação de Ilima sobre a busca do Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/8",
+        "story_text/445/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9264",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/9",
+        "sha256_original_utf8": "5e29a3ba940f96f94fec96ccfa1b26a83c0c96985010830e953a12956784b55e",
+        "sha256_alvo_utf8": "85e8857551c3f6dd7af8e5a8d46bfcb215d57950322ec11a8b492d2166c95c12",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/10",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "458bc7ca22927b15beefac548aa624b13f291c35f1be27dbab3a5ae6d8ffd7e9",
+      "sha256_alvo_utf8": "205aa1cc8e182c7aa81b910763cf63401ae347fa7a3559689e5b1156ce8d2229",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/10",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A confirmação surpresa leva a uma identificação ainda suspensa. Deve ser mantém a inferência antes do reconhecimento de Rocky.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/9",
+        "story_text/445/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9265",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/10",
+        "sha256_original_utf8": "458bc7ca22927b15beefac548aa624b13f291c35f1be27dbab3a5ae6d8ffd7e9",
+        "sha256_alvo_utf8": "205aa1cc8e182c7aa81b910763cf63401ae347fa7a3559689e5b1156ce8d2229",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/11",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+      "sha256_alvo_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/11",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O segundo Wuff mantém o latido que antecede o reconhecimento, conservando a exclamação sem interpretação verbal.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/10",
+        "story_text/445/0/12",
+        "story_text/445/0/7",
+        "story_text/445/0/18"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/445/0/7",
+        "story_text/445/0/18"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9266",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/11",
+        "sha256_original_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+        "sha256_alvo_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/12",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "87941e932a7bd03726351d5611e876ef29bf4b6de78aae610727f231d9e98028",
+      "sha256_alvo_utf8": "9fd1ada4be750bb7798ea233f41adea478254448b4879fa83ec200619ac56389",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/12",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A repetição de Ah cresce até ROCKY em maiúsculas, preservando a intensidade do reencontro e as três exclamações do nome.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/11",
+        "story_text/445/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9267",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/12",
+        "sha256_original_utf8": "87941e932a7bd03726351d5611e876ef29bf4b6de78aae610727f231d9e98028",
+        "sha256_alvo_utf8": "9fd1ada4be750bb7798ea233f41adea478254448b4879fa83ec200619ac56389",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/13",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "05a0e64fba27cba9c534f80509481339cc5eee75b8853e4533bbeba7d13d588b",
+      "sha256_alvo_utf8": "05a0e64fba27cba9c534f80509481339cc5eee75b8853e4533bbeba7d13d588b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/13",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Wuuuffffff mantém o alongamento da resposta do Pokémon e duas exclamações, mais enfático que os latidos curtos anteriores.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/12",
+        "story_text/445/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9268",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/13",
+        "sha256_original_utf8": "05a0e64fba27cba9c534f80509481339cc5eee75b8853e4533bbeba7d13d588b",
+        "sha256_alvo_utf8": "05a0e64fba27cba9c534f80509481339cc5eee75b8853e4533bbeba7d13d588b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/14",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "925b0ab6a738831919632adea96feb252eff3f383d219461ecba42f3bf69f6e5",
+      "sha256_alvo_utf8": "7ae8abc05fdbf59a3a19fa3fa1021ab9a2bf558131b1c79b900c8d08eb90300e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/14",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Ilima explica ter encontrado o Pokémon esperando na loja de roupas. Por horas concretiza for ages, coerente com as quatro horas explicitadas pela dona em 15.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/13",
+        "story_text/445/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9269",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/14",
+        "sha256_original_utf8": "925b0ab6a738831919632adea96feb252eff3f383d219461ecba42f3bf69f6e5",
+        "sha256_alvo_utf8": "7ae8abc05fdbf59a3a19fa3fa1021ab9a2bf558131b1c79b900c8d08eb90300e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/15",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a533eeb98175b998ddbcc7493c0806de95dd41612dead2b38849f538ff4a0454",
+      "sha256_alvo_utf8": "c2def369b6a0d900fe3ed3fa3162ba9b0f4391a95902df4832928c33bdd216c7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/15",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A dona admite ter mandado Rocky esperar e esquecido dele durante quatro horas. A gagueira mantém o constrangimento antes da confissão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/14",
+        "story_text/445/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9270",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/15",
+        "sha256_original_utf8": "a533eeb98175b998ddbcc7493c0806de95dd41612dead2b38849f538ff4a0454",
+        "sha256_alvo_utf8": "c2def369b6a0d900fe3ed3fa3162ba9b0f4391a95902df4832928c33bdd216c7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/16",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "85cce85664d4ab4e5a7906a77f8a62a7bbe2168741bf23be3abd779d68544eef",
+      "sha256_alvo_utf8": "511e5aeadbcca9067ff7129271abd648f39d920d3c72b624919f8209f29f9354",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/16",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O silêncio seguido de Senhora conserva a repreensão contida à dona. O tratamento feminino tem destinatário identificado no contexto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/15",
+        "story_text/445/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9271",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/16",
+        "sha256_original_utf8": "85cce85664d4ab4e5a7906a77f8a62a7bbe2168741bf23be3abd779d68544eef",
+        "sha256_alvo_utf8": "511e5aeadbcca9067ff7129271abd648f39d920d3c72b624919f8209f29f9354",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/17",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a615f35f7bcf49a13092340636d95438de3e53184e1f2565e42d69d385ecb232",
+      "sha256_alvo_utf8": "9f95478017db32fe4183731f49e81728f1a2e0ecdfcff7e4d5df0be29772124c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/17",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Ilima comenta o dia difícil diretamente a Rockruff. Parece mantém a interpretação empática da experiência do Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/16",
+        "story_text/445/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9272",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/17",
+        "sha256_original_utf8": "a615f35f7bcf49a13092340636d95438de3e53184e1f2565e42d69d385ecb232",
+        "sha256_alvo_utf8": "9f95478017db32fe4183731f49e81728f1a2e0ecdfcff7e4d5df0be29772124c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/18",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+      "sha256_alvo_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/18",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Este Wuff responde ao comentário de Ilima, com a mesma vocalização curta e exclamativa preservada nas demais ocorrências.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/17",
+        "story_text/445/0/19",
+        "story_text/445/0/7",
+        "story_text/445/0/11"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/445/0/7",
+        "story_text/445/0/11"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9273",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/18",
+        "sha256_original_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+        "sha256_alvo_utf8": "e6234e059297ca50438f6da76e9927aa5a6067989044b1822fa24fc0827797e4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/19",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cc66a3c7b6cf14884502ac96f0accec4b88c68addbfe8f157f9ce06d2f8dfc8a",
+      "sha256_alvo_utf8": "7c114287dccb10a4c27dfe10f2f56946453c93a48c4ae49c9fa14dad6d11b595",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/19",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "S-sinto mantém a gagueira do pedido de desculpas. Péssima mãe descreve a própria dona e a repetição do esquecimento é reconhecida explicitamente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/18",
+        "story_text/445/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9274",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/19",
+        "sha256_original_utf8": "cc66a3c7b6cf14884502ac96f0accec4b88c68addbfe8f157f9ce06d2f8dfc8a",
+        "sha256_alvo_utf8": "7c114287dccb10a4c27dfe10f2f56946453c93a48c4ae49c9fa14dad6d11b595",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/20",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "51c110444c3c1cc9d48f873f28938c5a759d6c8bed36f734f813a31ad9e18e7c",
+      "sha256_alvo_utf8": "51c110444c3c1cc9d48f873f28938c5a759d6c8bed36f734f813a31ad9e18e7c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/20",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Wuff com duas exclamações conserva a resposta enfática à desculpa, sem atribuir aceitação verbal não expressa no original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/19",
+        "story_text/445/0/21"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9275",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/20",
+        "sha256_original_utf8": "51c110444c3c1cc9d48f873f28938c5a759d6c8bed36f734f813a31ad9e18e7c",
+        "sha256_alvo_utf8": "51c110444c3c1cc9d48f873f28938c5a759d6c8bed36f734f813a31ad9e18e7c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/21",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7cbf0b17428192cdaf673b923be0fadca6704b67539a2dd04939d3385cee695b",
+      "sha256_alvo_utf8": "8691cb776cd70c4ef224ff42d6800a114c7bb98ee939ae3bbd7dc0ebec40e505",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/21",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A dona assume a culpa pelo escândalo e oferece algo para guardar segredo. O plural aceitem conserva a oferta dirigida ao grupo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/20",
+        "story_text/445/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9276",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/21",
+        "sha256_original_utf8": "7cbf0b17428192cdaf673b923be0fadca6704b67539a2dd04939d3385cee695b",
+        "sha256_alvo_utf8": "8691cb776cd70c4ef224ff42d6800a114c7bb98ee939ae3bbd7dc0ebec40e505",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/22",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 22,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6192ba4c31cbf036a543e211c679ee070f4c8180e90f339f6376ed71bce4e603",
+      "sha256_alvo_utf8": "ef7a2b21a880912b1dcf53296af72ac13c81a71977fb46d62f816501b03dc344",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/22",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A gagueira precede a tentativa de encerrar a situação e retirar-se. Acho que mantém a hesitação social da despedida.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/21",
+        "story_text/445/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9277",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/22",
+        "sha256_original_utf8": "6192ba4c31cbf036a543e211c679ee070f4c8180e90f339f6376ed71bce4e603",
+        "sha256_alvo_utf8": "ef7a2b21a880912b1dcf53296af72ac13c81a71977fb46d62f816501b03dc344",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/23",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 23,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "99f718dba72235e84cbd33e1433e75a5cbedfccdb4f2081d16efcf3952f61fc5",
+      "sha256_alvo_utf8": "16c979eb5df7c87a4b0343757d87f107d7a7562937c1e164f42f94ca5db0d357",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/23",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O banquete é promessa de compensação por esquecer Rocky outra vez. A ordem de vir e o motivo do pedido de desculpas permanecem ligados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/22",
+        "story_text/445/0/24"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9278",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/23",
+        "sha256_original_utf8": "99f718dba72235e84cbd33e1433e75a5cbedfccdb4f2081d16efcf3952f61fc5",
+        "sha256_alvo_utf8": "16c979eb5df7c87a4b0343757d87f107d7a7562937c1e164f42f94ca5db0d357",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/24",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 24,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a6e6b63936141e0741b9ca15153bc17da6101ec632d266ae8139ebe654c4f7dd",
+      "sha256_alvo_utf8": "a6e6b63936141e0741b9ca15153bc17da6101ec632d266ae8139ebe654c4f7dd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/24",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Wuuuff mantém o latido alongado da saída, distinto da resposta mais extensa de 13, com uma única exclamação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/23",
+        "story_text/445/0/25"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9279",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/24",
+        "sha256_original_utf8": "a6e6b63936141e0741b9ca15153bc17da6101ec632d266ae8139ebe654c4f7dd",
+        "sha256_alvo_utf8": "a6e6b63936141e0741b9ca15153bc17da6101ec632d266ae8139ebe654c4f7dd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/25",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 25,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5992550fadc6d14ee40d6076f7519ed014c7a0bb9938296bda5ec1ba4a5ae81d",
+      "sha256_alvo_utf8": "9d38558bd884e75a5047cb4caed702c798038888c2f9bef23357fdf1c8efd9a9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/25",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O contraste de juízo entre Pokémon e Treinadora mantém o comentário irônico. O feminino refere-se à dona, já identificada, e não ao jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/24",
+        "story_text/445/0/26"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9280",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/25",
+        "sha256_original_utf8": "5992550fadc6d14ee40d6076f7519ed014c7a0bb9938296bda5ec1ba4a5ae81d",
+        "sha256_alvo_utf8": "9d38558bd884e75a5047cb4caed702c798038888c2f9bef23357fdf1c8efd9a9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/26",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 26,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "249562a65e6206c030990a5e5e93b0eb8d2f424ef456f10cc3e80af453ba213b",
+      "sha256_alvo_utf8": "25adff424010e39e64efd92a79696d428e9168bf3d0c45e0a60df37296250fc0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/26",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Ilima generaliza a variedade de Treinadores e Pokémon, mas a despedida usa PKNAME em vez de TRNAME. Confirmar a quem o nome variável se refere na encenação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/25",
+        "story_text/445/0/27"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9281",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/26",
+        "sha256_original_utf8": "249562a65e6206c030990a5e5e93b0eb8d2f424ef456f10cc3e80af453ba213b",
+        "sha256_alvo_utf8": "25adff424010e39e64efd92a79696d428e9168bf3d0c45e0a60df37296250fc0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver a ressalva individual e conferir encenação ou apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/445/0/27",
+      "categoria": "story_text",
+      "banco": 445,
+      "subindice": 0,
+      "id": 27,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f19610414e343e9ee3da15775afb23f60eee607287fcd5aa31a670c310bcb42d",
+      "sha256_alvo_utf8": "e55712b979944efbea6ac5c82d5d1e4d09156a111687688db8efbc2bdcffde3c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd",
+      "conceito": "Rocky desaparecido e sucessão na usina · 445/27",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O trabalho de encontrar perdidos sustenta o trocadilho sobre nunca perder a paz em Alola. Hoje não foi diferente conserva a conclusão irônica da ocorrência.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0445_00.json",
+          "blob_sha": "5487900fe7a6af30cac99b7f918ef65fffd401bd"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/26",
+        "story_text/446/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9282",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/445/0/27",
+        "sha256_original_utf8": "f19610414e343e9ee3da15775afb23f60eee607287fcd5aa31a670c310bcb42d",
+        "sha256_alvo_utf8": "e55712b979944efbea6ac5c82d5d1e4d09156a111687688db8efbc2bdcffde3c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/0",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "adcc13bf68c1c4faae56e7fed61ec7a6a86e9cce4784ff98d876227d970f62f7",
+      "sha256_alvo_utf8": "dbdbcac6fa3de2749a152a7b8be1c077a6f30cb2c9cae8541ea4b4fd8d2dda28",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/0",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O encerramento do expediente é proposto com acho e né, antes de voltar para casa. A formulação mantém decisão coletiva e limite do dia.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/445/0/27",
+        "story_text/446/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9283",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/0",
+        "sha256_original_utf8": "adcc13bf68c1c4faae56e7fed61ec7a6a86e9cce4784ff98d876227d970f62f7",
+        "sha256_alvo_utf8": "dbdbcac6fa3de2749a152a7b8be1c077a6f30cb2c9cae8541ea4b4fd8d2dda28",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/1",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e85f1d93fbe2aa54ffacba6dd43a8e6a21a70ff11dddf557bcf05a5afedf2bee",
+      "sha256_alvo_utf8": "e85f1d93fbe2aa54ffacba6dd43a8e6a21a70ff11dddf557bcf05a5afedf2bee",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/1",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Griiime conserva o chamado alongado com reticências, sem transformar a reação de Grimer em resposta verbal ao fim do trabalho.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/0",
+        "story_text/446/0/2",
+        "story_text/443/0/10"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/443/0/10"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9284",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/1",
+        "sha256_original_utf8": "e85f1d93fbe2aa54ffacba6dd43a8e6a21a70ff11dddf557bcf05a5afedf2bee",
+        "sha256_alvo_utf8": "e85f1d93fbe2aa54ffacba6dd43a8e6a21a70ff11dddf557bcf05a5afedf2bee",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/2",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2d3b043e2f2e83ede6137c1a7ab5fcfc5c50556ccabffaa4254064f719256611",
+      "sha256_alvo_utf8": "974033524e31c5a10410af40c25f626f0cd11478a41c19a3538e60a966985ae1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/2",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A área restrita e o trabalho em andamento motivam a repreensão. O alvo evita kid como tratamento masculino, preservando o questionamento direto ao visitante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/1",
+        "story_text/446/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9285",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/2",
+        "sha256_original_utf8": "2d3b043e2f2e83ede6137c1a7ab5fcfc5c50556ccabffaa4254064f719256611",
+        "sha256_alvo_utf8": "974033524e31c5a10410af40c25f626f0cd11478a41c19a3538e60a966985ae1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/3",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ac0a235ebbe522fe92bf857d507ca51f9524fe070e1ab37d43b1f741ccf45e3c",
+      "sha256_alvo_utf8": "859f616e0f13f62f6b5aa1774cae01ae79b8dceaaca6cc3ef3bb66b9aaaaf6cf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/3",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Rapaz se dirige ao funcionário repreendido por falta de hospitalidade. O argumento sobre crianças explorarem para aprender preserva o contraste entre restrição e acolhimento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/2",
+        "story_text/446/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9286",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/3",
+        "sha256_original_utf8": "ac0a235ebbe522fe92bf857d507ca51f9524fe070e1ab37d43b1f741ccf45e3c",
+        "sha256_alvo_utf8": "859f616e0f13f62f6b5aa1774cae01ae79b8dceaaca6cc3ef3bb66b9aaaaf6cf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/4",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b6cdd96fb65ddb763cdcd688d7bbc1e9aca2752beeaa9ca3e6a616d891fcf0ee",
+      "sha256_alvo_utf8": "8f0e73d443f8e9e7be6a2469b990b6c3e14c84d10502a5a9163795fb6d6bd92c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/4",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Pa interrompido é corrigido para senhor, sugerindo parentesco ainda escondido. A explicação ao visitante é aceita com hesitação e menor hostilidade que random trespasser.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/3",
+        "story_text/446/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9287",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/4",
+        "sha256_original_utf8": "b6cdd96fb65ddb763cdcd688d7bbc1e9aca2752beeaa9ca3e6a616d891fcf0ee",
+        "sha256_alvo_utf8": "8f0e73d443f8e9e7be6a2469b990b6c3e14c84d10502a5a9163795fb6d6bd92c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/5",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "926fa170717c0bea3c99010c0c38d5de1383ab475ca911bdefd1de2d423f2b57",
+      "sha256_alvo_utf8": "2cfc6c403f7a4319340356afa1098f5dbb1e986de81feee0a24f7eb1456d5ffa",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/5",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "GENDBR alterna meu jovem/minha jovem. Muk e Grimer consomem o lixo coletado, e dez toneladas por dia permanece capacidade atribuída ao Muk do presidente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/4",
+        "story_text/446/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9288",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/5",
+        "sha256_original_utf8": "926fa170717c0bea3c99010c0c38d5de1383ab475ca911bdefd1de2d423f2b57",
+        "sha256_alvo_utf8": "2cfc6c403f7a4319340356afa1098f5dbb1e986de81feee0a24f7eb1456d5ffa",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 85,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              3,
+              4
+            ],
+            "alternatives": [
+              "man",
+              "lady"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 65,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              9,
+              11
+            ],
+            "alternatives": [
+              "meu jovem",
+              "minha jovem"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 7,
+        "quebras_alvo": 7,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/6",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "83007c7dc042c43b4eb2f56b58ffffc30ccd1a77ef8abf24494e1fc90081d1b9",
+      "sha256_alvo_utf8": "ce7f86f99c88e292d4b1b23b55f34ff997349ad77c6cfc0fea5503f9860ac75a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/6",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O funcionário e Grimer são temporários, mantendo a ressalva ainda e o contraste com a posição do presidente apresentada antes.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/5",
+        "story_text/446/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9289",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/6",
+        "sha256_original_utf8": "83007c7dc042c43b4eb2f56b58ffffc30ccd1a77ef8abf24494e1fc90081d1b9",
+        "sha256_alvo_utf8": "ce7f86f99c88e292d4b1b23b55f34ff997349ad77c6cfc0fea5503f9860ac75a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/7",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b1cd02f0e6e5be95a3645c140dbae153386ed38ba0ab05271f91969908db7447",
+      "sha256_alvo_utf8": "caf5b51ba054b189bac5ec4176de9822010a06e08c0b67379c898934c481973a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/7",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A pergunta reconhece o amuleto do desafio das ilhas, permitindo a transição da explicação do trabalho para a experiência de provas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/6",
+        "story_text/446/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9290",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/7",
+        "sha256_original_utf8": "b1cd02f0e6e5be95a3645c140dbae153386ed38ba0ab05271f91969908db7447",
+        "sha256_alvo_utf8": "caf5b51ba054b189bac5ec4176de9822010a06e08c0b67379c898934c481973a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/8",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bc9a0eb2ee511c9a589bbef09575fb15c44eb6c0a86225c24bbb6a4cd88597e6",
+      "sha256_alvo_utf8": "092f7a171e22b184b7c2ce2d6177f81f43b5ebc3775f26a4543cd32ae502378a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/8",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O falante participou das provas quando criança, mas desistiu cedo por dificuldade. A pausa e o contraste mantêm a admissão de fracasso pessoal.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/7",
+        "story_text/446/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9291",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/8",
+        "sha256_original_utf8": "bc9a0eb2ee511c9a589bbef09575fb15c44eb6c0a86225c24bbb6a4cd88597e6",
+        "sha256_alvo_utf8": "092f7a171e22b184b7c2ce2d6177f81f43b5ebc3775f26a4543cd32ae502378a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/9",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d6f62a1b7941c72d4d3889efaddaee7ac92cf84ecba287b7c51c591af7f8ccf5",
+      "sha256_alvo_utf8": "a137558ad96fdcc4bb576796f8e2226bc17b2b8ded8471e89c38ee94f39a1d9a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/9",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A impressão de que Muk comeu demais motiva a sugestão de batalha. Acho e um pouco preservam a atenuação do diagnóstico informal.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/8",
+        "story_text/446/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9292",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/9",
+        "sha256_original_utf8": "d6f62a1b7941c72d4d3889efaddaee7ac92cf84ecba287b7c51c591af7f8ccf5",
+        "sha256_alvo_utf8": "a137558ad96fdcc4bb576796f8e2226bc17b2b8ded8471e89c38ee94f39a1d9a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/10",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fa7eb6601c42f4f8229f81389b5dbb08bac3cc085a428a74175762bdae9f27bb",
+      "sha256_alvo_utf8": "20604eb78eafd6b237d5cd527455c67adc65b26b8496597f65af0f55d6fe6ffb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/10",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O convite apresenta exercício para facilitar digestão como motivo da batalha, sem afirmar efeito mecânico de cura ou ganho de atributo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/9",
+        "story_text/446/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9293",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/10",
+        "sha256_original_utf8": "fa7eb6601c42f4f8229f81389b5dbb08bac3cc085a428a74175762bdae9f27bb",
+        "sha256_alvo_utf8": "20604eb78eafd6b237d5cd527455c67adc65b26b8496597f65af0f55d6fe6ffb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/11",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c2390bbba5ec59aac5d2fb866c4257c52fe742675b3fb5646c5c0264faa5467a",
+      "sha256_alvo_utf8": "d2a30a3e8ea3bab38c202d81bb2c269bf010805536bf52f3dc989ad50cdb41c9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/11",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Com prazer aceita o convite de batalha com disposição, mantendo uma resposta breve e positiva sem condição adicional.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/10",
+        "story_text/446/0/12",
+        "story_text/457/0/88"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/457/0/88"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9294",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/11",
+        "sha256_original_utf8": "c2390bbba5ec59aac5d2fb866c4257c52fe742675b3fb5646c5c0264faa5467a",
+        "sha256_alvo_utf8": "d2a30a3e8ea3bab38c202d81bb2c269bf010805536bf52f3dc989ad50cdb41c9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/12",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0c17d7fb35d53b163cfe68fe8a17ed0ba5513b1b3699b0f8846f56739b4faff6",
+      "sha256_alvo_utf8": "a73293ea3f24a099355e881f77dfc62ded66e9a404080602128cf84a45b2af92",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/12",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Agora não adia a participação e não rejeita a batalha definitivamente. A temporalidade preserva a possibilidade de voltar depois.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/11",
+        "story_text/446/0/13",
+        "story_text/1/0/21",
+        "story_text/148/0/4"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/1/0/21",
+        "story_text/148/0/4"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9295",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/12",
+        "sha256_original_utf8": "0c17d7fb35d53b163cfe68fe8a17ed0ba5513b1b3699b0f8846f56739b4faff6",
+        "sha256_alvo_utf8": "a73293ea3f24a099355e881f77dfc62ded66e9a404080602128cf84a45b2af92",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/13",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f8d2760d8eb5a136bbd0d3bac74953b8ad143c568cc17db11d6369a834982f82",
+      "sha256_alvo_utf8": "5a29834e516aed571236f0f5a6dac6e73782e333edf61f19ab5efd9f37b2a32f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/13",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A pergunta sobre outros planos aceita a recusa e pede aviso caso a decisão mude. O alvo conserva a disponibilidade para novo convite.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/12",
+        "story_text/446/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9296",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/13",
+        "sha256_original_utf8": "f8d2760d8eb5a136bbd0d3bac74953b8ad143c568cc17db11d6369a834982f82",
+        "sha256_alvo_utf8": "5a29834e516aed571236f0f5a6dac6e73782e333edf61f19ab5efd9f37b2a32f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/14",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7f6f3e2a86a3e3ba915d1a41fceebfa5cd7208adf8d52e99f8880871967effa5",
+      "sha256_alvo_utf8": "cf76faaf60ca653580ac50f0791d56541e45b47cd8be94285ad9968346043624",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/14",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O elogio à ousadia adapta chutzpah e prepara o início da batalha. A omissão do vocativo friend evita marca de gênero sem perder o incentivo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/13",
+        "story_text/446/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9297",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/14",
+        "sha256_original_utf8": "7f6f3e2a86a3e3ba915d1a41fceebfa5cd7208adf8d52e99f8880871967effa5",
+        "sha256_alvo_utf8": "cf76faaf60ca653580ac50f0791d56541e45b47cd8be94285ad9968346043624",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/15",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2d3c732b3467a409d53e05c57b50b39b58f929369129837347e51de27879ce6d",
+      "sha256_alvo_utf8": "b60b8f7b71f352bef8716976d0141bb7dd671de9cbbe82776f124dbb9afa82fd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/15",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Nada mal confirma a expectativa do avaliador e talento explicita a capacidade reconhecida no jogador, mantendo o elogio após a batalha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/14",
+        "story_text/446/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9298",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/15",
+        "sha256_original_utf8": "2d3c732b3467a409d53e05c57b50b39b58f929369129837347e51de27879ce6d",
+        "sha256_alvo_utf8": "b60b8f7b71f352bef8716976d0141bb7dd671de9cbbe82776f124dbb9afa82fd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/16",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d9a9d7970ac054653cd0fd4acef038dfdf9a474d701bd93da79a74176a665300",
+      "sha256_alvo_utf8": "6b026b368b90a2d64279e4af554edaa975bff98c9e956c584801fbe8309b8d95",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/16",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "Pa interrompido reaparece antes da correção para chefe, preservando a pista de parentesco e o reconhecimento de que o Muk foi derrotado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/15",
+        "story_text/446/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9299",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/16",
+        "sha256_original_utf8": "d9a9d7970ac054653cd0fd4acef038dfdf9a474d701bd93da79a74176a665300",
+        "sha256_alvo_utf8": "6b026b368b90a2d64279e4af554edaa975bff98c9e956c584801fbe8309b8d95",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/17",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6c493a2157c9f5fa343f3babcd8a4fca79ceee5e4fc87459e9b9a6cbf6efc45a",
+      "sha256_alvo_utf8": "03714d5faed1cb9d0c75986193bb9c0f0eeae40ac545f6ad704fa0a688728594",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/17",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A ordem para o funcionário enfrentar o jogador usa poste como comparação de imobilidade e mantém o insulto inútil. O destinatário é o filho, não o jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/16",
+        "story_text/446/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9300",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/17",
+        "sha256_original_utf8": "6c493a2157c9f5fa343f3babcd8a4fca79ceee5e4fc87459e9b9a6cbf6efc45a",
+        "sha256_alvo_utf8": "03714d5faed1cb9d0c75986193bb9c0f0eeae40ac545f6ad704fa0a688728594",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/18",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ef011cbccffd2e04f7dcf7775614a98b5ceb9371c6267d87ed2fe55cd1b92c5e",
+      "sha256_alvo_utf8": "8d8f2a0d5aaa57f7b12533c861adb56e443722774b6a5bf030c832c67a6b9881",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/18",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A gagueira e a repetição de eu expressam surpresa por lutar com Grimer. A falta de chance permanece avaliação pessimista do funcionário.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/17",
+        "story_text/446/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9301",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/18",
+        "sha256_original_utf8": "ef011cbccffd2e04f7dcf7775614a98b5ceb9371c6267d87ed2fe55cd1b92c5e",
+        "sha256_alvo_utf8": "8d8f2a0d5aaa57f7b12533c861adb56e443722774b6a5bf030c832c67a6b9881",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/19",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5456e5866d20f570dc61dd2590cb392e98c1a69e806c4bf9398f97e664da4958",
+      "sha256_alvo_utf8": "13e6b36be451de19a056237552310faaf727c80045038085aa7c13decee63fed",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/19",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "A reprimenda compara a hesitação atual à desistência nas provas e revela o parentesco. A entrega futura da usina depende de trabalho e confiança na capacidade do filho.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/18",
+        "story_text/446/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9302",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/19",
+        "sha256_original_utf8": "5456e5866d20f570dc61dd2590cb392e98c1a69e806c4bf9398f97e664da4958",
+        "sha256_alvo_utf8": "13e6b36be451de19a056237552310faaf727c80045038085aa7c13decee63fed",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 8,
+        "quebras_alvo": 8,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/20",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fbcc0db7f4e33869d2f534ec214ba15c2d0c5c5f3646b3f689927b0e6e496499",
+      "sha256_alvo_utf8": "a40757e3fe241bb984f8ea3f044a807a2d2c03dcc3b977d619f77f4e4e9e7a52",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/20",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "P-pai mantém a gagueira e reconhece explicitamente o parentesco antes sugerido pelos fragmentos interrompidos, com reticências emotivas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/19",
+        "story_text/446/0/21"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9303",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/20",
+        "sha256_original_utf8": "fbcc0db7f4e33869d2f534ec214ba15c2d0c5c5f3646b3f689927b0e6e496499",
+        "sha256_alvo_utf8": "a40757e3fe241bb984f8ea3f044a807a2d2c03dcc3b977d619f77f4e4e9e7a52",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/446/0/21",
+      "categoria": "story_text",
+      "banco": 446,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8c94a6a95968e7210e993a12ef737266c872b8c8404016306b74487016a61f5b",
+      "sha256_alvo_utf8": "815f421c73b3ce600aa37640925f23c4a89877e3ebfdc20009aa09913fb53993",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d",
+      "conceito": "Rocky desaparecido e sucessão na usina · 446/21",
+      "contexto": "Reencontro da dona com Rockruff mediado por Ilima; discussão entre presidente da usina e filho sobre trabalho, confiança e batalha.",
+      "justificativa": "O silêncio antecede a aceitação do desafio. Vamos lutar explicita a ação de do it no contexto da batalha proposta, sem alterar os participantes.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0446_00.json",
+          "blob_sha": "2b68d92c2c306f0a74cd8a910f478da4cdac883d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/446/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9304",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/446/0/21",
+        "sha256_original_utf8": "8c94a6a95968e7210e993a12ef737266c872b8c8404016306b74487016a61f5b",
+        "sha256_alvo_utf8": "815f421c73b3ce600aa37640925f23c4a89877e3ebfdc20009aa09913fb53993",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M03",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

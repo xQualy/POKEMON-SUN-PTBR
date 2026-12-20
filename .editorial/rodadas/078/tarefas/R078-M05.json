@@ -1,0 +1,4506 @@
+{
+  "schema": 1,
+  "tarefa_id": "R078-M05",
+  "agente": "/root/auditoria_m",
+  "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/467/0/0",
+      "categoria": "story_text",
+      "banco": 467,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0467_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0c0065af5e22644d76fd6f0b79349a6d20248a36d557ca62196f1264706c3d16",
+      "sha256_alvo_utf8": "0c0065af5e22644d76fd6f0b79349a6d20248a36d557ca62196f1264706c3d16",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8254c321a74e3d6e9999cd68201750964ea4fa7a",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 467/0",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O chamado ao jogador conserva TRNAME e a exclamação, bem como o marcador de voz; não há conteúdo lexical adicional a localizar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0467_00.json",
+          "blob_sha": "8254c321a74e3d6e9999cd68201750964ea4fa7a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/467/0/1",
+        "story_text/166/0/2",
+        "story_text/227/0/0",
+        "story_text/260/0/0",
+        "story_text/288/0/0"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/166/0/2",
+        "story_text/227/0/0",
+        "story_text/260/0/0",
+        "story_text/288/0/0"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9644",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/467/0/0",
+        "sha256_original_utf8": "0c0065af5e22644d76fd6f0b79349a6d20248a36d557ca62196f1264706c3d16",
+        "sha256_alvo_utf8": "0c0065af5e22644d76fd6f0b79349a6d20248a36d557ca62196f1264706c3d16",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/467/0/1",
+      "categoria": "story_text",
+      "banco": 467,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0467_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0d34ab3dd8894f1e6588ffbebbbea1b87ef941164219131e53085d9b71033357",
+      "sha256_alvo_utf8": "92c99a65ad8126ad2ad4f155bdd4edb03d314bd97c665ee1b76cfe1fb106f568",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8254c321a74e3d6e9999cd68201750964ea4fa7a",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 467/1",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A ordem impede o grupo de interromper o treino. Vocês conserva plural sem nomear participantes além do contexto da antiga equipe.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0467_00.json",
+          "blob_sha": "8254c321a74e3d6e9999cd68201750964ea4fa7a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/467/0/0",
+        "story_text/467/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9645",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/467/0/1",
+        "sha256_original_utf8": "0d34ab3dd8894f1e6588ffbebbbea1b87ef941164219131e53085d9b71033357",
+        "sha256_alvo_utf8": "92c99a65ad8126ad2ad4f155bdd4edb03d314bd97c665ee1b76cfe1fb106f568",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/467/0/2",
+      "categoria": "story_text",
+      "banco": 467,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0467_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8578e5880008b546a96938aaf29ddaedd1e8c41ddb5c84e728d8fccec582db9d",
+      "sha256_alvo_utf8": "db54c7a5b9cad6f2d23cee69483b40d8ca8136c4aab300ebd27a220163c8886b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8254c321a74e3d6e9999cd68201750964ea4fa7a",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 467/2",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O fim da Skull leva ao treinamento para resgates e ao trocadilho Reskull. Mano marca tratamento do jogador e requer avaliar gênero e registro da gíria.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0467_00.json",
+          "blob_sha": "8254c321a74e3d6e9999cd68201750964ea4fa7a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/467/0/1",
+        "story_text/467/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9646",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/467/0/2",
+        "sha256_original_utf8": "8578e5880008b546a96938aaf29ddaedd1e8c41ddb5c84e728d8fccec582db9d",
+        "sha256_alvo_utf8": "db54c7a5b9cad6f2d23cee69483b40d8ca8136c4aab300ebd27a220163c8886b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/467/0/3",
+      "categoria": "story_text",
+      "banco": 467,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0467_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8bda0974947532728e1b7e73a51134ef11b7caf481e1aff71f5fd60a00c61f09",
+      "sha256_alvo_utf8": "6d43e05f8320836ec0cfd73ae9834c0039f883b0b99582fd7ee77517ddc95689",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8254c321a74e3d6e9999cd68201750964ea4fa7a",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 467/3",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O kahuna conduz o grupo ao treino apesar da resistência ao sumô. A comparação com batalhas mantém a reclamação e não nega participação no exercício.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0467_00.json",
+          "blob_sha": "8254c321a74e3d6e9999cd68201750964ea4fa7a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/467/0/2",
+        "story_text/467/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9647",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/467/0/3",
+        "sha256_original_utf8": "8bda0974947532728e1b7e73a51134ef11b7caf481e1aff71f5fd60a00c61f09",
+        "sha256_alvo_utf8": "6d43e05f8320836ec0cfd73ae9834c0039f883b0b99582fd7ee77517ddc95689",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/467/0/4",
+      "categoria": "story_text",
+      "banco": 467,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0467_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4668ad2f46a7b21c22ac6fdb2cc82f7286fd862e637941a9fe4eadfcaa6838f2",
+      "sha256_alvo_utf8": "cef72bb2a9a903289e993b74e5c66417b3c10211b64355c4f55c1daa9f7493bc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8254c321a74e3d6e9999cd68201750964ea4fa7a",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 467/4",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Ajudar outras pessoas é apresentado como forma de fortalecimento pessoal. O nome variável permanece destinatário da explicação, sem gênero acrescentado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0467_00.json",
+          "blob_sha": "8254c321a74e3d6e9999cd68201750964ea4fa7a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/467/0/3",
+        "story_text/468/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9648",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/467/0/4",
+        "sha256_original_utf8": "4668ad2f46a7b21c22ac6fdb2cc82f7286fd862e637941a9fe4eadfcaa6838f2",
+        "sha256_alvo_utf8": "cef72bb2a9a903289e993b74e5c66417b3c10211b64355c4f55c1daa9f7493bc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/468/0/0",
+      "categoria": "story_text",
+      "banco": 468,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0468_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b9adc4f2f545f606eb94daaf9e8eb5a009608ba478a65567d24348b831f78ed6",
+      "sha256_alvo_utf8": "b9adc4f2f545f606eb94daaf9e8eb5a009608ba478a65567d24348b831f78ed6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "0416c8aac4cbc65ea902ece15ffbb7611948296f",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 468/0",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A reação silenciosa combina reticências e exclamação com marcador de voz. A ausência de palavras deve permanecer, sem inventar pensamento do personagem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0468_00.json",
+          "blob_sha": "0416c8aac4cbc65ea902ece15ffbb7611948296f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/467/0/4",
+        "story_text/468/0/3",
+        "story_text/465/0/16",
+        "story_text/465/0/17"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/465/0/16",
+        "story_text/465/0/17"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9649",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/468/0/0",
+        "sha256_original_utf8": "b9adc4f2f545f606eb94daaf9e8eb5a009608ba478a65567d24348b831f78ed6",
+        "sha256_alvo_utf8": "b9adc4f2f545f606eb94daaf9e8eb5a009608ba478a65567d24348b831f78ed6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/468/0/3",
+      "categoria": "story_text",
+      "banco": 468,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0468_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e3c688a2112a33ec81af9930069af46e21bcd4303798d503d6c7ec4768b3dc63",
+      "sha256_alvo_utf8": "e3c688a2112a33ec81af9930069af46e21bcd4303798d503d6c7ec4768b3dc63",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "0416c8aac4cbc65ea902ece15ffbb7611948296f",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 468/3",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "As três séries de reticências mantêm silêncio prolongado e marcador de voz. Sua diferença em relação à reação exclamativa anterior foi preservada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0468_00.json",
+          "blob_sha": "0416c8aac4cbc65ea902ece15ffbb7611948296f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/468/0/0",
+        "story_text/469/0/0",
+        "story_text/465/0/3",
+        "story_text/465/0/9",
+        "story_text/465/0/22"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/465/0/3",
+        "story_text/465/0/9",
+        "story_text/465/0/22"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9650",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/468/0/3",
+        "sha256_original_utf8": "e3c688a2112a33ec81af9930069af46e21bcd4303798d503d6c7ec4768b3dc63",
+        "sha256_alvo_utf8": "e3c688a2112a33ec81af9930069af46e21bcd4303798d503d6c7ec4768b3dc63",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/469/0/0",
+      "categoria": "story_text",
+      "banco": 469,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0469_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6280bbd956665b678683725406ea4c2060fc661bc81bb69f899903920cb4d1f7",
+      "sha256_alvo_utf8": "926f493fdb96a92bd23e8fde3ee0bfc1e658baa1c9e201c47513e56758b15cbe",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5914971c81f57f103c789d658e452b06bb47f7d5",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 469/0",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A narração mantém estender a mão antes de tocar a estátua. A pausa final prepara a resposta sem antecipar aparição ou combate.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0469_00.json",
+          "blob_sha": "5914971c81f57f103c789d658e452b06bb47f7d5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/468/0/3",
+        "story_text/469/0/1",
+        "story_text/351/0/5",
+        "story_text/461/0/0",
+        "story_text/462/0/0",
+        "story_text/463/0/0"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/351/0/5",
+        "story_text/461/0/0",
+        "story_text/462/0/0",
+        "story_text/463/0/0"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9651",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/469/0/0",
+        "sha256_original_utf8": "6280bbd956665b678683725406ea4c2060fc661bc81bb69f899903920cb4d1f7",
+        "sha256_alvo_utf8": "926f493fdb96a92bd23e8fde3ee0bfc1e658baa1c9e201c47513e56758b15cbe",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/469/0/1",
+      "categoria": "story_text",
+      "banco": 469,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0469_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "988d02fcd9dd93e22977dbb9e0ce3e9d63ceb077af59cdc685d71356f653650b",
+      "sha256_alvo_utf8": "988d02fcd9dd93e22977dbb9e0ce3e9d63ceb077af59cdc685d71356f653650b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5914971c81f57f103c789d658e452b06bb47f7d5",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 469/1",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O chamado de Tapu Koko mantém sílabas repetidas e três exclamações. A vocalização não foi transformada em fala humana ou nome de comando.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0469_00.json",
+          "blob_sha": "5914971c81f57f103c789d658e452b06bb47f7d5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/469/0/0",
+        "story_text/469/0/2",
+        "story_text/351/0/10"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/351/0/10"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9652",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/469/0/1",
+        "sha256_original_utf8": "988d02fcd9dd93e22977dbb9e0ce3e9d63ceb077af59cdc685d71356f653650b",
+        "sha256_alvo_utf8": "988d02fcd9dd93e22977dbb9e0ce3e9d63ceb077af59cdc685d71356f653650b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/469/0/2",
+      "categoria": "story_text",
+      "banco": 469,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0469_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e441ed0cc6045b9ef6641ae368c5acc1e1add13eee07b915b17a233f51eb56ce",
+      "sha256_alvo_utf8": "aca6f1f15c51d02c1cf1b5f1417258f33bce1cb03adee38d53f0f1b3be7f3de7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5914971c81f57f103c789d658e452b06bb47f7d5",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 469/2",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O desaparecimento de Tapu Koko conserva as reticências. Não afirma captura nem derrota, resultados que dependeriam do estado da interação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0469_00.json",
+          "blob_sha": "5914971c81f57f103c789d658e452b06bb47f7d5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/469/0/1",
+        "story_text/469/0/3",
+        "story_text/351/0/11"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/351/0/11"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9653",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/469/0/2",
+        "sha256_original_utf8": "e441ed0cc6045b9ef6641ae368c5acc1e1add13eee07b915b17a233f51eb56ce",
+        "sha256_alvo_utf8": "aca6f1f15c51d02c1cf1b5f1417258f33bce1cb03adee38d53f0f1b3be7f3de7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/469/0/3",
+      "categoria": "story_text",
+      "banco": 469,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0469_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8ac7d3644ff6858bc19b30ff01ffd0568e2da40318f6c353ab5c6a582701278f",
+      "sha256_alvo_utf8": "d0646bee548cac4b8d5cbe06aa7303bcf8b68c3abf46f789c981bdd8e252b9d3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5914971c81f57f103c789d658e452b06bb47f7d5",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 469/3",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A ausência de reação continua atribuída à estátua. Não se acrescenta condição para reativação ou explicação do silêncio.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0469_00.json",
+          "blob_sha": "5914971c81f57f103c789d658e452b06bb47f7d5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/469/0/2",
+        "story_text/470/0/0",
+        "story_text/351/0/13",
+        "story_text/461/0/3",
+        "story_text/462/0/3",
+        "story_text/463/0/3"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/351/0/13",
+        "story_text/461/0/3",
+        "story_text/462/0/3",
+        "story_text/463/0/3"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9654",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/469/0/3",
+        "sha256_original_utf8": "8ac7d3644ff6858bc19b30ff01ffd0568e2da40318f6c353ab5c6a582701278f",
+        "sha256_alvo_utf8": "d0646bee548cac4b8d5cbe06aa7303bcf8b68c3abf46f789c981bdd8e252b9d3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/0",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "90059fbf072ae8a1fe3a5f47d755ddc6f11b390ee73ded9e924095103b82dd88",
+      "sha256_alvo_utf8": "09c877e425a73e7f13b526e48d227bb2f7719d3fee74b09f1f30ce1b72f5896b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/0",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O serviço conserva requisito de Nv. 100, Tampinha para um atributo e Dourada para todos. A descrição é conferida contra o original Sun, sem extrapolar regras de outras gerações.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/469/0/3",
+        "story_text/470/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9655",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/0",
+        "sha256_original_utf8": "90059fbf072ae8a1fe3a5f47d755ddc6f11b390ee73ded9e924095103b82dd88",
+        "sha256_alvo_utf8": "09c877e425a73e7f13b526e48d227bb2f7719d3fee74b09f1f30ce1b72f5896b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 13,
+        "quebras_alvo": 13,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/1",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6d1954b9eadd859be27a7ccbc50a4a2cc74e02ca2fed7a21aed433d14e2d20d6",
+      "sha256_alvo_utf8": "ffe040bd57a89b6f88643dd8862d219d137252d8f1c939a044b170c61dfb423f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/1",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O convite ao Hipertreinamento explica melhoria dos atributos do Pokémon. Não promete aumento de nível ou evolução pela contratação do serviço.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/0",
+        "story_text/470/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9656",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/1",
+        "sha256_original_utf8": "6d1954b9eadd859be27a7ccbc50a4a2cc74e02ca2fed7a21aed433d14e2d20d6",
+        "sha256_alvo_utf8": "ffe040bd57a89b6f88643dd8862d219d137252d8f1c939a044b170c61dfb423f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/2",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "29149eb0316c30017041a999b2b023b18f92798ad73ac99eff25f4d38e4bf44a",
+      "sha256_alvo_utf8": "09466d8135af31e82d2ad17c24cbcbcbd444f188440bc0ae47dec236ab8c94e6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/2",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A recusa informa falta de ambas as modalidades de Tampinha. Nem uma sequer mantém a ênfase sem sugerir cobrança de quantidade maior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/1",
+        "story_text/470/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9657",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/2",
+        "sha256_original_utf8": "29149eb0316c30017041a999b2b023b18f92798ad73ac99eff25f4d38e4bf44a",
+        "sha256_alvo_utf8": "09466d8135af31e82d2ad17c24cbcbcbd444f188440bc0ae47dec236ab8c94e6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/3",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ef3ef4ed5e501e96390017708c859ef19f60578995fe43bbdadd1b0ac3691526",
+      "sha256_alvo_utf8": "87ee9c70f00ddaf0564ea49b34f0a0668a83df191108c517511b24c38b1ae368",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/3",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O convite para voltar conserva o jogo hiperfeliz ligado ao Sr. Hiper. Não determina horário nem condição nova para acessar o serviço.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/2",
+        "story_text/470/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9658",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/3",
+        "sha256_original_utf8": "ef3ef4ed5e501e96390017708c859ef19f60578995fe43bbdadd1b0ac3691526",
+        "sha256_alvo_utf8": "87ee9c70f00ddaf0564ea49b34f0a0668a83df191108c517511b24c38b1ae368",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/4",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "eeccb692b6cdefb88b99e590a9e2153071bf9807fc13a14f071f4926022ce32d",
+      "sha256_alvo_utf8": "f1f94567cb01e2dcba32d1998e1a6533c21e6ef77adcf137b25055957609bb07",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/4",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A pergunta solicita escolher o Pokémon que receberá treinamento. Seu objeto não é a escolha de atributo, que aparece em etapa posterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/3",
+        "story_text/470/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9659",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/4",
+        "sha256_original_utf8": "eeccb692b6cdefb88b99e590a9e2153071bf9807fc13a14f071f4926022ce32d",
+        "sha256_alvo_utf8": "f1f94567cb01e2dcba32d1998e1a6533c21e6ef77adcf137b25055957609bb07",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/5",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3ff7fcbdfd3d45c780bcc78cd68eeeaca107288d115da87ba7cd34ede274f32c",
+      "sha256_alvo_utf8": "af26d6c7abb8362131f810420ba9200f5bbcc42d0cfa5d9701a9521a561442df",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/5",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O Pokémon já dispensa treino segundo a mensagem de recusa. A tradução conserva a avaliação sem especificar valores de atributos ausentes da fala.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/4",
+        "story_text/470/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9660",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/5",
+        "sha256_original_utf8": "3ff7fcbdfd3d45c780bcc78cd68eeeaca107288d115da87ba7cd34ede274f32c",
+        "sha256_alvo_utf8": "af26d6c7abb8362131f810420ba9200f5bbcc42d0cfa5d9701a9521a561442df",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/6",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "afa733760073cfca2aea48d7e533982e77ce84cc685dd7553ceaf81d8a5dca2d",
+      "sha256_alvo_utf8": "fec218e1f1e5092bcc9e33e574ae89843352cd41c9bc76ad6de2362bc057eaa6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/6",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A escolha distingue Tampinha comum e Dourada e pede conferir estoque. Não altera o custo nem entrega automaticamente um dos dois objetos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/5",
+        "story_text/470/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9661",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/6",
+        "sha256_original_utf8": "afa733760073cfca2aea48d7e533982e77ce84cc685dd7553ceaf81d8a5dca2d",
+        "sha256_alvo_utf8": "fec218e1f1e5092bcc9e33e574ae89843352cd41c9bc76ad6de2362bc057eaa6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/7",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "12815aa1e5bf8316a63952cb28bf4a586a3f90316796f066452ae78512a83431",
+      "sha256_alvo_utf8": "e0cce3d70b531d6d86104a35a45654edb2892a60a2f496f274caf6fb9167cc8a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/7",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O apelido variável identifica o Pokémon cujo atributo será escolhido. A pergunta mantém seleção de um atributo para o treinamento solicitado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/6",
+        "story_text/470/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9662",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/7",
+        "sha256_original_utf8": "12815aa1e5bf8316a63952cb28bf4a586a3f90316796f066452ae78512a83431",
+        "sha256_alvo_utf8": "e0cce3d70b531d6d86104a35a45654edb2892a60a2f496f274caf6fb9167cc8a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/8",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2964368868c98bc1be994335493d32c00dc1ec1e733d6b8abe23f7b8eb253118",
+      "sha256_alvo_utf8": "0618c4d43162cbc5b5341f0d071f892f0ff3589ed848aac305ae5f3028766b00",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/8",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O anúncio prepara o treinamento de PKNICK e conserva entusiasmo. A ação ainda será feita, diferentemente da confirmação posterior de resultado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/7",
+        "story_text/470/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9663",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/8",
+        "sha256_original_utf8": "2964368868c98bc1be994335493d32c00dc1ec1e733d6b8abe23f7b8eb253118",
+        "sha256_alvo_utf8": "0618c4d43162cbc5b5341f0d071f892f0ff3589ed848aac305ae5f3028766b00",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/9",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "750deeda7d8598ef7c00d056c47664878a697402ada60c464b283764bade0197",
+      "sha256_alvo_utf8": "3a73e939b333840e23925132d57c714a054e4ae2333ba86bfbdf7f9ae1904ed6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/9",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A confirmação atribui fortalecimento ao Hipertreinamento realizado. O apelido variável continua nome do beneficiário, sem afirmação de evolução.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/8",
+        "story_text/470/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9664",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/9",
+        "sha256_original_utf8": "750deeda7d8598ef7c00d056c47664878a697402ada60c464b283764bade0197",
+        "sha256_alvo_utf8": "3a73e939b333840e23925132d57c714a054e4ae2333ba86bfbdf7f9ae1904ed6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/10",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "da8294c96058fbc53ffdad385860d16e12ba2966e50cdadc40d630107281c0a0",
+      "sha256_alvo_utf8": "89b769b3ded3172fb0e4eea98233cc67aa041fb4a0aa6c2c1de92cbfd73eb8a6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/10",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A pergunta oferece repetir o procedimento em outro Pokémon. A expressão esse treinamento recupera o serviço anterior sem introduzir método novo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/9",
+        "story_text/470/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9665",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/10",
+        "sha256_original_utf8": "da8294c96058fbc53ffdad385860d16e12ba2966e50cdadc40d630107281c0a0",
+        "sha256_alvo_utf8": "89b769b3ded3172fb0e4eea98233cc67aa041fb4a0aa6c2c1de92cbfd73eb8a6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/11",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "767d770d7718469177063dd31cfd01eee2697524bb337cf09e132c1866569436",
+      "sha256_alvo_utf8": "356e800e940046d706cf576749729a5ec6fb8382948e3a00ad2542d017b71edb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/11",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A recusa por nível insuficiente mantém requisito explícito de Nv. 100. O texto corresponde ao original Sun e não deve receber requisito de jogos posteriores.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/10",
+        "story_text/470/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9666",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/11",
+        "sha256_original_utf8": "767d770d7718469177063dd31cfd01eee2697524bb337cf09e132c1866569436",
+        "sha256_alvo_utf8": "356e800e940046d706cf576749729a5ec6fb8382948e3a00ad2542d017b71edb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/12",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "82c400ab42beefabe20b70c902734782e4d7f921724269c9b970d712271febab",
+      "sha256_alvo_utf8": "194e0d8f0fcf3f4a6611628645f29e4798ac28682868753f9fc7f5e8ab6b8c7d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/12",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A confirmação pergunta sobre melhorar todos os atributos de PKNICK. Mantém abrangência total, distinguindo a escolha individual da Tampinha comum.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/11",
+        "story_text/470/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9667",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/12",
+        "sha256_original_utf8": "82c400ab42beefabe20b70c902734782e4d7f921724269c9b970d712271febab",
+        "sha256_alvo_utf8": "194e0d8f0fcf3f4a6611628645f29e4798ac28682868753f9fc7f5e8ab6b8c7d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/13",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d58e6715c403a7a108618907810316a6041b1a100f909323c8dc3aa44bb41df2",
+      "sha256_alvo_utf8": "4ac1f3684555724d6346deb6df17e5291149a3d1a1d62334f5ea687c7f71593c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/13",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "NUM3 e NUMBRNCH conservam a mesma referência numérica no contador de Tampinhas. O sufixo s mantém singular e plural sem mudar a quantidade exibida.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/12",
+        "story_text/470/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9668",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/13",
+        "sha256_original_utf8": "d58e6715c403a7a108618907810316a6041b1a100f909323c8dc3aa44bb41df2",
+        "sha256_alvo_utf8": "4ac1f3684555724d6346deb6df17e5291149a3d1a1d62334f5ea687c7f71593c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 8,
+            "code": 4353,
+            "selector": 0,
+            "lengths": [
+              0,
+              1
+            ],
+            "alternatives": [
+              "",
+              "s"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 13,
+            "code": 4353,
+            "selector": 0,
+            "lengths": [
+              0,
+              1
+            ],
+            "alternatives": [
+              "",
+              "s"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/14",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "58cdb5a7212988acf910f03a1637aa8067be9c976cac715316d80e415ae8ce1b",
+      "sha256_alvo_utf8": "67b537dcf4f01295cb434d47e991038ce915cce9a9dfc8ce351dc4d66478073b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/14",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O contador de Tampinhas Douradas flexiona substantivo e adjetivo nas duas alternativas. Conferir segmentos efetivos do codec e seleção visual, sem deduzir comprimento pela ordem impressa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/13",
+        "story_text/470/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9669",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/14",
+        "sha256_original_utf8": "58cdb5a7212988acf910f03a1637aa8067be9c976cac715316d80e415ae8ce1b",
+        "sha256_alvo_utf8": "67b537dcf4f01295cb434d47e991038ce915cce9a9dfc8ce351dc4d66478073b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 13,
+            "code": 4353,
+            "selector": 1,
+            "lengths": [
+              0,
+              1
+            ],
+            "alternatives": [
+              "",
+              "s"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 5,
+            "code": 4353,
+            "selector": 1,
+            "lengths": [
+              16,
+              18
+            ],
+            "alternatives": [
+              "Tampinha Dourada",
+              "Tampinhas Douradas"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/15",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8f262a081444175add7537cc60967652ba07773dc0ad83a37d989b9f7a644b78",
+      "sha256_alvo_utf8": "714df62aacde462d37989a3220e2b3d9252ca1d143a40c1b65d3029bd351f66e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/15",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Deixa pra lá cancela a escolha de item no serviço. A expressão coloquial não foi transformada em aceitação ou descarte de Tampinhas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/14",
+        "story_text/470/0/16",
+        "story_text/5/0/16",
+        "story_text/8/0/15",
+        "story_text/420/0/80",
+        "story_text/424/0/4",
+        "story_text/424/0/36",
+        "story_text/506/0/18"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/5/0/16",
+        "story_text/8/0/15",
+        "story_text/420/0/80",
+        "story_text/424/0/4",
+        "story_text/424/0/36",
+        "story_text/506/0/18"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9670",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/15",
+        "sha256_original_utf8": "8f262a081444175add7537cc60967652ba07773dc0ad83a37d989b9f7a644b78",
+        "sha256_alvo_utf8": "714df62aacde462d37989a3220e2b3d9252ca1d143a40c1b65d3029bd351f66e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/470/0/16",
+      "categoria": "story_text",
+      "banco": 470,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8ce084ac2a7142eb47df261dbd1cac38109aa277d62968c40f86015484267df8",
+      "sha256_alvo_utf8": "d712e26ee16a35818402290676c207be6463518fe1b304555798d908eedbf2e3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 470/16",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A recusa reconhece que o selecionado é Ovo e ainda não pode receber treino. O entusiasmo é compreendido sem afirmar que o Ovo já é elegível.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0470_00.json",
+          "blob_sha": "4646214e4e68252dc4bac52d92e0ea7eeec5c673"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/15",
+        "story_text/472/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9671",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/470/0/16",
+        "sha256_original_utf8": "8ce084ac2a7142eb47df261dbd1cac38109aa277d62968c40f86015484267df8",
+        "sha256_alvo_utf8": "d712e26ee16a35818402290676c207be6463518fe1b304555798d908eedbf2e3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/472/0/0",
+      "categoria": "story_text",
+      "banco": 472,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a07871249018ac658ba7fae1417f7b11463aa11208ec2a90a40764df1df9d36d",
+      "sha256_alvo_utf8": "a07871249018ac658ba7fae1417f7b11463aa11208ec2a90a40764df1df9d36d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 472/0",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Alola permanece saudação local breve, sem acrescentar despedida ou direção. Sua repetição em outro endereço não elimina a leitura desta ocorrência.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+          "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/470/0/16",
+        "story_text/472/0/1",
+        "game_text/42/0/321",
+        "game_text/42/0/846",
+        "game_text/104/0/419",
+        "story_text/150/0/9",
+        "story_text/151/0/10",
+        "story_text/178/0/7",
+        "story_text/395/0/0",
+        "story_text/472/0/5"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/42/0/321",
+        "game_text/42/0/846",
+        "game_text/104/0/419",
+        "story_text/150/0/9",
+        "story_text/151/0/10",
+        "story_text/178/0/7",
+        "story_text/395/0/0",
+        "story_text/472/0/5"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9672",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/472/0/0",
+        "sha256_original_utf8": "a07871249018ac658ba7fae1417f7b11463aa11208ec2a90a40764df1df9d36d",
+        "sha256_alvo_utf8": "a07871249018ac658ba7fae1417f7b11463aa11208ec2a90a40764df1df9d36d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/472/0/1",
+      "categoria": "story_text",
+      "banco": 472,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b57c370a0fcc704562e14bc1765dfc6e573fde46ebfda7c229e9f429b5f5697a",
+      "sha256_alvo_utf8": "8cd690e84c82c59442b841d30dddefcc8eae65d958818bf5286b7754c19e3383",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 472/1",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Oi adapta a saudação curta Hey de forma informal. A exclamação conserva energia sem adicionar vocativo ou gênero do destinatário.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+          "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/472/0/0",
+        "story_text/472/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9673",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/472/0/1",
+        "sha256_original_utf8": "b57c370a0fcc704562e14bc1765dfc6e573fde46ebfda7c229e9f429b5f5697a",
+        "sha256_alvo_utf8": "8cd690e84c82c59442b841d30dddefcc8eae65d958818bf5286b7754c19e3383",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/472/0/2",
+      "categoria": "story_text",
+      "banco": 472,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "852cd7f74f6cbfabc2f939f5e2b6e655bab10e16f9a92b29c5f01007e32c4324",
+      "sha256_alvo_utf8": "346d7db8f7857d0ce9cbdf5dc41290770010f6bb05e0fa18ddb8afc425b5169c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 472/2",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "E aí mantém o cumprimento coloquial de Howzit em forma interrogativa. Não transforma a fala numa pergunta técnica de estado do jogo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+          "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/472/0/1",
+        "story_text/472/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9674",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/472/0/2",
+        "sha256_original_utf8": "852cd7f74f6cbfabc2f939f5e2b6e655bab10e16f9a92b29c5f01007e32c4324",
+        "sha256_alvo_utf8": "346d7db8f7857d0ce9cbdf5dc41290770010f6bb05e0fa18ddb8afc425b5169c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/472/0/3",
+      "categoria": "story_text",
+      "banco": 472,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b96c3f188018efff91d9a38d2fbcc91990fee2e590918cdbfb61cc4da87d3fc9",
+      "sha256_alvo_utf8": "aa549e4b8c00f486ba9e60e829ee323fa9bc17b6079de5dadfe5dc16c8134dd9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 472/3",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Que bom ver você conserva satisfação pelo encontro. A expressão evita gênero do destinatário e não pressupõe que houve encontro anterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+          "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/472/0/2",
+        "story_text/472/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9675",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/472/0/3",
+        "sha256_original_utf8": "b96c3f188018efff91d9a38d2fbcc91990fee2e590918cdbfb61cc4da87d3fc9",
+        "sha256_alvo_utf8": "aa549e4b8c00f486ba9e60e829ee323fa9bc17b6079de5dadfe5dc16c8134dd9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/472/0/4",
+      "categoria": "story_text",
+      "banco": 472,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bfa2656d9481c79e681e42642bcffdb09235eea6918298ec4837ba68668c9dd8",
+      "sha256_alvo_utf8": "fb3e2160a632236c59d249fe64d5bedc00109ef2c9bcc3730a202274a4de578f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 472/4",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Você está bem mantém comentário positivo, mas pode sugerir saúde em vez de aparência de Looking good. Registrar nuance contextual antes de aprovação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+          "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/472/0/3",
+        "story_text/472/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9676",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/472/0/4",
+        "sha256_original_utf8": "bfa2656d9481c79e681e42642bcffdb09235eea6918298ec4837ba68668c9dd8",
+        "sha256_alvo_utf8": "fb3e2160a632236c59d249fe64d5bedc00109ef2c9bcc3730a202274a4de578f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/472/0/5",
+      "categoria": "story_text",
+      "banco": 472,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a07871249018ac658ba7fae1417f7b11463aa11208ec2a90a40764df1df9d36d",
+      "sha256_alvo_utf8": "a07871249018ac658ba7fae1417f7b11463aa11208ec2a90a40764df1df9d36d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 472/5",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Alola nesta segunda ocorrência mantém saudação idêntica ao original. Não se presume mesmo falante apenas pela repetição lexical.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+          "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/472/0/4",
+        "story_text/472/0/6",
+        "game_text/42/0/321",
+        "game_text/42/0/846",
+        "game_text/104/0/419",
+        "story_text/150/0/9",
+        "story_text/151/0/10",
+        "story_text/178/0/7",
+        "story_text/395/0/0",
+        "story_text/472/0/0"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/42/0/321",
+        "game_text/42/0/846",
+        "game_text/104/0/419",
+        "story_text/150/0/9",
+        "story_text/151/0/10",
+        "story_text/178/0/7",
+        "story_text/395/0/0",
+        "story_text/472/0/0"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9677",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/472/0/5",
+        "sha256_original_utf8": "a07871249018ac658ba7fae1417f7b11463aa11208ec2a90a40764df1df9d36d",
+        "sha256_alvo_utf8": "a07871249018ac658ba7fae1417f7b11463aa11208ec2a90a40764df1df9d36d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/472/0/6",
+      "categoria": "story_text",
+      "banco": 472,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "738c0bcf0f213c0d66b63e1ddc6d15ef1f01c3e94eb8c169977039dd43a4c443",
+      "sha256_alvo_utf8": "fece34c2bfc611545ff933ab8fa236dad5669e9af28a1396d98491d046cf01db",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 472/6",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A frase pede ajuda mútua entre pessoas. Uns aos outros mantém a reciprocidade sem restringir a obrigação ao jogador ou ao falante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+          "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/472/0/5",
+        "story_text/472/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9678",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/472/0/6",
+        "sha256_original_utf8": "738c0bcf0f213c0d66b63e1ddc6d15ef1f01c3e94eb8c169977039dd43a4c443",
+        "sha256_alvo_utf8": "fece34c2bfc611545ff933ab8fa236dad5669e9af28a1396d98491d046cf01db",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/472/0/7",
+      "categoria": "story_text",
+      "banco": 472,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d5a0c536f834999fd41d4d2d3626ae736158bfa169d31a2a561002522047fe77",
+      "sha256_alvo_utf8": "7851e824880986a9a9437d0f1eecfd6642343052bdd031862b35aea39ccad134",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 472/7",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A sugestão propõe mais áreas de preservação. Deveríamos mantém recomendação, sem afirmar que novas áreas já foram criadas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+          "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/472/0/6",
+        "story_text/472/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9679",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/472/0/7",
+        "sha256_original_utf8": "d5a0c536f834999fd41d4d2d3626ae736158bfa169d31a2a561002522047fe77",
+        "sha256_alvo_utf8": "7851e824880986a9a9437d0f1eecfd6642343052bdd031862b35aea39ccad134",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/472/0/8",
+      "categoria": "story_text",
+      "banco": 472,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6c6cf39a45300a551335e790ae26f323392778d60cdb4864e2266b66f9a5d9d8",
+      "sha256_alvo_utf8": "1a30100dee724165820de2f3ea2c5c17f9ffd05e082175e83991fb045ce5239c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 472/8",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A pergunta filosófica conserva reflexão sobre o significado da vida. Afinal transmite o reforço de really sem responder à questão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+          "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/472/0/7",
+        "story_text/472/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9680",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/472/0/8",
+        "sha256_original_utf8": "6c6cf39a45300a551335e790ae26f323392778d60cdb4864e2266b66f9a5d9d8",
+        "sha256_alvo_utf8": "1a30100dee724165820de2f3ea2c5c17f9ffd05e082175e83991fb045ce5239c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/472/0/9",
+      "categoria": "story_text",
+      "banco": 472,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6ebac8131d5267ac2e41631e3670fc0835e1e39c214b356633f939a1e8a7e74d",
+      "sha256_alvo_utf8": "6d5fa275bdead851c8bcca26d0cfc99bc5309ce4dc73b8ce388fd99a0459ed11",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 472/9",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Hum conserva hesitação ou reflexão indicada pelas reticências. Não há contexto suficiente para especificar dúvida, concordância ou desconfiança.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0472_00.json",
+          "blob_sha": "09cc2d522f1690daafa508782e215003e24e768d"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/472/0/8",
+        "story_text/473/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9681",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/472/0/9",
+        "sha256_original_utf8": "6ebac8131d5267ac2e41631e3670fc0835e1e39c214b356633f939a1e8a7e74d",
+        "sha256_alvo_utf8": "6d5fa275bdead851c8bcca26d0cfc99bc5309ce4dc73b8ce388fd99a0459ed11",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/0",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "680c6a6812f74702346e4c248652e18d471557042d13666a742d1e0a9929e9b2",
+      "sha256_alvo_utf8": "ab7c4a10024ee5b4551b113137ca049c6543e60e8d5b88de7b75d05e7b21cf9d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/0",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A instrução mantém pressionar o símbolo U+E001 enquanto monta Tauros para usar a Investida. O controle e a condição de montaria permanecem vinculados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/472/0/9",
+        "story_text/473/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9682",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/0",
+        "sha256_original_utf8": "680c6a6812f74702346e4c248652e18d471557042d13666a742d1e0a9929e9b2",
+        "sha256_alvo_utf8": "ab7c4a10024ee5b4551b113137ca049c6543e60e8d5b88de7b75d05e7b21cf9d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/1",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "47cc3dbd715475d0c4b7e81e7781381988d54b5d51e9f407a4932b023f92715f",
+      "sha256_alvo_utf8": "402c7cf8b09f609a09093d327497fcbe50115a84745dd6895fdb45f0132fe951",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/1",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A Investida quebra pedras grandes que bloqueiam a passagem. O alvo não troca a ação por mover pedras, distinção relevante frente ao Empurrão de Machamp.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/473/0/0",
+        "story_text/473/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9683",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/1",
+        "sha256_original_utf8": "47cc3dbd715475d0c4b7e81e7781381988d54b5d51e9f407a4932b023f92715f",
+        "sha256_alvo_utf8": "402c7cf8b09f609a09093d327497fcbe50115a84745dd6895fdb45f0132fe951",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/2",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "904ac8b1641abf690a18211615cd371bb10e0ae64642a0ff59d601875b4cf58c",
+      "sha256_alvo_utf8": "39e725568b48e4ae7d3dc5f7bc263cf0f21a7751b731dc3699e32d1bdbf904fb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/2",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A quebra de pedras é condição para acessar certos lugares. A tradução não diz que todos os caminhos exigem essa ação de Tauros.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/473/0/1",
+        "story_text/473/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9684",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/2",
+        "sha256_original_utf8": "904ac8b1641abf690a18211615cd371bb10e0ae64642a0ff59d601875b4cf58c",
+        "sha256_alvo_utf8": "39e725568b48e4ae7d3dc5f7bc263cf0f21a7751b731dc3699e32d1bdbf904fb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/3",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b662d509a148187b0753edd780a37dfb6e4163713a71eddcdb68b0b63ff664d7",
+      "sha256_alvo_utf8": "2746d7d6835316cacc6c066855670bc17920e4ded2479a06d1b5250686711f4d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/3",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A Busca de Stoutland é acionada mantendo o botão indicado durante a montaria. O símbolo privado permanece literal, sem inferir uma tecla diferente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/473/0/2",
+        "story_text/473/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9685",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/3",
+        "sha256_original_utf8": "b662d509a148187b0753edd780a37dfb6e4163713a71eddcdb68b0b63ff664d7",
+        "sha256_alvo_utf8": "2746d7d6835316cacc6c066855670bc17920e4ded2479a06d1b5250686711f4d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/4",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8ed1680fddb5e9890b183a8d6568935420b13feaba4024cfbd42d164e251c7cc",
+      "sha256_alvo_utf8": "175bb9f6666880b4afa8395766771857ff4db819d22764ccd474ac521002c9a1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/4",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A Busca localiza itens ocultos no chão. O texto não promete obtê-los automaticamente nem amplia o alcance para objetos visíveis de qualquer tipo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/473/0/3",
+        "story_text/473/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9686",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/4",
+        "sha256_original_utf8": "8ed1680fddb5e9890b183a8d6568935420b13feaba4024cfbd42d164e251c7cc",
+        "sha256_alvo_utf8": "175bb9f6666880b4afa8395766771857ff4db819d22764ccd474ac521002c9a1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/5",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b2b33f0a59796500e4f4b828dc06bc5ab47f15a7044c429a3471de4e24082902",
+      "sha256_alvo_utf8": "4af62661d9534b8b423828c6b1dc37e3af2960ec614c4cf792216f5b099e60d3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/5",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O latido de Stoutland indica o ponto com item oculto. A relação entre sinal e localização é mantida, sem introduzir indicador visual não citado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/473/0/4",
+        "story_text/473/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9687",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/5",
+        "sha256_original_utf8": "b2b33f0a59796500e4f4b828dc06bc5ab47f15a7044c429a3471de4e24082902",
+        "sha256_alvo_utf8": "4af62661d9534b8b423828c6b1dc37e3af2960ec614c4cf792216f5b099e60d3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/6",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0c3406292e06418ade60522d26606b02da210c81bc2d1898dcec2f2df38907cb",
+      "sha256_alvo_utf8": "dcfc9f463b6f6d817c6bd92197722ac042797dc94c542d89ade3b9c2e7719252",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/6",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O Empurrão de Machamp exige manter o botão durante a carona. A instrução preserva o símbolo e diferencia a ação das outras montarias.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/473/0/5",
+        "story_text/473/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9688",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/6",
+        "sha256_original_utf8": "0c3406292e06418ade60522d26606b02da210c81bc2d1898dcec2f2df38907cb",
+        "sha256_alvo_utf8": "dcfc9f463b6f6d817c6bd92197722ac042797dc94c542d89ade3b9c2e7719252",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/7",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b7387bafe39035be44bae4b02ad3424287e5bb0895add9260dd3fd85a73d92bb",
+      "sha256_alvo_utf8": "4765a145c82bf68bd0b056bd934e828323b01827f7f51c241935a63457ae5deb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/7",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O Empurrão move grandes pedras quadradas, mas forward foi omitido. Conferir se a direção precisa ficar explícita para orientação da ação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/473/0/6",
+        "story_text/473/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9689",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/7",
+        "sha256_original_utf8": "b7387bafe39035be44bae4b02ad3424287e5bb0895add9260dd3fd85a73d92bb",
+        "sha256_alvo_utf8": "4765a145c82bf68bd0b056bd934e828323b01827f7f51c241935a63457ae5deb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/8",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a695a5c05476408b358a89fb8a7947e75a12838610e7aca688442e0b0921a719",
+      "sha256_alvo_utf8": "0456cf1e0d7dd731c564587d3fb94f79049480aa3b40cd7b8e787c675192dc92",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/8",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Empurrar pedras para buracos abre caminhos. A ordem das ações e o uso do obstáculo como passagem permanecem, sem confundir com destruição de pedras.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/473/0/7",
+        "story_text/473/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9690",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/8",
+        "sha256_original_utf8": "a695a5c05476408b358a89fb8a7947e75a12838610e7aca688442e0b0921a719",
+        "sha256_alvo_utf8": "0456cf1e0d7dd731c564587d3fb94f79049480aa3b40cd7b8e787c675192dc92",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/9",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d0c32116a742fe930e905a7d13ee036ecae4b8949fb4993cbd5f49b18890f2c7",
+      "sha256_alvo_utf8": "b6aa19d3157ddce23506db60fa338e52551dcb139e34a06c1340f658c8dcb746",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/9",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O Galope de Mudsdale é acionado com o botão indicado enquanto se monta. Nome da ação, espécie e controle continuam associados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/473/0/8",
+        "story_text/473/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9691",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/9",
+        "sha256_original_utf8": "d0c32116a742fe930e905a7d13ee036ecae4b8949fb4993cbd5f49b18890f2c7",
+        "sha256_alvo_utf8": "b6aa19d3157ddce23506db60fa338e52551dcb139e34a06c1340f658c8dcb746",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/10",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5b5fcbe8b6a4ec7109ea839ebf8ab985afc812483ab6684c98b7eda47cdc7a71",
+      "sha256_alvo_utf8": "c8b216135909c16f8af4e5f38c0a0adcceba770f7e4dbf6cf4993baacde4739f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/10",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A exclusividade de Mudsdale para trilhas rochosas é mantida no contexto da instrução. Não se extrapola essa descrição a outras gerações ou formas de travessia.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/473/0/9",
+        "story_text/473/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9692",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/10",
+        "sha256_original_utf8": "5b5fcbe8b6a4ec7109ea839ebf8ab985afc812483ab6684c98b7eda47cdc7a71",
+        "sha256_alvo_utf8": "c8b216135909c16f8af4e5f38c0a0adcceba770f7e4dbf6cf4993baacde4739f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/473/0/11",
+      "categoria": "story_text",
+      "banco": 473,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "79d6888c6c81462320183269fe11e04bee44d41d843d75d0d7a61f4faa67b8a0",
+      "sha256_alvo_utf8": "b8883a5c7497e32c96af0163433f10b177d125d92ae89d9579dd9743468ddebb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b",
+      "conceito": "Resgate, Hipertreinamento e instruções de montaria · 473/11",
+      "contexto": "Pós-equipe Skull, interação com estátua, serviço de treinamento e instruções de ações das montarias; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Lapras nada pela superfície da água. A tradução não sugere mergulho, voo ou travessia terrestre, preservando a função descrita da montaria.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0473_00.json",
+          "blob_sha": "47a893ec8c5efd09ac1bd4af50d9e10cfa1c696b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/473/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9693",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/473/0/11",
+        "sha256_original_utf8": "79d6888c6c81462320183269fe11e04bee44d41d843d75d0d7a61f4faa67b8a0",
+        "sha256_alvo_utf8": "b8883a5c7497e32c96af0163433f10b177d125d92ae89d9579dd9743468ddebb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M05",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

@@ -1,0 +1,4062 @@
+{
+  "schema": 1,
+  "tarefa_id": "R078-C06",
+  "agente": "/root/auditoria_c",
+  "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/520/0/0",
+      "categoria": "story_text",
+      "banco": 520,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0520_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ff20d3e3605c3b2c9d9dea9caabfc232f7f495b366673212b5ad643632b00df4",
+      "sha256_alvo_utf8": "5505e3524098c9bc42a53a7e158bdb48a4d23d8986371ad8a66c92cf613ba84d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "94b72450612501c662260110487ed540baedbf3e",
+      "conceito": "Serviços, instruções e casa do jogador · 520/0",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Fresquinha recupera o valor de recém-frita da malasada, mas não o jogo sonoro tried/just-fried; a ação de provar permanece atribuída ao Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0520_00.json",
+          "blob_sha": "94b72450612501c662260110487ed540baedbf3e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/520/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9903",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/520/0/0",
+        "sha256_original_utf8": "ff20d3e3605c3b2c9d9dea9caabfc232f7f495b366673212b5ad643632b00df4",
+        "sha256_alvo_utf8": "5505e3524098c9bc42a53a7e158bdb48a4d23d8986371ad8a66c92cf613ba84d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/520/0/1",
+      "categoria": "story_text",
+      "banco": 520,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0520_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b0dfacddbf1ab3810024e40b357a4e86842e8cb4a898fbf65519b1e9a1b8ca5d",
+      "sha256_alvo_utf8": "b0dfacddbf1ab3810024e40b357a4e86842e8cb4a898fbf65519b1e9a1b8ca5d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "94b72450612501c662260110487ed540baedbf3e",
+      "conceito": "Serviços, instruções e casa do jogador · 520/1",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Goosh conserva o chamado exclamativo único sem acrescentar ação ou identificação de espécie não fornecida pelo registro.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0520_00.json",
+          "blob_sha": "94b72450612501c662260110487ed540baedbf3e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/520/0/0",
+        "story_text/536/0/4"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/536/0/4"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9904",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/520/0/1",
+        "sha256_original_utf8": "b0dfacddbf1ab3810024e40b357a4e86842e8cb4a898fbf65519b1e9a1b8ca5d",
+        "sha256_alvo_utf8": "b0dfacddbf1ab3810024e40b357a4e86842e8cb4a898fbf65519b1e9a1b8ca5d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/520/0/2",
+      "categoria": "story_text",
+      "banco": 520,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0520_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9c480cadb3a0edb9222fc45a44d717f8cc4ce925f70b1e4b518013336905ca6e",
+      "sha256_alvo_utf8": "794c458a12c0514344ed1b12c22e9a76baa2fefc416dc929c29ac1f0502b74cf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "94b72450612501c662260110487ed540baedbf3e",
+      "conceito": "Serviços, instruções e casa do jogador · 520/2",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Fileiras e mais fileiras conserva a abundância repetitiva de malasadas na vitrine, mantendo o foco na exposição dos doces.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0520_00.json",
+          "blob_sha": "94b72450612501c662260110487ed540baedbf3e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/520/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9905",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/520/0/2",
+        "sha256_original_utf8": "9c480cadb3a0edb9222fc45a44d717f8cc4ce925f70b1e4b518013336905ca6e",
+        "sha256_alvo_utf8": "794c458a12c0514344ed1b12c22e9a76baa2fefc416dc929c29ac1f0502b74cf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/520/0/3",
+      "categoria": "story_text",
+      "banco": 520,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0520_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dca3bd2857fc1840f3bb8c7298eaddaf065eb2ffec7014d54e03d1d879ffb209",
+      "sha256_alvo_utf8": "fdac57a49b523c68973750123ba1dd9c6c423b5af6f984d259dae3883bb110f3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "94b72450612501c662260110487ed540baedbf3e",
+      "conceito": "Serviços, instruções e casa do jogador · 520/3",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Mal assada adapta a explicação do nome e permite o trocadilho nada mal; trata-se de fidelidade à explicação da personagem, não comprovação etimológica externa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0520_00.json",
+          "blob_sha": "94b72450612501c662260110487ed540baedbf3e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/520/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9906",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/520/0/3",
+        "sha256_original_utf8": "dca3bd2857fc1840f3bb8c7298eaddaf065eb2ffec7014d54e03d1d879ffb209",
+        "sha256_alvo_utf8": "fdac57a49b523c68973750123ba1dd9c6c423b5af6f984d259dae3883bb110f3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/520/0/4",
+      "categoria": "story_text",
+      "banco": 520,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0520_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "744deddf57788118cd3e12f50a763ff3a990f00cfa8ac747ed2f8e7852caef93",
+      "sha256_alvo_utf8": "83268c8a7ff9397e5e7f90297b7dea112d7d61f1ecd4d550a025c0b51096b51a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "94b72450612501c662260110487ed540baedbf3e",
+      "conceito": "Serviços, instruções e casa do jogador · 520/4",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "As colegas se gabam fingindo reclamar e a narradora prefere comer sozinha; o feminino é sustentado por other ladies e o recorde segue limitado a uma sessão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0520_00.json",
+          "blob_sha": "94b72450612501c662260110487ed540baedbf3e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/520/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9907",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/520/0/4",
+        "sha256_original_utf8": "744deddf57788118cd3e12f50a763ff3a990f00cfa8ac747ed2f8e7852caef93",
+        "sha256_alvo_utf8": "83268c8a7ff9397e5e7f90297b7dea112d7d61f1ecd4d550a025c0b51096b51a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/521/0/0",
+      "categoria": "story_text",
+      "banco": 521,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0521_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "10fd95a27258e20a3c1f3457c59e886ab710176831080590dee5ef1992e1e643",
+      "sha256_alvo_utf8": "001733b634662c76b54a6f72eb4e1b0dc3c1f0fc05303c5661c52381083491fa",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8f13b57301edb904cb04ec5b5b28050aae3ea46b",
+      "conceito": "Serviços, instruções e casa do jogador · 521/0",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "O máximo de seis Pokémon na equipe e envio dos excedentes às Caixas do PC são preservados sem mudar a capacidade informada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0521_00.json",
+          "blob_sha": "8f13b57301edb904cb04ec5b5b28050aae3ea46b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/520/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9908",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/521/0/0",
+        "sha256_original_utf8": "10fd95a27258e20a3c1f3457c59e886ab710176831080590dee5ef1992e1e643",
+        "sha256_alvo_utf8": "001733b634662c76b54a6f72eb4e1b0dc3c1f0fc05303c5661c52381083491fa",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/521/0/1",
+      "categoria": "story_text",
+      "banco": 521,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0521_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9a4376adc2c398b61ec96e2b36c35a543a5f0ad79b6501d4b91aad2f3adadb9e",
+      "sha256_alvo_utf8": "3be597a74d6cd179201ccf7548550f5bd8836f1c0c7e266d087ad5cd58c01aed",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8f13b57301edb904cb04ec5b5b28050aae3ea46b",
+      "conceito": "Serviços, instruções e casa do jogador · 521/1",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A gratuidade abrange tanto cura quanto uso do PC e vale para qualquer Treinador; o alvo não acrescenta preço ou limitação regional.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0521_00.json",
+          "blob_sha": "8f13b57301edb904cb04ec5b5b28050aae3ea46b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/521/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9909",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/521/0/1",
+        "sha256_original_utf8": "9a4376adc2c398b61ec96e2b36c35a543a5f0ad79b6501d4b91aad2f3adadb9e",
+        "sha256_alvo_utf8": "3be597a74d6cd179201ccf7548550f5bd8836f1c0c7e266d087ad5cd58c01aed",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/521/0/2",
+      "categoria": "story_text",
+      "banco": 521,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0521_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ccfead2c1338bd84ee7626aafab51fb7aec887069478a0d66cabba9e94d5f29b",
+      "sha256_alvo_utf8": "7da6268cfc88ca5a684141096eae9ae77940190a146df9e778b175fb3dcc4cf0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8f13b57301edb904cb04ec5b5b28050aae3ea46b",
+      "conceito": "Serviços, instruções e casa do jogador · 521/2",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A compra e venda no PokéMercado permanece, mas tranquilo fixa gênero masculino do falante sem identificação nesta sequência; confirmar NPC antes de liberar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0521_00.json",
+          "blob_sha": "8f13b57301edb904cb04ec5b5b28050aae3ea46b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/521/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9910",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/521/0/2",
+        "sha256_original_utf8": "ccfead2c1338bd84ee7626aafab51fb7aec887069478a0d66cabba9e94d5f29b",
+        "sha256_alvo_utf8": "7da6268cfc88ca5a684141096eae9ae77940190a146df9e778b175fb3dcc4cf0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A compra e venda no PokéMercado permanece, mas tranquilo fixa gênero masculino do falante sem identificação nesta sequência; confirmar NPC antes de liberar.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/521/0/4",
+      "categoria": "story_text",
+      "banco": 521,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0521_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "33c266fd0de042cced0f9cc9673ba2bcb719c863b6e29ba3e82f18ef30a95283",
+      "sha256_alvo_utf8": "e1a8bd49ed13c96604919895c82c4aaca439cd8e4ccda2ebf2167593aab4a0a3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8f13b57301edb904cb04ec5b5b28050aae3ea46b",
+      "conceito": "Serviços, instruções e casa do jogador · 521/4",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Felicidade em dobro é consequência figurada da troca entre amigos, não aumento numérico de amizade dos Pokémon; o alvo conserva essa distinção.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0521_00.json",
+          "blob_sha": "8f13b57301edb904cb04ec5b5b28050aae3ea46b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/521/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9911",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/521/0/4",
+        "sha256_original_utf8": "33c266fd0de042cced0f9cc9673ba2bcb719c863b6e29ba3e82f18ef30a95283",
+        "sha256_alvo_utf8": "e1a8bd49ed13c96604919895c82c4aaca439cd8e4ccda2ebf2167593aab4a0a3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/522/0/0",
+      "categoria": "story_text",
+      "banco": 522,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e88e5ca280a29c4147c54ec8828969c0005c5b9f7373a9077c06f52ec89c8d93",
+      "sha256_alvo_utf8": "1802f0149603a108ef4bf153a456862144fa380fd32a576003610d9546d589a6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5",
+      "conceito": "Serviços, instruções e casa do jogador · 522/0",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A pergunta introduz Pokémon Totem e não pressupõe que o jogador já tenha enfrentado um; a pausa inicial permanece.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+          "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/521/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9912",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/522/0/0",
+        "sha256_original_utf8": "e88e5ca280a29c4147c54ec8828969c0005c5b9f7373a9077c06f52ec89c8d93",
+        "sha256_alvo_utf8": "1802f0149603a108ef4bf153a456862144fa380fd32a576003610d9546d589a6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/522/0/1",
+      "categoria": "story_text",
+      "banco": 522,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b08355caf567f0f0e9a74cb23ac20969d8242aea729c859b5374102b811f51fc",
+      "sha256_alvo_utf8": "1f4f068a887468eb2b36836e9ee40b810b7bb4207eef1e46846d2307c7de94bd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5",
+      "conceito": "Serviços, instruções e casa do jogador · 522/1",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A surpresa positiva conclui que o jogador passou pela prova; hein conserva a solicitação informal de confirmação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+          "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/522/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9913",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/522/0/1",
+        "sha256_original_utf8": "b08355caf567f0f0e9a74cb23ac20969d8242aea729c859b5374102b811f51fc",
+        "sha256_alvo_utf8": "1f4f068a887468eb2b36836e9ee40b810b7bb4207eef1e46846d2307c7de94bd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/522/0/2",
+      "categoria": "story_text",
+      "banco": 522,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c322261d69aae115d4195dabd2ed087dbcf5073351df099c9ea50be8cd19e891",
+      "sha256_alvo_utf8": "fec1364244bb863d0e4e3a8427fb5f2d073839d727b4ab104257b1af6f1993da",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5",
+      "conceito": "Serviços, instruções e casa do jogador · 522/2",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A falta de conhecimento não surpreende o falante e completar a prova é indicado como forma de descobrir o Totem, mantendo o encadeamento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+          "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/522/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9914",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/522/0/2",
+        "sha256_original_utf8": "c322261d69aae115d4195dabd2ed087dbcf5073351df099c9ea50be8cd19e891",
+        "sha256_alvo_utf8": "fec1364244bb863d0e4e3a8427fb5f2d073839d727b4ab104257b1af6f1993da",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/522/0/3",
+      "categoria": "story_text",
+      "banco": 522,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a32ba33ad65b9293da8fd8ee7baa3b8b07d196d17ebbc0d69a58a0dd262e8b98",
+      "sha256_alvo_utf8": "b6f4f6261df00537bf3d183440147c776084327648365da8657cdfa27e2f0f99",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5",
+      "conceito": "Serviços, instruções e casa do jogador · 522/3",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "O golpe do mesmo tipo do Pokémon causa dano adicional; não foi acrescentado multiplicador ou confundido tipo do usuário com o do adversário.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+          "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/522/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9915",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/522/0/3",
+        "sha256_original_utf8": "a32ba33ad65b9293da8fd8ee7baa3b8b07d196d17ebbc0d69a58a0dd262e8b98",
+        "sha256_alvo_utf8": "b6f4f6261df00537bf3d183440147c776084327648365da8657cdfa27e2f0f99",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/522/0/6",
+      "categoria": "story_text",
+      "banco": 522,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2da8e01f70203d69b361195f59b46611c49b870994d5c434990878a5449d6506",
+      "sha256_alvo_utf8": "f336f92bc330d4ddda37c538b2915bd1a3dde109f504a94d39d9f994a5acc038",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5",
+      "conceito": "Serviços, instruções e casa do jogador · 522/6",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "O remédio no Pokécuidado conserva a cura de envenenamento e outras condições; problema de status diverge de problema de estado em game_text/35/0/14 e condição de status em story_text/476/0/20 para o mesmo domínio mecânico. Registrar conflito terminológico interno e investigar a padronização, sem confundir a cura com restauração de PS.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+          "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/522/0/3",
+        "game_text/35/0/14",
+        "story_text/476/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9916",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/522/0/6",
+        "sha256_original_utf8": "2da8e01f70203d69b361195f59b46611c49b870994d5c434990878a5449d6506",
+        "sha256_alvo_utf8": "f336f92bc330d4ddda37c538b2915bd1a3dde109f504a94d39d9f994a5acc038",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O remédio no Pokécuidado conserva a cura de envenenamento e outras condições; problema de status diverge de problema de estado em game_text/35/0/14 e condição de status em story_text/476/0/20 para o mesmo domínio mecânico. Registrar conflito terminológico interno e investigar a padronização, sem confundir a cura com restauração de PS.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/522/0/8",
+      "categoria": "story_text",
+      "banco": 522,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e98d433cd2055eff136c90557ac6169544dec85840739fdb22a27499ee4a1d3c",
+      "sha256_alvo_utf8": "158b7473ea0f5b9bfd1188b8c468b1bd28ad03bb7b5636dce9d4c9d8a0d68362",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5",
+      "conceito": "Serviços, instruções e casa do jogador · 522/8",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A Conexão Rápida permite trocar Pokémon rapidamente; o alvo mantém a funcionalidade e o entusiasmo sem adicionar requisitos de conectividade.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+          "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/522/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9917",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/522/0/8",
+        "sha256_original_utf8": "e98d433cd2055eff136c90557ac6169544dec85840739fdb22a27499ee4a1d3c",
+        "sha256_alvo_utf8": "158b7473ea0f5b9bfd1188b8c468b1bd28ad03bb7b5636dce9d4c9d8a0d68362",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/522/0/9",
+      "categoria": "story_text",
+      "banco": 522,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a466a2c2103b9fbf8e3ed639a623923af42516dbbafb9d74b409a4fd8dd0a914",
+      "sha256_alvo_utf8": "66b863e8befe39de24cfee4103d9297dcf33ff90dacf665d0b22c462d1a600a0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5",
+      "conceito": "Serviços, instruções e casa do jogador · 522/9",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "O desejo é especificamente pelo Psyduck do interlocutor e de novo preserva a repetição da troca, sem trocar o possuidor do Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0522_00.json",
+          "blob_sha": "5f89df85feac7322de9d7d4dca50d5053bf52df5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/522/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9918",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/522/0/9",
+        "sha256_original_utf8": "a466a2c2103b9fbf8e3ed639a623923af42516dbbafb9d74b409a4fd8dd0a914",
+        "sha256_alvo_utf8": "66b863e8befe39de24cfee4103d9297dcf33ff90dacf665d0b22c462d1a600a0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/523/0/0",
+      "categoria": "story_text",
+      "banco": 523,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0523_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2082ef59fd3adedeb852b7fd007b5bdff7c7983b46d3eacdfb185cc2c9235ec7",
+      "sha256_alvo_utf8": "3d2a829eeb0a099312b410836afe1c165ffa76e1bd1287c8669b25dfc0d3cc9a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "f6036c8f33988f63eec010ffd6f045ecf86011d7",
+      "conceito": "Serviços, instruções e casa do jogador · 523/0",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Frutas seguradas podem ser consumidas na batalha; Poções não funcionam autonomamente como itens segurados. O contraste entre os dois tipos de recurso permanece.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0523_00.json",
+          "blob_sha": "f6036c8f33988f63eec010ffd6f045ecf86011d7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/522/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9919",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/523/0/0",
+        "sha256_original_utf8": "2082ef59fd3adedeb852b7fd007b5bdff7c7983b46d3eacdfb185cc2c9235ec7",
+        "sha256_alvo_utf8": "3d2a829eeb0a099312b410836afe1c165ffa76e1bd1287c8669b25dfc0d3cc9a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/523/0/4",
+      "categoria": "story_text",
+      "banco": 523,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0523_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6f8164179f59777eee49dc66a33d5fc0aaf5ba05006b99ccdc765d3ba1517dcf",
+      "sha256_alvo_utf8": "18839f8a167bbc99862e19aa8cc869128814aeb8f44622e64828695271ed7835",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "f6036c8f33988f63eec010ffd6f045ecf86011d7",
+      "conceito": "Serviços, instruções e casa do jogador · 523/4",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Oricorio chega durante o sono e adormece na barriga do falante; sempre conserva recorrência sem dizer que permanece ali toda a noite.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0523_00.json",
+          "blob_sha": "f6036c8f33988f63eec010ffd6f045ecf86011d7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/523/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9920",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/523/0/4",
+        "sha256_original_utf8": "6f8164179f59777eee49dc66a33d5fc0aaf5ba05006b99ccdc765d3ba1517dcf",
+        "sha256_alvo_utf8": "18839f8a167bbc99862e19aa8cc869128814aeb8f44622e64828695271ed7835",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/523/0/5",
+      "categoria": "story_text",
+      "banco": 523,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0523_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9c9dbbeaf84c62b953f16bb650bc388f088895e0efd4ec6ce259ab17fbf83d53",
+      "sha256_alvo_utf8": "9a34b8114b640989d2e1278937a7e980fe31c7d5546ae5b9f2ec06b3dcd921e8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "f6036c8f33988f63eec010ffd6f045ecf86011d7",
+      "conceito": "Serviços, instruções e casa do jogador · 523/5",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Comer na cafeteria busca ânimo antes da primeira prova; acho mantém a intenção ainda provisória, e o comando do falante é preservado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0523_00.json",
+          "blob_sha": "f6036c8f33988f63eec010ffd6f045ecf86011d7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/523/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9921",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/523/0/5",
+        "sha256_original_utf8": "9c9dbbeaf84c62b953f16bb650bc388f088895e0efd4ec6ce259ab17fbf83d53",
+        "sha256_alvo_utf8": "9a34b8114b640989d2e1278937a7e980fe31c7d5546ae5b9f2ec06b3dcd921e8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/523/0/6",
+      "categoria": "story_text",
+      "banco": 523,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0523_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a997b951b0bcb0a373fc7d2953182644d7028db74ed275fb05a78afde82d3c2b",
+      "sha256_alvo_utf8": "af909d37e4c9a94f6c06093400d15c87962ae39627de0dddc8e2a91ee3ffb549",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "f6036c8f33988f63eec010ffd6f045ecf86011d7",
+      "conceito": "Serviços, instruções e casa do jogador · 523/6",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A aprovação do jogador na prova de Ilima motiva a equipe do falante a tentar em seguida; TRNAME continua nomeando o interlocutor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0523_00.json",
+          "blob_sha": "f6036c8f33988f63eec010ffd6f045ecf86011d7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/523/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9922",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/523/0/6",
+        "sha256_original_utf8": "a997b951b0bcb0a373fc7d2953182644d7028db74ed275fb05a78afde82d3c2b",
+        "sha256_alvo_utf8": "af909d37e4c9a94f6c06093400d15c87962ae39627de0dddc8e2a91ee3ffb549",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/524/0/4",
+      "categoria": "story_text",
+      "banco": 524,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6b48dfb2489207905884c84949204b878b76318b0cc874311c38181f4b338ab9",
+      "sha256_alvo_utf8": "6b48dfb2489207905884c84949204b878b76318b0cc874311c38181f4b338ab9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9",
+      "conceito": "Serviços, instruções e casa do jogador · 524/4",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Mr-o-o-ow conserva segmentos hifenizados e ausência de pontuação final, sem converter a emissão em nome de espécie.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+          "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/523/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9923",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/524/0/4",
+        "sha256_original_utf8": "6b48dfb2489207905884c84949204b878b76318b0cc874311c38181f4b338ab9",
+        "sha256_alvo_utf8": "6b48dfb2489207905884c84949204b878b76318b0cc874311c38181f4b338ab9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/524/0/5",
+      "categoria": "story_text",
+      "banco": 524,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6f41ee5c91915e7fec6f7ce3e6a4fc489103152b4d21b988de99e82c87810e85",
+      "sha256_alvo_utf8": "6b5fe8279031a8dd4dacd939910870d29c96064c1ef7144d7f4bd298479e65b2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9",
+      "conceito": "Serviços, instruções e casa do jogador · 524/5",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Wii U e GamePad permanecem nomes do equipamento e a tela pertence ao controle, como no original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+          "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/524/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9924",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/524/0/5",
+        "sha256_original_utf8": "6f41ee5c91915e7fec6f7ce3e6a4fc489103152b4d21b988de99e82c87810e85",
+        "sha256_alvo_utf8": "6b5fe8279031a8dd4dacd939910870d29c96064c1ef7144d7f4bd298479e65b2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/524/0/6",
+      "categoria": "story_text",
+      "banco": 524,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2ba70bc1c86d3652038b403e0ae3318dbd30025df37a166007e7976312d2beaa",
+      "sha256_alvo_utf8": "7cdefcab3e948e5e22d13b95141a8f6fffbc3c1cca8e8a74b2bb2871b52a40bc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9",
+      "conceito": "Serviços, instruções e casa do jogador · 524/6",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "O livro foi dado pelo pai e é agora examinado pelo jogador; o alvo preserva a origem do presente sem acrescentar nome do pai.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+          "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/524/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9925",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/524/0/6",
+        "sha256_original_utf8": "2ba70bc1c86d3652038b403e0ae3318dbd30025df37a166007e7976312d2beaa",
+        "sha256_alvo_utf8": "7cdefcab3e948e5e22d13b95141a8f6fffbc3c1cca8e8a74b2bb2871b52a40bc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/524/0/7",
+      "categoria": "story_text",
+      "banco": 524,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c0302f8c0f07fe6406118a2da0c6b099c29c5dd903cee6be1cdaca596e7344e0",
+      "sha256_alvo_utf8": "75cccce397bed261b801dec06d649f69d189a70e35dc839f7cd0e9533fe9f0e1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9",
+      "conceito": "Serviços, instruções e casa do jogador · 524/7",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "As duas regras mantêm Botão X para abrir menu e Salvar para registrar progresso; números, caixa alta e linha vazia de separação são preservados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+          "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/524/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9926",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/524/0/7",
+        "sha256_original_utf8": "c0302f8c0f07fe6406118a2da0c6b099c29c5dd903cee6be1cdaca596e7344e0",
+        "sha256_alvo_utf8": "75cccce397bed261b801dec06d649f69d189a70e35dc839f7cd0e9533fe9f0e1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/524/0/8",
+      "categoria": "story_text",
+      "banco": 524,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "568e172885354402cc9507682693ccbf4a6fce3e6a8fa4a92bd858b70ffd2ecc",
+      "sha256_alvo_utf8": "b79a84e19f23d0df19135b020b39266f2547ecf02c3a820cf8d79755c51cfb76",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9",
+      "conceito": "Serviços, instruções e casa do jogador · 524/8",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A pelúcia se parece com Pikachu e a categoria Pokémon Rato permanece explicativa, sem afirmar que o objeto é um Pokémon vivo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+          "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/524/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9927",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/524/0/8",
+        "sha256_original_utf8": "568e172885354402cc9507682693ccbf4a6fce3e6a8fa4a92bd858b70ffd2ecc",
+        "sha256_alvo_utf8": "b79a84e19f23d0df19135b020b39266f2547ecf02c3a820cf8d79755c51cfb76",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/524/0/10",
+      "categoria": "story_text",
+      "banco": 524,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5a1e112dfb31287436f6ed8276d257d76e557ac977d3feb7d85bf903b3af36c8",
+      "sha256_alvo_utf8": "a6703888c94039283baca76fa8745f91c2ecc3a62243420bf8c1592939e8931a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9",
+      "conceito": "Serviços, instruções e casa do jogador · 524/10",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A almofada Ditto e o Pokébrinquedo são ambos cobertos de arranhões de Meowth; a autoria das marcas e os dois objetos permanecem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+          "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/524/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9928",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/524/0/10",
+        "sha256_original_utf8": "5a1e112dfb31287436f6ed8276d257d76e557ac977d3feb7d85bf903b3af36c8",
+        "sha256_alvo_utf8": "a6703888c94039283baca76fa8745f91c2ecc3a62243420bf8c1592939e8931a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/524/0/11",
+      "categoria": "story_text",
+      "banco": 524,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e1ae4ff2c68c8a7c3aece9c93a7014cf88380e00a6c3eff8d20d23d17b10a7eb",
+      "sha256_alvo_utf8": "8cf23118ac5630c5481cf20e93a239e27ae504378ae964efb169a4e40599a827",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9",
+      "conceito": "Serviços, instruções e casa do jogador · 524/11",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A distância entre Kanto e Alola parece grande até num globo pequeno; o alvo preserva comparação visual, sem introduzir escala numérica.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+          "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/524/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9929",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/524/0/11",
+        "sha256_original_utf8": "e1ae4ff2c68c8a7c3aece9c93a7014cf88380e00a6c3eff8d20d23d17b10a7eb",
+        "sha256_alvo_utf8": "8cf23118ac5630c5481cf20e93a239e27ae504378ae964efb169a4e40599a827",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/524/0/12",
+      "categoria": "story_text",
+      "banco": 524,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "268ac1837d1950c33f4c2e61639c80518f45b922eac7c76ce1ba97f8d0733c9c",
+      "sha256_alvo_utf8": "ab21a981b2c0399351ece3628b8d3c51c689f039dc60920ec1aac3c476fc5a8c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9",
+      "conceito": "Serviços, instruções e casa do jogador · 524/12",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "O filme mostra quatro garotos nos trilhos e é interrompido pela necessidade de sair; a quantidade e a sequência observação/partida permanecem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0524_00.json",
+          "blob_sha": "93b87f120eb9a38b378cd4c8e1977e6f76c111b9"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/524/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9930",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/524/0/12",
+        "sha256_original_utf8": "268ac1837d1950c33f4c2e61639c80518f45b922eac7c76ce1ba97f8d0733c9c",
+        "sha256_alvo_utf8": "ab21a981b2c0399351ece3628b8d3c51c689f039dc60920ec1aac3c476fc5a8c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/0",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0b4b1a4e09c8fb596c268c08b1ab4a02b745753f8a9cb9a19ea0537d6e507e84",
+      "sha256_alvo_utf8": "398792d69ab3a8da47fa22bfa33d86149af74e38e450374341c1b9d8e1cdc845",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/0",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Cansaço e alegria são substantivos que evitam gênero do avatar, mantendo os dois sinais observados e o conselho carinhoso de descansar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/524/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9931",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/0",
+        "sha256_original_utf8": "0b4b1a4e09c8fb596c268c08b1ab4a02b745753f8a9cb9a19ea0537d6e507e84",
+        "sha256_alvo_utf8": "398792d69ab3a8da47fa22bfa33d86149af74e38e450374341c1b9d8e1cdc845",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/1",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0b6d9f234962394b46aec70b187bd0264301d3b2116332f85f71f79ea2478a8c",
+      "sha256_alvo_utf8": "cae0788113bfe880801275fd657e2ed8896b3b86ae9a408ac005ecf5d4332a3a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/1",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Dormir e viajar são elogiados antes da hipérbole sobre desfazer malas; vai acabar comigo preserva a reclamação sem literalizar morte.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9932",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/1",
+        "sha256_original_utf8": "0b6d9f234962394b46aec70b187bd0264301d3b2116332f85f71f79ea2478a8c",
+        "sha256_alvo_utf8": "cae0788113bfe880801275fd657e2ed8896b3b86ae9a408ac005ecf5d4332a3a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/2",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "13d86118076c009e2ac8afeb60cc591532f7c5a68a0381ae589316a75b4e6c79",
+      "sha256_alvo_utf8": "05a71641be5f28f3bb4ac791f32c2378ad341dd7d18ce27ee2a1cc09e01d7ebf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/2",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A fala questiona a vantagem organizacional da mudança e se dirige a TRNAME e Meowth; os destinatários e o tom de piada permanecem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9933",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/2",
+        "sha256_original_utf8": "13d86118076c009e2ac8afeb60cc591532f7c5a68a0381ae589316a75b4e6c79",
+        "sha256_alvo_utf8": "05a71641be5f28f3bb4ac791f32c2378ad341dd7d18ce27ee2a1cc09e01d7ebf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/3",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f2fe85aa2eaafc368d678ea7e19c6e630db3cc769d7dde3df21023d5f251aca3",
+      "sha256_alvo_utf8": "178c8a2709599adf8918150ffb7550e7bfb6162f337a88172697d26f1b1f96a7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/3",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "O alvo reduz a observação inicial e omite o título champ em favor de vencer o desafio. Há uma quebra a menos; manter pendência técnica e linguística de título, sem normalização automática.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9934",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/3",
+        "sha256_original_utf8": "f2fe85aa2eaafc368d678ea7e19c6e630db3cc769d7dde3df21023d5f251aca3",
+        "sha256_alvo_utf8": "178c8a2709599adf8918150ffb7550e7bfb6162f337a88172697d26f1b1f96a7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 2,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O alvo reduz a observação inicial e omite o título champ em favor de vencer o desafio. Há uma quebra a menos; manter pendência técnica e linguística de título, sem normalização automática.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/4",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "34effb2cf434526eeec11c019ccf2ae5b8bb747517ac877d019dbea4a3625f33",
+      "sha256_alvo_utf8": "0977aabfa109da74ede9b54bdafb758e8e8b6cab980db86f035fea78e830af1a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/4",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Akala é o provável próximo destino e a marina é sugestão, não certeza. Hau’oli corrige a grafia Hao’oli do original; o rumor sobre raros em Ten Carat permanece atribuído a ouvi dizer.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9935",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/4",
+        "sha256_original_utf8": "34effb2cf434526eeec11c019ccf2ae5b8bb747517ac877d019dbea4a3625f33",
+        "sha256_alvo_utf8": "0977aabfa109da74ede9b54bdafb758e8e8b6cab980db86f035fea78e830af1a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/5",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f9f06e9820de8580814ae64c854f225ac51ae281b51b118858093bebb7102d54",
+      "sha256_alvo_utf8": "600bca0844e6b92db728876ecf359ceca1c79f0f7cf046b840f9a583f57ab86c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/5",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Hau, Lílian e Pokémon são a companhia do jogador; aproveitar cada dia ao máximo preserva o elogio da convivência, sem alterar os participantes.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9936",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/5",
+        "sha256_original_utf8": "f9f06e9820de8580814ae64c854f225ac51ae281b51b118858093bebb7102d54",
+        "sha256_alvo_utf8": "600bca0844e6b92db728876ecf359ceca1c79f0f7cf046b840f9a583f57ab86c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/6",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "71fd2efe755599a31e238c1e12e1f57654e08d64fbd04ad78f4592f671d3caa0",
+      "sha256_alvo_utf8": "4de1055a1a384986e7c9645fa1ea61dc7323df42708a6284c51e4fd1429d4960",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/6",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Conte tudo adapta spill the beans e a especificação final esclarece que a pergunta de progresso é sobre desafio das ilhas, mantendo a brincadeira.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9937",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/6",
+        "sha256_original_utf8": "71fd2efe755599a31e238c1e12e1f57654e08d64fbd04ad78f4592f671d3caa0",
+        "sha256_alvo_utf8": "4de1055a1a384986e7c9645fa1ea61dc7323df42708a6284c51e4fd1429d4960",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/7",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "89ee5e37e95d25414d3d85978668532e64a77faf751358a420c5b2eddeeb0d78",
+      "sha256_alvo_utf8": "42fe787f7ec68cac0eedeabed2ef9eee5abb1cee3050c107c2e5ccb1a64b6878",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/7",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "O pedido de capturar muitos Pokémon está ligado ao desejo da falante de conhecer espécies de Alola; também conserva a participação indireta.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9938",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/7",
+        "sha256_original_utf8": "89ee5e37e95d25414d3d85978668532e64a77faf751358a420c5b2eddeeb0d78",
+        "sha256_alvo_utf8": "42fe787f7ec68cac0eedeabed2ef9eee5abb1cee3050c107c2e5ccb1a64b6878",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/8",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2dc354240ef17a40ca3f5b4968180f21223eaec3038b39913dc34055a4f7ffcf",
+      "sha256_alvo_utf8": "3403d59145766ff436b7c9c12c0967728e2958da2f25e2909893d130d2035536",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/8",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "O gosto por aventura sustenta a ideia de desafio interminável para jogador e Pokémon; o alvo mantém o sentido figurado sem afirmar progresso técnico infinito.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9939",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/8",
+        "sha256_original_utf8": "2dc354240ef17a40ca3f5b4968180f21223eaec3038b39913dc34055a4f7ffcf",
+        "sha256_alvo_utf8": "3403d59145766ff436b7c9c12c0967728e2958da2f25e2909893d130d2035536",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/9",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "61867a92d6f617899e392621ea8a1827e6faae81debc093807cc51b8620fe100",
+      "sha256_alvo_utf8": "1df9ec115f4269072a3bb32163f1c33184a999a3a1e6284ffd71c46b37b294c2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/9",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A ideia de fazer desafio com Meowth culmina na piada de parecer ter onze anos. Menina explicita a mãe como falante, apoiada pela cena doméstica e pelo marcador constante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9940",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/9",
+        "sha256_original_utf8": "61867a92d6f617899e392621ea8a1827e6faae81debc093807cc51b8620fe100",
+        "sha256_alvo_utf8": "1df9ec115f4269072a3bb32163f1c33184a999a3a1e6284ffd71c46b37b294c2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/10",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "eb4b359fa1368d131c328210d8362c3ffa185984b4aff393a5fe72d065682f45",
+      "sha256_alvo_utf8": "ed5c56dfb104a819a9ce8da20ec0afe7c9b09dfb77abbe48e2286239a9e61a23",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/10",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Lílian está em Kanto e deve estar aprendendo fundamentos de Treinadora; a modalidade de inferência continua, sem afirmar conclusão da formação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9941",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/10",
+        "sha256_original_utf8": "eb4b359fa1368d131c328210d8362c3ffa185984b4aff393a5fe72d065682f45",
+        "sha256_alvo_utf8": "ed5c56dfb104a819a9ce8da20ec0afe7c9b09dfb77abbe48e2286239a9e61a23",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/11",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6f5b9baed58e158860365c67ffa8b424f16231fde46d50f685b04b703b47929a",
+      "sha256_alvo_utf8": "6f5b9baed58e158860365c67ffa8b424f16231fde46d50f685b04b703b47929a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/11",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Mrrrowr preserva a vocalização interrogativa e o prolongamento, sem acrescentar tradução verbal ao chamado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9942",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/11",
+        "sha256_original_utf8": "6f5b9baed58e158860365c67ffa8b424f16231fde46d50f685b04b703b47929a",
+        "sha256_alvo_utf8": "6f5b9baed58e158860365c67ffa8b424f16231fde46d50f685b04b703b47929a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/12",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d6e600913311f7f3ba8fa740363ed45f4fade4037ed32c00b6931e4e4f03d455",
+      "sha256_alvo_utf8": "4aa40fcbe6c1cb09dac2fc13d40b7c0536fe0d99ad008e9c4ac8ec559527170f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/12",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "O regador continua tendo formato de Wailmer, mas Ball Whale Pokémon é Baleia Bola aqui e Pokémon Baleia Esférica em game_text/116/0/320, a outra ocorrência da categoria no corpus. Há divergência terminológica rastreável; ambas são localizações internas e nenhuma recebe oficialidade por essa comparação. Rever padronização antes de liberar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/11",
+        "game_text/116/0/320"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9943",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/12",
+        "sha256_original_utf8": "d6e600913311f7f3ba8fa740363ed45f4fade4037ed32c00b6931e4e4f03d455",
+        "sha256_alvo_utf8": "4aa40fcbe6c1cb09dac2fc13d40b7c0536fe0d99ad008e9c4ac8ec559527170f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O regador continua tendo formato de Wailmer, mas Ball Whale Pokémon é Baleia Bola aqui e Pokémon Baleia Esférica em game_text/116/0/320, a outra ocorrência da categoria no corpus. Há divergência terminológica rastreável; ambas são localizações internas e nenhuma recebe oficialidade por essa comparação. Rever padronização antes de liberar.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/14",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "29d454e341cea59a1a8c6f0eac4af92f0672e3957bc2fec59f00a822b5df692c",
+      "sha256_alvo_utf8": "82d0a8b4506df812f5981b640dfb049f8661c3f026efc42df45a97bdb66f59cd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/14",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A geladeira é nova e comprada em Alola; aqui mesmo conserva a ênfase na aquisição local após a mudança.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9944",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/14",
+        "sha256_original_utf8": "29d454e341cea59a1a8c6f0eac4af92f0672e3957bc2fec59f00a822b5df692c",
+        "sha256_alvo_utf8": "82d0a8b4506df812f5981b640dfb049f8661c3f026efc42df45a97bdb66f59cd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/15",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b1ad521b7a89e12687b1271a5a1af2343e3e90843f76804d50ce86d0eea25fe8",
+      "sha256_alvo_utf8": "11aeefdf757e3b41b2fe7086eb9e5af756de1600ee498276442620ea27eba8a5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/15",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "O fogão elétrico tem tampo de vidro e superfície lisa para cozinhar, mantendo material, energia e característica de uso.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9945",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/15",
+        "sha256_original_utf8": "b1ad521b7a89e12687b1271a5a1af2343e3e90843f76804d50ce86d0eea25fe8",
+        "sha256_alvo_utf8": "11aeefdf757e3b41b2fe7086eb9e5af756de1600ee498276442620ea27eba8a5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/16",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5d702e52a10e77306ca0f8756e3e1c51328233a28b44945af3678d96199ad975",
+      "sha256_alvo_utf8": "0692578a08b957c4925ccfa12f786a5cea6ec67133537b74ea55317a765b46a6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/16",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Brilhando de limpa conserva o grau de limpeza da pia de cozinha, sem descrever brilho de material ou função extra.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9946",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/16",
+        "sha256_original_utf8": "5d702e52a10e77306ca0f8756e3e1c51328233a28b44945af3678d96199ad975",
+        "sha256_alvo_utf8": "0692578a08b957c4925ccfa12f786a5cea6ec67133537b74ea55317a765b46a6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/17",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2fd91cb2f3603d808792b0ca16727093d925de9d92815fb66dd87d21d30ef740",
+      "sha256_alvo_utf8": "d2c25c145f6708617e4ef012f9f8bb8541b0990a69b8f0e5b66379b205ceeb69",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/17",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Parece preserva a dúvida sobre ser comida e a pergunta subsequente busca quando a mãe comprou, sem identificar o alimento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9947",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/17",
+        "sha256_original_utf8": "2fd91cb2f3603d808792b0ca16727093d925de9d92815fb66dd87d21d30ef740",
+        "sha256_alvo_utf8": "d2c25c145f6708617e4ef012f9f8bb8541b0990a69b8f0e5b66379b205ceeb69",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/18",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d4fab9945b0cfe78cdbfbc7c4f26c9662d23af6f64595829535822972061018f",
+      "sha256_alvo_utf8": "52af321de8255b4596621a88509293a48057ecaddd2e4b1f36a56b7c0da26ca0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/18",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "Todas as Frutas são favoritas de Meowth; o alvo conserva o referente e não afirma que sejam de um único tipo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9948",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/18",
+        "sha256_original_utf8": "d4fab9945b0cfe78cdbfbc7c4f26c9662d23af6f64595829535822972061018f",
+        "sha256_alvo_utf8": "52af321de8255b4596621a88509293a48057ecaddd2e4b1f36a56b7c0da26ca0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/525/0/19",
+      "categoria": "story_text",
+      "banco": 525,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "093de27005e0003db902a4a7ab32749f097f36b758b18148d493854a38babb18",
+      "sha256_alvo_utf8": "cb8059ad9feb0f08d2c08c6f6c933521933afde18c7829c551beb4a1efb543a1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6",
+      "conceito": "Serviços, instruções e casa do jogador · 525/19",
+      "contexto": "Leitura dos bancos 520–525: malasadas, Centro Pokémon, instruções de batalha e casa familiar; fidelidade mecânica ao original e falante doméstica distinguida do avatar.",
+      "justificativa": "A tigela favorita de Meowth veio desde Kanto com o grupo; vocês explicita acompanhantes, mantendo origem e vínculo ao Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0525_00.json",
+          "blob_sha": "561849b5b65cd3cf3ea53d44afd1b7dbf29081d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/525/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9949",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/525/0/19",
+        "sha256_original_utf8": "093de27005e0003db902a4a7ab32749f097f36b758b18148d493854a38babb18",
+        "sha256_alvo_utf8": "cb8059ad9feb0f08d2c08c6f6c933521933afde18c7829c551beb4a1efb543a1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C06",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

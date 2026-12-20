@@ -1,14 +1,14 @@
 {
   "rodada": 77,
   "contagens": {
-    "formalizacoes": 1047,
+    "formalizacoes": 1500,
     "por_decisao": {
-      "MANTER_PROVISORIAMENTE": 930,
-      "PRESERVAR_TECNICO": 9,
-      "PENDENCIA_CONTEXTUAL": 66,
+      "MANTER_PROVISORIAMENTE": 1347,
+      "PRESERVAR_TECNICO": 10,
+      "PENDENCIA_CONTEXTUAL": 90,
       "PENDENCIA_TERMINOLOGICA": 12,
-      "PENDENCIA_LINGUISTICA": 20,
-      "PENDENCIA_TECNICA": 10
+      "PENDENCIA_LINGUISTICA": 26,
+      "PENDENCIA_TECNICA": 15
     },
     "por_banco": {
       "story_text/17/0": 19,
@@ -94,28 +94,60 @@
       "story_text/367/0": 13,
       "story_text/368/0": 17,
       "story_text/369/0": 15,
+      "story_text/370/0": 16,
+      "story_text/373/0": 26,
       "story_text/376/0": 23,
       "story_text/380/0": 15,
+      "story_text/381/0": 25,
+      "story_text/382/0": 30,
+      "story_text/383/0": 9,
+      "story_text/385/0": 28,
       "story_text/386/0": 5,
       "story_text/387/0": 12,
       "story_text/388/0": 14,
       "story_text/389/0": 17,
+      "story_text/390/0": 8,
+      "story_text/391/0": 7,
+      "story_text/393/0": 13,
+      "story_text/394/0": 5,
+      "story_text/395/0": 7,
+      "story_text/396/0": 16,
+      "story_text/397/0": 21,
       "story_text/398/0": 8,
-      "story_text/399/0": 42,
+      "story_text/399/0": 43,
+      "story_text/400/0": 8,
+      "story_text/401/0": 4,
+      "story_text/402/0": 17,
+      "story_text/403/0": 10,
+      "story_text/404/0": 24,
+      "story_text/405/0": 6,
+      "story_text/406/0": 15,
+      "story_text/407/0": 8,
+      "story_text/408/0": 15,
+      "story_text/409/0": 17,
+      "story_text/410/0": 9,
+      "story_text/411/0": 20,
+      "story_text/412/0": 16,
+      "story_text/414/0": 19,
+      "story_text/415/0": 10,
+      "story_text/416/0": 10,
+      "story_text/418/0": 10,
+      "story_text/419/0": 11,
+      "story_text/421/0": 12,
       "story_text/422/0": 8,
       "story_text/424/0": 45
     },
-    "documentados": 41828,
-    "restantes": 2214,
+    "documentados": 42281,
+    "restantes": 1761,
     "aprovacoes_definitivas": 0,
     "implementadas": 0,
     "testes_em_jogo": 0
   },
-  "novos": 1047,
-  "segunda_leitura": 391,
-  "validacoes_estruturais_novas": 1047,
-  "ressalvas_de_quebra_novas": 10,
-  "preservacoes_tecnicas_novas": 9,
+  "novos": 1500,
+  "segunda_leitura": 504,
+  "validacoes_estruturais_novas": 1500,
+  "ressalvas_de_quebra_novas": 14,
+  "preservacoes_tecnicas_novas": 10,
   "lotes": [
     {
       "tarefa": "R077-C01",
@@ -316,6 +348,15 @@
       "sha256_auditoria_lf": "d1a817aeffd2768f3caacf4721f150f69a1874bc296ea49d8e3636c826155820"
     },
     {
+      "tarefa": "R077-M08",
+      "produtor": "/root/auditoria_m",
+      "auditor": "/root/auditoria_c",
+      "quantidade": 42,
+      "segunda_leitura": 10,
+      "sha256_lote_lf": "ad7d511130a66a28ca7ad232f02d68d98a204645aa0ce171c36fd56482dc2b8d",
+      "sha256_auditoria_lf": "af0a2576a8a29c55c11252d457afcc69c89f95946d2b6e9ecfdd3d2747af1113"
+    },
+    {
       "tarefa": "R077-R08",
       "produtor": "/root/auditoria_r",
       "auditor": "/root/auditoria_m",
@@ -323,6 +364,24 @@
       "segunda_leitura": 14,
       "sha256_lote_lf": "1e70fbfb1d59344cc53c7d4b377bab5eb7f994d1c5d1c06381645f8635321ca2",
       "sha256_auditoria_lf": "a93872cd8ba4ed69668b4c912c9f9a55d1d0d8bf8e16303b6d868c2b24a9a398"
+    },
+    {
+      "tarefa": "R077-C09",
+      "produtor": "/root/auditoria_c",
+      "auditor": "/root/auditoria_r",
+      "quantidade": 50,
+      "segunda_leitura": 13,
+      "sha256_lote_lf": "d77b25d7e4c97d6c51e1b363d976deecf2adc766a61eb0aafaa0c1bb49a205fd",
+      "sha256_auditoria_lf": "7ff1eb2a1f218e25a9e04de4eef0c26fad82b07c279e18f80c147e04fab7d238"
+    },
+    {
+      "tarefa": "R077-M09",
+      "produtor": "/root/auditoria_m",
+      "auditor": "/root/auditoria_c",
+      "quantidade": 42,
+      "segunda_leitura": 7,
+      "sha256_lote_lf": "3b488d86a58f91f167e5602d9be57f1de0d0b9146d05d473e0284fbdaeeb66f7",
+      "sha256_auditoria_lf": "cbb93a4e5354a616d7a0b35976bf300083ccbd3094b492d9ed72833d2329be68"
     },
     {
       "tarefa": "R077-R09",
@@ -334,6 +393,24 @@
       "sha256_auditoria_lf": "f5da88507fa6b87a6629cf812e1d90c1f2bb9175699ec27d79bcb27fa1b7701d"
     },
     {
+      "tarefa": "R077-C10",
+      "produtor": "/root/auditoria_c",
+      "auditor": "/root/auditoria_r",
+      "quantidade": 33,
+      "segunda_leitura": 10,
+      "sha256_lote_lf": "4940b3e5d3d1b2d7f17ec1e1864345b91ff02428909cfb6834c965584ee7de94",
+      "sha256_auditoria_lf": "29f3ff0b0f8201dd20ad018410a6a3b367ad7c3844e7bae2f9013a1a09a1d6ad"
+    },
+    {
+      "tarefa": "R077-M10",
+      "produtor": "/root/auditoria_m",
+      "auditor": "/root/auditoria_c",
+      "quantidade": 44,
+      "segunda_leitura": 12,
+      "sha256_lote_lf": "61a780e98f505bcd768f08e4648833a4e8d3ea7565b79f75ca1ecc112e5cfe3a",
+      "sha256_auditoria_lf": "27c7cc5818088f3b2e309080b7b386861a13f63f883075b102c6d172b3567cfa"
+    },
+    {
       "tarefa": "R077-R10",
       "produtor": "/root/auditoria_r",
       "auditor": "/root",
@@ -341,6 +418,60 @@
       "segunda_leitura": 23,
       "sha256_lote_lf": "d27ef45582bb685d7805ad39c2562330f9186bb8b315a74f1b763a15e34f7f0d",
       "sha256_auditoria_lf": "4f4a8fa86016b92ceb77463508781d54b3b78152e18154e0388d8a758a95283c"
+    },
+    {
+      "tarefa": "R077-C11",
+      "produtor": "/root/auditoria_c",
+      "auditor": "/root/auditoria_r",
+      "quantidade": 40,
+      "segunda_leitura": 10,
+      "sha256_lote_lf": "47d81d4d1f94c117c64e4694d1cf8de6fd7ee135fe67e91c193b06183be5df96",
+      "sha256_auditoria_lf": "d3c50da0121740faf56e8ac4e58f6e33ecc46207c443bff03e5986fb3ecebffd"
+    },
+    {
+      "tarefa": "R077-M11",
+      "produtor": "/root/auditoria_m",
+      "auditor": "/root/auditoria_c",
+      "quantidade": 45,
+      "segunda_leitura": 12,
+      "sha256_lote_lf": "96b6b6b5d60ef97e372f1e932e756b15f10d3c52a7000f21a46ec4b0a65adbd8",
+      "sha256_auditoria_lf": "100558b340899d5c258dab62875d97d1cedfa6ab9a31482b599e54a5c5884e9e"
+    },
+    {
+      "tarefa": "R077-R11",
+      "produtor": "/root/auditoria_r",
+      "auditor": "/root/auditoria_m",
+      "quantidade": 40,
+      "segunda_leitura": 11,
+      "sha256_lote_lf": "97a2b2cd80cf08de90e0cf78e584c1dd494d667dad0cf7722abeb2c052f262b8",
+      "sha256_auditoria_lf": "75f71cfb94b6cae54bc0b8120026e680728bd99d788e6597edb59fbe3e49dd52"
+    },
+    {
+      "tarefa": "R077-C12",
+      "produtor": "/root/auditoria_c",
+      "auditor": "/root/auditoria_r",
+      "quantidade": 45,
+      "segunda_leitura": 11,
+      "sha256_lote_lf": "cc6edaf9a1d6a830ea6c172c3335da0efc11f0fbc609fa34aa0d08015797cfeb",
+      "sha256_auditoria_lf": "b3b86ae06b2d4f3ded1fea88eca43330a5f860f3157fbbaa09d5480b802531e5"
+    },
+    {
+      "tarefa": "R077-M12",
+      "produtor": "/root/auditoria_m",
+      "auditor": "/root/auditoria_c",
+      "quantidade": 39,
+      "segunda_leitura": 9,
+      "sha256_lote_lf": "bc41d18e14ef7e372abb226b51e62679dc6c99c92bf0b555d9a13513e2259407",
+      "sha256_auditoria_lf": "7a057818e283f430efbd56651d6fa8347ac37b12de35de69cb4df2212ba33205"
+    },
+    {
+      "tarefa": "R077-R12",
+      "produtor": "/root/auditoria_r",
+      "auditor": "/root/auditoria_m",
+      "quantidade": 33,
+      "segunda_leitura": 8,
+      "sha256_lote_lf": "fc5a1d2876b3f4cd5c7f31dc78da79796a45acc869f8d1bf57d4d38c20b37a74",
+      "sha256_auditoria_lf": "9c20f978a0ddd38f22d3342df92b5b8ea0a59c03b7a8000f68c64613fb1e2e7b"
     },
     {
       "tarefa": "R077-C13",
@@ -361,5 +492,5 @@
       "sha256_auditoria_lf": "e3a46e81e7cbc3a259c6736cffb26dfdb2e4f83f63d4c51c81c971a82ba8142f"
     }
   ],
-  "cobertura_documental_percentual": 94.973
+  "cobertura_documental_percentual": 96.0015
 }

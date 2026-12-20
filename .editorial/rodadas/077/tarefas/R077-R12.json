@@ -1,0 +1,3058 @@
+{
+  "schema": 1,
+  "tarefa_id": "R077-R12",
+  "agente": "/root/auditoria_r",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/418/0/0",
+      "categoria": "story_text",
+      "banco": 418,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8545454ca1601a96287d48bad4be1413e4741fac8be78022c5cae217d8ad13cc",
+      "sha256_alvo_utf8": "8545454ca1601a96287d48bad4be1413e4741fac8be78022c5cae217d8ad13cc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df",
+      "conceito": "Corsola, treino no resort e dupla policial · 418/0",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "So...so preserva a vocalização hesitante antes da identificação do Pokémon ferido, sem interpretá-la como a conjunção inglesa so.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+          "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/418/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8437",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8437",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/418/0/0",
+        "sha256_original_utf8": "8545454ca1601a96287d48bad4be1413e4741fac8be78022c5cae217d8ad13cc",
+        "sha256_alvo_utf8": "8545454ca1601a96287d48bad4be1413e4741fac8be78022c5cae217d8ad13cc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/418/0/1",
+      "categoria": "story_text",
+      "banco": 418,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f29b7355443a9d4f4da4d312c0e732520f708ffd45b1580aad39718b8c364966",
+      "sha256_alvo_utf8": "f29b7355443a9d4f4da4d312c0e732520f708ffd45b1580aad39718b8c364966",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df",
+      "conceito": "Corsola, treino no resort e dupla policial · 418/1",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "Cooor mantém o chamado alongado e exclamativo, distinto da vocalização interrompida da linha anterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+          "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/418/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8438",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8438",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/418/0/1",
+        "sha256_original_utf8": "f29b7355443a9d4f4da4d312c0e732520f708ffd45b1580aad39718b8c364966",
+        "sha256_alvo_utf8": "f29b7355443a9d4f4da4d312c0e732520f708ffd45b1580aad39718b8c364966",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/418/0/2",
+      "categoria": "story_text",
+      "banco": 418,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0efcf8ab5ad3d828b90d8ae57b004050b97d63fba9a2b52600d4d3f269df7605",
+      "sha256_alvo_utf8": "74427d972554956cd75c5fb76b71c03d9e76158c1152e22e428a5648842bb029",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df",
+      "conceito": "Corsola, treino no resort e dupla policial · 418/2",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A narração apresenta o ferimento como aparência e pede decisão ao jogador, mantendo a dúvida de parece.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+          "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/418/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8439",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8439",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/418/0/2",
+        "sha256_original_utf8": "0efcf8ab5ad3d828b90d8ae57b004050b97d63fba9a2b52600d4d3f269df7605",
+        "sha256_alvo_utf8": "74427d972554956cd75c5fb76b71c03d9e76158c1152e22e428a5648842bb029",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/418/0/3",
+      "categoria": "story_text",
+      "banco": 418,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "801c9becab087646fcf77efcb818d9dfe27b3e185d66f8e93d56802e19daca4e",
+      "sha256_alvo_utf8": "c9bb7325a71478f8fa6a3ab5fef44462cb9e8e01f386e81b32304b99a0ad6b84",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df",
+      "conceito": "Corsola, treino no resort e dupla policial · 418/3",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "Usar uma Poção nele oferece cuidado imediato ao Pokémon, preservando o item e o pronome que retoma a criatura.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+          "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/418/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8440",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8440",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/418/0/3",
+        "sha256_original_utf8": "801c9becab087646fcf77efcb818d9dfe27b3e185d66f8e93d56802e19daca4e",
+        "sha256_alvo_utf8": "c9bb7325a71478f8fa6a3ab5fef44462cb9e8e01f386e81b32304b99a0ad6b84",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/418/0/4",
+      "categoria": "story_text",
+      "banco": 418,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f6e22c1a2a8118d9e5ebf31d1bc3d6da225a275a94c00638e0c75563de2a9f48",
+      "sha256_alvo_utf8": "46b1fa90a5aeb8ad616c23397ccc0e735ee88cccdfd4e051ad4c52d8df727f78",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df",
+      "conceito": "Corsola, treino no resort e dupla policial · 418/4",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "Levá-lo a um Centro Pokémon propõe atendimento externo como alternativa à Poção, mantendo o destino da ação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+          "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/418/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8441",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8441",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/418/0/4",
+        "sha256_original_utf8": "f6e22c1a2a8118d9e5ebf31d1bc3d6da225a275a94c00638e0c75563de2a9f48",
+        "sha256_alvo_utf8": "46b1fa90a5aeb8ad616c23397ccc0e735ee88cccdfd4e051ad4c52d8df727f78",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/418/0/5",
+      "categoria": "story_text",
+      "banco": 418,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "13a4777c3ee09d0cc41c63aab1905844a613f4e2de559ef9d5950e5f30d94679",
+      "sha256_alvo_utf8": "5a0933d6fe73821e9c371101541fed62912897b33584052aa400e7c49a5590ef",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df",
+      "conceito": "Corsola, treino no resort e dupla policial · 418/5",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "O pedido triplo de desculpas e a demora admitida precedem a surpresa Ué ao perceber a situação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+          "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/418/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8442",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8442",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/418/0/5",
+        "sha256_original_utf8": "13a4777c3ee09d0cc41c63aab1905844a613f4e2de559ef9d5950e5f30d94679",
+        "sha256_alvo_utf8": "5a0933d6fe73821e9c371101541fed62912897b33584052aa400e7c49a5590ef",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/418/0/6",
+      "categoria": "story_text",
+      "banco": 418,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7c71a62a367c34ad357dbf099479b6fcae3965e9eba8867b9548f3479d4ca33d",
+      "sha256_alvo_utf8": "d43b4e54df561132fb83b2af0c266345876998d8a1063782d710f2409893ea15",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df",
+      "conceito": "Corsola, treino no resort e dupla policial · 418/6",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A pessoa deixou os Pokémon brincando ao fazer compras e não viu Mareanie nas pedras; o desejo de pescá-lo mantém a reação furiosa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+          "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/418/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8443",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8443",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/418/0/6",
+        "sha256_original_utf8": "7c71a62a367c34ad357dbf099479b6fcae3965e9eba8867b9548f3479d4ca33d",
+        "sha256_alvo_utf8": "d43b4e54df561132fb83b2af0c266345876998d8a1063782d710f2409893ea15",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/418/0/7",
+      "categoria": "story_text",
+      "banco": 418,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "80288bba4dece6d6058ee428ab42e52625103d19a2a56142f36061e79f45d0ae",
+      "sha256_alvo_utf8": "90e22dc75213902a90a357a85ff43be47aa0d699e3ff40245b269d0444e672cd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df",
+      "conceito": "Corsola, treino no resort e dupla policial · 418/7",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A predação dos ramos de Corsola é contraposta à regeneração, que não reduz o medo; o relato preserva as três etapas explicativas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+          "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/418/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8444",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8444",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/418/0/7",
+        "sha256_original_utf8": "80288bba4dece6d6058ee428ab42e52625103d19a2a56142f36061e79f45d0ae",
+        "sha256_alvo_utf8": "90e22dc75213902a90a357a85ff43be47aa0d699e3ff40245b269d0444e672cd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/418/0/8",
+      "categoria": "story_text",
+      "banco": 418,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a54f11c79e3d16c29e53c8d8f5052ee793afa7f6f3233e5e3a4990e4ece9b9d6",
+      "sha256_alvo_utf8": "ff7299f79a28a058e0951fb8f0d055e80a4e297d2d3e79bd5798b44ed61952ef",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df",
+      "conceito": "Corsola, treino no resort e dupla policial · 418/8",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "O elogio ao coração adapta a bondade do Treinador, mas obrigada exige confirmar a identidade do falante antes de aprovar a concordância.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+          "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/418/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8445",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8445",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/418/0/8",
+        "sha256_original_utf8": "a54f11c79e3d16c29e53c8d8f5052ee793afa7f6f3233e5e3a4990e4ece9b9d6",
+        "sha256_alvo_utf8": "ff7299f79a28a058e0951fb8f0d055e80a4e297d2d3e79bd5798b44ed61952ef",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O elogio ao coração adapta a bondade do Treinador, mas obrigada exige confirmar a identidade do falante antes de aprovar a concordância.",
+        "Auditoria e validação visual."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/418/0/9",
+      "categoria": "story_text",
+      "banco": 418,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "eb8153ad086a430f52d945115942be6382e589eb5ad4373aab8e400fca5b3dac",
+      "sha256_alvo_utf8": "47ebfb7a93c3db142125d4f00a51c8883969bd78b5819dcddb661dc035e6f5de",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df",
+      "conceito": "Corsola, treino no resort e dupla policial · 418/9",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "O atendimento dos dois Corsola será no Centro Pokémon, mantendo o par como destinatário dos cuidados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0418_00.json",
+          "blob_sha": "74b30dba127afb1f6fe10bf6515418ef9e78d6df"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/418/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8446",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8446",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/418/0/9",
+        "sha256_original_utf8": "eb8153ad086a430f52d945115942be6382e589eb5ad4373aab8e400fca5b3dac",
+        "sha256_alvo_utf8": "47ebfb7a93c3db142125d4f00a51c8883969bd78b5819dcddb661dc035e6f5de",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/419/0/0",
+      "categoria": "story_text",
+      "banco": 419,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "47ea47e5bf2715974cf0596abcc92fb12cd70592e6b49007f7450a4facdb83e1",
+      "sha256_alvo_utf8": "55b95e18c9dee141a7bf430125670991bc7304d02253337f9cacc9aca57e9f5b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a",
+      "conceito": "Corsola, treino no resort e dupla policial · 419/0",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "O nome variável acompanha a surpresa com a presença na casa, preparando a dúvida sobre o local ser um resort.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+          "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/419/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8447",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8447",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/419/0/0",
+        "sha256_original_utf8": "47ea47e5bf2715974cf0596abcc92fb12cd70592e6b49007f7450a4facdb83e1",
+        "sha256_alvo_utf8": "55b95e18c9dee141a7bf430125670991bc7304d02253337f9cacc9aca57e9f5b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/419/0/1",
+      "categoria": "story_text",
+      "banco": 419,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "51ed01c1b67c24d3c6777fe9689901d3734fbb600a5a21e4680745aaa5b711df",
+      "sha256_alvo_utf8": "a31ad8b5bc44f82ac43cf49ec59b9ef7a051c250d5b6046b79d20ddf82b25182",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a",
+      "conceito": "Corsola, treino no resort e dupla policial · 419/1",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "Sua casa questiona a caracterização do local e mantém a repetição curta da informação recém-ouvida.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+          "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/419/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8448",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8448",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/419/0/1",
+        "sha256_original_utf8": "51ed01c1b67c24d3c6777fe9689901d3734fbb600a5a21e4680745aaa5b711df",
+        "sha256_alvo_utf8": "a31ad8b5bc44f82ac43cf49ec59b9ef7a051c250d5b6046b79d20ddf82b25182",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/419/0/2",
+      "categoria": "story_text",
+      "banco": 419,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c3faee695fee9c9bf7dbe1cb7f641fecbffe2f05a62cc94152f09532e3877238",
+      "sha256_alvo_utf8": "313bbd3a6efd53275bc19542cc55f6642c2a30ae21e88b2dc526e5cffc96ecd1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a",
+      "conceito": "Corsola, treino no resort e dupla policial · 419/2",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A pergunta alternativa identifica o resort e solicita confirmação, em vez de negar a propriedade da personagem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+          "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/419/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8449",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8449",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/419/0/2",
+        "sha256_original_utf8": "c3faee695fee9c9bf7dbe1cb7f641fecbffe2f05a62cc94152f09532e3877238",
+        "sha256_alvo_utf8": "313bbd3a6efd53275bc19542cc55f6642c2a30ae21e88b2dc526e5cffc96ecd1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/419/0/3",
+      "categoria": "story_text",
+      "banco": 419,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "67c04274de6fde2c0f00b67fc865a57ba1cc1531cbac0c97633e125c3bc4c903",
+      "sha256_alvo_utf8": "8ea3711977851151d9829897dece709ae473b1427d65517011fa0ebab933d639",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a",
+      "conceito": "Corsola, treino no resort e dupla policial · 419/3",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "O pai possuir o resort explica a referência à casa; o título da Liga evita flexão do jogador e introduz treino diário.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+          "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/419/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8450",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8450",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/419/0/3",
+        "sha256_original_utf8": "67c04274de6fde2c0f00b67fc865a57ba1cc1531cbac0c97633e125c3bc4c903",
+        "sha256_alvo_utf8": "8ea3711977851151d9829897dece709ae473b1427d65517011fa0ebab933d639",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/419/0/4",
+      "categoria": "story_text",
+      "banco": 419,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ebc110388e3748fade2d60fe999fcede9ee6638e52c53eb711bed9b84487d95f",
+      "sha256_alvo_utf8": "740a8588620a6ef7c5ca03648ef73a7952071166fe61c6d71c3b8382079ffc29",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a",
+      "conceito": "Corsola, treino no resort e dupla policial · 419/4",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "Claro afirma que o jogador treina diariamente, preservando a resposta confiante à pergunta anterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+          "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/419/0/3",
+        "story_text/26/0/2",
+        "story_text/148/0/3"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/26/0/2",
+        "story_text/148/0/3"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8451",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8451",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/419/0/4",
+        "sha256_original_utf8": "ebc110388e3748fade2d60fe999fcede9ee6638e52c53eb711bed9b84487d95f",
+        "sha256_alvo_utf8": "740a8588620a6ef7c5ca03648ef73a7952071166fe61c6d71c3b8382079ffc29",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/419/0/5",
+      "categoria": "story_text",
+      "banco": 419,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9c71beb8198a17579c52c568b047bb696b869adfa773f3d369ebb0a788954749",
+      "sha256_alvo_utf8": "8080960020ff4762e22622b048848307108ea60d6b5643efc1d67c42d7a06a34",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a",
+      "conceito": "Corsola, treino no resort e dupla policial · 419/5",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "Humm... o quê mantém a hesitação e falta de compreensão da opção alternativa à confirmação enfática.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+          "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/419/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8452",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8452",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/419/0/5",
+        "sha256_original_utf8": "9c71beb8198a17579c52c568b047bb696b869adfa773f3d369ebb0a788954749",
+        "sha256_alvo_utf8": "8080960020ff4762e22622b048848307108ea60d6b5643efc1d67c42d7a06a34",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/419/0/6",
+      "categoria": "story_text",
+      "banco": 419,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3b689f9982db2b8873afe5d87cf3aebfb719eb0e7d720b91f6c7510a101e55bd",
+      "sha256_alvo_utf8": "e6be8be81efc565d48b015b999ce252871cf82c1d32e255cd232bd798d75043a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a",
+      "conceito": "Corsola, treino no resort e dupla policial · 419/6",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A vitória na Liga justifica esperar disciplina e é comparada à prática diária de golfe da personagem, sem flexionar o jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+          "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/419/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8453",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8453",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/419/0/6",
+        "sha256_original_utf8": "3b689f9982db2b8873afe5d87cf3aebfb719eb0e7d720b91f6c7510a101e55bd",
+        "sha256_alvo_utf8": "e6be8be81efc565d48b015b999ce252871cf82c1d32e255cd232bd798d75043a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/419/0/7",
+      "categoria": "story_text",
+      "banco": 419,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b7384c9e3d4fabb8b33d0c7db74cda644a5cd48dee716dff167d574ceeca6e79",
+      "sha256_alvo_utf8": "12cc537f06875a1035393e7ec5a649aa84bfb186d8d935307a95460333cac791",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a",
+      "conceito": "Corsola, treino no resort e dupla policial · 419/7",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A variante de repreensão retoma o título e a prática diária de golfe, preservando a pergunta retórica sobre disciplina.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+          "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/419/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8454",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8454",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/419/0/7",
+        "sha256_original_utf8": "b7384c9e3d4fabb8b33d0c7db74cda644a5cd48dee716dff167d574ceeca6e79",
+        "sha256_alvo_utf8": "12cc537f06875a1035393e7ec5a649aa84bfb186d8d935307a95460333cac791",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/419/0/8",
+      "categoria": "story_text",
+      "banco": 419,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "249959cfe3a38be117a58a185b3cc085fd6f53028a04db4562600b810a8d9f20",
+      "sha256_alvo_utf8": "99e63125c7bf339569e8ad2758c637e568caf2ec243b8be555449723bc47590b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a",
+      "conceito": "Corsola, treino no resort e dupla policial · 419/8",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "O treino diário mesmo breve é associado a objetivos mais altos e à oferta de item, mantendo a metáfora de mirar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+          "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/419/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8455",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8455",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/419/0/8",
+        "sha256_original_utf8": "249959cfe3a38be117a58a185b3cc085fd6f53028a04db4562600b810a8d9f20",
+        "sha256_alvo_utf8": "99e63125c7bf339569e8ad2758c637e568caf2ec243b8be555449723bc47590b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/419/0/9",
+      "categoria": "story_text",
+      "banco": 419,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1c4892744151cc041c2b9de5f63dba14819b24ab6db0ff50bfc6ce821f86852e",
+      "sha256_alvo_utf8": "7073b3e083324ddfb104e99bdb7cb0ab7b60979346c7eab1f6f1a5cb31a09dbc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a",
+      "conceito": "Corsola, treino no resort e dupla policial · 419/9",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "Espaço Ardiloso faz lentos agirem primeiro como desafio voluntário à rapidez dos Voadores; a descrição preserva a simplificação do diálogo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+          "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/419/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8456",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8456",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/419/0/9",
+        "sha256_original_utf8": "1c4892744151cc041c2b9de5f63dba14819b24ab6db0ff50bfc6ce821f86852e",
+        "sha256_alvo_utf8": "7073b3e083324ddfb104e99bdb7cb0ab7b60979346c7eab1f6f1a5cb31a09dbc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/419/0/10",
+      "categoria": "story_text",
+      "banco": 419,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "593126b601665d64867d4313bb6f8c3744c43c922f8bab63194e61c37d8ce65b",
+      "sha256_alvo_utf8": "0c0e8b13822065789d9f55d5e3773876e560e194d06f98cba73bcf6a4be84872",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a",
+      "conceito": "Corsola, treino no resort e dupla policial · 419/10",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A saída é motivada por voltar à rotina, com dez horas ainda restantes no dia, preservando o exagero de dedicação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0419_00.json",
+          "blob_sha": "b51843ddd3bb74c2e082957edd89abc04e3b966a"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/419/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8457",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8457",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/419/0/10",
+        "sha256_original_utf8": "593126b601665d64867d4313bb6f8c3744c43c922f8bab63194e61c37d8ce65b",
+        "sha256_alvo_utf8": "0c0e8b13822065789d9f55d5e3773876e560e194d06f98cba73bcf6a4be84872",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/0",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c15de8f298b3f4906f0d3441d3136bfeb3c0fc94df643e1ee920127ae8745f52",
+      "sha256_alvo_utf8": "c15de8f298b3f4906f0d3441d3136bfeb3c0fc94df643e1ee920127ae8745f52",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/0",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "Bull! Baw! conserva as duas unidades exclamativas da vocalização que antecede o pedido do policial.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/1",
+        "story_text/421/0/2"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/421/0/2"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8528",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8528",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/0",
+        "sha256_original_utf8": "c15de8f298b3f4906f0d3441d3136bfeb3c0fc94df643e1ee920127ae8745f52",
+        "sha256_alvo_utf8": "c15de8f298b3f4906f0d3441d3136bfeb3c0fc94df643e1ee920127ae8745f52",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/1",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4a4722c3303402ab2ba7133f628c42ebe6091f42fa1b0256c14821fad1fd5bf0",
+      "sha256_alvo_utf8": "938142cb4d5e9fad920959cd87385caf7007f9e1f2260c48627c9ae0d98e054e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/1",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "O intervalo justifica adiar atendimento não urgente, mantendo a condição de urgência como exceção.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8529",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8529",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/1",
+        "sha256_original_utf8": "4a4722c3303402ab2ba7133f628c42ebe6091f42fa1b0256c14821fad1fd5bf0",
+        "sha256_alvo_utf8": "938142cb4d5e9fad920959cd87385caf7007f9e1f2260c48627c9ae0d98e054e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/2",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c15de8f298b3f4906f0d3441d3136bfeb3c0fc94df643e1ee920127ae8745f52",
+      "sha256_alvo_utf8": "c15de8f298b3f4906f0d3441d3136bfeb3c0fc94df643e1ee920127ae8745f52",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/2",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A repetição de Bull! Baw! chama novamente a atenção e mantém a mesma pontuação do primeiro chamado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/1",
+        "story_text/421/0/0"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/421/0/0"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8530",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8530",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/2",
+        "sha256_original_utf8": "c15de8f298b3f4906f0d3441d3136bfeb3c0fc94df643e1ee920127ae8745f52",
+        "sha256_alvo_utf8": "c15de8f298b3f4906f0d3441d3136bfeb3c0fc94df643e1ee920127ae8745f52",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/3",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7780f16a2dc86c4fa21677dd811f376aeab432d70b286bddd4d4dcbaea6debf4",
+      "sha256_alvo_utf8": "a8d7e61d91ca245358a15ae63e2a3f59a1e7972ac643626d34f4d9c3f3333658",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/3",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "O parceiro é interrogado sobre farejar um caso, preservando a associação cômica entre faro e investigação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8531",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8531",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/3",
+        "sha256_original_utf8": "7780f16a2dc86c4fa21677dd811f376aeab432d70b286bddd4d4dcbaea6debf4",
+        "sha256_alvo_utf8": "a8d7e61d91ca245358a15ae63e2a3f59a1e7972ac643626d34f4d9c3f3333658",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/4",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fd134691243b03d4731cbada24d748f9628d3b2316464ad1e1c0e9edbbc926eb",
+      "sha256_alvo_utf8": "cff48ec189bcda069a9ea2fbb8513dcbc4b426d4d13b7f97833b36ef034f8245",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/4",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "Roubo e sequestro são hipóteses para o problema; a dupla da Delegacia de Konikoni se apresenta como capaz de resolvê-lo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8532",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8532",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/4",
+        "sha256_original_utf8": "fd134691243b03d4731cbada24d748f9628d3b2316464ad1e1c0e9edbbc926eb",
+        "sha256_alvo_utf8": "cff48ec189bcda069a9ea2fbb8513dcbc4b426d4d13b7f97833b36ef034f8245",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/5",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2dc653877c07362dede6eabaed98cd3ea411a24c137b860a2c334474d3641742",
+      "sha256_alvo_utf8": "2dc653877c07362dede6eabaed98cd3ea411a24c137b860a2c334474d3641742",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/5",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "Bull interrogativo conserva a mudança de entonação do parceiro, distinguindo a reação dos chamados exclamativos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8533",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8533",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/5",
+        "sha256_original_utf8": "2dc653877c07362dede6eabaed98cd3ea411a24c137b860a2c334474d3641742",
+        "sha256_alvo_utf8": "2dc653877c07362dede6eabaed98cd3ea411a24c137b860a2c334474d3641742",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/6",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "737918f1ec14ad7412872ed1947aabbb145e5fb4c9eca2acaea34aa8ceb26484",
+      "sha256_alvo_utf8": "5fd4a68d4888615c0149d6de6382e689f1fc344c94adef669a320034f0ce96f8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/6",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A aparência assustadora contrasta com a ternura e a capacidade de fazer crianças perdidas sorrirem, mantendo o elogio ao parceiro.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8534",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8534",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/6",
+        "sha256_original_utf8": "737918f1ec14ad7412872ed1947aabbb145e5fb4c9eca2acaea34aa8ceb26484",
+        "sha256_alvo_utf8": "5fd4a68d4888615c0149d6de6382e689f1fc344c94adef669a320034f0ce96f8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/7",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ec0277e83d1fb719a8e9ef83eb4632498bee9a5169b9aa6d001c04d4a6a01756",
+      "sha256_alvo_utf8": "11426e4a9e98378250006a1fb627350bd5acf66e645f538c9844fe65bdd1dc37",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/7",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A autoproclamação de número um prepara a pergunta sobre o motivo da classificação, preservando a montagem da piada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8535",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8535",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/7",
+        "sha256_original_utf8": "ec0277e83d1fb719a8e9ef83eb4632498bee9a5169b9aa6d001c04d4a6a01756",
+        "sha256_alvo_utf8": "11426e4a9e98378250006a1fb627350bd5acf66e645f538c9844fe65bdd1dc37",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/8",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "44df84dd4763ab44e90e6c018fd8b598ef90c87c3486cab2218deaa832e56098",
+      "sha256_alvo_utf8": "db6101c488bcf6c20b9d24b4f0ac87ea9baa5cba17fe58820062e4f97ceee25c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/8",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "Ser a única dupla explica o posto de melhor e mantém a gargalhada como conclusão da piada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8536",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8536",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/8",
+        "sha256_original_utf8": "44df84dd4763ab44e90e6c018fd8b598ef90c87c3486cab2218deaa832e56098",
+        "sha256_alvo_utf8": "db6101c488bcf6c20b9d24b4f0ac87ea9baa5cba17fe58820062e4f97ceee25c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/9",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "137062aa841680be6c05bad78a86b84da043e4bc426e5860a5fe099032b41345",
+      "sha256_alvo_utf8": "3450c9e06c7cdc687c8adedf7b3815bd7b9ed9e0608b4af8879c4a9799ffad1d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/9",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A evidência visual da classificação é tratada como óbvia e seguida da mesma gargalhada, preservando a variante de reação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8537",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8537",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/9",
+        "sha256_original_utf8": "137062aa841680be6c05bad78a86b84da043e4bc426e5860a5fe099032b41345",
+        "sha256_alvo_utf8": "3450c9e06c7cdc687c8adedf7b3815bd7b9ed9e0608b4af8879c4a9799ffad1d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/10",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3d69cecdb34b6b4d50017398e8fd07bbc97d9ff41bf6d92f97d849d4b79cc4e6",
+      "sha256_alvo_utf8": "ac0accd531d713c4399d34a7aa5c790bc41077d2d245ea95bd468157bd9ffc24",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/10",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "O presente serve de lembrança da dupla número um de Konikoni, mantendo o propósito afetivo do objeto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8538",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8538",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/10",
+        "sha256_original_utf8": "3d69cecdb34b6b4d50017398e8fd07bbc97d9ff41bf6d92f97d849d4b79cc4e6",
+        "sha256_alvo_utf8": "ac0accd531d713c4399d34a7aa5c790bc41077d2d245ea95bd468157bd9ffc24",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/421/0/11",
+      "categoria": "story_text",
+      "banco": 421,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b6bbc708caa974335b15203272f46faaf72454ec0ab94810f9c7e60c06888200",
+      "sha256_alvo_utf8": "43699bc72b8e6630bc6ce8b62637298f0699b742436b691b03cfd7f143554833",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334",
+      "conceito": "Corsola, treino no resort e dupla policial · 421/11",
+      "contexto": "Socorro a Corsola feridos, conversa com a golfista sobre treino e atendimento policial com parceiro Pokémon. Opções de resposta são variantes.",
+      "justificativa": "A falta de trabalho é vista positivamente pelo policial, mantendo a satisfação com a ausência de problemas na cidade.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0421_00.json",
+          "blob_sha": "de05614dd6f78efeedce4706c59d71b6f998f334"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/421/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8539",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8539",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/421/0/11",
+        "sha256_original_utf8": "b6bbc708caa974335b15203272f46faaf72454ec0ab94810f9c7e60c06888200",
+        "sha256_alvo_utf8": "43699bc72b8e6630bc6ce8b62637298f0699b742436b691b03cfd7f143554833",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R12",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

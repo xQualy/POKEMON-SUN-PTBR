@@ -1,0 +1,3749 @@
+{
+  "schema": 1,
+  "tarefa_id": "R077-R11",
+  "agente": "/root/auditoria_r",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/407/0/0",
+      "categoria": "story_text",
+      "banco": 407,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9f7229ea6367ba81d4b19b3a78fe56e0adb7ee940d149aaecbfc3fec40d9bf76",
+      "sha256_alvo_utf8": "f35efe07a49abc5cd28e6fefe3407efefd100a884e78f27a83556b6b12a7da31",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 407/0",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "As Creches de outras regiões são apresentadas por relato indireto, mantendo ouvi dizer e parece antes de explicar criação dos Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+          "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/407/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8206",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8206",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/407/0/0",
+        "sha256_original_utf8": "9f7229ea6367ba81d4b19b3a78fe56e0adb7ee940d149aaecbfc3fec40d9bf76",
+        "sha256_alvo_utf8": "f35efe07a49abc5cd28e6fefe3407efefd100a884e78f27a83556b6b12a7da31",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/407/0/1",
+      "categoria": "story_text",
+      "banco": 407,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a4ef407cc0250f8c685967fcc72c9986defe15116c806323b2608048746fff77",
+      "sha256_alvo_utf8": "868efa380d57997939dd117c38ec4d8d1e41078fcdaa40b64437d115afe1de83",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 407/1",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "O Berçário de Alola é distinguido por apenas cuidar sem fortalecer nem ensinar golpes; a economia conserva a comparação de custo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+          "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/407/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8207",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8207",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/407/0/1",
+        "sha256_original_utf8": "a4ef407cc0250f8c685967fcc72c9986defe15116c806323b2608048746fff77",
+        "sha256_alvo_utf8": "868efa380d57997939dd117c38ec4d8d1e41078fcdaa40b64437d115afe1de83",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/407/0/2",
+      "categoria": "story_text",
+      "banco": 407,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b4cca22cae64188a0874f19c9e239521aa82740855b36853e89c3e6a8051e0db",
+      "sha256_alvo_utf8": "8107ed0bf87db86b95423f63dbcd4f56e04eb3256b3e29f9f81e442383d6e6e4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 407/2",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Dois Pokémon juntos podem resultar em Ovo, sem garantia; a explicação leva à oferta de um Ovo encontrado recentemente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+          "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/407/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8208",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8208",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/407/0/2",
+        "sha256_original_utf8": "b4cca22cae64188a0874f19c9e239521aa82740855b36853e89c3e6a8051e0db",
+        "sha256_alvo_utf8": "8107ed0bf87db86b95423f63dbcd4f56e04eb3256b3e29f9f81e442383d6e6e4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/407/0/3",
+      "categoria": "story_text",
+      "banco": 407,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cfd151116055521f74038834b024110b141ccf6942ea8c79a35c857a042cb10a",
+      "sha256_alvo_utf8": "de4d4624af4ce0cd5426f84ca1d597e7ee8fc56f9a1077c0b5237c47ddf41baa",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 407/3",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A advertência para não quebrar o Ovo mantém o humor sobre eclosão, mas obrigada exige confirmar identidade de quem oferece o presente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+          "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/407/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8209",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8209",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/407/0/3",
+        "sha256_original_utf8": "cfd151116055521f74038834b024110b141ccf6942ea8c79a35c857a042cb10a",
+        "sha256_alvo_utf8": "de4d4624af4ce0cd5426f84ca1d597e7ee8fc56f9a1077c0b5237c47ddf41baa",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A advertência para não quebrar o Ovo mantém o humor sobre eclosão, mas obrigada exige confirmar identidade de quem oferece o presente.",
+        "Auditoria e teste visual."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/407/0/4",
+      "categoria": "story_text",
+      "banco": 407,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b66049f9ae1dfc7c3701ffdcf627d9cc6e36c063bb9903ef13628eac9c653761",
+      "sha256_alvo_utf8": "e39872332bfb98f749929510a24253a77fb1f5cb1320e3cc6572446aa8fb5f95",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 407/4",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A recusa não encerra a oferta: o Ovo será guardado e poderá ser recebido se o jogador mudar de ideia.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+          "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/407/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8210",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8210",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/407/0/4",
+        "sha256_original_utf8": "b66049f9ae1dfc7c3701ffdcf627d9cc6e36c063bb9903ef13628eac9c653761",
+        "sha256_alvo_utf8": "e39872332bfb98f749929510a24253a77fb1f5cb1320e3cc6572446aa8fb5f95",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/407/0/5",
+      "categoria": "story_text",
+      "banco": 407,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "977e20ddf8935eca3441d14eb25491936f51a4bb12a8ea5dff54f03c0bfa20f0",
+      "sha256_alvo_utf8": "375b840465b96d3cd1a3e8bb57127b848ea262cf0866bb9e432ea99ac72204de",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 407/5",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A oferta repetida identifica um Ovo encontrado no Berçário recentemente, sem afirmar espécie ou número de passos para eclosão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+          "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/407/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8211",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8211",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/407/0/5",
+        "sha256_original_utf8": "977e20ddf8935eca3441d14eb25491936f51a4bb12a8ea5dff54f03c0bfa20f0",
+        "sha256_alvo_utf8": "375b840465b96d3cd1a3e8bb57127b848ea262cf0866bb9e432ea99ac72204de",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/407/0/6",
+      "categoria": "story_text",
+      "banco": 407,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a7f73cf2bb6ad6da5871b9d3d1888714c331acff245759297e5255da5a4e1068",
+      "sha256_alvo_utf8": "24175d87b03deb2bb59ecba96fd378b1aa3f5cdcc2f3ebe1a73e36ed6778b157",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 407/6",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Logo acrescenta expectativa de rapidez à eclosão que o original não quantifica; a felicidade junto da equipe permanece uma suposição.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+          "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/407/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8212",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8212",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/407/0/6",
+        "sha256_original_utf8": "a7f73cf2bb6ad6da5871b9d3d1888714c331acff245759297e5255da5a4e1068",
+        "sha256_alvo_utf8": "24175d87b03deb2bb59ecba96fd378b1aa3f5cdcc2f3ebe1a73e36ed6778b157",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Logo acrescenta expectativa de rapidez à eclosão que o original não quantifica; a felicidade junto da equipe permanece uma suposição.",
+        "Auditoria e teste visual."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/407/0/7",
+      "categoria": "story_text",
+      "banco": 407,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9d862a75378fce5073325df3db56d01392675ab7cba749bf8cb8750115597d50",
+      "sha256_alvo_utf8": "8831c04124e22b13079a04a1ca06604a34dc5ce11bc08dedadaff58b955b9b66",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 407/7",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A impossibilidade de receber Ovo provoca espanto pela quantidade de Pokémon; o NPC mantém a oferta para depois.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0407_00.json",
+          "blob_sha": "d07a883d158902d054d6d3e1e922a707a6cb550e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/407/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8213",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8213",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/407/0/7",
+        "sha256_original_utf8": "9d862a75378fce5073325df3db56d01392675ab7cba749bf8cb8750115597d50",
+        "sha256_alvo_utf8": "8831c04124e22b13079a04a1ca06604a34dc5ce11bc08dedadaff58b955b9b66",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/0",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4e1aeeb24f8281d79ef172be442658e12fae520aaca89c1db9b53f9f90da5d9f",
+      "sha256_alvo_utf8": "f3b382715a8acc730278548ee1976e68be79ca47c1eb02a3c6deddd402b1ccdf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/0",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Os bíceps são elogiados pela força e tamanho exagerado, mantendo a hipérbole de quase explodir.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8214",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8214",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/0",
+        "sha256_original_utf8": "4e1aeeb24f8281d79ef172be442658e12fae520aaca89c1db9b53f9f90da5d9f",
+        "sha256_alvo_utf8": "f3b382715a8acc730278548ee1976e68be79ca47c1eb02a3c6deddd402b1ccdf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/1",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "13451725fdb05f99c918aba6ae25ca4e86d0bb85cdcb446a196919dae620e71b",
+      "sha256_alvo_utf8": "162cbf662a8167f198c0680387bd3d5cb62f9c33d0d42187bc671af195b5ab27",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/1",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A pergunta relaciona os músculos à distância de uma tacada de golfe, preservando a admiração exagerada dos contratantes.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8215",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8215",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/1",
+        "sha256_original_utf8": "13451725fdb05f99c918aba6ae25ca4e86d0bb85cdcb446a196919dae620e71b",
+        "sha256_alvo_utf8": "162cbf662a8167f198c0680387bd3d5cb62f9c33d0d42187bc671af195b5ab27",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/2",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "45af370edcf40b4ff6262f5ed78cc93e39e61eb036c89a7fe4aaa4d3a45a467a",
+      "sha256_alvo_utf8": "45af370edcf40b4ff6262f5ed78cc93e39e61eb036c89a7fe4aaa4d3a45a467a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/2",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Mah com reticências mantém o chamado desconfortável antes da sugestão de intervir, sem atribuir palavras ao suposto Machamp.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8216",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8216",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/2",
+        "sha256_original_utf8": "45af370edcf40b4ff6262f5ed78cc93e39e61eb036c89a7fe4aaa4d3a45a467a",
+        "sha256_alvo_utf8": "45af370edcf40b4ff6262f5ed78cc93e39e61eb036c89a7fe4aaa4d3a45a467a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/3",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5de48b14d2e3386d41ad55a3dea7f830c3d9faf35d1920d08a458ee5f90aff9b",
+      "sha256_alvo_utf8": "42a18c1f90cfdb0e8d6ad72bd4f5b32ec97fa37bf467850f55c035108f4f5094",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/3",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A aparência de desconforto leva à escolha de interromper os dois, com batalha apresentada como provável consequência.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8217",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8217",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/3",
+        "sha256_original_utf8": "5de48b14d2e3386d41ad55a3dea7f830c3d9faf35d1920d08a458ee5f90aff9b",
+        "sha256_alvo_utf8": "42a18c1f90cfdb0e8d6ad72bd4f5b32ec97fa37bf467850f55c035108f4f5094",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/4",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e2840a71c48982470654b87c09bac45bbdca88274e723a942623677b821c2826",
+      "sha256_alvo_utf8": "a5bf96e6467ccd96a76912e74ab6954f45a020a0a8f0edb2e0bab7e7a8f8f38d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/4",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Interromper aceita a intervenção sugerida pela narração, mantendo o verbo de ação sem motivo adicional.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8218",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8218",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/4",
+        "sha256_original_utf8": "e2840a71c48982470654b87c09bac45bbdca88274e723a942623677b821c2826",
+        "sha256_alvo_utf8": "a5bf96e6467ccd96a76912e74ab6954f45a020a0a8f0edb2e0bab7e7a8f8f38d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/5",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1fd13db12f81c0cd34d9bb5ff42613ee8732c7ca684945738cb7bfd35c6deb72",
+      "sha256_alvo_utf8": "da4212ab9d2f8d65ba552d4a9f4ae0c9900199850859db3856f66d9c57aa7fce",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/5",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Deixar pra lá recusa intervir e conserva a informalidade da opção, sem ordenar a saída do local.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8219",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8219",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/5",
+        "sha256_original_utf8": "1fd13db12f81c0cd34d9bb5ff42613ee8732c7ca684945738cb7bfd35c6deb72",
+        "sha256_alvo_utf8": "da4212ab9d2f8d65ba552d4a9f4ae0c9900199850859db3856f66d9c57aa7fce",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/6",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8cbeed64127f2ddb218a9e62ad8f760e4fcce07395baa29f511cc839e7df68da",
+      "sha256_alvo_utf8": "969c627318ef91ac4e9327553c14e9df59ab49f4674fb95fdc6cc87ba092367e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/6",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "O serviço de caddie explica a presença do grandão e parar de encher adapta a exigência de não interferir, preservando a hostilidade.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8220",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8220",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/6",
+        "sha256_original_utf8": "8cbeed64127f2ddb218a9e62ad8f760e4fcce07395baa29f511cc839e7df68da",
+        "sha256_alvo_utf8": "969c627318ef91ac4e9327553c14e9df59ab49f4674fb95fdc6cc87ba092367e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/7",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ef61af074feebf00c21201f00114ad29d0f5134d9c096a4a03aa9a3667b612a1",
+      "sha256_alvo_utf8": "1bf9fb348b680f5736b657ffcdc7cc160e1c652157d8bd7cfe4a3e669405f2ee",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/7",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A ordem cai fora reforça a rejeição à intervenção, com pergunta final que mantém a provocação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8221",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8221",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/7",
+        "sha256_original_utf8": "ef61af074feebf00c21201f00114ad29d0f5134d9c096a4a03aa9a3667b612a1",
+        "sha256_alvo_utf8": "1bf9fb348b680f5736b657ffcdc7cc160e1c652157d8bd7cfe4a3e669405f2ee",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/8",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c9455c09f6fc23daece0a32ef64540eee719d959ea2ac61fee4a24015b67eccd",
+      "sha256_alvo_utf8": "8fc00306364cfb2c0d50273b0d345f9d0574918010e195352d3623a1e596e2cf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/8",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A recusa de batalha depende de haver só um Pokémon apto, mantendo a distinção entre equipe total e membros em condições de lutar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8222",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8222",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/8",
+        "sha256_original_utf8": "c9455c09f6fc23daece0a32ef64540eee719d959ea2ac61fee4a24015b67eccd",
+        "sha256_alvo_utf8": "8fc00306364cfb2c0d50273b0d345f9d0574918010e195352d3623a1e596e2cf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/9",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "82ebb4851c578384bed7f852160a7c4e6e41c4607dae5e416a6ae234a85676e9",
+      "sha256_alvo_utf8": "9d42febbc2e70e560abd86a1ff0c0441bc891978f392ffa0b0dba9b50ae8738f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/9",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A pergunta sobre o problema do jogador termina em reticências, preservando a reação irritada ao confronto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8223",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8223",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/9",
+        "sha256_original_utf8": "82ebb4851c578384bed7f852160a7c4e6e41c4607dae5e416a6ae234a85676e9",
+        "sha256_alvo_utf8": "9d42febbc2e70e560abd86a1ff0c0441bc891978f392ffa0b0dba9b50ae8738f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/10",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bcf662eee0d9201c913a8e4f2a527996d72f51949257fa8779ba9b64e0ea98ec",
+      "sha256_alvo_utf8": "4d18ac4700706d25709fb14870ac11e0c3cf52072bccecf7d1bcb16a563d4c8f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/10",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "O clima arruinado motiva a partida dos contratantes; a concordância inicial mantém a resposta ao comentário anterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8224",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8224",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/10",
+        "sha256_original_utf8": "bcf662eee0d9201c913a8e4f2a527996d72f51949257fa8779ba9b64e0ea98ec",
+        "sha256_alvo_utf8": "4d18ac4700706d25709fb14870ac11e0c3cf52072bccecf7d1bcb16a563d4c8f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/11",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "74ba2b2d7309f5cbc6c5ba2cd592a92a11fc36145bf716830552c56ee88f4a41",
+      "sha256_alvo_utf8": "3a3584e795788fa28d950de0fd7f30b8b9ce586281e408dba89697c189837fea",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/11",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A revelação de que Machamp é fantasia conserva a indignação e a condição humana, mas herói dirigido ao jogador requer verificar o ramo feminino.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8225",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8225",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/11",
+        "sha256_original_utf8": "74ba2b2d7309f5cbc6c5ba2cd592a92a11fc36145bf716830552c56ee88f4a41",
+        "sha256_alvo_utf8": "3a3584e795788fa28d950de0fd7f30b8b9ce586281e408dba89697c189837fea",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A revelação de que Machamp é fantasia conserva a indignação e a condição humana, mas herói dirigido ao jogador requer verificar o ramo feminino.",
+        "Auditoria e teste visual."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/12",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5860057a965d03ee1e46c0212ba04aa84c91e1c883f09799d06c0e60e02bcbb7",
+      "sha256_alvo_utf8": "5ec309853e227ce19ef1b5ab4c9dc26b57759b7f40a9b6d2b11665e37f7a6188",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/12",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Os ramos cara e moça preservam o tratamento variável; o disfarce perdido e a intenção de ganhar dinheiro explicam a mistura de irritação e gratidão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8226",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8226",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/12",
+        "sha256_original_utf8": "5860057a965d03ee1e46c0212ba04aa84c91e1c883f09799d06c0e60e02bcbb7",
+        "sha256_alvo_utf8": "5ec309853e227ce19ef1b5ab4c9dc26b57759b7f40a9b6d2b11665e37f7a6188",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 17,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              4,
+              4
+            ],
+            "alternatives": [
+              "dude",
+              "lady"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 7,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              4,
+              4
+            ],
+            "alternatives": [
+              "cara",
+              "moça"
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 10,
+        "quebras_alvo": 10,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/13",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f3f5e19cc349357fb592d7076f2c09277285c6e51390f8af7959894a6c9e7f28",
+      "sha256_alvo_utf8": "f901cea0d8aa1dd117e3f8236c6b08964644dc1b985ee9106bacbabad8c2e700",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/13",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A expulsão final é seguida da proibição de conversar novamente, mantendo o tom ressentido e as duas pausas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8227",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8227",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/13",
+        "sha256_original_utf8": "f3f5e19cc349357fb592d7076f2c09277285c6e51390f8af7959894a6c9e7f28",
+        "sha256_alvo_utf8": "f901cea0d8aa1dd117e3f8236c6b08964644dc1b985ee9106bacbabad8c2e700",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/408/0/14",
+      "categoria": "story_text",
+      "banco": 408,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5025aafb0c47e6e97f6c8dae5f8a2b88f782a30ad8e0d7a3ac3b0e15e1783583",
+      "sha256_alvo_utf8": "93394eb1147f29eb9fd731178ca91a7947c28876a19065a0d9d4a081dd19cbb6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 408/14",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Mah retoma a atuação de Machamp e o parêntese revela a cobrança humana para não conversar, preservando o contraste cômico.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0408_00.json",
+          "blob_sha": "e0bc0ba1ffb197b817ae3c72e51c3f6bfa1962c5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/408/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8228",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8228",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/408/0/14",
+        "sha256_original_utf8": "5025aafb0c47e6e97f6c8dae5f8a2b88f782a30ad8e0d7a3ac3b0e15e1783583",
+        "sha256_alvo_utf8": "93394eb1147f29eb9fd731178ca91a7947c28876a19065a0d9d4a081dd19cbb6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/0",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "75eff255f72ebdc85ef47474f300c22aaf1f40bd54d42dd24d97b1d88758c452",
+      "sha256_alvo_utf8": "36d9803814363fbc09d5dc202fdf8a53f8ef5b4d6aab07e12cf5227231db3dd8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/0",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A saudação reconhece a loja mas adia o acolhimento comercial, preparando a explicação da falta de mercadorias.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8229",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8229",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/0",
+        "sha256_original_utf8": "75eff255f72ebdc85ef47474f300c22aaf1f40bd54d42dd24d97b1d88758c452",
+        "sha256_alvo_utf8": "36d9803814363fbc09d5dc202fdf8a53f8ef5b4d6aab07e12cf5227231db3dd8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/1",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1bc2a4ff77e8aba1932eeb5685cf892888137cd8f0eedcf83ea88523914914d5",
+      "sha256_alvo_utf8": "1bc2a4ff77e8aba1932eeb5685cf892888137cd8f0eedcf83ea88523914914d5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/1",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "O chamado Peli peli exclamativo introduz o parceiro Pelipper antes de sua apresentação nominal.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8230",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8230",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/1",
+        "sha256_original_utf8": "1bc2a4ff77e8aba1932eeb5685cf892888137cd8f0eedcf83ea88523914914d5",
+        "sha256_alvo_utf8": "1bc2a4ff77e8aba1932eeb5685cf892888137cd8f0eedcf83ea88523914914d5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/2",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cb2f640571c678d522b0138863e39f0e30e04f30c0e6c3893e44d02651445b61",
+      "sha256_alvo_utf8": "f8ebc325734736550c90fe540db71ec4cd1cdc73da354f450edcbf89df8466a0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/2",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Pelly é identificado como Pelipper ajudante de entregas; bico e bolsa da garganta permanecem os recursos físicos usados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8231",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8231",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/2",
+        "sha256_original_utf8": "cb2f640571c678d522b0138863e39f0e30e04f30c0e6c3893e44d02651445b61",
+        "sha256_alvo_utf8": "f8ebc325734736550c90fe540db71ec4cd1cdc73da354f450edcbf89df8466a0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/3",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "23fa1db983767c7b343a7b5f9ba4b0c13861e26186539ac4ec53efe5825f0d26",
+      "sha256_alvo_utf8": "23fa1db983767c7b343a7b5f9ba4b0c13861e26186539ac4ec53efe5825f0d26",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/3",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "O segundo chamado Peli peli termina com ponto, conservando a menor intensidade em relação à apresentação anterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8232",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8232",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/3",
+        "sha256_original_utf8": "23fa1db983767c7b343a7b5f9ba4b0c13861e26186539ac4ec53efe5825f0d26",
+        "sha256_alvo_utf8": "23fa1db983767c7b343a7b5f9ba4b0c13861e26186539ac4ec53efe5825f0d26",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/4",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "666fb3e39561ac53014d1f35a0d7b7c77d6387cd0f4329005d3d1696ddba1282",
+      "sha256_alvo_utf8": "6ce3670a1452adba514c4ab3c0a9fe66d2dfd241e4f31d6d5eb7b09082944be2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/4",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A permanência prolongada em Poni explica o estoque esgotado depois da descrição das vendas pelas ilhas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8233",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8233",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/4",
+        "sha256_original_utf8": "666fb3e39561ac53014d1f35a0d7b7c77d6387cd0f4329005d3d1696ddba1282",
+        "sha256_alvo_utf8": "6ce3670a1452adba514c4ab3c0a9fe66d2dfd241e4f31d6d5eb7b09082944be2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/5",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "503b204f5dfb4f9398dd15f5453f6d5f407727ef8b497decc038bda9980cdf38",
+      "sha256_alvo_utf8": "b4dcd0704a31d36193946906b0194a1c4c206f7c71524309f1900d0e24cb1374",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/5",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A maré ruim adapta a crise comercial e o tédio de Pelly prepara o silêncio que contraria a expectativa do vendedor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8234",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8234",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/5",
+        "sha256_original_utf8": "503b204f5dfb4f9398dd15f5453f6d5f407727ef8b497decc038bda9980cdf38",
+        "sha256_alvo_utf8": "b4dcd0704a31d36193946906b0194a1c4c206f7c71524309f1900d0e24cb1374",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/6",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+      "sha256_alvo_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/6",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Os três grupos de reticências representam a falta de resposta de Pelly, contrariando o relato de que ele grita de tédio.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/5",
+        "story_text/330/0/3",
+        "story_text/409/0/8",
+        "story_text/409/0/13",
+        "story_text/761/0/279"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/330/0/3",
+        "story_text/409/0/8",
+        "story_text/409/0/13",
+        "story_text/761/0/279"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/1993",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/1993",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/6",
+        "sha256_original_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+        "sha256_alvo_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/7",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a8e1eaace1ca3391f794936626ec1fe4f372e279ed0bd642b1f573494caa5fe2",
+      "sha256_alvo_utf8": "44117b1b09111be4d31bccf57181241d164b11da253de0e01f88ae2f28c6992e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/7",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A cobrança de gritar remete ao que o vendedor acabou de dizer, mantendo a irritação com o parceiro que não corresponde.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8235",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8235",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/7",
+        "sha256_original_utf8": "a8e1eaace1ca3391f794936626ec1fe4f372e279ed0bd642b1f573494caa5fe2",
+        "sha256_alvo_utf8": "44117b1b09111be4d31bccf57181241d164b11da253de0e01f88ae2f28c6992e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/8",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+      "sha256_alvo_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/8",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "O novo silêncio prolonga a ausência de colaboração de Pelly, mantendo os três grupos de reticências.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/7",
+        "story_text/330/0/3",
+        "story_text/409/0/6",
+        "story_text/409/0/13",
+        "story_text/761/0/279"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/330/0/3",
+        "story_text/409/0/6",
+        "story_text/409/0/13",
+        "story_text/761/0/279"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/1994",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/1994",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/8",
+        "sha256_original_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+        "sha256_alvo_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/9",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b13c59062d2672eb9eb78cc812cb9ecdfb27fe161c8d1e9a63d9a90dc29116cc",
+      "sha256_alvo_utf8": "874d4b697ad414f9bd0260e08fc2ec8cb643af139588b0bc1091e4dd19f5e2af",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/9",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Mas você conserva a reação interrompida do vendedor diante do silêncio, sem completar uma ameaça ausente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8236",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8236",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/9",
+        "sha256_original_utf8": "b13c59062d2672eb9eb78cc812cb9ecdfb27fe161c8d1e9a63d9a90dc29116cc",
+        "sha256_alvo_utf8": "874d4b697ad414f9bd0260e08fc2ec8cb643af139588b0bc1091e4dd19f5e2af",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/10",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2bcfb2c4f4546b45db638299781b43b48648372b40178b1ca73388d823901aff",
+      "sha256_alvo_utf8": "1ca8de839c8b22dfda345c2d7d6897c0ccf98595210751c2a18d3b53432ae83d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/10",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "O agradecimento pela visita apesar da situação introduz o presente, preservando a intenção de compensar o visitante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8237",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8237",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/10",
+        "sha256_original_utf8": "2bcfb2c4f4546b45db638299781b43b48648372b40178b1ca73388d823901aff",
+        "sha256_alvo_utf8": "1ca8de839c8b22dfda345c2d7d6897c0ccf98595210751c2a18d3b53432ae83d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/11",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cfc7019ff83f4d72233568dfdc2f3efd03455e95bcc308788a0d35566fdaa047",
+      "sha256_alvo_utf8": "7cbc4e69ddaf3f0357dd99b1459823e133bb6773a660749ebfdd1b9e681d1bcd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/11",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Os dois itens são valorizados como reforços de poder, mantendo a quantidade sem identificar objetos não nomeados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8238",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8238",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/11",
+        "sha256_original_utf8": "cfc7019ff83f4d72233568dfdc2f3efd03455e95bcc308788a0d35566fdaa047",
+        "sha256_alvo_utf8": "7cbc4e69ddaf3f0357dd99b1459823e133bb6773a660749ebfdd1b9e681d1bcd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/12",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "908ebd2b790665bf435348f93aa4f0f9d8ad59ac4d02b6ee1fb6d2048176ca26",
+      "sha256_alvo_utf8": "50110c641fedee8c9c90b495858c19c9e8c5f0be7752bd37b5cd5649d1ed72f1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/12",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A generosidade é apresentada como traço pessoal e o nome Pelly repetido solicita confirmação que não chega.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8239",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8239",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/12",
+        "sha256_original_utf8": "908ebd2b790665bf435348f93aa4f0f9d8ad59ac4d02b6ee1fb6d2048176ca26",
+        "sha256_alvo_utf8": "50110c641fedee8c9c90b495858c19c9e8c5f0be7752bd37b5cd5649d1ed72f1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/13",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+      "sha256_alvo_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/13",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "O terceiro silêncio mantém a ausência de endosso ao autoelogio do vendedor e conserva a extensão escrita.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/12",
+        "story_text/330/0/3",
+        "story_text/409/0/6",
+        "story_text/409/0/8",
+        "story_text/761/0/279"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/330/0/3",
+        "story_text/409/0/6",
+        "story_text/409/0/8",
+        "story_text/761/0/279"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/1995",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/1995",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/13",
+        "sha256_original_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+        "sha256_alvo_utf8": "d574265f5cc563d9a2d3dbd724c0486f2513a2493b39b324a5accb89d93fddff",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/14",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cade92ae1742e030fb5d83ae6b43700bd034df85d7d82d0cdb282891a45666f7",
+      "sha256_alvo_utf8": "aaae26af498a62d5244bd82f619ac1c7f24cce1abcc6087a2d6a7acf8357c6f9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/14",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Dá uma forcinha adapta o pedido idiomático de colaboração, preservando a queixa sobre a parceria com Pelly.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8240",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8240",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/14",
+        "sha256_original_utf8": "cade92ae1742e030fb5d83ae6b43700bd034df85d7d82d0cdb282891a45666f7",
+        "sha256_alvo_utf8": "aaae26af498a62d5244bd82f619ac1c7f24cce1abcc6087a2d6a7acf8357c6f9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/15",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d2b3000fc18f2646f4e06f4e9133726716952a0161cea835ff7281ee5a994499",
+      "sha256_alvo_utf8": "7fb8b1483d93c540c17ba4ecfb4d77a30956267d7c35f9790a7991cadc1429ef",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/15",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "A vontade de voltar ao mar contrasta com o afeto por Poni; chefe no masculino exige confirmar a identidade da liderança mencionada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8241",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8241",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/15",
+        "sha256_original_utf8": "d2b3000fc18f2646f4e06f4e9133726716952a0161cea835ff7281ee5a994499",
+        "sha256_alvo_utf8": "7fb8b1483d93c540c17ba4ecfb4d77a30956267d7c35f9790a7991cadc1429ef",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A vontade de voltar ao mar contrasta com o afeto por Poni; chefe no masculino exige confirmar a identidade da liderança mencionada.",
+        "Auditoria e teste visual."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/409/0/16",
+      "categoria": "story_text",
+      "banco": 409,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4a066441840abbe1b39bfab1acee21d72c3794fd23579af69d40402d5c171621",
+      "sha256_alvo_utf8": "4a066441840abbe1b39bfab1acee21d72c3794fd23579af69d40402d5c171621",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b",
+      "conceito": "Berçário, disfarce de Machamp e comerciante · 409/16",
+      "contexto": "Oferta de Ovo no Berçário; intervenção equivocada com caddie fantasiado; comerciante sem estoque conversa com Pelly. Ramas de escolha e recusa não são sequência única.",
+      "justificativa": "Peli pelip encerra com vocalização distinta dos chamados anteriores, conservando o ponto final e a variação de som.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0409_00.json",
+          "blob_sha": "b0fe689fe52e773f27530ca3f410d22babd1108b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/409/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8242",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        },
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8242",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL"
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/409/0/16",
+        "sha256_original_utf8": "4a066441840abbe1b39bfab1acee21d72c3794fd23579af69d40402d5c171621",
+        "sha256_alvo_utf8": "4a066441840abbe1b39bfab1acee21d72c3794fd23579af69d40402d5c171621",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e teste visual."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-R11",
+      "agente_responsavel": "/root/auditoria_r",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

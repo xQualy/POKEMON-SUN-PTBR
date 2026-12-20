@@ -1,0 +1,3464 @@
+{
+  "schema": 1,
+  "tarefa_id": "R077-C11",
+  "agente": "/root/auditoria_c",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/399/0/43",
+      "categoria": "story_text",
+      "banco": 399,
+      "subindice": 0,
+      "id": 43,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0399_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "46ee34920e084849bd9804a9826f6accbbcd35d89dc766114d991be84846038f",
+      "sha256_alvo_utf8": "655b56f05acaa218672074e8841859ed3ee028a13acb08a2bfa8b47b7bd8cb2f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "7e6fa8f88e6c26bf63bf01ff4a04d7f734c7cbd6",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 399/43",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A oferta adicional aumenta a chance de encontrar Ovo no Berçário, sem garantir resultado nem explicitar item que a fala não nomeia.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0399_00.json",
+          "blob_sha": "7e6fa8f88e6c26bf63bf01ff4a04d7f734c7cbd6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/400/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8121",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/399/0/43",
+        "sha256_original_utf8": "46ee34920e084849bd9804a9826f6accbbcd35d89dc766114d991be84846038f",
+        "sha256_alvo_utf8": "655b56f05acaa218672074e8841859ed3ee028a13acb08a2bfa8b47b7bd8cb2f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/400/0/0",
+      "categoria": "story_text",
+      "banco": 400,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "07fba6092b26bf55d04dc4286ee722523e7843f8cefd7c6d2b630cf30401017f",
+      "sha256_alvo_utf8": "43c10925249a87a334c3299b8630f80d73c08f49827df8194958292c844081ef",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 400/0",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A saudação interrompida por silêncio leva à confirmação do nome do jogador em TRNAME, preservando a hesitação do atendimento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+          "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/399/0/43"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8122",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/400/0/0",
+        "sha256_original_utf8": "07fba6092b26bf55d04dc4286ee722523e7843f8cefd7c6d2b630cf30401017f",
+        "sha256_alvo_utf8": "43c10925249a87a334c3299b8630f80d73c08f49827df8194958292c844081ef",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/400/0/1",
+      "categoria": "story_text",
+      "banco": 400,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "afa497455f37b1c5502215a120fb275f10a6029b528bbab73a2e12f81bc53a1b",
+      "sha256_alvo_utf8": "4f665471e332d95aba06e241f625134d6de9a4bfd34a3627289593858fba0b9c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 400/1",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Sou confirma diretamente a identidade perguntada no registro anterior, sem acrescentar informação sobre Guzma.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+          "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/400/0/0",
+        "story_text/426/0/2"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/426/0/2"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8123",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/400/0/1",
+        "sha256_original_utf8": "afa497455f37b1c5502215a120fb275f10a6029b528bbab73a2e12f81bc53a1b",
+        "sha256_alvo_utf8": "4f665471e332d95aba06e241f625134d6de9a4bfd34a3627289593858fba0b9c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/400/0/2",
+      "categoria": "story_text",
+      "banco": 400,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9ddabdfe55aefa56e301d1a267ace26c52584ce9396922f29b594d2ce86c0259",
+      "sha256_alvo_utf8": "799796af85641767ba7e6fe82165b22f88f610067ec95c931ff476b4f169103c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 400/2",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Você me conhece questiona a familiaridade do interlocutor em vez de simplesmente confirmar o nome.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+          "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/400/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8124",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/400/0/2",
+        "sha256_original_utf8": "9ddabdfe55aefa56e301d1a267ace26c52584ce9396922f29b594d2ce86c0259",
+        "sha256_alvo_utf8": "799796af85641767ba7e6fe82165b22f88f610067ec95c931ff476b4f169103c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/400/0/3",
+      "categoria": "story_text",
+      "banco": 400,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1c69bea2c19b6e3213ac6239a837e5fcb83daa9c65a9765da9ccc66aeeba4cf2",
+      "sha256_alvo_utf8": "4abd2f06dbda8dd3198be9e6c518b36c3fd17bbda4078506de31e0938635f8cc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 400/3",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Achei que fosse mantém a suspeita anterior sobre a identidade e responde à confirmação do jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+          "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/400/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8125",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/400/0/3",
+        "sha256_original_utf8": "1c69bea2c19b6e3213ac6239a837e5fcb83daa9c65a9765da9ccc66aeeba4cf2",
+        "sha256_alvo_utf8": "4abd2f06dbda8dd3198be9e6c518b36c3fd17bbda4078506de31e0938635f8cc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/400/0/4",
+      "categoria": "story_text",
+      "banco": 400,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ec2a930b8247d8d891d50cae74904465cd26a6754e0dbb00040b6d147cc3a384",
+      "sha256_alvo_utf8": "d06de7c4664c60fa1730452621600a913a5642033c6d56067ec4d79c9f080548",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 400/4",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Meu filho falou de você explicita a origem da informação sugerida por From my son e prepara a identificação de Guzma.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+          "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/400/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8126",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/400/0/4",
+        "sha256_original_utf8": "ec2a930b8247d8d891d50cae74904465cd26a6754e0dbb00040b6d147cc3a384",
+        "sha256_alvo_utf8": "d06de7c4664c60fa1730452621600a913a5642033c6d56067ec4d79c9f080548",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/400/0/5",
+      "categoria": "story_text",
+      "banco": 400,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ce16d78743b6f36bf3208240d5203cafb28ca9f2c100ce26956957fb4f06b149",
+      "sha256_alvo_utf8": "57f57b00b078c62a570d7c45bd0086ecbe1f43534d0a72c08a04c96ea60fe7ff",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 400/5",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "As visitas de Guzma depois dos acontecimentos motivam a entrega deixada para eventual passagem do jogador, sem fixar datas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+          "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/400/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8127",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/400/0/5",
+        "sha256_original_utf8": "ce16d78743b6f36bf3208240d5203cafb28ca9f2c100ce26956957fb4f06b149",
+        "sha256_alvo_utf8": "57f57b00b078c62a570d7c45bd0086ecbe1f43534d0a72c08a04c96ea60fe7ff",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/400/0/6",
+      "categoria": "story_text",
+      "banco": 400,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "619666be2d934c9a391d6623f6b6e8127121c700b36e8f5efdd46fd1e5c537f6",
+      "sha256_alvo_utf8": "cdaed55b07f6ef08f5973d6f67d5b31be2c5f37d8df52ec35841e96aa834c11a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 400/6",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A MT favorita é ligada aos troféus de Guzma e ao ensino de Arrogância, mantendo o passado competitivo descrito pelo familiar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+          "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/400/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8128",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/400/0/6",
+        "sha256_original_utf8": "619666be2d934c9a391d6623f6b6e8127121c700b36e8f5efdd46fd1e5c537f6",
+        "sha256_alvo_utf8": "cdaed55b07f6ef08f5973d6f67d5b31be2c5f37d8df52ec35841e96aa834c11a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/400/0/7",
+      "categoria": "story_text",
+      "banco": 400,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "25541f61d1f2650a6fd6f646d07f5de80187f69caf1799652a67204e55891a2c",
+      "sha256_alvo_utf8": "4d9a1a0f3e97771ecae21aaa5ef4ec19e792a338dffe213f43e86d63dd8692a3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 400/7",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A negação dos boatos pertence ao familiar de Guzma e não é apresentada como conclusão factual da revisão sobre a Equipe Skull.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0400_00.json",
+          "blob_sha": "d2ab8cef447f6cac401f9385b70973fa55be837e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/400/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8129",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/400/0/7",
+        "sha256_original_utf8": "25541f61d1f2650a6fd6f646d07f5de80187f69caf1799652a67204e55891a2c",
+        "sha256_alvo_utf8": "4d9a1a0f3e97771ecae21aaa5ef4ec19e792a338dffe213f43e86d63dd8692a3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/401/0/0",
+      "categoria": "story_text",
+      "banco": 401,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0401_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "535ebb65d93b41d546197479c40c13e96bc4c0829c268dd06b4129c54dccea29",
+      "sha256_alvo_utf8": "7d55c74b56ee5d5fff8ef83fb892e27173e05204eece2468c6e44664955c8394",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "cdb0092724ebfe948df2abd2970bee4462994dbc",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 401/0",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Ovotimo tenta conservar o trocadilho de Eggcellent, mas perde o acento de ótimo; avaliar grafia e legibilidade da palavra inventada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0401_00.json",
+          "blob_sha": "cdb0092724ebfe948df2abd2970bee4462994dbc"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/400/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8130",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/401/0/0",
+        "sha256_original_utf8": "535ebb65d93b41d546197479c40c13e96bc4c0829c268dd06b4129c54dccea29",
+        "sha256_alvo_utf8": "7d55c74b56ee5d5fff8ef83fb892e27173e05204eece2468c6e44664955c8394",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Ovotimo tenta conservar o trocadilho de Eggcellent, mas perde o acento de ótimo; avaliar grafia e legibilidade da palavra inventada.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/401/0/1",
+      "categoria": "story_text",
+      "banco": 401,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0401_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "82f2b55a11e102b7411de2410983242face38a9b4f60ad9617f24a3c415180bf",
+      "sha256_alvo_utf8": "646fbefab1b93990a810c9d7e284a1cd44df269bcea34379cad48ba31acfb153",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "cdb0092724ebfe948df2abd2970bee4462994dbc",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 401/1",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Exeggcute dourado e brilhante conserva a descrição e ovosplêndido recria o trocadilho ligado aos seis componentes do Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0401_00.json",
+          "blob_sha": "cdb0092724ebfe948df2abd2970bee4462994dbc"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/401/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8131",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/401/0/1",
+        "sha256_original_utf8": "82f2b55a11e102b7411de2410983242face38a9b4f60ad9617f24a3c415180bf",
+        "sha256_alvo_utf8": "646fbefab1b93990a810c9d7e284a1cd44df269bcea34379cad48ba31acfb153",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/401/0/2",
+      "categoria": "story_text",
+      "banco": 401,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0401_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cd54ff44e28503bb6d4ff627112c324be7994de71f0d0d307d87bd76f9a32e7a",
+      "sha256_alvo_utf8": "a3ba9f3dd2eb4e07ff6bb1e8ee5425b3a1e730458bf8cd0fd61b62ca4c34ec97",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "cdb0092724ebfe948df2abd2970bee4462994dbc",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 401/2",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A impossibilidade de separar um componente é explicada por serem um só Pokémon, seguida de uma oferta substituta sem nome explícito.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0401_00.json",
+          "blob_sha": "cdb0092724ebfe948df2abd2970bee4462994dbc"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/401/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8132",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/401/0/2",
+        "sha256_original_utf8": "cd54ff44e28503bb6d4ff627112c324be7994de71f0d0d307d87bd76f9a32e7a",
+        "sha256_alvo_utf8": "a3ba9f3dd2eb4e07ff6bb1e8ee5425b3a1e730458bf8cd0fd61b62ca4c34ec97",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/401/0/3",
+      "categoria": "story_text",
+      "banco": 401,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0401_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7eb600a6850f0ade0b012453159bc2d2354223aa5f053c11be2f670bef2689a6",
+      "sha256_alvo_utf8": "aef11461c127949d3058bdc88fa345b2b0145a30123481038e90b6ab4c369602",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "cdb0092724ebfe948df2abd2970bee4462994dbc",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 401/3",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A evolução por pedra é relato ouvido pelo falante; a piada distingue Pepitas de Pepitas Grandes sem tratar itens como Pokémon evolutivos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0401_00.json",
+          "blob_sha": "cdb0092724ebfe948df2abd2970bee4462994dbc"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/401/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8133",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/401/0/3",
+        "sha256_original_utf8": "7eb600a6850f0ade0b012453159bc2d2354223aa5f053c11be2f670bef2689a6",
+        "sha256_alvo_utf8": "aef11461c127949d3058bdc88fa345b2b0145a30123481038e90b6ab4c369602",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/0",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4f574c03eac09c8c047e5fdbcb51177d068135fafa6331ffcb6169f0225a97ef",
+      "sha256_alvo_utf8": "4f574c03eac09c8c047e5fdbcb51177d068135fafa6331ffcb6169f0225a97ef",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/0",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Ora com interrogação e reticências permanece vocalização da cena, sem traduzir o som como fala humana.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/401/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8134",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/0",
+        "sha256_original_utf8": "4f574c03eac09c8c047e5fdbcb51177d068135fafa6331ffcb6169f0225a97ef",
+        "sha256_alvo_utf8": "4f574c03eac09c8c047e5fdbcb51177d068135fafa6331ffcb6169f0225a97ef",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/1",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a264dba03090c39a0e2564a65c0ba1ecb2851654ddc668d53086f1a7f31ef4ce",
+      "sha256_alvo_utf8": "652534a1fc6a0a363d6b6e556ff74d04a6eefb4d4ad291491154b581b7b55053",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/1",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "O oferecimento de algo conduz à pergunta de aceitação; ele é coerente com o parceiro Gru identificado adiante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8135",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/1",
+        "sha256_original_utf8": "a264dba03090c39a0e2564a65c0ba1ecb2851654ddc668d53086f1a7f31ef4ce",
+        "sha256_alvo_utf8": "652534a1fc6a0a363d6b6e556ff74d04a6eefb4d4ad291491154b581b7b55053",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/2",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9ad65a8bcca0c0f199f8da9b2c4464bb5b703ad21cf7b9bc7526267f3d4fc2f8",
+      "sha256_alvo_utf8": "aea17ec1a6c80de6ce022f2ae608590f326a12251ef82ab98236daabed6dd7b4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/2",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Aceitar escolhe receber o objeto oferecido no registro1 e mantém a função curta da opção de menu.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/1",
+        "story_text/455/0/13"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/455/0/13"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8136",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/2",
+        "sha256_original_utf8": "9ad65a8bcca0c0f199f8da9b2c4464bb5b703ad21cf7b9bc7526267f3d4fc2f8",
+        "sha256_alvo_utf8": "aea17ec1a6c80de6ce022f2ae608590f326a12251ef82ab98236daabed6dd7b4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/3",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "77096d0263e97483f083ffa3894f4620ba9b9110cfab30b0224f25707e7519ef",
+      "sha256_alvo_utf8": "6306c4f07a9fd589eb05e9cd4dd10e290c52a7932ac79c101a6bdc465faeba0e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/3",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Não aceitar expressa a recusa do objeto, contrapondo a opção2 sem insinuar descarte de algo já recebido.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8137",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/3",
+        "sha256_original_utf8": "77096d0263e97483f083ffa3894f4620ba9b9110cfab30b0224f25707e7519ef",
+        "sha256_alvo_utf8": "6306c4f07a9fd589eb05e9cd4dd10e290c52a7932ac79c101a6bdc465faeba0e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/4",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "02b965b1a52a1473e9c4d558a4dc5181feab0cc57d9026e9db40092ae6406c3c",
+      "sha256_alvo_utf8": "82019067b99d1b048f88e2b42da11eae6516fd734b227f216164a148c351f7c9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/4",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Aí está você conserva a localização do interlocutor procurado, preparando a chegada de quem conhece Gru.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8138",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/4",
+        "sha256_original_utf8": "02b965b1a52a1473e9c4d558a4dc5181feab0cc57d9026e9db40092ae6406c3c",
+        "sha256_alvo_utf8": "82019067b99d1b048f88e2b42da11eae6516fd734b227f216164a148c351f7c9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/5",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "719c92cb8a345a9ebfa725dd1cc64e38a3d95a013c601c2916bdcd025a4d5555",
+      "sha256_alvo_utf8": "719c92cb8a345a9ebfa725dd1cc64e38a3d95a013c601c2916bdcd025a4d5555",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/5",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Mmm com reticências iniciais preserva a vocalização pausada e não introduz uma resposta lexical.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8139",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/5",
+        "sha256_original_utf8": "719c92cb8a345a9ebfa725dd1cc64e38a3d95a013c601c2916bdcd025a4d5555",
+        "sha256_alvo_utf8": "719c92cb8a345a9ebfa725dd1cc64e38a3d95a013c601c2916bdcd025a4d5555",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/6",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9d47679e5518b1d555b425135786fb1623d172d5bf10d7d66fdf1c4f4fbd679a",
+      "sha256_alvo_utf8": "544ea3799565eca5271aee93181555cffb0bb00e119c0723cf21b5827ff171d8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/6",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Gru é identificado como Oranguru parceiro, e a falta de afinidade é associada ao pouco convívio e ao possível estresse.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8140",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/6",
+        "sha256_original_utf8": "9d47679e5518b1d555b425135786fb1623d172d5bf10d7d66fdf1c4f4fbd679a",
+        "sha256_alvo_utf8": "544ea3799565eca5271aee93181555cffb0bb00e119c0723cf21b5827ff171d8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/7",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "73d6cdf923be5039e733e81fa806d9926bd7fbdc4a2d1921dbbcc36dabc716a0",
+      "sha256_alvo_utf8": "73d6cdf923be5039e733e81fa806d9926bd7fbdc4a2d1921dbbcc36dabc716a0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/7",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Mmph conserva a reação vocal curta após a descrição do parceiro e de seu hábito de sair sozinho.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8141",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/7",
+        "sha256_original_utf8": "73d6cdf923be5039e733e81fa806d9926bd7fbdc4a2d1921dbbcc36dabc716a0",
+        "sha256_alvo_utf8": "73d6cdf923be5039e733e81fa806d9926bd7fbdc4a2d1921dbbcc36dabc716a0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/8",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fbeb7b75ecf2a4ad8370d7da52b87d84494f391d991a75f50e830e7fdacf40f8",
+      "sha256_alvo_utf8": "27add638f3074280e75e70dcfb17f3bb0891f200aad18c6d9e373c2dfd64f750",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/8",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A pergunta investiga se Gru entregou algo ao jogador e mantém o caráter de possibilidade de maybe.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8142",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/8",
+        "sha256_original_utf8": "fbeb7b75ecf2a4ad8370d7da52b87d84494f391d991a75f50e830e7fdacf40f8",
+        "sha256_alvo_utf8": "27add638f3074280e75e70dcfb17f3bb0891f200aad18c6d9e373c2dfd64f750",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/9",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "43125dd08c5990d70678bfb492bbb674936e6a704c7791e8e2496972fe3f296a",
+      "sha256_alvo_utf8": "15d7039931b93824b9528b9bebeb9cfb356548a939a4690d9136b1e8d71d30d7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/9",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A ameaça de denunciar por mentir ao policial conserva o tom intimidatório antes de repetir a pergunta; não é orientação jurídica externa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8143",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/9",
+        "sha256_original_utf8": "43125dd08c5990d70678bfb492bbb674936e6a704c7791e8e2496972fe3f296a",
+        "sha256_alvo_utf8": "15d7039931b93824b9528b9bebeb9cfb356548a939a4690d9136b1e8d71d30d7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/10",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0f1f4fc1df5528ca82769b29f1c7cacdbe26600376e6bd3736c8344c601b353d",
+      "sha256_alvo_utf8": "243fa897b28390def49964375dc9549c54a14c894ebf69da80e57bf867db4b72",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/10",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "O objeto estava no cofre e a inteligência de Oranguru explica a hipótese de Gru tê-lo aberto, mantendo a certeza do falante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8144",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/10",
+        "sha256_original_utf8": "0f1f4fc1df5528ca82769b29f1c7cacdbe26600376e6bd3736c8344c601b353d",
+        "sha256_alvo_utf8": "243fa897b28390def49964375dc9549c54a14c894ebf69da80e57bf867db4b72",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/11",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d7f97a4ba7f9ed53e55261b90ef184fd65e1e754eca780c7a30c7a2ddedb2c36",
+      "sha256_alvo_utf8": "d7f97a4ba7f9ed53e55261b90ef184fd65e1e754eca780c7a30c7a2ddedb2c36",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/11",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Mmm mantém a reação breve após a descoberta do acesso ao cofre, sem atribuir confissão ao Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/10",
+        "story_text/402/0/13"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/402/0/13"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8145",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/11",
+        "sha256_original_utf8": "d7f97a4ba7f9ed53e55261b90ef184fd65e1e754eca780c7a30c7a2ddedb2c36",
+        "sha256_alvo_utf8": "d7f97a4ba7f9ed53e55261b90ef184fd65e1e754eca780c7a30c7a2ddedb2c36",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/12",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e3e0cf8f4a65246355647677e5ef8ebf7132e1ded855088f24355c0adb9ff400",
+      "sha256_alvo_utf8": "6f8b71f36251d96779ef1ea06297176c94d3513820cb2b9cb481188170607bbf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/12",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A aceitação resignada autoriza o jogador a ficar com o objeto e usá-lo livremente, preservando a pausa antes da permissão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8146",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/12",
+        "sha256_original_utf8": "e3e0cf8f4a65246355647677e5ef8ebf7132e1ded855088f24355c0adb9ff400",
+        "sha256_alvo_utf8": "6f8b71f36251d96779ef1ea06297176c94d3513820cb2b9cb481188170607bbf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/13",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d7f97a4ba7f9ed53e55261b90ef184fd65e1e754eca780c7a30c7a2ddedb2c36",
+      "sha256_alvo_utf8": "d7f97a4ba7f9ed53e55261b90ef184fd65e1e754eca780c7a30c7a2ddedb2c36",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/13",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A segunda ocorrência Mmm permanece resposta vocal curta à autorização, sem conclusão sobre arrependimento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/12",
+        "story_text/402/0/11"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/402/0/11"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8147",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/13",
+        "sha256_original_utf8": "d7f97a4ba7f9ed53e55261b90ef184fd65e1e754eca780c7a30c7a2ddedb2c36",
+        "sha256_alvo_utf8": "d7f97a4ba7f9ed53e55261b90ef184fd65e1e754eca780c7a30c7a2ddedb2c36",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/14",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5cf815df05348ae81db0bef26de345a1cde00682e3d974d7b91632dfa52155d1",
+      "sha256_alvo_utf8": "a70205ccd3880bbb1f3a7e0ef428c3e56f63b51a2d05e988a641fd9b0ba6a321",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/14",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Mão leve recria sticky fingers e o antigo Treinador preso explica a guarda temporária, seguida de desculpa e oferta ao jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8148",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/14",
+        "sha256_original_utf8": "5cf815df05348ae81db0bef26de345a1cde00682e3d974d7b91632dfa52155d1",
+        "sha256_alvo_utf8": "a70205ccd3880bbb1f3a7e0ef428c3e56f63b51a2d05e988a641fd9b0ba6a321",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 7,
+        "quebras_alvo": 7,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/15",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bde6b60f801d0827da07b61ec44845f8185daa276d12ec67f54a2b745787f2bc",
+      "sha256_alvo_utf8": "40264a3f0f9de3f68f6b4e0294c43a962b9fd672580f450cab8f239342cc2aed",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/15",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Retorno e retorno preservam o trocadilho do golpe e da retribuição; o policial espera a melhora de Gru antes da volta do antigo Treinador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8149",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/15",
+        "sha256_original_utf8": "bde6b60f801d0827da07b61ec44845f8185daa276d12ec67f54a2b745787f2bc",
+        "sha256_alvo_utf8": "40264a3f0f9de3f68f6b4e0294c43a962b9fd672580f450cab8f239342cc2aed",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/402/0/16",
+      "categoria": "story_text",
+      "banco": 402,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fd1b34ee6e3fab463636439f3150b94554452ca9eb880d27fb48e05c7210e518",
+      "sha256_alvo_utf8": "fd1b34ee6e3fab463636439f3150b94554452ca9eb880d27fb48e05c7210e518",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 402/16",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Mmph com reticências iniciais conserva a reação final de Gru ao desejo de que tome jeito, sem texto humano adicional.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0402_00.json",
+          "blob_sha": "5421973bd00f3e32e54a08396d2c8ad7d7539056"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8150",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/402/0/16",
+        "sha256_original_utf8": "fd1b34ee6e3fab463636439f3150b94554452ca9eb880d27fb48e05c7210e518",
+        "sha256_alvo_utf8": "fd1b34ee6e3fab463636439f3150b94554452ca9eb880d27fb48e05c7210e518",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/403/0/0",
+      "categoria": "story_text",
+      "banco": 403,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8f239b3076f54624a35e40074c7ff704069c38f191d8acde523676565415b493",
+      "sha256_alvo_utf8": "08bb79087acd3b3ae00bd39d596b3ed5a2ac12c242297f00ca3834b43761f037",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 403/0",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A pessoa vinda de Johto pergunta pela impossibilidade de usar Voar no deslocamento por Alola, não pelo uso do golpe em batalha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+          "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/402/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8151",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/403/0/0",
+        "sha256_original_utf8": "8f239b3076f54624a35e40074c7ff704069c38f191d8acde523676565415b493",
+        "sha256_alvo_utf8": "08bb79087acd3b3ae00bd39d596b3ed5a2ac12c242297f00ca3834b43761f037",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/403/0/1",
+      "categoria": "story_text",
+      "banco": 403,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "233d228ad7af6d82c54c5e729cf473e6d4fbb4d7b180759f509c097b999436ef",
+      "sha256_alvo_utf8": "51deab5f9697e0f75dc4d81a76de19ea016f82ad3e14828d89c96164f1eabdd8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 403/1",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Não sei. É? responde com desconhecimento e devolve a pergunta sobre o uso de Voar, mantendo a interrogação curta.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+          "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/403/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8152",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/403/0/1",
+        "sha256_original_utf8": "233d228ad7af6d82c54c5e729cf473e6d4fbb4d7b180759f509c097b999436ef",
+        "sha256_alvo_utf8": "51deab5f9697e0f75dc4d81a76de19ea016f82ad3e14828d89c96164f1eabdd8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/403/0/2",
+      "categoria": "story_text",
+      "banco": 403,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9b9349eb45852ce5d46a1d1d58a9261617f3fdb889c8499a1ee483d7d31d61f9",
+      "sha256_alvo_utf8": "c455fa6463ed0c1b16aa89634443075423a5cde948b862c681dd776c02bbbf0b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 403/2",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "É, sim confirma a restrição perguntada, sem acrescentar motivo legal ou técnico à opção.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+          "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/403/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8153",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/403/0/2",
+        "sha256_original_utf8": "9b9349eb45852ce5d46a1d1d58a9261617f3fdb889c8499a1ee483d7d31d61f9",
+        "sha256_alvo_utf8": "c455fa6463ed0c1b16aa89634443075423a5cde948b862c681dd776c02bbbf0b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/403/0/3",
+      "categoria": "story_text",
+      "banco": 403,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "910a14db28c9b4d06eb55b14f21de8dcdc3829f7cb88b9cd648c76228d3fc757",
+      "sha256_alvo_utf8": "dfdc8e61686e2e17dc4932356ac0605eb3c376cb8166d942669f1dc07551646b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 403/3",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A bronca recebida e a referência vaga a uma lei são preservadas como relato do viajante antes da pergunta pelo transporte local.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+          "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/403/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8154",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/403/0/3",
+        "sha256_original_utf8": "910a14db28c9b4d06eb55b14f21de8dcdc3829f7cb88b9cd648c76228d3fc757",
+        "sha256_alvo_utf8": "dfdc8e61686e2e17dc4932356ac0605eb3c376cb8166d942669f1dc07551646b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/403/0/4",
+      "categoria": "story_text",
+      "banco": 403,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "17d00197b327e1327b721aa258e35c0d30e350d586a2bc8b32359fdafafe609e",
+      "sha256_alvo_utf8": "9153ad5e0e40dfce911e427cd7f5af6a09f4ff9a0796882312a4b3c3176afc33",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 403/4",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A surpresa com a diferença regional leva à mesma pergunta sobre voar por Alola, mantendo a alternativa de diálogo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+          "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/403/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8155",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/403/0/4",
+        "sha256_original_utf8": "17d00197b327e1327b721aa258e35c0d30e350d586a2bc8b32359fdafafe609e",
+        "sha256_alvo_utf8": "9153ad5e0e40dfce911e427cd7f5af6a09f4ff9a0796882312a4b3c3176afc33",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/403/0/6",
+      "categoria": "story_text",
+      "banco": 403,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "35953fd7fe8740b9f5461e61f9b79cd18b7e54e873662885d540ff2cb8f3ae9b",
+      "sha256_alvo_utf8": "0e58b3311b3ce6d8cbea152a9fefbe76fc4e5253226db97ecd71716f82a8c410",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 403/6",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Pager de Montaria identifica o aparelho como resposta ao transporte local, sem especificar espécie de montaria ausente na opção.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+          "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/403/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8156",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/403/0/6",
+        "sha256_original_utf8": "35953fd7fe8740b9f5461e61f9b79cd18b7e54e873662885d540ff2cb8f3ae9b",
+        "sha256_alvo_utf8": "0e58b3311b3ce6d8cbea152a9fefbe76fc4e5253226db97ecd71716f82a8c410",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/403/0/8",
+      "categoria": "story_text",
+      "banco": 403,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c68eabd2eb1475560be2d33b82af9e79db00c7293b12589656aab26069bf408f",
+      "sha256_alvo_utf8": "c829a70fd80ff1354cb6f61ee55243692c823eb04b4350c0463ff776ec3d3d19",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 403/8",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "O aparelho que chama Pokémon explica a reputação do sistema de transporte e conserva o tom de descoberta do visitante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+          "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/403/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8157",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/403/0/8",
+        "sha256_original_utf8": "c68eabd2eb1475560be2d33b82af9e79db00c7293b12589656aab26069bf408f",
+        "sha256_alvo_utf8": "c829a70fd80ff1354cb6f61ee55243692c823eb04b4350c0463ff776ec3d3d19",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/403/0/9",
+      "categoria": "story_text",
+      "banco": 403,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5a83b48b9e85f63245dddd9394752835f3a7aa2f843aaeb894f394f4a00cfd15",
+      "sha256_alvo_utf8": "4c387cdbeb266efca0db345df790c7ceff14c55fd1cfdda4af8be6c3b5ee58b4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 403/9",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "Obrigado marca o viajante no masculino; confirmar a identidade do NPC, pois os pares deste trecho não explicitam esse gênero.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+          "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/403/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8158",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/403/0/9",
+        "sha256_original_utf8": "5a83b48b9e85f63245dddd9394752835f3a7aa2f843aaeb894f394f4a00cfd15",
+        "sha256_alvo_utf8": "4c387cdbeb266efca0db345df790c7ceff14c55fd1cfdda4af8be6c3b5ee58b4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Obrigado marca o viajante no masculino; confirmar a identidade do NPC, pois os pares deste trecho não explicitam esse gênero.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/403/0/10",
+      "categoria": "story_text",
+      "banco": 403,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "737f9ab33eabe27008980bd09d6dc3a00c379bbab81037e171c90fa1281a245a",
+      "sha256_alvo_utf8": "4dd5c99900e848e45802535fbbd966891bca65252fc73f1e1ac55a9fd65d3468",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 403/10",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A comparação entre MT e MO permanece explicação do viajante sobre Johto, e o uso em batalha em Alola é mantido como sugestão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+          "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/403/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8159",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/403/0/10",
+        "sha256_original_utf8": "737f9ab33eabe27008980bd09d6dc3a00c379bbab81037e171c90fa1281a245a",
+        "sha256_alvo_utf8": "4dd5c99900e848e45802535fbbd966891bca65252fc73f1e1ac55a9fd65d3468",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/403/0/11",
+      "categoria": "story_text",
+      "banco": 403,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dd3375b716faf7898db76875efc31d50cd17249e2a77ff090e84c6d018906aaa",
+      "sha256_alvo_utf8": "447e31c130a92cf52b4744626232dd4c1c791674309cc6c129f3add0468bd152",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7",
+      "conceito": "Família de Guzma, presentes e costumes regionais · 403/11",
+      "contexto": "Lidas sequências400–403: retorno de Guzma, Exeggcute, Gru e visitante de Johto. Conteúdo mecânico mantido conforme a fala, sem inferir regras externas.",
+      "justificativa": "A reflexão liga modo de vida e valor das coisas ao lugar, concluindo que viajar permite compreender essas diferenças diretamente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0403_00.json",
+          "blob_sha": "172403030acd70ffceddae0a5b99fa94f2cb07a7"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/403/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/8160",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/403/0/11",
+        "sha256_original_utf8": "dd3375b716faf7898db76875efc31d50cd17249e2a77ff090e84c6d018906aaa",
+        "sha256_alvo_utf8": "447e31c130a92cf52b4744626232dd4c1c791674309cc6c129f3add0468bd152",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-C11",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

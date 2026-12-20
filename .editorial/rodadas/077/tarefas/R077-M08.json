@@ -1,0 +1,3689 @@
+{
+  "schema": 1,
+  "tarefa_id": "R077-M08",
+  "agente": "/root/auditoria_m",
+  "commit_base": "233238e983a62693661177218d615bda172dce8a",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/370/0/0",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8a8044fb3b5f7352f14680ce5acfc80d807481d046add6f3b1480f12e93a9ee4",
+      "sha256_alvo_utf8": "bc5f183a28ff3a005b91c57647c8ac6e567c5693552d91ab1b8c64c63c53d85a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/0",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Bom dia marca a variante matinal da recepção. A oferta de descanso continua dirigida aos Pokémon, separada da saudação na segunda linha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7129",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/0",
+        "sha256_original_utf8": "8a8044fb3b5f7352f14680ce5acfc80d807481d046add6f3b1480f12e93a9ee4",
+        "sha256_alvo_utf8": "bc5f183a28ff3a005b91c57647c8ac6e567c5693552d91ab1b8c64c63c53d85a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/1",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "46d6cc0478935af90a7c5d272bdb48e7abb4fdb10ce378edc91df4394f745bc6",
+      "sha256_alvo_utf8": "27b92d990772190aa67fc55f43d1c0fc01d844aefb7d47e0628da37af8e0c5b8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/1",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Olá conserva a saudação sem referência temporal e a pergunta sobre descanso repete o serviço oferecido no Centro Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/0",
+        "story_text/370/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7130",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/1",
+        "sha256_original_utf8": "46d6cc0478935af90a7c5d272bdb48e7abb4fdb10ce378edc91df4394f745bc6",
+        "sha256_alvo_utf8": "27b92d990772190aa67fc55f43d1c0fc01d844aefb7d47e0628da37af8e0c5b8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/2",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "39dab6f29c444dd9ba2edc781777a3ac192ef2a3f302c0d47adcb7fb0bdc1e8c",
+      "sha256_alvo_utf8": "868d2b95e7030403789260b5231ec1227ac92de813c2ae687ff37e0377c035be",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/2",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Está tarde substitui a observação pessoal de que o jogador está acordado até tarde por uma constatação do horário, preservando a oferta de descanso.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/1",
+        "story_text/370/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7131",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/2",
+        "sha256_original_utf8": "39dab6f29c444dd9ba2edc781777a3ac192ef2a3f302c0d47adcb7fb0bdc1e8c",
+        "sha256_alvo_utf8": "868d2b95e7030403789260b5231ec1227ac92de813c2ae687ff37e0377c035be",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/3",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a94c21e070fd98e46a0ba518c93acc5d283f9273aed0891c70ed06a42dbf7743",
+      "sha256_alvo_utf8": "443758c58fc7523ea27f6ab2c3d3cdd0aa64b6a15481221ef0c15330c7ebd218",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/3",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Alguns segundos mantém a duração breve e imprecisa do atendimento. A atendente anuncia que ficará temporariamente com os Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/2",
+        "story_text/370/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7132",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/3",
+        "sha256_original_utf8": "a94c21e070fd98e46a0ba518c93acc5d283f9273aed0891c70ed06a42dbf7743",
+        "sha256_alvo_utf8": "443758c58fc7523ea27f6ab2c3d3cdd0aa64b6a15481221ef0c15330c7ebd218",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/4",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a384805eb073878731492ff20983f253cf050c9ff32a7f604e2e8af231aa7e17",
+      "sha256_alvo_utf8": "6d1f86d9e47eb02cbe222530fcd7847f0c5bd60280bfd85f5b1fd8c3035b7cb9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/4",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Obrigada concorda com a atendente e a recuperação completa é confirmada. A divisão das linhas muda dentro da frase, ainda sujeita a teste visual.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/3",
+        "story_text/370/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7133",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/4",
+        "sha256_original_utf8": "a384805eb073878731492ff20983f253cf050c9ff32a7f604e2e8af231aa7e17",
+        "sha256_alvo_utf8": "6d1f86d9e47eb02cbe222530fcd7847f0c5bd60280bfd85f5b1fd8c3035b7cb9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/5",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "05c0243a46accd8aa3acfca49f7cb63b198a9e4d9499f17d3d6312d6a0083eb9",
+      "sha256_alvo_utf8": "5921d8fb7345b3508eb263028da60f9f6951bbc434f3e64950de197b318dd238",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/5",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Esperamos ver você de novo mantém a despedida coletiva e o convite implícito ao retorno, sem acrescentar condição de atendimento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/4",
+        "story_text/370/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7134",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/5",
+        "sha256_original_utf8": "05c0243a46accd8aa3acfca49f7cb63b198a9e4d9499f17d3d6312d6a0083eb9",
+        "sha256_alvo_utf8": "5921d8fb7345b3508eb263028da60f9f6951bbc434f3e64950de197b318dd238",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/6",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a220d45c186a331b94e12c45f68fb5db348252fa0a7b5e66b8e111f8cbeef682",
+      "sha256_alvo_utf8": "12a00b7d8f377f3d044086ff08ee4cd31144fc208551f9ac6ab5cac3c66b672b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/6",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A felicitação de aniversário antecede o desejo de visitas por muitos anos. A pergunta final retoma o serviço regular de descanso da equipe.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/5",
+        "story_text/370/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7135",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/6",
+        "sha256_original_utf8": "a220d45c186a331b94e12c45f68fb5db348252fa0a7b5e66b8e111f8cbeef682",
+        "sha256_alvo_utf8": "12a00b7d8f377f3d044086ff08ee4cd31144fc208551f9ac6ab5cac3c66b672b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/7",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cf890442f7ac31b4c5102cf5f79571163221b4e2a27258f55708ea6f597eed99",
+      "sha256_alvo_utf8": "17780e073e8cfa347dfbe7d504816069859f71348f32a5dadb45c8241c710c2b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/7",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A possibilidade de Pokérus é marcada por parece e podem. A descrição da forma de vida microscópica e do desenvolvimento favorável preserva a atribuição indireta de dizem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/6",
+        "story_text/370/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7136",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/7",
+        "sha256_original_utf8": "cf890442f7ac31b4c5102cf5f79571163221b4e2a27258f55708ea6f597eed99",
+        "sha256_alvo_utf8": "17780e073e8cfa347dfbe7d504816069859f71348f32a5dadb45c8241c710c2b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/8",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1a78ffdd5748b74920a21fa6826739f43f4d0737932f3e41b9c42dafd7bcd603",
+      "sha256_alvo_utf8": "5d6b02ca40ee4d031018d7c4947aaafb6473a7cc44394dadd69e2d4f14aa17f6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/8",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "TRNAME personaliza a felicitação de aniversário e conserva a exclamação, sem alterar o destinatário nem acrescentar um título ao jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/7",
+        "story_text/370/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7137",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/8",
+        "sha256_original_utf8": "1a78ffdd5748b74920a21fa6826739f43f4d0737932f3e41b9c42dafd7bcd603",
+        "sha256_alvo_utf8": "5d6b02ca40ee4d031018d7c4947aaafb6473a7cc44394dadd69e2d4f14aa17f6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/9",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4b3b6a61b12eadae16d645287ac4ee6a12f72e9575048711102bca2979729b54",
+      "sha256_alvo_utf8": "b14ab1415361e7ad83309eb78836928c38b714efd976ee10a493dbbf28596f26",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/9",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "O desejo de um ano maravilhoso inclui todos os dias e mantém o nome variável no meio da frase, com tom de celebração pessoal.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/8",
+        "story_text/370/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7138",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/9",
+        "sha256_original_utf8": "4b3b6a61b12eadae16d645287ac4ee6a12f72e9575048711102bca2979729b54",
+        "sha256_alvo_utf8": "b14ab1415361e7ad83309eb78836928c38b714efd976ee10a493dbbf28596f26",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/10",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cab05dbd1811695f6c398a6fad45039ee74d8742bfe4cafa74da747474ab7e57",
+      "sha256_alvo_utf8": "92c4d3618680d8fc39a6b10b2ed91bc0d896b48be28e6b0f5fff53101782c10d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/10",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A felicitação antecipada preserva o intervalo de um dia e a saudação pelo nome. As reticências dão leve hesitação antes do parabéns.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/9",
+        "story_text/370/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7139",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/10",
+        "sha256_original_utf8": "cab05dbd1811695f6c398a6fad45039ee74d8742bfe4cafa74da747474ab7e57",
+        "sha256_alvo_utf8": "92c4d3618680d8fc39a6b10b2ed91bc0d896b48be28e6b0f5fff53101782c10d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/11",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7724bb120a3a4b670ddc08c0163164012ea84e11ff8d9c2774f35a83ccf7f4c7",
+      "sha256_alvo_utf8": "0cd97af2686c8e3c1509c23bf6d6b4558c6ef67a2dde370857be2df949eacc25",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/11",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A prioridade é recuperar a saúde dos Pokémon. O alvo omite a explicitação de recuperação completa de full health, embora a função do atendimento a sugira.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/10",
+        "story_text/370/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7140",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/11",
+        "sha256_original_utf8": "7724bb120a3a4b670ddc08c0163164012ea84e11ff8d9c2774f35a83ccf7f4c7",
+        "sha256_alvo_utf8": "0cd97af2686c8e3c1509c23bf6d6b4558c6ef67a2dde370857be2df949eacc25",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver a ressalva específica da justificativa e verificar apresentação no jogo."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/12",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8c70d9455545a553ab66ae4b778c1187830439052d4cb8d3d192826c1e7dbb88",
+      "sha256_alvo_utf8": "90b0fbfb26809576715ce67b86fea8eb96df87c274647883df65b4e00510fd18",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/12",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "PS baixos motivam a visita e viagens afastadas justificam estocar Poções. O vocativo Treinador sem seletor exige verificar o tratamento da protagonista.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/11",
+        "story_text/370/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7141",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/12",
+        "sha256_original_utf8": "8c70d9455545a553ab66ae4b778c1187830439052d4cb8d3d192826c1e7dbb88",
+        "sha256_alvo_utf8": "90b0fbfb26809576715ce67b86fea8eb96df87c274647883df65b4e00510fd18",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver a ressalva específica da justificativa e verificar apresentação no jogo."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/13",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "19ad83636f8bd66399c1af07261c7796159b95405ddd5ea7f42244e5ec865d2c",
+      "sha256_alvo_utf8": "494ba56053c14ec57217713f1bc0c5a7bfb0bc7ece04b7a73022e154a9bde289",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/13",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "O estado feliz e saudável dos Pokémon é confirmado antes da despedida. Cuide-se dirige o conselho ao jogador sem flexão de gênero.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/12",
+        "story_text/370/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7142",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/13",
+        "sha256_original_utf8": "19ad83636f8bd66399c1af07261c7796159b95405ddd5ea7f42244e5ec865d2c",
+        "sha256_alvo_utf8": "494ba56053c14ec57217713f1bc0c5a7bfb0bc7ece04b7a73022e154a9bde289",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/14",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ae1d1b8612394a4fefbf00fc78620f9392ea51793e8d6b782981a0bea9e5c141",
+      "sha256_alvo_utf8": "94168b5e1f17f3623330689731527329ff04b3ffab9c568c2504791bb7e5b55b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/14",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A mãe acolhe o retorno e comenta que as coisas poderiam ter sido melhores. O descanso é recomendado antes de sair outra vez, mantendo a pausa final.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/13",
+        "story_text/370/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7143",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/14",
+        "sha256_original_utf8": "ae1d1b8612394a4fefbf00fc78620f9392ea51793e8d6b782981a0bea9e5c141",
+        "sha256_alvo_utf8": "94168b5e1f17f3623330689731527329ff04b3ffab9c568c2504791bb7e5b55b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/370/0/15",
+      "categoria": "story_text",
+      "banco": 370,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7f81a9bf2967a741bec79b0d883cb51e2b63079d69f5a88393828bb2791c5cf4",
+      "sha256_alvo_utf8": "a41194325b100db884b73b9209b88a9b59dd4e06550f0d0474a727ed2e333977",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 370/15",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A recuperação de jogador e equipe antecede o conselho de voltar para casa quando os PS caem. Treinador é usado genericamente na regra de cuidado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0370_00.json",
+          "blob_sha": "e4d8610dfe264a9887150efa6f26c3676cde067c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/14",
+        "story_text/373/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7144",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/370/0/15",
+        "sha256_original_utf8": "7f81a9bf2967a741bec79b0d883cb51e2b63079d69f5a88393828bb2791c5cf4",
+        "sha256_alvo_utf8": "a41194325b100db884b73b9209b88a9b59dd4e06550f0d0474a727ed2e333977",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/0",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2bb8a58879b82250d9682a719f2bf57567a10a79741462cec0dede6e22aea3ad",
+      "sha256_alvo_utf8": "7480bb34ac59c7b0ca9411852e9ff63afd9237abff41693ca094ce8bd7035cdb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/0",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A saudação identifica o Terminal de Balsas de Melemele, mantendo o nome da ilha e o caráter de recepção do serviço.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/370/0/15",
+        "story_text/373/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7375",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/0",
+        "sha256_original_utf8": "2bb8a58879b82250d9682a719f2bf57567a10a79741462cec0dede6e22aea3ad",
+        "sha256_alvo_utf8": "7480bb34ac59c7b0ca9411852e9ff63afd9237abff41693ca094ce8bd7035cdb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/1",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e49988b3784eecccca3e7dc73b9de88485d55f5a46b83600a2f4ad8b35af4019",
+      "sha256_alvo_utf8": "4b3766425c8ff23e8865e8209f97bec9a9a5edc57ff63e15b4997bc55b1a4175",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/1",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "O Terminal de Balsas de Akala é nomeado na variante de atendimento, sem confundir a ilha da partida com a escolha posterior de destino.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/0",
+        "story_text/373/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7376",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/1",
+        "sha256_original_utf8": "e49988b3784eecccca3e7dc73b9de88485d55f5a46b83600a2f4ad8b35af4019",
+        "sha256_alvo_utf8": "4b3766425c8ff23e8865e8209f97bec9a9a5edc57ff63e15b4997bc55b1a4175",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/2",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "67b9a23c46078ab42ec6f88c280baa0eb302abd5c760fec24e7dc057ba45cddf",
+      "sha256_alvo_utf8": "7e733e488eb552acf6e4ebb9d24dfc65d49b137493b937e54f5a188620eef46f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/2",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A recepção do Terminal de Balsas de Ula’ula conserva o apóstrofo no nome e a exclamação, seguindo o formato dos demais terminais.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/1",
+        "story_text/373/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7377",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/2",
+        "sha256_original_utf8": "67b9a23c46078ab42ec6f88c280baa0eb302abd5c760fec24e7dc057ba45cddf",
+        "sha256_alvo_utf8": "7e733e488eb552acf6e4ebb9d24dfc65d49b137493b937e54f5a188620eef46f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/3",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a4576834746730c6a7e9bf88790a7ad4ded3530effd1c97a226e76687576635a",
+      "sha256_alvo_utf8": "ff1b41135adf81fabbf97e23aaffaac77c186f65a4fa60dc0855ef6d6afb9ee9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/3",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A parada corresponde à Vila do Povo do Mar, mas a tradução acrescenta uma quebra inexistente na linha original. Conferir a apresentação do nome completo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/2",
+        "story_text/373/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7378",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/3",
+        "sha256_original_utf8": "a4576834746730c6a7e9bf88790a7ad4ded3530effd1c97a226e76687576635a",
+        "sha256_alvo_utf8": "ff1b41135adf81fabbf97e23aaffaac77c186f65a4fa60dc0855ef6d6afb9ee9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 1,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver a ressalva específica da justificativa e verificar apresentação no jogo."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/4",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b3e5f81f562b7769d3c5bae555411095ed1b72bddee60139564bfa8f095ec72a",
+      "sha256_alvo_utf8": "2b407c330c5a10e890c45619a68dd83614f148bd7b23f0bfb7f5641f46e30783",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/4",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A parada de balsas do Paraíso Aether permanece identificada em frase declarativa, distinta das saudações dos terminais das ilhas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/3",
+        "story_text/373/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7379",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/4",
+        "sha256_original_utf8": "b3e5f81f562b7769d3c5bae555411095ed1b72bddee60139564bfa8f095ec72a",
+        "sha256_alvo_utf8": "2b407c330c5a10e890c45619a68dd83614f148bd7b23f0bfb7f5641f46e30783",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/5",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3a63285a6609e7cf0aa42095e32e38cc84d855260526672602ff0b993ba4b625",
+      "sha256_alvo_utf8": "e6d981db90a61d4aaeda3f5ab1e18680295c2ad5b7f716c26c97684751d59c60",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/5",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A pergunta pede o destino da viagem de hoje, mantendo a função de abrir a seleção sem antecipar ilha ou cidade.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/4",
+        "story_text/373/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7380",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/5",
+        "sha256_original_utf8": "3a63285a6609e7cf0aa42095e32e38cc84d855260526672602ff0b993ba4b625",
+        "sha256_alvo_utf8": "e6d981db90a61d4aaeda3f5ab1e18680295c2ad5b7f716c26c97684751d59c60",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/6",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "066c3a3b5632b271d0362c025b80e05a2fb3a253bd2c9a9daf535fe9bb8bf0af",
+      "sha256_alvo_utf8": "bb478540d627220669e05fc70f9827f0c788987963208263d3cf4672093ebf31",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/6",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A confirmação reúne Cidade de Hau’oli e Ilha Melemele, preservando a relação entre cidade de chegada e ilha correspondente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/5",
+        "story_text/373/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7381",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/6",
+        "sha256_original_utf8": "066c3a3b5632b271d0362c025b80e05a2fb3a253bd2c9a9daf535fe9bb8bf0af",
+        "sha256_alvo_utf8": "bb478540d627220669e05fc70f9827f0c788987963208263d3cf4672093ebf31",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/7",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6e850537675219de119602c6f51edaa072109c3c506de834d370e6354ae28c6d",
+      "sha256_alvo_utf8": "ac8a1497d809717b7ac343c48c6ce92bb6add435257b4ebb0a456b148e4e345c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/7",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Cidade de Heahea permanece associada à Ilha Akala na confirmação interrogativa, sem converter a pergunta em anúncio de partida.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/6",
+        "story_text/373/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7382",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/7",
+        "sha256_original_utf8": "6e850537675219de119602c6f51edaa072109c3c506de834d370e6354ae28c6d",
+        "sha256_alvo_utf8": "ac8a1497d809717b7ac343c48c6ce92bb6add435257b4ebb0a456b148e4e345c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/8",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f3907f47090f2779a333fe401af6b8ad3a01cf23c89d4b40e5d642b82fdbd3b7",
+      "sha256_alvo_utf8": "da2aa3fe0355869893bc111defa48f69fb192aedcbf11aadaa15a28871648c7d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/8",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A confirmação associa Cidade de Malie à Ilha Ula’ula e conserva a interrogação que permite aceitar ou rever o destino.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/7",
+        "story_text/373/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7383",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/8",
+        "sha256_original_utf8": "f3907f47090f2779a333fe401af6b8ad3a01cf23c89d4b40e5d642b82fdbd3b7",
+        "sha256_alvo_utf8": "da2aa3fe0355869893bc111defa48f69fb192aedcbf11aadaa15a28871648c7d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/9",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b5da33958d1d83bd716f38600fe5cc1e2d986c363a01dad2b0d7acc32d5483ee",
+      "sha256_alvo_utf8": "c23dd42e11516eb173ffebef0d93f0a04b2f071a6e5902a6273fb6192f27eab6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/9",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A opção de viagem à Vila do Povo do Mar explicita Ilha Poni, mantendo o destino insular da pergunta original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/8",
+        "story_text/373/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7384",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/9",
+        "sha256_original_utf8": "b5da33958d1d83bd716f38600fe5cc1e2d986c363a01dad2b0d7acc32d5483ee",
+        "sha256_alvo_utf8": "c23dd42e11516eb173ffebef0d93f0a04b2f071a6e5902a6273fb6192f27eab6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/10",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "44b32934262ca56b84bab7b756aeaa2c97d6e46a58addc2df52d60ce197c05cc",
+      "sha256_alvo_utf8": "9ac89357c081c52d7dcefec8e9938b8277cca2674fc908570b32a3ca12acc72e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/10",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Para o Paraíso Aether mantém o destino na forma de confirmação, sem acrescentar uma ilha à localização apresentada no inglês.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/9",
+        "story_text/373/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7385",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/10",
+        "sha256_original_utf8": "44b32934262ca56b84bab7b756aeaa2c97d6e46a58addc2df52d60ce197c05cc",
+        "sha256_alvo_utf8": "9ac89357c081c52d7dcefec8e9938b8277cca2674fc908570b32a3ca12acc72e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/11",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5e89627ae6bb4d12ecf8d500aec499ebc851dacf4ff8549304f81dbf52c2a2a8",
+      "sha256_alvo_utf8": "6e0594f60e4b3fefe3f07db1727991fbfc076c59049c1fc84cba9f9ce0d91025",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/11",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A partida da balsa é iminente e o desejo de boa viagem permanece depois da pausa. Pelo mar conserva a modalidade de deslocamento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/10",
+        "story_text/373/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7386",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/11",
+        "sha256_original_utf8": "5e89627ae6bb4d12ecf8d500aec499ebc851dacf4ff8549304f81dbf52c2a2a8",
+        "sha256_alvo_utf8": "6e0594f60e4b3fefe3f07db1727991fbfc076c59049c1fc84cba9f9ce0d91025",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/12",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "907c40c595c1db70cbc6b6540eb820daeb2f43c08fa8f08304da91eef8212b53",
+      "sha256_alvo_utf8": "90aed93a96640ddb583c48eb5ae16e71f27d9b337d85d1ad97a71b504a481df2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/12",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Esperamos atender você em breve mantém a despedida cordial do funcionário, sem afirmar que o embarque já foi confirmado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/11",
+        "story_text/373/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7387",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/12",
+        "sha256_original_utf8": "907c40c595c1db70cbc6b6540eb820daeb2f43c08fa8f08304da91eef8212b53",
+        "sha256_alvo_utf8": "90aed93a96640ddb583c48eb5ae16e71f27d9b337d85d1ad97a71b504a481df2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/13",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5f5a65a379dd6f8a4c2a5a48f758acd99a473076bb7ff82e836245f6e43f53df",
+      "sha256_alvo_utf8": "f0db973a6ce35be3d14ac39bbd748bac9dabc21722828d947a2b86a4317bc988",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/13",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A manutenção de rotina explica a indisponibilidade atual do navio. A retomada da navegação é esperança para breve, sem prazo exato inventado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/12",
+        "story_text/373/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7388",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/13",
+        "sha256_original_utf8": "5f5a65a379dd6f8a4c2a5a48f758acd99a473076bb7ff82e836245f6e43f53df",
+        "sha256_alvo_utf8": "f0db973a6ce35be3d14ac39bbd748bac9dabc21722828d947a2b86a4317bc988",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/14",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dc9fb4da5377f71b922fc566f93e835e5df6cde711300c71881b02778781d14d",
+      "sha256_alvo_utf8": "83cd772278f8437bc6f32b14b8c8003b840970bffa910ad7b90b3f7c6b35f032",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/14",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A chegada ao Paraíso Aether antecede a pergunta de prontidão. Tudo pronto evita flexão de gênero do jogador sem mudar a função de confirmação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/13",
+        "story_text/373/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7389",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/14",
+        "sha256_original_utf8": "dc9fb4da5377f71b922fc566f93e835e5df6cde711300c71881b02778781d14d",
+        "sha256_alvo_utf8": "83cd772278f8437bc6f32b14b8c8003b840970bffa910ad7b90b3f7c6b35f032",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/15",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2d2d19a90028c51d34249f7ab5d669e65564ddf622ef7e78e0aae0b7070249e9",
+      "sha256_alvo_utf8": "4173dbc58022b8d210e26dad6f61bd7afa356e9630ebbe8fbc3166da4b160471",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/15",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Ah conserva a interjeição hesitante e então vamos lá aceita prosseguir, mantendo a voz marcada por 0114 e a divisão em duas linhas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/14",
+        "story_text/373/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7390",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/15",
+        "sha256_original_utf8": "2d2d19a90028c51d34249f7ab5d669e65564ddf622ef7e78e0aae0b7070249e9",
+        "sha256_alvo_utf8": "4173dbc58022b8d210e26dad6f61bd7afa356e9630ebbe8fbc3166da4b160471",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/16",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "90a41b47488c3b0da95ad8ba4372619e7f7e397da835163d847004f3542874eb",
+      "sha256_alvo_utf8": "5c1ddfc4785cdcd2cf5b33aa10c950139e0f0a2a5274903786ac3d591cc4cbd4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/16",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A aceitação de esperar mantém a ressalva mas e o destinatário você. Não transforma a espera em recusa permanente de continuar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/15",
+        "story_text/373/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7391",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/16",
+        "sha256_original_utf8": "90a41b47488c3b0da95ad8ba4372619e7f7e397da835163d847004f3542874eb",
+        "sha256_alvo_utf8": "5c1ddfc4785cdcd2cf5b33aa10c950139e0f0a2a5274903786ac3d591cc4cbd4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/17",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b92f80970102c42fab2ca7b2fadea4ecbb23270048e8f6599cd4bb970b2d4d7c",
+      "sha256_alvo_utf8": "f15cfc43d52023ab4bd48db6df51bc383a47210b4242173d7a123b8d9ea36706",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/17",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "A agitação do local motiva a oferta de voltar a Malie. Parece preserva a avaliação do funcionário antes da pergunta de retorno.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/16",
+        "story_text/373/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7392",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/17",
+        "sha256_original_utf8": "b92f80970102c42fab2ca7b2fadea4ecbb23270048e8f6599cd4bb970b2d4d7c",
+        "sha256_alvo_utf8": "f15cfc43d52023ab4bd48db6df51bc383a47210b4242173d7a123b8d9ea36706",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/18",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d3d695e2b41f9322d7c0fc61485b4c7ad1905e691c5987e92c945a21ebacf85c",
+      "sha256_alvo_utf8": "a9abcdd55e506758fba3aa91fba334440ab4f3d61d7bd359c2afdc813994b001",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/18",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Embarque é a instrução aceita antes da partida iminente. Em instantes conserva a espera breve sem atribuir um horário específico.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/17",
+        "story_text/373/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7393",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/18",
+        "sha256_original_utf8": "d3d695e2b41f9322d7c0fc61485b4c7ad1905e691c5987e92c945a21ebacf85c",
+        "sha256_alvo_utf8": "a9abcdd55e506758fba3aa91fba334440ab4f3d61d7bd359c2afdc813994b001",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/19",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6335ddca89a242819b9089a99484767b04deae78660187e77df8f056d459a58d",
+      "sha256_alvo_utf8": "1c944a06a0480e25903a59ce08465f79ddc15af65a7b5db7712f6a75ba03849a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/19",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Entendido reconhece a decisão e a disponibilidade continua condicionada à necessidade futura do jogador, mantendo as duas linhas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/18",
+        "story_text/373/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7394",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/19",
+        "sha256_original_utf8": "6335ddca89a242819b9089a99484767b04deae78660187e77df8f056d459a58d",
+        "sha256_alvo_utf8": "1c944a06a0480e25903a59ce08465f79ddc15af65a7b5db7712f6a75ba03849a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/20",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dd49026e1c40ebd77ec63c04b0fa6651c5404320a8e0e839070fe546b09c6eba",
+      "sha256_alvo_utf8": "7732c360ac25f03bf0a1678d52433e14ae976fcd699d4a35faf78c81f738870b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/20",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Cidade de Hau’oli mantém o nome da opção de destino e corresponde à cidade identificada junto a Melemele na confirmação 6.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/19",
+        "story_text/373/0/21",
+        "game_text/67/0/18",
+        "game_text/67/0/20",
+        "game_text/67/0/22"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/67/0/18",
+        "game_text/67/0/20",
+        "game_text/67/0/22"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7395",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/20",
+        "sha256_original_utf8": "dd49026e1c40ebd77ec63c04b0fa6651c5404320a8e0e839070fe546b09c6eba",
+        "sha256_alvo_utf8": "7732c360ac25f03bf0a1678d52433e14ae976fcd699d4a35faf78c81f738870b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/21",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5b646f163b7d6ed7317e6bf93e11de0f78c1c479a215d83043c6b1e11f0221cb",
+      "sha256_alvo_utf8": "ce95b12f9871289e6f19c6bcc2d225f3f1a32e2af0cd026ffd216fb51aaed1cd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/21",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Cidade de Heahea é a opção curta do destino confirmado em 7, conservando a grafia e sem repetir a ilha no rótulo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/20",
+        "story_text/373/0/22",
+        "game_text/67/0/70"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/67/0/70"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7396",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/21",
+        "sha256_original_utf8": "5b646f163b7d6ed7317e6bf93e11de0f78c1c479a215d83043c6b1e11f0221cb",
+        "sha256_alvo_utf8": "ce95b12f9871289e6f19c6bcc2d225f3f1a32e2af0cd026ffd216fb51aaed1cd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/22",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 22,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e90e838cdd7c9186caeb45eee6899c0cd6175ab735eb108d357fc8d7447bf9b6",
+      "sha256_alvo_utf8": "8f480be5b949af1481485467efbb38a8253bab9f90fefa81b7217cfc9f5d6413",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/22",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Cidade de Malie mantém o destino da opção e da oferta de retorno em 17, sem alteração de nome entre diálogo e seleção.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/21",
+        "story_text/373/0/23",
+        "game_text/67/0/132",
+        "game_text/67/0/192"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/67/0/132",
+        "game_text/67/0/192"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7397",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/22",
+        "sha256_original_utf8": "e90e838cdd7c9186caeb45eee6899c0cd6175ab735eb108d357fc8d7447bf9b6",
+        "sha256_alvo_utf8": "8f480be5b949af1481485467efbb38a8253bab9f90fefa81b7217cfc9f5d6413",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/23",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 23,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "07f2a74de1fb78f0a91b6f937f5c2ca27814ddff721947ed5ee6a9180c2b2336",
+      "sha256_alvo_utf8": "448ca1c37d027a94819300322beb20709f2d64a9502468ca8ed702f544f26f61",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/23",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Vila do Povo do Mar reproduz o nome usado na parada e na confirmação com Ilha Poni, mantendo o vínculo entre os três registros.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/22",
+        "story_text/373/0/24",
+        "game_text/67/0/172"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/67/0/172"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7398",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/23",
+        "sha256_original_utf8": "07f2a74de1fb78f0a91b6f937f5c2ca27814ddff721947ed5ee6a9180c2b2336",
+        "sha256_alvo_utf8": "448ca1c37d027a94819300322beb20709f2d64a9502468ca8ed702f544f26f61",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/24",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 24,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "39493aca1e74bfb54b08ea24434050e9ddcce3c0dc39f0cad45b0985dc6ce743",
+      "sha256_alvo_utf8": "3067d072800a59bebad2d35176ae65213a2b24026c0958bfc9058c99f6b71b0e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/24",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Paraíso Aether é a opção curta correspondente à confirmação 10 e ao anúncio de chegada 14, com a mesma terminologia do local.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/23",
+        "story_text/373/0/25",
+        "game_text/28/0/85",
+        "game_text/67/0/188",
+        "game_text/77/0/79",
+        "game_text/100/0/12"
+      ],
+      "ocorrencias_relacionadas": [
+        "game_text/28/0/85",
+        "game_text/67/0/188",
+        "game_text/77/0/79",
+        "game_text/100/0/12"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7399",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/24",
+        "sha256_original_utf8": "39493aca1e74bfb54b08ea24434050e9ddcce3c0dc39f0cad45b0985dc6ce743",
+        "sha256_alvo_utf8": "3067d072800a59bebad2d35176ae65213a2b24026c0958bfc9058c99f6b71b0e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/373/0/25",
+      "categoria": "story_text",
+      "banco": 373,
+      "subindice": 0,
+      "id": 25,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a6ee9f96dd084681dae30ef464761d4b157f1fb44f03d72618e30d0151016140",
+      "sha256_alvo_utf8": "952b27dda535ab4ecb123e36f1c2319e216acfc5cae312a29f9576b771bed961",
+      "sha256_proposta_utf8": null,
+      "commit_base": "233238e983a62693661177218d615bda172dce8a",
+      "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36",
+      "conceito": "Atendimento no Centro Pokémon e viagens de balsa · 373/25",
+      "contexto": "Saudações e recuperação de equipe, falas da mãe e atendimento dos terminais; opções e confirmações de destinos nos registros vizinhos.",
+      "justificativa": "Vou ficar aqui expressa a decisão do jogador de não partir. A primeira pessoa distingue esta opção dos rótulos de cidades.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0373_00.json",
+          "blob_sha": "8b27daf16f8af982d3a8b24bacc6bc5f31b4be36"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/373/0/24"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/7400",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/373/0/25",
+        "sha256_original_utf8": "a6ee9f96dd084681dae30ef464761d4b157f1fb44f03d72618e30d0151016140",
+        "sha256_alvo_utf8": "952b27dda535ab4ecb123e36f1c2319e216acfc5cae312a29f9576b771bed961",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria independente e validação visual em jogo."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 77,
+      "tarefa_id": "R077-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

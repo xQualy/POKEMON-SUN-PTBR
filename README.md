@@ -104,7 +104,7 @@ Os números representam registros ou relações, não necessariamente entidades 
 
 O painel acima é a referência de acompanhamento do ciclo atual. A contagem usa endereços únicos do corpus e inclui decisões provisórias, pendências e preservações técnicas; não equivale a um percentual de aprovação linguística final.
 
-Os gráficos exibem o checkpoint anterior (18/12/2026); os números textuais acima refletem a consolidação parcial da rodada 78 (944 registros). Os gráficos são gerados a partir de [dados consolidados](docs/progresso.json). A metodologia e o histórico atualizado estão em [Progresso](docs/PROGRESSO.md).
+Os gráficos e os números textuais acima refletem a consolidação parcial da rodada 78 (944 registros), em 20/12/2026. Os gráficos são gerados a partir de [dados consolidados](docs/progresso.json). A metodologia e o histórico atualizado estão em [Progresso](docs/PROGRESSO.md).
 
 ### Critérios de localização
 

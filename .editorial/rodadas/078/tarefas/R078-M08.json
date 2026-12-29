@@ -1,0 +1,3488 @@
+{
+  "schema": 1,
+  "tarefa_id": "R078-M08",
+  "agente": "/root/auditoria_m",
+  "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/552/0/0",
+      "categoria": "story_text",
+      "banco": 552,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0552_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "18506201a85c5e7ee892c9fa38a035d0b4ba26a862bcd2b4f79e2b7ac7e1acda",
+      "sha256_alvo_utf8": "fc539aa14ea4e7fe989fca72519cbf3371ccb7d53eb135519213876441f0586b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "c087c3a8c6dbb55bc6023fcc250907ca422f8f20",
+      "conceito": "Rotas de Akala, praia e vulcão · 552/0",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "As Ruínas da Vida de Tapu Lele fundamentam a tradição sobre o repouso dos mortos. Dizem conserva a explicação indireta da construção da Colina Memorial.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0552_00.json",
+          "blob_sha": "c087c3a8c6dbb55bc6023fcc250907ca422f8f20"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/552/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10088",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/552/0/0",
+        "sha256_original_utf8": "18506201a85c5e7ee892c9fa38a035d0b4ba26a862bcd2b4f79e2b7ac7e1acda",
+        "sha256_alvo_utf8": "fc539aa14ea4e7fe989fca72519cbf3371ccb7d53eb135519213876441f0586b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/552/0/1",
+      "categoria": "story_text",
+      "banco": 552,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0552_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f6043d6ba100778d29197e587005d0d19053c7a580d8c9f567019756994a411a",
+      "sha256_alvo_utf8": "53f6d6b663786aa201d2fc0ee5216f83c9c1d3a9679f62cdae1dae7121ca32c7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "c087c3a8c6dbb55bc6023fcc250907ca422f8f20",
+      "conceito": "Rotas de Akala, praia e vulcão · 552/1",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A placa da delegacia proíbe brigas e recomenda evitar olhares. A relação humorística com desafios por contato visual permanece, sem transformar em comando de interface.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0552_00.json",
+          "blob_sha": "c087c3a8c6dbb55bc6023fcc250907ca422f8f20"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/552/0/0",
+        "story_text/552/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10089",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/552/0/1",
+        "sha256_original_utf8": "f6043d6ba100778d29197e587005d0d19053c7a580d8c9f567019756994a411a",
+        "sha256_alvo_utf8": "53f6d6b663786aa201d2fc0ee5216f83c9c1d3a9679f62cdae1dae7121ca32c7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/552/0/2",
+      "categoria": "story_text",
+      "banco": 552,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0552_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1b9810f153f0564a66ae95ece468e957b77017d739ce02e767d88347d359091e",
+      "sha256_alvo_utf8": "fc084f3fcbafb8193bdd9babed1d2c98c2c337acde3e67779cd45445bf263e60",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "c087c3a8c6dbb55bc6023fcc250907ca422f8f20",
+      "conceito": "Rotas de Akala, praia e vulcão · 552/2",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A loja de Olivia em Konikoni vende pedras evolutivas. A fala não promete que qualquer pedra evolui qualquer Pokémon, mantendo uso geral do original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0552_00.json",
+          "blob_sha": "c087c3a8c6dbb55bc6023fcc250907ca422f8f20"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/552/0/1",
+        "story_text/553/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10090",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/552/0/2",
+        "sha256_original_utf8": "1b9810f153f0564a66ae95ece468e957b77017d739ce02e767d88347d359091e",
+        "sha256_alvo_utf8": "fc084f3fcbafb8193bdd9babed1d2c98c2c337acde3e67779cd45445bf263e60",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/553/0/0",
+      "categoria": "story_text",
+      "banco": 553,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c9d737e7281becd272966a74ce3533795d29b5446e8cbc2dfb0d59ac1baea6e1",
+      "sha256_alvo_utf8": "3f38ef453cfcf0f628a413cce6e10125464cc09f11c42c7bedebd08d65664679",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0",
+      "conceito": "Rotas de Akala, praia e vulcão · 553/0",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A diversidade arquitetônica resulta da chegada de pessoas de vários lugares. O tom entusiasmado e a causalidade cultural estão conservados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+          "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/552/0/2",
+        "story_text/553/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10091",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/553/0/0",
+        "sha256_original_utf8": "c9d737e7281becd272966a74ce3533795d29b5446e8cbc2dfb0d59ac1baea6e1",
+        "sha256_alvo_utf8": "3f38ef453cfcf0f628a413cce6e10125464cc09f11c42c7bedebd08d65664679",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/553/0/1",
+      "categoria": "story_text",
+      "banco": 553,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9ed0b54723410a5a7723bb2edcae9e9591d0bfa38b78e8d21207e4f6ca8e7e60",
+      "sha256_alvo_utf8": "b1e028aea758134078a9e598778f5d73ffc8efb00b4cd1d42d2049e8e8a51ffb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0",
+      "conceito": "Rotas de Akala, praia e vulcão · 553/1",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O falante cogita repetir o desafio das ilhas para descobrir novos prazeres. A pergunta é hipótese pessoal, sem oferecer reinício de provas como função do jogo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+          "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/553/0/0",
+        "story_text/553/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10092",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/553/0/1",
+        "sha256_original_utf8": "9ed0b54723410a5a7723bb2edcae9e9591d0bfa38b78e8d21207e4f6ca8e7e60",
+        "sha256_alvo_utf8": "b1e028aea758134078a9e598778f5d73ffc8efb00b4cd1d42d2049e8e8a51ffb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/553/0/2",
+      "categoria": "story_text",
+      "banco": 553,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6d3f8eda3f97c300342e324f5770cc2a1b1fcf3c3bba9662498350e8d7efb5d6",
+      "sha256_alvo_utf8": "c577c0610e22d770a0ccf62b21494735e65a445fbe5c286eb8266cd05e31c04c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0",
+      "conceito": "Rotas de Akala, praia e vulcão · 553/2",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O mensageiro representa o primeiro contato do hóspede, comparado ao primeiro golpe em batalha. Os três primeiros conservam a analogia sobre impressão inicial.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+          "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/553/0/1",
+        "story_text/553/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10093",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/553/0/2",
+        "sha256_original_utf8": "6d3f8eda3f97c300342e324f5770cc2a1b1fcf3c3bba9662498350e8d7efb5d6",
+        "sha256_alvo_utf8": "c577c0610e22d770a0ccf62b21494735e65a445fbe5c286eb8266cd05e31c04c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/553/0/3",
+      "categoria": "story_text",
+      "banco": 553,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4f30f937a19404787d7f9c75d093525a56f762dea4ee6cbfc313b502df3f36fc",
+      "sha256_alvo_utf8": "85cc451ee52598ce760cc824496c551cc2aeae3bbc0b2cd6500b19ce5fb9455a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0",
+      "conceito": "Rotas de Akala, praia e vulcão · 553/3",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A promoção de mensageiro a chefe dos mensageiros mantém a hierarquia profissional. Não confunde bell captain com capitão de prova de Alola.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+          "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/553/0/2",
+        "story_text/553/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10094",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/553/0/3",
+        "sha256_original_utf8": "4f30f937a19404787d7f9c75d093525a56f762dea4ee6cbfc313b502df3f36fc",
+        "sha256_alvo_utf8": "85cc451ee52598ce760cc824496c551cc2aeae3bbc0b2cd6500b19ce5fb9455a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/553/0/4",
+      "categoria": "story_text",
+      "banco": 553,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "070a0592994e413e8984c6ef723c0572153bb59e3c883bdbcf191c83d20d7fc1",
+      "sha256_alvo_utf8": "2e83ed9d81bbdedbab43009652efc7d021501047381b5fcfd053a9ee8d4f861b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0",
+      "conceito": "Rotas de Akala, praia e vulcão · 553/4",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A exclamação celebra Pelipper voando. Não acrescenta destino, ação de batalha ou identidade de quem observa a ave.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+          "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/553/0/3",
+        "story_text/553/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10095",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/553/0/4",
+        "sha256_original_utf8": "070a0592994e413e8984c6ef723c0572153bb59e3c883bdbcf191c83d20d7fc1",
+        "sha256_alvo_utf8": "2e83ed9d81bbdedbab43009652efc7d021501047381b5fcfd053a9ee8d4f861b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/553/0/5",
+      "categoria": "story_text",
+      "banco": 553,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "36c3ef3ef73906df7acf3550105e5a35a670d61304a599680ad0cfc3bdde596c",
+      "sha256_alvo_utf8": "254af8186f1da114d07ad9f1de5a2177017281818f2e1a82057d64bc42400b2b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0",
+      "conceito": "Rotas de Akala, praia e vulcão · 553/5",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O desejo de passear no bico de Pelipper conserva a fantasia e o pedido de transporte. Também mantém a comparação implícita com outra pessoa transportada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+          "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/553/0/4",
+        "story_text/553/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10096",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/553/0/5",
+        "sha256_original_utf8": "36c3ef3ef73906df7acf3550105e5a35a670d61304a599680ad0cfc3bdde596c",
+        "sha256_alvo_utf8": "254af8186f1da114d07ad9f1de5a2177017281818f2e1a82057d64bc42400b2b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/553/0/6",
+      "categoria": "story_text",
+      "banco": 553,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a52019a65a2da89b757fa6a1665f9863e40eac7cb9b9515acd8ab71451015ebd",
+      "sha256_alvo_utf8": "24784669242fcf6f353f7ee830b4be03b8e1c39c1f6916b269b82bf0de36f5ed",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0",
+      "conceito": "Rotas de Akala, praia e vulcão · 553/6",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A pergunta contrapõe Pelipper selvagem e pertencente a alguém do hotel. Nenhuma das hipóteses se transforma em fato confirmado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+          "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/553/0/5",
+        "story_text/553/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10097",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/553/0/6",
+        "sha256_original_utf8": "a52019a65a2da89b757fa6a1665f9863e40eac7cb9b9515acd8ab71451015ebd",
+        "sha256_alvo_utf8": "24784669242fcf6f353f7ee830b4be03b8e1c39c1f6916b269b82bf0de36f5ed",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/553/0/7",
+      "categoria": "story_text",
+      "banco": 553,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e9fede85de1d16576084afdd42c88e727d421b1358d7b74a9af3644cc9f64939",
+      "sha256_alvo_utf8": "e9fede85de1d16576084afdd42c88e727d421b1358d7b74a9af3644cc9f64939",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0",
+      "conceito": "Rotas de Akala, praia e vulcão · 553/7",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Pika interrogativo e Shoo repetido mantêm a vocalização. Não se traduz shoo como ordem humana de expulsar alguém.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+          "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/553/0/6",
+        "story_text/553/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10098",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/553/0/7",
+        "sha256_original_utf8": "e9fede85de1d16576084afdd42c88e727d421b1358d7b74a9af3644cc9f64939",
+        "sha256_alvo_utf8": "e9fede85de1d16576084afdd42c88e727d421b1358d7b74a9af3644cc9f64939",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/553/0/8",
+      "categoria": "story_text",
+      "banco": 553,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4cb252d0f7b0e1829ce39a876ba582585e0873f9fc9c6a88d41f4da57a1c2ecc",
+      "sha256_alvo_utf8": "6b1a3bef13db9933e9d3e95c1c8b6f582cd28dcbdef97eac45b910ceaf9747ac",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0",
+      "conceito": "Rotas de Akala, praia e vulcão · 553/8",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Chuuster recebe tratamento respeitoso e primeira folga em três anos. O convite para ser Pikachu comum contrasta com fama, sem alterar o intervalo temporal.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0553_00.json",
+          "blob_sha": "d2a81afaf38f9518c4ab38c68b6bb7ba96321cd0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/553/0/7",
+        "story_text/554/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10099",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/553/0/8",
+        "sha256_original_utf8": "4cb252d0f7b0e1829ce39a876ba582585e0873f9fc9c6a88d41f4da57a1c2ecc",
+        "sha256_alvo_utf8": "6b1a3bef13db9933e9d3e95c1c8b6f582cd28dcbdef97eac45b910ceaf9747ac",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/554/0/0",
+      "categoria": "story_text",
+      "banco": 554,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0554_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2c009ac0f1056de118a90c632de44fae464b3cfcefa583086653a0fa94315063",
+      "sha256_alvo_utf8": "de4467963714a2effa7a22fe099e60a6dedbc11521ac93a6b127812d440d909b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4ed303bda7d1a9144c9398a1161626d6c84dce59",
+      "conceito": "Rotas de Akala, praia e vulcão · 554/0",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O homem do mar se apresenta como responsável pela segurança e avisa que nadadores são Treinadores. O gênero do próprio falante é sustentado por man no original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0554_00.json",
+          "blob_sha": "4ed303bda7d1a9144c9398a1161626d6c84dce59"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/553/0/8",
+        "story_text/554/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10100",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/554/0/0",
+        "sha256_original_utf8": "2c009ac0f1056de118a90c632de44fae464b3cfcefa583086653a0fa94315063",
+        "sha256_alvo_utf8": "de4467963714a2effa7a22fe099e60a6dedbc11521ac93a6b127812d440d909b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/554/0/1",
+      "categoria": "story_text",
+      "banco": 554,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0554_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ddb2213690cab1847fa8814cc926ff2643e8ea9dad63034167f954d0735159f2",
+      "sha256_alvo_utf8": "d17ff6483d1df899d4d420fca06d0469c192c0501cf1b045a26db6d166a7fda6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4ed303bda7d1a9144c9398a1161626d6c84dce59",
+      "conceito": "Rotas de Akala, praia e vulcão · 554/1",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A oferta de algo permanece sem nome ou quantidade. Não se presume que o objeto seja o Refrigerante mencionado na resposta posterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0554_00.json",
+          "blob_sha": "4ed303bda7d1a9144c9398a1161626d6c84dce59"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/554/0/0",
+        "story_text/554/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10101",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/554/0/1",
+        "sha256_original_utf8": "ddb2213690cab1847fa8814cc926ff2643e8ea9dad63034167f954d0735159f2",
+        "sha256_alvo_utf8": "d17ff6483d1df899d4d420fca06d0469c192c0501cf1b045a26db6d166a7fda6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/554/0/2",
+      "categoria": "story_text",
+      "banco": 554,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0554_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b559d3da0536bc35c686d65af10b6e83f9246ecea1df3161bea85a49a628fa99",
+      "sha256_alvo_utf8": "64234d8b23b87e8ea603877f5ce112c52975a04b22e97e66434dab60370c88a0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4ed303bda7d1a9144c9398a1161626d6c84dce59",
+      "conceito": "Rotas de Akala, praia e vulcão · 554/2",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O falante estranha preferência pelo Refrigerante já iniciado. A condição de bebida parcialmente consumida sustenta a piada e foi preservada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0554_00.json",
+          "blob_sha": "4ed303bda7d1a9144c9398a1161626d6c84dce59"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/554/0/1",
+        "story_text/554/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10102",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/554/0/2",
+        "sha256_original_utf8": "b559d3da0536bc35c686d65af10b6e83f9246ecea1df3161bea85a49a628fa99",
+        "sha256_alvo_utf8": "64234d8b23b87e8ea603877f5ce112c52975a04b22e97e66434dab60370c88a0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/554/0/3",
+      "categoria": "story_text",
+      "banco": 554,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0554_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "05c942e3a7df31c690b4d3201b5a2bc15b43eeea604f5f8dc3af1ac5fca8ffd1",
+      "sha256_alvo_utf8": "c4babdf1db4249853fe4c02589edaf2f60bb6bed55bfb5210438960666423bd4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4ed303bda7d1a9144c9398a1161626d6c84dce59",
+      "conceito": "Rotas de Akala, praia e vulcão · 554/3",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A busca com Stoutland combina limpeza da praia e aquisição de tesouros ocultos. Num brinco adapta pristine sem converter os objetos encontrados em lixo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0554_00.json",
+          "blob_sha": "4ed303bda7d1a9144c9398a1161626d6c84dce59"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/554/0/2",
+        "story_text/554/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10103",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/554/0/3",
+        "sha256_original_utf8": "05c942e3a7df31c690b4d3201b5a2bc15b43eeea604f5f8dc3af1ac5fca8ffd1",
+        "sha256_alvo_utf8": "c4babdf1db4249853fe4c02589edaf2f60bb6bed55bfb5210438960666423bd4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/554/0/5",
+      "categoria": "story_text",
+      "banco": 554,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0554_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "345382c664e5e58f546da41ba93a535ab468ee049861a3030b3a0a212ff40a74",
+      "sha256_alvo_utf8": "d05076e286286d01fd590208f07238b46332d260e1340c78bb347657c2ddf875",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "4ed303bda7d1a9144c9398a1161626d6c84dce59",
+      "conceito": "Rotas de Akala, praia e vulcão · 554/5",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O trabalho na praia sustenta o lazer e a sugestão de arremessar Pyukumuku como bico. A fala não promete salário ou quantidade ausentes do recorte.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0554_00.json",
+          "blob_sha": "4ed303bda7d1a9144c9398a1161626d6c84dce59"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/554/0/3",
+        "story_text/555/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10104",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/554/0/5",
+        "sha256_original_utf8": "345382c664e5e58f546da41ba93a535ab468ee049861a3030b3a0a212ff40a74",
+        "sha256_alvo_utf8": "d05076e286286d01fd590208f07238b46332d260e1340c78bb347657c2ddf875",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/555/0/0",
+      "categoria": "story_text",
+      "banco": 555,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "15dd37d2345bf71f234b4126ed8679adca1520d8f327022794b0d61dc9757019",
+      "sha256_alvo_utf8": "3f953317c873a5e4935428564ac074d95793b93e71998ea7e44c7fb05b85f9a6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b",
+      "conceito": "Rotas de Akala, praia e vulcão · 555/0",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "PKNAME identifica a espécie do Pokémon observado. Esse seu conserva referência ao companheiro sem substituir a variável por apelido.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+          "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/554/0/5",
+        "story_text/555/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10105",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/555/0/0",
+        "sha256_original_utf8": "15dd37d2345bf71f234b4126ed8679adca1520d8f327022794b0d61dc9757019",
+        "sha256_alvo_utf8": "3f953317c873a5e4935428564ac074d95793b93e71998ea7e44c7fb05b85f9a6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/555/0/1",
+      "categoria": "story_text",
+      "banco": 555,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dbae5b9e91a281a9bf0345fad1b04f5e8dc8a6ad805e17db112075b76697d435",
+      "sha256_alvo_utf8": "f8cbb15bcdb40a8a73a69221bb30fbfb9d9214eae4e0bae0863ebbcf71183f05",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b",
+      "conceito": "Rotas de Akala, praia e vulcão · 555/1",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Mais de 110 libras mantém o limiar imperial e relaciona peso maior a dano de Nó de Grama. Política de unidades e apresentação da Pokédex precisam de confirmação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+          "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/555/0/0",
+        "story_text/555/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10106",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/555/0/1",
+        "sha256_original_utf8": "dbae5b9e91a281a9bf0345fad1b04f5e8dc8a6ad805e17db112075b76697d435",
+        "sha256_alvo_utf8": "f8cbb15bcdb40a8a73a69221bb30fbfb9d9214eae4e0bae0863ebbcf71183f05",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/555/0/2",
+      "categoria": "story_text",
+      "banco": 555,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "680cf341bbd0cf13d6b8fd084cd813776823c0abf8c30a7952db423c7b3cb9b2",
+      "sha256_alvo_utf8": "504236b15082ae16671c6cec8f9e697839d3bf496472c33d2b7999acef1bd870",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b",
+      "conceito": "Rotas de Akala, praia e vulcão · 555/2",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Menos de 110 libras conserva o ramo leve e previsão de dano menor. A unidade imperial e a coerência com a Pokédex exigem a mesma revisão do ramo pesado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+          "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/555/0/1",
+        "story_text/555/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10107",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/555/0/2",
+        "sha256_original_utf8": "680cf341bbd0cf13d6b8fd084cd813776823c0abf8c30a7952db423c7b3cb9b2",
+        "sha256_alvo_utf8": "504236b15082ae16671c6cec8f9e697839d3bf496472c33d2b7999acef1bd870",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/555/0/4",
+      "categoria": "story_text",
+      "banco": 555,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "106e8a3815af2aab0a2945499dbf48a3fff6319811bd4c6fe707d5428c6fc8c2",
+      "sha256_alvo_utf8": "6a129cf8b63ffdffac7198850aaee0577b7f532358f7e70c69504da212e73ca1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b",
+      "conceito": "Rotas de Akala, praia e vulcão · 555/4",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Pessoas e Tauros vagavam em bandos antes da vila, segundo relato. Dizem mantém tradição indireta e não atribui data exata ao povoamento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+          "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/555/0/2",
+        "story_text/555/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10108",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/555/0/4",
+        "sha256_original_utf8": "106e8a3815af2aab0a2945499dbf48a3fff6319811bd4c6fe707d5428c6fc8c2",
+        "sha256_alvo_utf8": "6a129cf8b63ffdffac7198850aaee0577b7f532358f7e70c69504da212e73ca1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/555/0/5",
+      "categoria": "story_text",
+      "banco": 555,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "aafae56c9b1bc749d650ed1967b5a12d5c94af9f12f79825eb2b4a0f0d6c51b1",
+      "sha256_alvo_utf8": "aafae56c9b1bc749d650ed1967b5a12d5c94af9f12f79825eb2b4a0f0d6c51b1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b",
+      "conceito": "Rotas de Akala, praia e vulcão · 555/5",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Paaa conserva a emissão alongada e exclamação. A linha não é usada para identificar espécie ou traduzir som em fala humana.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+          "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/555/0/4",
+        "story_text/555/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10109",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/555/0/5",
+        "sha256_original_utf8": "aafae56c9b1bc749d650ed1967b5a12d5c94af9f12f79825eb2b4a0f0d6c51b1",
+        "sha256_alvo_utf8": "aafae56c9b1bc749d650ed1967b5a12d5c94af9f12f79825eb2b4a0f0d6c51b1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/555/0/6",
+      "categoria": "story_text",
+      "banco": 555,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "057517bc6069958b0cb366d605777f8c5af1c5453a49b29d28def1f3cb83da12",
+      "sha256_alvo_utf8": "057517bc6069958b0cb366d605777f8c5af1c5453a49b29d28def1f3cb83da12",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b",
+      "conceito": "Rotas de Akala, praia e vulcão · 555/6",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Niii permanece chamado distinto de Paaa no ambiente do rancho. Alongamento e pontuação foram mantidos individualmente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+          "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/555/0/5",
+        "story_text/555/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10110",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/555/0/6",
+        "sha256_original_utf8": "057517bc6069958b0cb366d605777f8c5af1c5453a49b29d28def1f3cb83da12",
+        "sha256_alvo_utf8": "057517bc6069958b0cb366d605777f8c5af1c5453a49b29d28def1f3cb83da12",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/555/0/7",
+      "categoria": "story_text",
+      "banco": 555,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "df37ee4ac02576c0f304426c97b02fcfe2ce89ef28de92576627473acd45d05f",
+      "sha256_alvo_utf8": "c4493bb6ad2d3f1abd6c20c9848865756a08e5c1117ce48c8fe1d9b7ac015e51",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b",
+      "conceito": "Rotas de Akala, praia e vulcão · 555/7",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A tradição antiga de montar Tauros explica a presença cotidiana de montarias. Parece preserva o caráter relatado, sem fixar origem histórica precisa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+          "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/555/0/6",
+        "story_text/555/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10111",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/555/0/7",
+        "sha256_original_utf8": "df37ee4ac02576c0f304426c97b02fcfe2ce89ef28de92576627473acd45d05f",
+        "sha256_alvo_utf8": "c4493bb6ad2d3f1abd6c20c9848865756a08e5c1117ce48c8fe1d9b7ac015e51",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/555/0/8",
+      "categoria": "story_text",
+      "banco": 555,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "cc8b93baa8a7349de4ad4e5f8c00aa4c18b2f8a1c2de7d28ad36fa79356ea2e5",
+      "sha256_alvo_utf8": "0df0d97c7520582b6aac7f7a657bef806c0345f40175195ac260a0aa9dcfaadf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b",
+      "conceito": "Rotas de Akala, praia e vulcão · 555/8",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O caminho leva ao Rancho Paniola e dali há trecho longo até a Colina Brooklet. Os dois destinos permanecem distintos e em ordem espacial coerente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+          "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/555/0/7",
+        "story_text/555/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10112",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/555/0/8",
+        "sha256_original_utf8": "cc8b93baa8a7349de4ad4e5f8c00aa4c18b2f8a1c2de7d28ad36fa79356ea2e5",
+        "sha256_alvo_utf8": "0df0d97c7520582b6aac7f7a657bef806c0345f40175195ac260a0aa9dcfaadf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/555/0/9",
+      "categoria": "story_text",
+      "banco": 555,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1af53252ec610e4703fd26064d1bfffc2d1fcd4b3e30e5cf4beb61d36848d576",
+      "sha256_alvo_utf8": "a9779595948ed6747df0ad4d3201c8c931b0549d28a0a38c537c198b06b3a2ba",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b",
+      "conceito": "Rotas de Akala, praia e vulcão · 555/9",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Tauros desenterra itens ao pisar e o falante compara isso a presentes. Parece mantém a interpretação afetuosa sem atribuir intenção comprovada ao Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0555_00.json",
+          "blob_sha": "8a9f10644110e08d32508fa984d11343be34692b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/555/0/8",
+        "story_text/559/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10113",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/555/0/9",
+        "sha256_original_utf8": "1af53252ec610e4703fd26064d1bfffc2d1fcd4b3e30e5cf4beb61d36848d576",
+        "sha256_alvo_utf8": "a9779595948ed6747df0ad4d3201c8c931b0549d28a0a38c537c198b06b3a2ba",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/559/0/0",
+      "categoria": "story_text",
+      "banco": 559,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0559_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7cc33bada46054ab93e31f36cc3d90d9eed50876fdd043ee6b26565f5a4b8300",
+      "sha256_alvo_utf8": "c06bf32435bd26aa7a1deb3b82402f9463f4dbc1ed88d5bd280e4f3d8cd7cdda",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e872799f31eb1857be0dda69f666eadf927c9a56",
+      "conceito": "Rotas de Akala, praia e vulcão · 559/0",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "As famílias antigas repousam perto dos tapu por hipótese. O desejo de compartilhar túmulo com Rockruff conserva vínculo afetivo sem afirmar morte atual do companheiro.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0559_00.json",
+          "blob_sha": "e872799f31eb1857be0dda69f666eadf927c9a56"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/555/0/9",
+        "story_text/559/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10114",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/559/0/0",
+        "sha256_original_utf8": "7cc33bada46054ab93e31f36cc3d90d9eed50876fdd043ee6b26565f5a4b8300",
+        "sha256_alvo_utf8": "c06bf32435bd26aa7a1deb3b82402f9463f4dbc1ed88d5bd280e4f3d8cd7cdda",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/559/0/1",
+      "categoria": "story_text",
+      "banco": 559,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0559_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8d266e3218509c976cce7fcf76c15ae02d8584fb610103c21a94f1675bf87a93",
+      "sha256_alvo_utf8": "8d266e3218509c976cce7fcf76c15ae02d8584fb610103c21a94f1675bf87a93",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e872799f31eb1857be0dda69f666eadf927c9a56",
+      "conceito": "Rotas de Akala, praia e vulcão · 559/1",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Rawww com reticências segue a fala sobre Rockruff. O chamado é mantido sem atribuir compreensão humana do desejo de sepultamento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0559_00.json",
+          "blob_sha": "e872799f31eb1857be0dda69f666eadf927c9a56"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/559/0/0",
+        "story_text/561/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10115",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/559/0/1",
+        "sha256_original_utf8": "8d266e3218509c976cce7fcf76c15ae02d8584fb610103c21a94f1675bf87a93",
+        "sha256_alvo_utf8": "8d266e3218509c976cce7fcf76c15ae02d8584fb610103c21a94f1675bf87a93",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/561/0/0",
+      "categoria": "story_text",
+      "banco": 561,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0561_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3f1ef31b974f2d2c40862948124c76b3f6ece728e4d572e51192b3742a410512",
+      "sha256_alvo_utf8": "ef5d97f968aaa3e6ab3d5585825d6ee395642bbd9b24961a93ad2d3ae0a0ab9b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "c2e9acf0b03c803614ef03f4b7ed48fdd1930cd2",
+      "conceito": "Rotas de Akala, praia e vulcão · 561/0",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A reclamação sobre não encontrar Fósseis relata experiência de escavação. Não se amplia a conclusão para impossibilidade de obter Fósseis por todos os meios em Alola.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0561_00.json",
+          "blob_sha": "c2e9acf0b03c803614ef03f4b7ed48fdd1930cd2"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/559/0/1",
+        "story_text/562/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10116",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/561/0/0",
+        "sha256_original_utf8": "3f1ef31b974f2d2c40862948124c76b3f6ece728e4d572e51192b3742a410512",
+        "sha256_alvo_utf8": "ef5d97f968aaa3e6ab3d5585825d6ee395642bbd9b24961a93ad2d3ae0a0ab9b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/562/0/0",
+      "categoria": "story_text",
+      "banco": 562,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f3bbfe6e38f1e0ede1993f39d590443f17bfe57c24917a45371eceb3c2e4480e",
+      "sha256_alvo_utf8": "37ed6a2f4bc81afb9970909f53c0a162753a13c02ff5ecaa6e97a7aaae2fb8e7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0",
+      "conceito": "Rotas de Akala, praia e vulcão · 562/0",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A preparação para prova de Fogo recomenda golpes Água, Terrestre ou Pedra. O conselho se refere a tipos de golpes, não necessariamente tipos dos Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+          "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/561/0/0",
+        "story_text/562/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10117",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/562/0/0",
+        "sha256_original_utf8": "f3bbfe6e38f1e0ede1993f39d590443f17bfe57c24917a45371eceb3c2e4480e",
+        "sha256_alvo_utf8": "37ed6a2f4bc81afb9970909f53c0a162753a13c02ff5ecaa6e97a7aaae2fb8e7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/562/0/1",
+      "categoria": "story_text",
+      "banco": 562,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2f45f7c37c77ae487b0b39708c56bd1a2d0f72dcc4a5f8554870e7c67db7aef2",
+      "sha256_alvo_utf8": "f37d1438cc0003e7f83cff62785291f4aebc8bcd0728c8c41ba88ba69a037ff1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0",
+      "conceito": "Rotas de Akala, praia e vulcão · 562/1",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Firium Z comprova ao falante a conclusão da prova e motiva parabéns. O texto não anuncia uma segunda entrega do cristal.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+          "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/562/0/0",
+        "story_text/562/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10118",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/562/0/1",
+        "sha256_original_utf8": "2f45f7c37c77ae487b0b39708c56bd1a2d0f72dcc4a5f8554870e7c67db7aef2",
+        "sha256_alvo_utf8": "f37d1438cc0003e7f83cff62785291f4aebc8bcd0728c8c41ba88ba69a037ff1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/562/0/2",
+      "categoria": "story_text",
+      "banco": 562,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "616ffc87a2201d67c55c228bae39fd7484ee83288e31822ba22888bd671b8e1a",
+      "sha256_alvo_utf8": "d5652e973b7dbd2ac2e63176b40252ff3d3f2ebc115e4527b59f70f400cea5e7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0",
+      "conceito": "Rotas de Akala, praia e vulcão · 562/2",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A localização do capitão no Domo da Batalha Real é hipótese e a Avenida Royal é indicada. Acho conserva incerteza sobre presença atual.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+          "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/562/0/1",
+        "story_text/562/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10119",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/562/0/2",
+        "sha256_original_utf8": "616ffc87a2201d67c55c228bae39fd7484ee83288e31822ba22888bd671b8e1a",
+        "sha256_alvo_utf8": "d5652e973b7dbd2ac2e63176b40252ff3d3f2ebc115e4527b59f70f400cea5e7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/562/0/3",
+      "categoria": "story_text",
+      "banco": 562,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "93b5eed8a4959121f8e2a0754d727459086b6c0b989ccfe5915986b063ad4976",
+      "sha256_alvo_utf8": "d7705231fb8675637d3680634ab431e40c65379463d60dd413a9986211eeb11d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0",
+      "conceito": "Rotas de Akala, praia e vulcão · 562/3",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A placa do Parque do Vulcão Wela descreve fogo intenso. Toda a força resume brilho e calor, conservando caráter promocional sem instrução mecânica.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+          "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/562/0/2",
+        "story_text/562/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10120",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/562/0/3",
+        "sha256_original_utf8": "93b5eed8a4959121f8e2a0754d727459086b6c0b989ccfe5915986b063ad4976",
+        "sha256_alvo_utf8": "d7705231fb8675637d3680634ab431e40c65379463d60dd413a9986211eeb11d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/562/0/4",
+      "categoria": "story_text",
+      "banco": 562,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2ba02afaac573c3a99aca24ac5235230febd2d38977dba767b4266c22c0e92de",
+      "sha256_alvo_utf8": "ce0573ac2af785a1f8fbd5f55b3f107201216b713c06e1f74bcd87df96e237cf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0",
+      "conceito": "Rotas de Akala, praia e vulcão · 562/4",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A oferta de heal foi generalizada para cuidar dos Pokémon. Conferir se a cura deve permanecer explícita para que o jogador entenda o serviço oferecido.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+          "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/562/0/3",
+        "story_text/562/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10121",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/562/0/4",
+        "sha256_original_utf8": "2ba02afaac573c3a99aca24ac5235230febd2d38977dba767b4266c22c0e92de",
+        "sha256_alvo_utf8": "ce0573ac2af785a1f8fbd5f55b3f107201216b713c06e1f74bcd87df96e237cf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/562/0/5",
+      "categoria": "story_text",
+      "banco": 562,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4966aa5e7f75616b7bd2e31b14d28c7cdcadb625b66c6c0b0c052b74c3df4d99",
+      "sha256_alvo_utf8": "3bb2f8a99cd338f962f00a62fc0179587ed62e63c24f31d86fb33f496dc8af20",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0",
+      "conceito": "Rotas de Akala, praia e vulcão · 562/5",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O túnel é atalho para descer a montanha. Direção e função permanecem sem sugerir subida ao topo por esse mesmo caminho.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+          "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/562/0/4",
+        "story_text/562/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10122",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/562/0/5",
+        "sha256_original_utf8": "4966aa5e7f75616b7bd2e31b14d28c7cdcadb625b66c6c0b0c052b74c3df4d99",
+        "sha256_alvo_utf8": "3bb2f8a99cd338f962f00a62fc0179587ed62e63c24f31d86fb33f496dc8af20",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/562/0/6",
+      "categoria": "story_text",
+      "banco": 562,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d1db3940cd639add3a2dda0e101ac60f82edf2db6ce1587c109a329ca7ddd42b",
+      "sha256_alvo_utf8": "21a69ada771529bc27f1cb3e2fd27170b66b06ca91eec27b42fb0e9fdc64694f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0",
+      "conceito": "Rotas de Akala, praia e vulcão · 562/6",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A irmã mais bonita indica lado direito do vulcão. O superlativo e a repetição de amam distinguem a apresentação sem trocar a direção.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+          "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/562/0/5",
+        "story_text/562/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10123",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/562/0/6",
+        "sha256_original_utf8": "d1db3940cd639add3a2dda0e101ac60f82edf2db6ce1587c109a329ca7ddd42b",
+        "sha256_alvo_utf8": "21a69ada771529bc27f1cb3e2fd27170b66b06ca91eec27b42fb0e9fdc64694f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/562/0/7",
+      "categoria": "story_text",
+      "banco": 562,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1c23042b336125e8a74d814300df799c8a4e5a0516a924758ad2f423f9904cc6",
+      "sha256_alvo_utf8": "cba4d437d3eae366265140f464132da4596e7f567a6259faa35c060e659d5daa",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0",
+      "conceito": "Rotas de Akala, praia e vulcão · 562/7",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A irmã mais charmosa indica lado esquerdo. A comparação estética difere da irmã anterior e a orientação espacial não foi normalizada por repetição.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+          "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/562/0/6",
+        "story_text/562/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10124",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/562/0/7",
+        "sha256_original_utf8": "1c23042b336125e8a74d814300df799c8a4e5a0516a924758ad2f423f9904cc6",
+        "sha256_alvo_utf8": "cba4d437d3eae366265140f464132da4596e7f567a6259faa35c060e659d5daa",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/562/0/8",
+      "categoria": "story_text",
+      "banco": 562,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b5fc9a30f3f07a1a0c1e8e83db9593fe656c98fc3c783ca73061ae13dec5f0fa",
+      "sha256_alvo_utf8": "0dcda71641146af2783ead0468979a52ca9bb43c9b61f5441a0ebb0ed6c45d92",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0",
+      "conceito": "Rotas de Akala, praia e vulcão · 562/8",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A irmã mais fofa aponta caverna para o topo. O destino vertical e o tipo de passagem diferem dos dois caminhos laterais.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0562_00.json",
+          "blob_sha": "88702f0b585ea25c2fe47ad2d6c9b77383ad95e0"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/562/0/7",
+        "story_text/564/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10125",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/562/0/8",
+        "sha256_original_utf8": "b5fc9a30f3f07a1a0c1e8e83db9593fe656c98fc3c783ca73061ae13dec5f0fa",
+        "sha256_alvo_utf8": "0dcda71641146af2783ead0468979a52ca9bb43c9b61f5441a0ebb0ed6c45d92",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/564/0/1",
+      "categoria": "story_text",
+      "banco": 564,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0564_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "05ff9760260dcdbedbd18f0ea0a5ac6701fc67523cc7f60222afbf420f3766d2",
+      "sha256_alvo_utf8": "ae2886ba6c83d9a348e0a1a2143505e76abfe3aa6cfbdfb10b0c47e427c93e28",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "6cf2a341830b982fc95aad7b1b5fc4a92e203bc6",
+      "conceito": "Rotas de Akala, praia e vulcão · 564/1",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Boas-vindas à Colina Brooklet conserva a placa de entrada sem gênero do visitante. Não acrescenta informação sobre prova ou acesso ao local.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0564_00.json",
+          "blob_sha": "6cf2a341830b982fc95aad7b1b5fc4a92e203bc6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/562/0/8",
+        "story_text/567/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10126",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/564/0/1",
+        "sha256_original_utf8": "05ff9760260dcdbedbd18f0ea0a5ac6701fc67523cc7f60222afbf420f3766d2",
+        "sha256_alvo_utf8": "ae2886ba6c83d9a348e0a1a2143505e76abfe3aa6cfbdfb10b0c47e427c93e28",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/567/0/0",
+      "categoria": "story_text",
+      "banco": 567,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0567_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1616f883ff73a5295ef490bf1b530e804d87b565293059b91d07a56d311e2561",
+      "sha256_alvo_utf8": "7dc26c9ea0c0b198eb1a0269c68021b6944af66ca7cf21abf999558516a784a1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e9142c365812d1f20ae71f9c7d05b480121c9b34",
+      "conceito": "Rotas de Akala, praia e vulcão · 567/0",
+      "contexto": "Memorial, hotel, praia, orientações de peso e três irmãs que indicam caminhos no vulcão; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A dica de Mallow elogia o faro de Stoutland para ingredientes excelentes. A hipérbole ninguém como ele mantém entusiasmo, sem listar recursos ou condições adicionais.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0567_00.json",
+          "blob_sha": "e9142c365812d1f20ae71f9c7d05b480121c9b34"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/564/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10127",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/567/0/0",
+        "sha256_original_utf8": "1616f883ff73a5295ef490bf1b530e804d87b565293059b91d07a56d311e2561",
+        "sha256_alvo_utf8": "7dc26c9ea0c0b198eb1a0269c68021b6944af66ca7cf21abf999558516a784a1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M08",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

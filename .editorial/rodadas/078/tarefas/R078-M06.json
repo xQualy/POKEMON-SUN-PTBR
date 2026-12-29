@@ -1,0 +1,3594 @@
+{
+  "schema": 1,
+  "tarefa_id": "R078-M06",
+  "agente": "/root/auditoria_m",
+  "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/500/0/0",
+      "categoria": "story_text",
+      "banco": 500,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0500_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1a016860dcc00ac963daf7196477e0440422336afe3a16ec0a753c2f7f95faab",
+      "sha256_alvo_utf8": "e47feb86ed0c0090db6f766942a0a22caf991aaaafbf593f12421d552404a53c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "bedaef8df30568cefc1d9b955804cbfef4c23f58",
+      "conceito": "Escola, Habilidades e condições de batalha · 500/0",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A mensagem informa quantos Pokémon ainda faltam derrotar. NUM1 preserva o contador e ainda mantém o caráter incompleto do objetivo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0500_00.json",
+          "blob_sha": "bedaef8df30568cefc1d9b955804cbfef4c23f58"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/500/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9819",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/500/0/0",
+        "sha256_original_utf8": "1a016860dcc00ac963daf7196477e0440422336afe3a16ec0a753c2f7f95faab",
+        "sha256_alvo_utf8": "e47feb86ed0c0090db6f766942a0a22caf991aaaafbf593f12421d552404a53c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/500/0/1",
+      "categoria": "story_text",
+      "banco": 500,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0500_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6a3cd2577f2d1163c4bbcb67697229d0a6926a064d3647aad06ae5ae21cb870a",
+      "sha256_alvo_utf8": "b1fc8d3c25ad05d2fe01644e2bb6d0a6e7da993039d4df09a47b2607bc9ae1ed",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "bedaef8df30568cefc1d9b955804cbfef4c23f58",
+      "conceito": "Escola, Habilidades e condições de batalha · 500/1",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A confirmação declara todos os Pokémon derrotados. Distingue o encerramento do objetivo da contagem restante no registro anterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0500_00.json",
+          "blob_sha": "bedaef8df30568cefc1d9b955804cbfef4c23f58"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/500/0/0",
+        "story_text/502/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9820",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/500/0/1",
+        "sha256_original_utf8": "6a3cd2577f2d1163c4bbcb67697229d0a6926a064d3647aad06ae5ae21cb870a",
+        "sha256_alvo_utf8": "b1fc8d3c25ad05d2fe01644e2bb6d0a6e7da993039d4df09a47b2607bc9ae1ed",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/502/0/0",
+      "categoria": "story_text",
+      "banco": 502,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0502_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "837436488bb51f240a03f4a96b1a4dd3f8a7001552b4cb46f9762e216278e053",
+      "sha256_alvo_utf8": "37ae5b5034d717e16945dff9662c542dd06090bc273b041bfa035cd47e0a87e2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "212cd53c7846a3685369e7436afac194039c7878",
+      "conceito": "Escola, Habilidades e condições de batalha · 502/0",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A ordem a Meowth usa Surpresa e pede hesitação do oponente. O efeito fica ligado ao golpe sem acrescentar chance, prioridade ou condições não citadas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0502_00.json",
+          "blob_sha": "212cd53c7846a3685369e7436afac194039c7878"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/500/0/1",
+        "story_text/502/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9821",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/502/0/0",
+        "sha256_original_utf8": "837436488bb51f240a03f4a96b1a4dd3f8a7001552b4cb46f9762e216278e053",
+        "sha256_alvo_utf8": "37ae5b5034d717e16945dff9662c542dd06090bc273b041bfa035cd47e0a87e2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/502/0/1",
+      "categoria": "story_text",
+      "banco": 502,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0502_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ef6b3b788ac6adbd9a27f83aeda0d36161c3c19b1376db3952ad4620e6ff45f4",
+      "sha256_alvo_utf8": "ef6b3b788ac6adbd9a27f83aeda0d36161c3c19b1376db3952ad4620e6ff45f4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "212cd53c7846a3685369e7436afac194039c7878",
+      "conceito": "Escola, Habilidades e condições de batalha · 502/1",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A emissão Meh heh mantém a pausa reticente após a ordem de batalha. Não foi convertida em fala humana explicativa ou alteração de nome.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0502_00.json",
+          "blob_sha": "212cd53c7846a3685369e7436afac194039c7878"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/502/0/0",
+        "story_text/502/0/2",
+        "story_text/687/0/1"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/687/0/1"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9822",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/502/0/1",
+        "sha256_original_utf8": "ef6b3b788ac6adbd9a27f83aeda0d36161c3c19b1376db3952ad4620e6ff45f4",
+        "sha256_alvo_utf8": "ef6b3b788ac6adbd9a27f83aeda0d36161c3c19b1376db3952ad4620e6ff45f4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/502/0/2",
+      "categoria": "story_text",
+      "banco": 502,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0502_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f1647168685064abcb41a781706dce74e0159e0d2c67944cf2c5940ac25c9705",
+      "sha256_alvo_utf8": "a91d868a20b85426f843a28f6ad9531814aaab5f25ffca9250cfadbf18b1c264",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "212cd53c7846a3685369e7436afac194039c7878",
+      "conceito": "Escola, Habilidades e condições de batalha · 502/2",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O comentário oferece objeto que agradaria ao Pokémon mesmo sem garras. A condição com ou sem preserva a piada ligada à Garra Rápida explicada a seguir.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0502_00.json",
+          "blob_sha": "212cd53c7846a3685369e7436afac194039c7878"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/502/0/1",
+        "story_text/502/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9823",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/502/0/2",
+        "sha256_original_utf8": "f1647168685064abcb41a781706dce74e0159e0d2c67944cf2c5940ac25c9705",
+        "sha256_alvo_utf8": "a91d868a20b85426f843a28f6ad9531814aaab5f25ffca9250cfadbf18b1c264",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/502/0/3",
+      "categoria": "story_text",
+      "banco": 502,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0502_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e4009c4d273ea030d902b9a2d8db944c3929ce620b01e1cd92f05aeb65fd77c9",
+      "sha256_alvo_utf8": "a417a52552d5326dae10034940c1501d6b42e0931d1d0ffe45f5154da7bca03a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "212cd53c7846a3685369e7436afac194039c7878",
+      "conceito": "Escola, Habilidades e condições de batalha · 502/3",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A Garra Rápida pode permitir agir primeiro apesar da Velocidade, mas apenas às vezes. A explicação simplificada do original não autoriza prometer prioridade absoluta em qualquer situação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0502_00.json",
+          "blob_sha": "212cd53c7846a3685369e7436afac194039c7878"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/502/0/2",
+        "story_text/502/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9824",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/502/0/3",
+        "sha256_original_utf8": "e4009c4d273ea030d902b9a2d8db944c3929ce620b01e1cd92f05aeb65fd77c9",
+        "sha256_alvo_utf8": "a417a52552d5326dae10034940c1501d6b42e0931d1d0ffe45f5154da7bca03a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/502/0/4",
+      "categoria": "story_text",
+      "banco": 502,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0502_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "450bceff336206f0ee96353592050e60dba28d1e74afd687147b8b9efa3075f5",
+      "sha256_alvo_utf8": "ed160b2f049c1c9a1fdc6ba8ae1eb267169a42fe28f82a8bbc548f3a313a6319",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "212cd53c7846a3685369e7436afac194039c7878",
+      "conceito": "Escola, Habilidades e condições de batalha · 502/4",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A frase distingue itens que só funcionam quando segurados por Pokémon. Não generaliza essa exigência a todos os objetos da bolsa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0502_00.json",
+          "blob_sha": "212cd53c7846a3685369e7436afac194039c7878"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/502/0/3",
+        "story_text/504/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9825",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/502/0/4",
+        "sha256_original_utf8": "450bceff336206f0ee96353592050e60dba28d1e74afd687147b8b9efa3075f5",
+        "sha256_alvo_utf8": "ed160b2f049c1c9a1fdc6ba8ae1eb267169a42fe28f82a8bbc548f3a313a6319",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/504/0/0",
+      "categoria": "story_text",
+      "banco": 504,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0504_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "07e156e09506a262ecbed4f21af341008a07d9ffb1fd037568b0234c48a88f29",
+      "sha256_alvo_utf8": "de6acc200feab31d01cf50181fe8ea65e97f0aee12a1800eb2bee09fb1755ef2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "0d97a933c912b6ae66b1b7c6e1a775d5b2717ab6",
+      "conceito": "Escola, Habilidades e condições de batalha · 504/0",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O bloqueador afirma que não sairá por receio do Treinador adiante. Sua preocupação com a segurança é mantida, mas a identidade do referido Treinador requer contexto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0504_00.json",
+          "blob_sha": "0d97a933c912b6ae66b1b7c6e1a775d5b2717ab6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/502/0/4",
+        "story_text/504/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9826",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/504/0/0",
+        "sha256_original_utf8": "07e156e09506a262ecbed4f21af341008a07d9ffb1fd037568b0234c48a88f29",
+        "sha256_alvo_utf8": "de6acc200feab31d01cf50181fe8ea65e97f0aee12a1800eb2bee09fb1755ef2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/504/0/1",
+      "categoria": "story_text",
+      "banco": 504,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0504_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0260c295dfa9be84e9acf5031bf453512996ba6704de1829c5d59af510e194c7",
+      "sha256_alvo_utf8": "23a6c1b826661bb2221fc7c6ec7a3d33ecc23419c92116af4b4952cbe13b9dd8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "0d97a933c912b6ae66b1b7c6e1a775d5b2717ab6",
+      "conceito": "Escola, Habilidades e condições de batalha · 504/1",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A experiência de trinta anos de estudo fundamenta o desafio ao jogador mais forte. O período não foi confundido com idade do falante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0504_00.json",
+          "blob_sha": "0d97a933c912b6ae66b1b7c6e1a775d5b2717ab6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/504/0/0",
+        "story_text/504/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9827",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/504/0/1",
+        "sha256_original_utf8": "0260c295dfa9be84e9acf5031bf453512996ba6704de1829c5d59af510e194c7",
+        "sha256_alvo_utf8": "23a6c1b826661bb2221fc7c6ec7a3d33ecc23419c92116af4b4952cbe13b9dd8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/504/0/2",
+      "categoria": "story_text",
+      "banco": 504,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0504_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7c1c770bc723d0e2ffdde4904a095abda2526fb2183dcc00c18560bd3b1a9a1c",
+      "sha256_alvo_utf8": "99440506876a70155b31b35653a8c3519fb6fe423ac8c7a533c1813f000200a4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "0d97a933c912b6ae66b1b7c6e1a775d5b2717ab6",
+      "conceito": "Escola, Habilidades e condições de batalha · 504/2",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O falante se proclama kahuna da escola e desafia com golpes aperfeiçoados. A autodescrição não deve ser tomada como cargo regional confirmado fora do diálogo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0504_00.json",
+          "blob_sha": "0d97a933c912b6ae66b1b7c6e1a775d5b2717ab6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/504/0/1",
+        "story_text/504/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9828",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/504/0/2",
+        "sha256_original_utf8": "7c1c770bc723d0e2ffdde4904a095abda2526fb2183dcc00c18560bd3b1a9a1c",
+        "sha256_alvo_utf8": "99440506876a70155b31b35653a8c3519fb6fe423ac8c7a533c1813f000200a4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/504/0/3",
+      "categoria": "story_text",
+      "banco": 504,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0504_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6131522bd80f577c8201cf58612c50a4fb8323f3193a73d16e5719942256285f",
+      "sha256_alvo_utf8": "36438a1dfdad6b934ba257e7908d9d485cd5affadc4241f466f6d1fe1202b2e3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "0d97a933c912b6ae66b1b7c6e1a775d5b2717ab6",
+      "conceito": "Escola, Habilidades e condições de batalha · 504/3",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O desafio pode ser retomado a qualquer momento enquanto o personagem permanece no local. Não promete disponibilidade de outro evento ou mudança de posição.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0504_00.json",
+          "blob_sha": "0d97a933c912b6ae66b1b7c6e1a775d5b2717ab6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/504/0/2",
+        "story_text/504/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9829",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/504/0/3",
+        "sha256_original_utf8": "6131522bd80f577c8201cf58612c50a4fb8323f3193a73d16e5719942256285f",
+        "sha256_alvo_utf8": "36438a1dfdad6b934ba257e7908d9d485cd5affadc4241f466f6d1fe1202b2e3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/504/0/4",
+      "categoria": "story_text",
+      "banco": 504,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0504_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a72b726a764c166d5b768cae5f1fab42a409891c756bad7e4f995f33406a7a05",
+      "sha256_alvo_utf8": "60fac56a2c01c1ee482848b58f6c36dbee9c9ccbfeee2f8ea4808051c6614785",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "0d97a933c912b6ae66b1b7c6e1a775d5b2717ab6",
+      "conceito": "Escola, Habilidades e condições de batalha · 504/4",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A gagueira após a derrota contrasta com a confiança nos golpes. A incapacidade de se formar após trinta anos mantém o humor do estudante veterano.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0504_00.json",
+          "blob_sha": "0d97a933c912b6ae66b1b7c6e1a775d5b2717ab6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/504/0/3",
+        "story_text/505/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9830",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/504/0/4",
+        "sha256_original_utf8": "a72b726a764c166d5b768cae5f1fab42a409891c756bad7e4f995f33406a7a05",
+        "sha256_alvo_utf8": "60fac56a2c01c1ee482848b58f6c36dbee9c9ccbfeee2f8ea4808051c6614785",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/505/0/0",
+      "categoria": "story_text",
+      "banco": 505,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e1e8b9a71dc2eef8c303d63fa04b7f8339d909a4960160c24d63e28f4e56acde",
+      "sha256_alvo_utf8": "0e63be68b8f6168d6635623626581e84ebb5a2f22b9860dbb7959a8b65a7abb3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481",
+      "conceito": "Escola, Habilidades e condições de batalha · 505/0",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "As vezes está sem crase na locução temporal e precisa de revisão linguística. A pesquisa de Kukui sobre golpes continua motivo para convidá-lo às aulas especiais.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+          "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/504/0/4",
+        "story_text/505/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9831",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/505/0/0",
+        "sha256_original_utf8": "e1e8b9a71dc2eef8c303d63fa04b7f8339d909a4960160c24d63e28f4e56acde",
+        "sha256_alvo_utf8": "0e63be68b8f6168d6635623626581e84ebb5a2f22b9860dbb7959a8b65a7abb3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/505/0/1",
+      "categoria": "story_text",
+      "banco": 505,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4912eb77c580f19ae160024ee7d417eae473113bf3bfcb23b4623d4c4678927f",
+      "sha256_alvo_utf8": "2a961862a8aeda0dca7f82474979f7a9801b9979e051acec6ded2982401affeb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481",
+      "conceito": "Escola, Habilidades e condições de batalha · 505/1",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "PP é expandido como Pontos de Poder e o esgotamento impede usar o golpe até recuperação. O Centro Pokémon permanece meio de restaurar o recurso.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+          "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/505/0/0",
+        "story_text/505/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9832",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/505/0/1",
+        "sha256_original_utf8": "4912eb77c580f19ae160024ee7d417eae473113bf3bfcb23b4623d4c4678927f",
+        "sha256_alvo_utf8": "2a961862a8aeda0dca7f82474979f7a9801b9979e051acec6ded2982401affeb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/505/0/2",
+      "categoria": "story_text",
+      "banco": 505,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "955febdbc5c4c72023f3ff303ad1ba7c722fbb4dc01fadfad758d28bbef992a0",
+      "sha256_alvo_utf8": "46a56917fb94077922315de64ab040b39dd97fe7f237b0b15c38dc2052f93f80",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481",
+      "conceito": "Escola, Habilidades e condições de batalha · 505/2",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A pergunta sobre quem recolhe Poké Bolas de capturas malsucedidas conserva o tom curioso. Não atribui essa tarefa a personagem nem promete recuperar os itens.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+          "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/505/0/1",
+        "story_text/505/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9833",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/505/0/2",
+        "sha256_original_utf8": "955febdbc5c4c72023f3ff303ad1ba7c722fbb4dc01fadfad758d28bbef992a0",
+        "sha256_alvo_utf8": "46a56917fb94077922315de64ab040b39dd97fe7f237b0b15c38dc2052f93f80",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/505/0/3",
+      "categoria": "story_text",
+      "banco": 505,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3bb803ecf35af9ca107a225fc048db29dc57b3222269592165a9183eda56fe27",
+      "sha256_alvo_utf8": "04431d5f60551f29382c5fa41898ff679a47a94058594d65017c3fe8fd1423b5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481",
+      "conceito": "Escola, Habilidades e condições de batalha · 505/3",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O texto lido explica aumento de poder quando golpe e Pokémon compartilham tipo. O pronome ele pode remeter ao Pokémon em vez do golpe; esclarecer referente da melhoria.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+          "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/505/0/2",
+        "story_text/505/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9834",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/505/0/3",
+        "sha256_original_utf8": "3bb803ecf35af9ca107a225fc048db29dc57b3222269592165a9183eda56fe27",
+        "sha256_alvo_utf8": "04431d5f60551f29382c5fa41898ff679a47a94058594d65017c3fe8fd1423b5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/505/0/4",
+      "categoria": "story_text",
+      "banco": 505,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a43bf9d71d6a006b8251094d972d66e1b8b8c1e09b5f5df502f49fabf08e30d5",
+      "sha256_alvo_utf8": "94dd96cfb8b8e689b7a6af8fab92e94748d0cf8f1e7a50a2712a18dafb2ee4b5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481",
+      "conceito": "Escola, Habilidades e condições de batalha · 505/4",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O carinho no Pokémon também deixa o falante feliz. A reciprocidade emocional não foi convertida em recompensa mecânica ou mudança de atributo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+          "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/505/0/3",
+        "story_text/505/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9835",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/505/0/4",
+        "sha256_original_utf8": "a43bf9d71d6a006b8251094d972d66e1b8b8c1e09b5f5df502f49fabf08e30d5",
+        "sha256_alvo_utf8": "94dd96cfb8b8e689b7a6af8fab92e94748d0cf8f1e7a50a2712a18dafb2ee4b5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/505/0/5",
+      "categoria": "story_text",
+      "banco": 505,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4d52eca99ef0acb1d05dedcebbec6f33662a6b82e72cd004da39658bd69dad00",
+      "sha256_alvo_utf8": "03f3034ec93bf6f08385ce490cc47f2aec236fd55de6fabb50fbf857bd0c3ac7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481",
+      "conceito": "Escola, Habilidades e condições de batalha · 505/5",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A lousa mantém o ciclo Planta, Fogo e Água, mas perde para pode soar vitória garantida em vez de fraqueza de tipo. Registrar precisão didática pendente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+          "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/505/0/4",
+        "story_text/505/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9836",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/505/0/5",
+        "sha256_original_utf8": "4d52eca99ef0acb1d05dedcebbec6f33662a6b82e72cd004da39658bd69dad00",
+        "sha256_alvo_utf8": "03f3034ec93bf6f08385ce490cc47f2aec236fd55de6fabb50fbf857bd0c3ac7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/505/0/6",
+      "categoria": "story_text",
+      "banco": 505,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a94114f058bbdf7e105f7ce9ba3126354f74f95517dd8cb6d316d3815ed1156b",
+      "sha256_alvo_utf8": "96622839087090f8ddbf1eb340877c6627d8e8e1baeb02f54e14135f84603731",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481",
+      "conceito": "Escola, Habilidades e condições de batalha · 505/6",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A orientação oferece Centro Pokémon ou medicamento apropriado para ferimentos e condições. Não afirma que qualquer remédio resolve qualquer problema. Adendo terminológico: condição de status diverge de problema de estado em game_text/35/0/14, também sinalizado em story_text/522/0/6 e 546/0/21. Reconciliar a política antes de liberar, sem substituição automática.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0505_00.json",
+          "blob_sha": "45363f993ae9e63f3c450662a36520da359e7481"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/505/0/5",
+        "story_text/506/0/0",
+        "game_text/35/0/14",
+        "story_text/522/0/6",
+        "story_text/546/0/21"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9837",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/505/0/6",
+        "sha256_original_utf8": "a94114f058bbdf7e105f7ce9ba3126354f74f95517dd8cb6d316d3815ed1156b",
+        "sha256_alvo_utf8": "96622839087090f8ddbf1eb340877c6627d8e8e1baeb02f54e14135f84603731",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Reconciliar condição de status e problema de estado."
+      ],
+      "decisao": "PENDENCIA_TERMINOLOGICA",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/0",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8e0f05c41ed236edd7b6d86500b912684eec25d6be32d26fd6ceb838bd887d7e",
+      "sha256_alvo_utf8": "d8d19de3e7fea210b35633bcf45076960dbb29918fdeac521e8ae4b5c6a4efe5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/0",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Flexibilidade impede paralisia por golpes segundo a explicação introdutória. A tradução preserva o escopo do original sem inventar exceções ou imunidade a outros estados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/505/0/6",
+        "story_text/506/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9838",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/0",
+        "sha256_original_utf8": "8e0f05c41ed236edd7b6d86500b912684eec25d6be32d26fd6ceb838bd887d7e",
+        "sha256_alvo_utf8": "d8d19de3e7fea210b35633bcf45076960dbb29918fdeac521e8ae4b5c6a4efe5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/1",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9e505ace4b1e67a109043ff6861ace1ea8f4eb3e315795ac79765cc6048a9563",
+      "sha256_alvo_utf8": "c53d4dfc7f101ffc62ecaba6b248c508d1b1f21578f558b7896947f79db872ea",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/1",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O conselho liga estratégias avançadas à atenção às Habilidades. Treinador marca masculino ao se dirigir ao jogador sem seletor, exigindo verificação de tratamento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/0",
+        "story_text/506/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9839",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/1",
+        "sha256_original_utf8": "9e505ace4b1e67a109043ff6861ace1ea8f4eb3e315795ac79765cc6048a9563",
+        "sha256_alvo_utf8": "c53d4dfc7f101ffc62ecaba6b248c508d1b1f21578f558b7896947f79db872ea",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/2",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "22f2f2d091d08a33f95f3dccd92397113a12bdf3adfdaa965ca3da122298f086",
+      "sha256_alvo_utf8": "147af43c751a3d36e80d874760815bcecd1d307dfbdbcb94191aaf5cf8b93c0e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/2",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Pokémon da mesma espécie podem ter Habilidades distintas. A preferência depende do estilo de batalha, sem afirmar que cada indivíduo pode escolher livremente qualquer Habilidade.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/1",
+        "story_text/506/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9840",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/2",
+        "sha256_original_utf8": "22f2f2d091d08a33f95f3dccd92397113a12bdf3adfdaa965ca3da122298f086",
+        "sha256_alvo_utf8": "147af43c751a3d36e80d874760815bcecd1d307dfbdbcb94191aaf5cf8b93c0e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/3",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "10cbd42f3899f787392614ca179d75308af94907b5e5156dd7daf3bb6c894fc3",
+      "sha256_alvo_utf8": "84a364c9c0d8fc7214585a9881811f5ea867a61378385b8f52cb40fb455e8875",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/3",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O resumo mostra a Habilidade e tocar no i revela seu efeito. A reclamação sobre o livro mantém voz do leitor sem alterar a sequência de consulta.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/2",
+        "story_text/506/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9841",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/3",
+        "sha256_original_utf8": "10cbd42f3899f787392614ca179d75308af94907b5e5156dd7daf3bb6c894fc3",
+        "sha256_alvo_utf8": "84a364c9c0d8fc7214585a9881811f5ea867a61378385b8f52cb40fb455e8875",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/4",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2df83e8ef8eed24db523aefc4e3087cac3427c0279e551fd779e7e6d566108af",
+      "sha256_alvo_utf8": "794e4abcee82f5ca8b319df38362571e010e7974459fb861bc8d2f0392e6ff53",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/4",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Lillipup encontrou o objeto e o falante o oferece ao jogador. O item permanece sem nome nesta linha, sem inferência de quantidade.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/3",
+        "story_text/506/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9842",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/4",
+        "sha256_original_utf8": "2df83e8ef8eed24db523aefc4e3087cac3427c0279e551fd779e7e6d566108af",
+        "sha256_alvo_utf8": "794e4abcee82f5ca8b319df38362571e010e7974459fb861bc8d2f0392e6ff53",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/5",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "53ec4aa7f64daccffc499510e5639df462009a7c46872cd4d2d0a4acdd87eba3",
+      "sha256_alvo_utf8": "5d78cc476c0b1514cfa6b64977a1a80a4ee32aa140c7d3828f17d4be646a118c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/5",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Coleta funciona também fora de batalha e motivou buscar Lillipup em Akala. O relato não generaliza a Habilidade para todos os indivíduos da espécie.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/4",
+        "story_text/506/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9843",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/5",
+        "sha256_original_utf8": "53ec4aa7f64daccffc499510e5639df462009a7c46872cd4d2d0a4acdd87eba3",
+        "sha256_alvo_utf8": "5d78cc476c0b1514cfa6b64977a1a80a4ee32aa140c7d3828f17d4be646a118c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/6",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bae4631ee706d83ad3c8df2e377f4b550bb72a8aeabe46a600d6a98a46254654",
+      "sha256_alvo_utf8": "d2386656022d6a3de811a3c500e519b99b197f638ec1ef653d33f43a4644a46d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/6",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A lousa descreve alterações físicas possíveis durante a batalha. O texto introduz o menu de condições sem antecipar diagnóstico do Pokémon do jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/5",
+        "story_text/506/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9844",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/6",
+        "sha256_original_utf8": "bae4631ee706d83ad3c8df2e377f4b550bb72a8aeabe46a600d6a98a46254654",
+        "sha256_alvo_utf8": "d2386656022d6a3de811a3c500e519b99b197f638ec1ef653d33f43a4644a46d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/7",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c168741bb6e87eafef89d670603f348c2da3bf880fe6ab912fd2ad33834265f5",
+      "sha256_alvo_utf8": "889ba0daf6149e5b11fce653a95fb0a4731ff7b23cce366a92ccbbf570b039c9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/7",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A pergunta oferece escolher o assunto de leitura. Não representa escolha de tratamento nem uso imediato de medicamento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/6",
+        "story_text/506/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9845",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/7",
+        "sha256_original_utf8": "c168741bb6e87eafef89d670603f348c2da3bf880fe6ab912fd2ad33834265f5",
+        "sha256_alvo_utf8": "889ba0daf6149e5b11fce653a95fb0a4731ff7b23cce366a92ccbbf570b039c9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/8",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "95da16d4667af344eacc5cba9a177482e9e31e724fd61d13539689955b5f1e81",
+      "sha256_alvo_utf8": "759e7f6adfcc39008016aaeabd8943bcc0fe6be959c693cc976b0f6ea201ccf3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/8",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Envenenamento reduz PS durante a batalha e persiste após seu fim. Antídoto é recomendado para curar, sem afirmar perda de PS durante deslocamento fora de batalha.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/7",
+        "story_text/506/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9846",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/8",
+        "sha256_original_utf8": "95da16d4667af344eacc5cba9a177482e9e31e724fd61d13539689955b5f1e81",
+        "sha256_alvo_utf8": "759e7f6adfcc39008016aaeabd8943bcc0fe6be959c693cc976b0f6ea201ccf3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/9",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4621569246ba8f4767a64f90b6d7cef078b4756d142cc289fc881c3dd96b7ea2",
+      "sha256_alvo_utf8": "9523ba9cbacbe48e678ffb096afd1f7fee65a1d0fe9096ad3a56035d04d5d168",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/9",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Paralisia reduz Velocidade e pode impedir golpes, com persistência após batalha. Antiparalisia mantém a função de cura sem quantificar redução ou probabilidade.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/8",
+        "story_text/506/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9847",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/9",
+        "sha256_original_utf8": "4621569246ba8f4767a64f90b6d7cef078b4756d142cc289fc881c3dd96b7ea2",
+        "sha256_alvo_utf8": "9523ba9cbacbe48e678ffb096afd1f7fee65a1d0fe9096ad3a56035d04d5d168",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/10",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d00fa9680d28cf604e9cf3447e54204ae6cfff35d3c0313b780913b42f3810c3",
+      "sha256_alvo_utf8": "7d805019a950c0fd9da0a49f4a0b216786fe87ef1c7f7d071391cd16f465a729",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/10",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Sono impede atacar até despertar e pode persistir se a batalha termina antes. A explicação geral do original não foi ampliada para exceções de golpes específicos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/9",
+        "story_text/506/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9848",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/10",
+        "sha256_original_utf8": "d00fa9680d28cf604e9cf3447e54204ae6cfff35d3c0313b780913b42f3810c3",
+        "sha256_alvo_utf8": "7d805019a950c0fd9da0a49f4a0b216786fe87ef1c7f7d071391cd16f465a729",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/11",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2e70015ddda65e479041f76156b90fb4a99cb03ebc0a57a7f4be12bdc0b0a388",
+      "sha256_alvo_utf8": "b3e5f2bf3715c066a8d26a48e3ac48a58cf2e97a24a798e397fa7f0d388d6397",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/11",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Queimadura reduz Ataque e PS e permanece após batalha. Antiqueimadura é o item indicado; não se confunde Ataque com todo dano ofensivo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/10",
+        "story_text/506/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9849",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/11",
+        "sha256_original_utf8": "2e70015ddda65e479041f76156b90fb4a99cb03ebc0a57a7f4be12bdc0b0a388",
+        "sha256_alvo_utf8": "b3e5f2bf3715c066a8d26a48e3ac48a58cf2e97a24a798e397fa7f0d388d6397",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/12",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d9784ebc46e2a1a07275061a97afe34f1b1724a35a9cff6e4add58d57aa10562",
+      "sha256_alvo_utf8": "0d0c85edaa73819587d04116bdaf892cf7a7f718ccd1ce4783281250c3fe5b5e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/12",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Congelamento pode cessar espontaneamente, mas permanece se a batalha terminar antes disso. Anticongelante mantém o recurso de cura descrito sem condições novas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/11",
+        "story_text/506/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9850",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/12",
+        "sha256_original_utf8": "d9784ebc46e2a1a07275061a97afe34f1b1724a35a9cff6e4add58d57aa10562",
+        "sha256_alvo_utf8": "0d0c85edaa73819587d04116bdaf892cf7a7f718ccd1ce4783281250c3fe5b5e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/13",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e957ea95af6c32f3e159243ca60730e0bb611d4f00681e065807d2c095fb8c38",
+      "sha256_alvo_utf8": "ab793f570b4e95c92d3fe5aa3f1897ae90cc42703a3526cf972142dbc73ed4ab",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/13",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Envenenamento nomeia o assunto da leitura correspondente à perda gradual de PS. O rótulo não expressa uma ordem para aplicar o estado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/12",
+        "story_text/506/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9851",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/13",
+        "sha256_original_utf8": "e957ea95af6c32f3e159243ca60730e0bb611d4f00681e065807d2c095fb8c38",
+        "sha256_alvo_utf8": "ab793f570b4e95c92d3fe5aa3f1897ae90cc42703a3526cf972142dbc73ed4ab",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/14",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c109cbafdfd4c21a7dad4cc8a479df304a2e99958f1b4af92f913e0f395d5d0b",
+      "sha256_alvo_utf8": "d317b016e634c9502b76d4172bed5afd8668c4f2e65d051f23a3fdf7aa19e9ca",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/14",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Paralisia é o rótulo do tópico sobre Velocidade e impedimento de golpes. Sua forma nominal corresponde ao menu didático.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/13",
+        "story_text/506/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9852",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/14",
+        "sha256_original_utf8": "c109cbafdfd4c21a7dad4cc8a479df304a2e99958f1b4af92f913e0f395d5d0b",
+        "sha256_alvo_utf8": "d317b016e634c9502b76d4172bed5afd8668c4f2e65d051f23a3fdf7aa19e9ca",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/15",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ef93fb38f0a730fda83e12662300af7167f4838c8a982fb011a7be6214827d9c",
+      "sha256_alvo_utf8": "a97d478bea0df67674fb5219681c56a0262c86163dca8b61a07adaee075fa7ac",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/15",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Sono adapta falling asleep para o nome conciso da condição. Mantém o tema da leitura sem anunciar que o Pokémon acabou de adormecer.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/14",
+        "story_text/506/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9853",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/15",
+        "sha256_original_utf8": "ef93fb38f0a730fda83e12662300af7167f4838c8a982fb011a7be6214827d9c",
+        "sha256_alvo_utf8": "a97d478bea0df67674fb5219681c56a0262c86163dca8b61a07adaee075fa7ac",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/16",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "58514d5d50bd253d57414bf51a2f9fbbe3207700773020db524edfb9ccc3392f",
+      "sha256_alvo_utf8": "88496663e27f4d9ab76ea5361c34f67536e46a8a6f7c6e8b1efb4e4b0a2874cf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/16",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Queimadura nomeia o tópico correspondente à redução de Ataque e PS. Não se confunde com um golpe do tipo Fogo no menu.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/15",
+        "story_text/506/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9854",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/16",
+        "sha256_original_utf8": "58514d5d50bd253d57414bf51a2f9fbbe3207700773020db524edfb9ccc3392f",
+        "sha256_alvo_utf8": "88496663e27f4d9ab76ea5361c34f67536e46a8a6f7c6e8b1efb4e4b0a2874cf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/17",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "87abee36168be421298dcbae79c65547e469ca88f7f83b97c3f2c99df7f2bef8",
+      "sha256_alvo_utf8": "4aa7b12f7156c0e750c8905d6538404530a097f535e79cb0630e288bd165f3db",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/17",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Congelamento conserva a condição discutida na lousa. O rótulo não especifica duração nem chance de descongelar ausentes do original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/16",
+        "story_text/506/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9855",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/17",
+        "sha256_original_utf8": "87abee36168be421298dcbae79c65547e469ca88f7f83b97c3f2c99df7f2bef8",
+        "sha256_alvo_utf8": "4aa7b12f7156c0e750c8905d6538404530a097f535e79cb0630e288bd165f3db",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/18",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8f262a081444175add7537cc60967652ba07773dc0ad83a37d989b9f7a644b78",
+      "sha256_alvo_utf8": "714df62aacde462d37989a3220e2b3d9252ca1d143a40c1b65d3029bd351f66e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/18",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Deixa pra lá encerra a escolha de leitura de condições. A opção negativa não cura um Pokémon nem descarta item.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/17",
+        "story_text/506/0/19",
+        "story_text/5/0/16",
+        "story_text/8/0/15",
+        "story_text/420/0/80",
+        "story_text/424/0/4",
+        "story_text/424/0/36",
+        "story_text/470/0/15"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/5/0/16",
+        "story_text/8/0/15",
+        "story_text/420/0/80",
+        "story_text/424/0/4",
+        "story_text/424/0/36",
+        "story_text/470/0/15"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9856",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/18",
+        "sha256_original_utf8": "8f262a081444175add7537cc60967652ba07773dc0ad83a37d989b9f7a644b78",
+        "sha256_alvo_utf8": "714df62aacde462d37989a3220e2b3d9252ca1d143a40c1b65d3029bd351f66e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/506/0/19",
+      "categoria": "story_text",
+      "banco": 506,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "adf0f6376110bfe2647d185cb4b63691205644b1f92b375ade45974593ca6bf3",
+      "sha256_alvo_utf8": "b5624a7be4cf476397380ce7fc2dcf147625717970c1a25f75c8b714f3e9e814",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6",
+      "conceito": "Escola, Habilidades e condições de batalha · 506/19",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Os três métodos distinguem entrada em batalha, recebimento de ataque e atuação fora de batalha. Pode preserva possibilidades, sem afirmar que toda Habilidade atua nas três circunstâncias.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0506_00.json",
+          "blob_sha": "372527a01ae18d8fa9cf244d5071da5ce36e18d6"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/18",
+        "story_text/507/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9857",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/506/0/19",
+        "sha256_original_utf8": "adf0f6376110bfe2647d185cb4b63691205644b1f92b375ade45974593ca6bf3",
+        "sha256_alvo_utf8": "b5624a7be4cf476397380ce7fc2dcf147625717970c1a25f75c8b714f3e9e814",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 9,
+        "quebras_alvo": 9,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/507/0/0",
+      "categoria": "story_text",
+      "banco": 507,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0507_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "34381f2441983bf2441285aa35ef651ab171e22ccd8bf1b30b018289118bfbdf",
+      "sha256_alvo_utf8": "827f2831df304514999dd37c07cb905717693cfe85d78ae7a3db92de182e0599",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "f163f76cec7e33faca43aa4411b371ef85f79bde",
+      "conceito": "Escola, Habilidades e condições de batalha · 507/0",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Bocejo de Slowpoke pode causar sono e ajudar contra adversário difícil. A explicação conserva a generalidade do original sem acrescentar imediatismo ou duração fixa do efeito.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0507_00.json",
+          "blob_sha": "f163f76cec7e33faca43aa4411b371ef85f79bde"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/506/0/19",
+        "story_text/507/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9858",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/507/0/0",
+        "sha256_original_utf8": "34381f2441983bf2441285aa35ef651ab171e22ccd8bf1b30b018289118bfbdf",
+        "sha256_alvo_utf8": "827f2831df304514999dd37c07cb905717693cfe85d78ae7a3db92de182e0599",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/507/0/1",
+      "categoria": "story_text",
+      "banco": 507,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0507_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ac7029e52f0072e8c0a6b614a60720c13d4288339ddce621012614afc7b1b965",
+      "sha256_alvo_utf8": "ef310126dd4b07f7c9f80a306db763f5a45b7e9f7cb2570afd7339f7f22f10fa",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "f163f76cec7e33faca43aa4411b371ef85f79bde",
+      "conceito": "Escola, Habilidades e condições de batalha · 507/1",
+      "contexto": "Contadores, Garra Rápida, desafio da escola, aulas sobre PP, tipos, Habilidades e condições; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Aaah e que sono adaptam a vocalização de bocejo para expressão verbal. Confirmar se o falante é humano ou Pokémon antes de aceitar a verbalização acrescentada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0507_00.json",
+          "blob_sha": "f163f76cec7e33faca43aa4411b371ef85f79bde"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/507/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/9859",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/507/0/1",
+        "sha256_original_utf8": "ac7029e52f0072e8c0a6b614a60720c13d4288339ddce621012614afc7b1b965",
+        "sha256_alvo_utf8": "ef310126dd4b07f7c9f80a306db763f5a45b7e9f7cb2570afd7339f7f22f10fa",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M06",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

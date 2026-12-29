@@ -1,0 +1,3466 @@
+{
+  "schema": 1,
+  "tarefa_id": "R078-C09",
+  "agente": "/root/auditoria_c",
+  "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/600/0/1",
+      "categoria": "story_text",
+      "banco": 600,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0600_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3e52461f7334853edb5a61911daba6dedcd9ddf65984fb58b3f061436e6328a5",
+      "sha256_alvo_utf8": "452917c0ce1f1770c10b0cd6dc3e86404ae20ffaad7103147dcad2de539a32aa",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "ffecbec5816d8bcd6fe43ae8b16b2b38cd464f8f",
+      "conceito": "Akala, alimentação e relatos domésticos · 600/1",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "A explicação sobre Comfey fica deliberadamente incompleta e cede à recomendação de procurar Pokémon após a prova de Mallow; nenhuma capacidade omitida foi inventada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0600_00.json",
+          "blob_sha": "ffecbec5816d8bcd6fe43ae8b16b2b38cd464f8f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/600/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10309",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/600/0/1",
+        "sha256_original_utf8": "3e52461f7334853edb5a61911daba6dedcd9ddf65984fb58b3f061436e6328a5",
+        "sha256_alvo_utf8": "452917c0ce1f1770c10b0cd6dc3e86404ae20ffaad7103147dcad2de539a32aa",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/600/0/2",
+      "categoria": "story_text",
+      "banco": 600,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0600_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "04132bafec778a29b9afd4fa5eb3b41ee9f32cd96f22b01761a76fe4bbf6a9c0",
+      "sha256_alvo_utf8": "aa84d8111a6125b11fddedc8a836b5c036b552e443899815a9b720dcbc30810e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "ffecbec5816d8bcd6fe43ae8b16b2b38cd464f8f",
+      "conceito": "Akala, alimentação e relatos domésticos · 600/2",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "O confronto hipotético reúne Royal Mascarado e Crasher Wake; a pergunta preserva o interesse em quem venceria, sem anunciar batalha disponível.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0600_00.json",
+          "blob_sha": "ffecbec5816d8bcd6fe43ae8b16b2b38cd464f8f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/600/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10310",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/600/0/2",
+        "sha256_original_utf8": "04132bafec778a29b9afd4fa5eb3b41ee9f32cd96f22b01761a76fe4bbf6a9c0",
+        "sha256_alvo_utf8": "aa84d8111a6125b11fddedc8a836b5c036b552e443899815a9b720dcbc30810e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/600/0/3",
+      "categoria": "story_text",
+      "banco": 600,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0600_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b657ebc2ee663f5f64b1da73e74f0881c505c42799b5ade9475a39546af9a730",
+      "sha256_alvo_utf8": "8ac7ce329443d7f4c5b01a6044fde716f2868e0984ffd8f57da8a4fe0f78f46e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "ffecbec5816d8bcd6fe43ae8b16b2b38cd464f8f",
+      "conceito": "Akala, alimentação e relatos domésticos · 600/3",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Fogo, Voador e Inseto são exemplos de tipos fortes contra Planta; só pra citar alguns evita interpretar a lista como exaustiva.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0600_00.json",
+          "blob_sha": "ffecbec5816d8bcd6fe43ae8b16b2b38cd464f8f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/600/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10311",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/600/0/3",
+        "sha256_original_utf8": "b657ebc2ee663f5f64b1da73e74f0881c505c42799b5ade9475a39546af9a730",
+        "sha256_alvo_utf8": "8ac7ce329443d7f4c5b01a6044fde716f2868e0984ffd8f57da8a4fe0f78f46e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/600/0/4",
+      "categoria": "story_text",
+      "banco": 600,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0600_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ab2a58bdfea8a51996c163eec71f0739e5dc50525d1ee6e9071acde5600117b2",
+      "sha256_alvo_utf8": "3e5bb783feeab4103c2252224109cb2f671686c999050a9e27dc2ff93520ca6a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "ffecbec5816d8bcd6fe43ae8b16b2b38cd464f8f",
+      "conceito": "Akala, alimentação e relatos domésticos · 600/4",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Glub glub glub adapta o borbulhar de Burble com três unidades e reticências; confirmar emissor e política de vocalizações antes de aceitar tradução do som.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0600_00.json",
+          "blob_sha": "ffecbec5816d8bcd6fe43ae8b16b2b38cd464f8f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/600/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10312",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/600/0/4",
+        "sha256_original_utf8": "ab2a58bdfea8a51996c163eec71f0739e5dc50525d1ee6e9071acde5600117b2",
+        "sha256_alvo_utf8": "3e5bb783feeab4103c2252224109cb2f671686c999050a9e27dc2ff93520ca6a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Glub glub glub adapta o borbulhar de Burble com três unidades e reticências; confirmar emissor e política de vocalizações antes de aceitar tradução do som.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/600/0/5",
+      "categoria": "story_text",
+      "banco": 600,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0600_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8ab643a4ab772aad01090a97770a926f4795ec7f2e9debdb4544e091153dec3e",
+      "sha256_alvo_utf8": "77858db47ccdfb6e15a0877a9dc0e474dba391115742657ad9e89111e548edcb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "ffecbec5816d8bcd6fe43ae8b16b2b38cd464f8f",
+      "conceito": "Akala, alimentação e relatos domésticos · 600/5",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Poké Pelago combina depósito de Pokémon nas Caixas, desenvolvimento de ilhas e obtenção de Pokéfeijões; as três atividades permanecem distintas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0600_00.json",
+          "blob_sha": "ffecbec5816d8bcd6fe43ae8b16b2b38cd464f8f"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/600/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10313",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/600/0/5",
+        "sha256_original_utf8": "8ab643a4ab772aad01090a97770a926f4795ec7f2e9debdb4544e091153dec3e",
+        "sha256_alvo_utf8": "77858db47ccdfb6e15a0877a9dc0e474dba391115742657ad9e89111e548edcb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/601/0/0",
+      "categoria": "story_text",
+      "banco": 601,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0601_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "01dc4fb8ea4a32a09779e91ea4463aec5766560a15074ce3879d6480d0394cf3",
+      "sha256_alvo_utf8": "58fa9f87728c28acbf27ed32411c55791f4dbd296105a5bab44db9ab5340e2d7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d9e9dc2641813d1b63651b5c301dc42f00f379bb",
+      "conceito": "Akala, alimentação e relatos domésticos · 601/0",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "A conexão das experiências com Pokémon é ensinamento atribuído a Hala, não afirmação do narrador neutro; as reticências mantêm o tom reflexivo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0601_00.json",
+          "blob_sha": "d9e9dc2641813d1b63651b5c301dc42f00f379bb"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/600/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10314",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/601/0/0",
+        "sha256_original_utf8": "01dc4fb8ea4a32a09779e91ea4463aec5766560a15074ce3879d6480d0394cf3",
+        "sha256_alvo_utf8": "58fa9f87728c28acbf27ed32411c55791f4dbd296105a5bab44db9ab5340e2d7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/601/0/1",
+      "categoria": "story_text",
+      "banco": 601,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0601_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "92fc8a0bbfb313068d467073402e17070e022f4345806e05b9139f2bb6a34de0",
+      "sha256_alvo_utf8": "af62c1bc8e3ebdbe6a99a5c8537802d7a06f08e451a02227c6a5dba7a4b6b70d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d9e9dc2641813d1b63651b5c301dc42f00f379bb",
+      "conceito": "Akala, alimentação e relatos domésticos · 601/1",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "O Pokémon parece prestativo mas busca sobras da cafeteria; a força maior que a aparência permanece como contraste adicional.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0601_00.json",
+          "blob_sha": "d9e9dc2641813d1b63651b5c301dc42f00f379bb"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/601/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10315",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/601/0/1",
+        "sha256_original_utf8": "92fc8a0bbfb313068d467073402e17070e022f4345806e05b9139f2bb6a34de0",
+        "sha256_alvo_utf8": "af62c1bc8e3ebdbe6a99a5c8537802d7a06f08e451a02227c6a5dba7a4b6b70d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/601/0/2",
+      "categoria": "story_text",
+      "banco": 601,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0601_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "992d35605e16913506232c20f3ee8f93f7f6ee267a4aae3b09877039008ead81",
+      "sha256_alvo_utf8": "992d35605e16913506232c20f3ee8f93f7f6ee267a4aae3b09877039008ead81",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d9e9dc2641813d1b63651b5c301dc42f00f379bb",
+      "conceito": "Akala, alimentação e relatos domésticos · 601/2",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Grrr conserva o som interrogativo e não recebe interpretação de ameaça ou pergunta verbal não expressa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0601_00.json",
+          "blob_sha": "d9e9dc2641813d1b63651b5c301dc42f00f379bb"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/601/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10316",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/601/0/2",
+        "sha256_original_utf8": "992d35605e16913506232c20f3ee8f93f7f6ee267a4aae3b09877039008ead81",
+        "sha256_alvo_utf8": "992d35605e16913506232c20f3ee8f93f7f6ee267a4aae3b09877039008ead81",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/601/0/3",
+      "categoria": "story_text",
+      "banco": 601,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0601_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4222d16c13318879a27b7f56541e17773f2169d472ea67fdb27e90c2bcb468b0",
+      "sha256_alvo_utf8": "1bd7a92ddb33e5558b5c17bae4a2372055e162212425b4014e83cf8409c08bd1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d9e9dc2641813d1b63651b5c301dc42f00f379bb",
+      "conceito": "Akala, alimentação e relatos domésticos · 601/3",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "A consciência dos Pokémon nas Caixas é objeto de dúvida e desejo de investigação; o alvo não resolve se estão acordados ou dormindo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0601_00.json",
+          "blob_sha": "d9e9dc2641813d1b63651b5c301dc42f00f379bb"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/601/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10317",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/601/0/3",
+        "sha256_original_utf8": "4222d16c13318879a27b7f56541e17773f2169d472ea67fdb27e90c2bcb468b0",
+        "sha256_alvo_utf8": "1bd7a92ddb33e5558b5c17bae4a2372055e162212425b4014e83cf8409c08bd1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 6,
+        "quebras_alvo": 6,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/601/0/4",
+      "categoria": "story_text",
+      "banco": 601,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0601_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4e1568e91db46065bff682a2f976ecda0678c98260581fc0c315418fe372ecdf",
+      "sha256_alvo_utf8": "4e1568e91db46065bff682a2f976ecda0678c98260581fc0c315418fe372ecdf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d9e9dc2641813d1b63651b5c301dc42f00f379bb",
+      "conceito": "Akala, alimentação e relatos domésticos · 601/4",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Wh-whi mantém a repetição interrompida e combinação de reticências com interrogação, preservando a emissão hesitante.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0601_00.json",
+          "blob_sha": "d9e9dc2641813d1b63651b5c301dc42f00f379bb"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/601/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10318",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/601/0/4",
+        "sha256_original_utf8": "4e1568e91db46065bff682a2f976ecda0678c98260581fc0c315418fe372ecdf",
+        "sha256_alvo_utf8": "4e1568e91db46065bff682a2f976ecda0678c98260581fc0c315418fe372ecdf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/602/0/0",
+      "categoria": "story_text",
+      "banco": 602,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0602_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "db970be5931802adf6ebdd79960740ff7f8389f3407f742c2c120ca6a15b115c",
+      "sha256_alvo_utf8": "8127901c847666748264a2935cbf8011316c614849489b498e84f18c21f5ae9f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5faf5a0a5267329b9df76edffd780539e533e655",
+      "conceito": "Akala, alimentação e relatos domésticos · 602/0",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "A sensação de ser observado é hipótese sobre o guardião, sem confirmação de presença; o alvo evita a flexão de alone no jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0602_00.json",
+          "blob_sha": "5faf5a0a5267329b9df76edffd780539e533e655"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/601/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10319",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/602/0/0",
+        "sha256_original_utf8": "db970be5931802adf6ebdd79960740ff7f8389f3407f742c2c120ca6a15b115c",
+        "sha256_alvo_utf8": "8127901c847666748264a2935cbf8011316c614849489b498e84f18c21f5ae9f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/602/0/1",
+      "categoria": "story_text",
+      "banco": 602,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0602_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b3583a1801375b179f983fe36361711026ef6046a2e3bfe5243ff710c218c8c1",
+      "sha256_alvo_utf8": "b3583a1801375b179f983fe36361711026ef6046a2e3bfe5243ff710c218c8c1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5faf5a0a5267329b9df76edffd780539e533e655",
+      "conceito": "Akala, alimentação e relatos domésticos · 602/1",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Millll conserva as consoantes prolongadas e a exclamação, sem converter o chamado em nome ou palavra comum.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0602_00.json",
+          "blob_sha": "5faf5a0a5267329b9df76edffd780539e533e655"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/602/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10320",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/602/0/1",
+        "sha256_original_utf8": "b3583a1801375b179f983fe36361711026ef6046a2e3bfe5243ff710c218c8c1",
+        "sha256_alvo_utf8": "b3583a1801375b179f983fe36361711026ef6046a2e3bfe5243ff710c218c8c1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/602/0/2",
+      "categoria": "story_text",
+      "banco": 602,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0602_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8ddc402fb8f47f7bf92098a24f2d3c87a63d70edfeee1ef704c4c4ed20d8ff62",
+      "sha256_alvo_utf8": "b51fc95933358172409a0f424302b2081c90ca0dbd31d804af1a4f23126df0bb",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5faf5a0a5267329b9df76edffd780539e533e655",
+      "conceito": "Akala, alimentação e relatos domésticos · 602/2",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "As rampas do Rancho Paniola servem para fortalecer quadris e pernas dos Pokémon; ambos segmentos anatômicos e localização no entorno permanecem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0602_00.json",
+          "blob_sha": "5faf5a0a5267329b9df76edffd780539e533e655"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/602/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10321",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/602/0/2",
+        "sha256_original_utf8": "8ddc402fb8f47f7bf92098a24f2d3c87a63d70edfeee1ef704c4c4ed20d8ff62",
+        "sha256_alvo_utf8": "b51fc95933358172409a0f424302b2081c90ca0dbd31d804af1a4f23126df0bb",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/602/0/3",
+      "categoria": "story_text",
+      "banco": 602,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0602_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f4a8683e950beabb223ea452903353ba0325b9d6fbcc51fcbdb58df7de7c4abb",
+      "sha256_alvo_utf8": "10d09355880f7e5c7ea8736d8b6489c00fbb37cbc59abce48661010c091e104f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5faf5a0a5267329b9df76edffd780539e533e655",
+      "conceito": "Akala, alimentação e relatos domésticos · 602/3",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "A pequena vila funciona pela divisão de tarefas com Pokémon, e fazem o favor recupera a ironia de deign sem negar a cooperação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0602_00.json",
+          "blob_sha": "5faf5a0a5267329b9df76edffd780539e533e655"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/602/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10322",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/602/0/3",
+        "sha256_original_utf8": "f4a8683e950beabb223ea452903353ba0325b9d6fbcc51fcbdb58df7de7c4abb",
+        "sha256_alvo_utf8": "10d09355880f7e5c7ea8736d8b6489c00fbb37cbc59abce48661010c091e104f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/603/0/0",
+      "categoria": "story_text",
+      "banco": 603,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0603_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2c26cdf9d4e683f32010c24db2738e7ead304f1f96c80dcf614b031c6c3c9117",
+      "sha256_alvo_utf8": "b63863460f8b05ea91d17fc45156bef17e03c963d98eb8c3746f8855cb7cc8b9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "3d436324ef5967bf3792b1890f1c43eaf0b295c8",
+      "conceito": "Akala, alimentação e relatos domésticos · 603/0",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "A presença de tipo Água na Colina Brooklet justifica recomendar Pokémon e golpes Planta; o alvo mantém os dois recursos e caráter sugestivo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0603_00.json",
+          "blob_sha": "3d436324ef5967bf3792b1890f1c43eaf0b295c8"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/602/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10323",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/603/0/0",
+        "sha256_original_utf8": "2c26cdf9d4e683f32010c24db2738e7ead304f1f96c80dcf614b031c6c3c9117",
+        "sha256_alvo_utf8": "b63863460f8b05ea91d17fc45156bef17e03c963d98eb8c3746f8855cb7cc8b9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 3,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A presença de tipo Água na Colina Brooklet justifica recomendar Pokémon e golpes Planta; o alvo mantém os dois recursos e caráter sugestivo.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/603/0/1",
+      "categoria": "story_text",
+      "banco": 603,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0603_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "04d845dfa015230a0f4e6f3d6eca35de8e4321254a1f4acf28f995c6d302986f",
+      "sha256_alvo_utf8": "76b395633e0ed317f7c93fffd9835fff1a52da7ee3230fd53555ea08c12edaca",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "3d436324ef5967bf3792b1890f1c43eaf0b295c8",
+      "conceito": "Akala, alimentação e relatos domésticos · 603/1",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "A Colina Brooklet tem Pokémon Totem próprio, mas a palavra Totem foi deslocada para uma linha nova inexistente no original; pendência de apresentação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0603_00.json",
+          "blob_sha": "3d436324ef5967bf3792b1890f1c43eaf0b295c8"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/603/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10324",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/603/0/1",
+        "sha256_original_utf8": "04d845dfa015230a0f4e6f3d6eca35de8e4321254a1f4acf28f995c6d302986f",
+        "sha256_alvo_utf8": "76b395633e0ed317f7c93fffd9835fff1a52da7ee3230fd53555ea08c12edaca",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 1,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A Colina Brooklet tem Pokémon Totem próprio, mas a palavra Totem foi deslocada para uma linha nova inexistente no original; pendência de apresentação.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/603/0/2",
+      "categoria": "story_text",
+      "banco": 603,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0603_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6fad243d62ac322daa2c387985da88e2b26b724c22294f1e1ede067e248f048e",
+      "sha256_alvo_utf8": "2be8d448463c6e7c53b0627e123679961bd43a70296e1a406fb29ae2f64150d9",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "3d436324ef5967bf3792b1890f1c43eaf0b295c8",
+      "conceito": "Akala, alimentação e relatos domésticos · 603/2",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Defesas assustadoras dos Totem motivam o oferecimento de auxílio; virar o jogo adapta vantagem sem prometer vitória garantida.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0603_00.json",
+          "blob_sha": "3d436324ef5967bf3792b1890f1c43eaf0b295c8"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/603/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10325",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/603/0/2",
+        "sha256_original_utf8": "6fad243d62ac322daa2c387985da88e2b26b724c22294f1e1ede067e248f048e",
+        "sha256_alvo_utf8": "2be8d448463c6e7c53b0627e123679961bd43a70296e1a406fb29ae2f64150d9",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/603/0/3",
+      "categoria": "story_text",
+      "banco": 603,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0603_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0c64c3cb95197984fedb29e6964b7199a4db3fd11f6e1651fa05c672987e4b71",
+      "sha256_alvo_utf8": "3c49d976c575e3c61d8f859db41c74be6c24dc2e67031d5d7d9fd4b98fc6f1be",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "3d436324ef5967bf3792b1890f1c43eaf0b295c8",
+      "conceito": "Akala, alimentação e relatos domésticos · 603/3",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Foco Crítico confere com36/56 e aumenta chance de crítico, sem converter probabilidade em certeza ou afirmar aumento de dano direto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0603_00.json",
+          "blob_sha": "3d436324ef5967bf3792b1890f1c43eaf0b295c8"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/603/0/2",
+        "game_text/36/0/56"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10326",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/603/0/3",
+        "sha256_original_utf8": "0c64c3cb95197984fedb29e6964b7199a4db3fd11f6e1651fa05c672987e4b71",
+        "sha256_alvo_utf8": "3c49d976c575e3c61d8f859db41c74be6c24dc2e67031d5d7d9fd4b98fc6f1be",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/603/0/4",
+      "categoria": "story_text",
+      "banco": 603,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0603_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "80fe87aae72907b4ffe3e7e7ac8875503196b4c08d0531e57da77c2fb5f01443",
+      "sha256_alvo_utf8": "80fe87aae72907b4ffe3e7e7ac8875503196b4c08d0531e57da77c2fb5f01443",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "3d436324ef5967bf3792b1890f1c43eaf0b295c8",
+      "conceito": "Akala, alimentação e relatos domésticos · 603/4",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Slowpoke seguido de reticências conserva a emissão nominal e a pausa, sem acrescentar descrição de comportamento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0603_00.json",
+          "blob_sha": "3d436324ef5967bf3792b1890f1c43eaf0b295c8"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/603/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10327",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/603/0/4",
+        "sha256_original_utf8": "80fe87aae72907b4ffe3e7e7ac8875503196b4c08d0531e57da77c2fb5f01443",
+        "sha256_alvo_utf8": "80fe87aae72907b4ffe3e7e7ac8875503196b4c08d0531e57da77c2fb5f01443",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/604/0/0",
+      "categoria": "story_text",
+      "banco": 604,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0604_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "966c6567e69e9d521cc93967e4f31a0a43a47ca07e3960716fc10e9ce36d198d",
+      "sha256_alvo_utf8": "966c6567e69e9d521cc93967e4f31a0a43a47ca07e3960716fc10e9ce36d198d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "1d9f98d1cfe6097bfaba1d8331710d461d9c29b5",
+      "conceito": "Akala, alimentação e relatos domésticos · 604/0",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Fwo mantém o chamado curto exclamativo deste primeiro endereço, sem mudar sua grafia para a variante Fwa posterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0604_00.json",
+          "blob_sha": "1d9f98d1cfe6097bfaba1d8331710d461d9c29b5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/603/0/4",
+        "story_text/605/0/0"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/605/0/0"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10328",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/604/0/0",
+        "sha256_original_utf8": "966c6567e69e9d521cc93967e4f31a0a43a47ca07e3960716fc10e9ce36d198d",
+        "sha256_alvo_utf8": "966c6567e69e9d521cc93967e4f31a0a43a47ca07e3960716fc10e9ce36d198d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/604/0/1",
+      "categoria": "story_text",
+      "banco": 604,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0604_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4db98ecf6933c40d07f47fd635664f69e365670c005126edce70240fe2694263",
+      "sha256_alvo_utf8": "4db98ecf6933c40d07f47fd635664f69e365670c005126edce70240fe2694263",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "1d9f98d1cfe6097bfaba1d8331710d461d9c29b5",
+      "conceito": "Akala, alimentação e relatos domésticos · 604/1",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Burmmmm conserva o prolongamento consonantal e a exclamação, sem equiparar a emissão ao Fwo do registro anterior.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0604_00.json",
+          "blob_sha": "1d9f98d1cfe6097bfaba1d8331710d461d9c29b5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/604/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10329",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/604/0/1",
+        "sha256_original_utf8": "4db98ecf6933c40d07f47fd635664f69e365670c005126edce70240fe2694263",
+        "sha256_alvo_utf8": "4db98ecf6933c40d07f47fd635664f69e365670c005126edce70240fe2694263",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/604/0/2",
+      "categoria": "story_text",
+      "banco": 604,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0604_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "49c96f4bbec7badaeee3f384a99831596379eb94a3dadecd818d4f8f4794bde9",
+      "sha256_alvo_utf8": "3845f91166e186c57957c77c1181495cf0d661baad88af9fcd77dd0e5eb7d916",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "1d9f98d1cfe6097bfaba1d8331710d461d9c29b5",
+      "conceito": "Akala, alimentação e relatos domésticos · 604/2",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Magmar controla chamas mas tende a carbonizar comida; fera adapta champ como habilidade, não título de campeão do jogador. A ironia culinária permanece.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0604_00.json",
+          "blob_sha": "1d9f98d1cfe6097bfaba1d8331710d461d9c29b5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/604/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10330",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/604/0/2",
+        "sha256_original_utf8": "49c96f4bbec7badaeee3f384a99831596379eb94a3dadecd818d4f8f4794bde9",
+        "sha256_alvo_utf8": "3845f91166e186c57957c77c1181495cf0d661baad88af9fcd77dd0e5eb7d916",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/605/0/0",
+      "categoria": "story_text",
+      "banco": 605,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0605_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "966c6567e69e9d521cc93967e4f31a0a43a47ca07e3960716fc10e9ce36d198d",
+      "sha256_alvo_utf8": "966c6567e69e9d521cc93967e4f31a0a43a47ca07e3960716fc10e9ce36d198d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d640fe930d8e7fe4d65aa7aa791e36e93a8d5b2c",
+      "conceito": "Akala, alimentação e relatos domésticos · 605/0",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Fwo conserva nesta segunda cena a mesma emissão curta, sem assumir que repetição gráfica determine o mesmo evento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0605_00.json",
+          "blob_sha": "d640fe930d8e7fe4d65aa7aa791e36e93a8d5b2c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/604/0/2",
+        "story_text/604/0/0"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/604/0/0"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10331",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/605/0/0",
+        "sha256_original_utf8": "966c6567e69e9d521cc93967e4f31a0a43a47ca07e3960716fc10e9ce36d198d",
+        "sha256_alvo_utf8": "966c6567e69e9d521cc93967e4f31a0a43a47ca07e3960716fc10e9ce36d198d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/605/0/1",
+      "categoria": "story_text",
+      "banco": 605,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0605_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "337d758dc93b748c016be9402c9e836b7a98e079d3df06af36331c0f63f6f36c",
+      "sha256_alvo_utf8": "337d758dc93b748c016be9402c9e836b7a98e079d3df06af36331c0f63f6f36c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d640fe930d8e7fe4d65aa7aa791e36e93a8d5b2c",
+      "conceito": "Akala, alimentação e relatos domésticos · 605/1",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Fwa difere de Fwo pela vogal final e mantém exclamação, preservando essa distinção na sequência de Magmar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0605_00.json",
+          "blob_sha": "d640fe930d8e7fe4d65aa7aa791e36e93a8d5b2c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/605/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10332",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/605/0/1",
+        "sha256_original_utf8": "337d758dc93b748c016be9402c9e836b7a98e079d3df06af36331c0f63f6f36c",
+        "sha256_alvo_utf8": "337d758dc93b748c016be9402c9e836b7a98e079d3df06af36331c0f63f6f36c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/605/0/2",
+      "categoria": "story_text",
+      "banco": 605,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0605_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9c9eeef6fdfae525d3d78f63184fd58a841f7e0da5d340421d0cc6efc70700a0",
+      "sha256_alvo_utf8": "9c9eeef6fdfae525d3d78f63184fd58a841f7e0da5d340421d0cc6efc70700a0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d640fe930d8e7fe4d65aa7aa791e36e93a8d5b2c",
+      "conceito": "Akala, alimentação e relatos domésticos · 605/2",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Fwoom conserva a expansão do chamado antes da entrega, sem transformar o som em descrição de explosão.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0605_00.json",
+          "blob_sha": "d640fe930d8e7fe4d65aa7aa791e36e93a8d5b2c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/605/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10333",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/605/0/2",
+        "sha256_original_utf8": "9c9eeef6fdfae525d3d78f63184fd58a841f7e0da5d340421d0cc6efc70700a0",
+        "sha256_alvo_utf8": "9c9eeef6fdfae525d3d78f63184fd58a841f7e0da5d340421d0cc6efc70700a0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/605/0/3",
+      "categoria": "story_text",
+      "banco": 605,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0605_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "947fa055de66589d642b13f72c866ff7ec778e5db00b7380d2c7051d736644ec",
+      "sha256_alvo_utf8": "66f08c258bdb7710c68ad5417815549f3158597a360040dd7c6246bd6da567ac",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d640fe930d8e7fe4d65aa7aa791e36e93a8d5b2c",
+      "conceito": "Akala, alimentação e relatos domésticos · 605/3",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Bola Rápida confere com36/15 e quentinha preserva o estado térmico; a origem vaga de algum lugar mantém a hesitação humorística.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0605_00.json",
+          "blob_sha": "d640fe930d8e7fe4d65aa7aa791e36e93a8d5b2c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/605/0/2",
+        "game_text/36/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10334",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/605/0/3",
+        "sha256_original_utf8": "947fa055de66589d642b13f72c866ff7ec778e5db00b7380d2c7051d736644ec",
+        "sha256_alvo_utf8": "66f08c258bdb7710c68ad5417815549f3158597a360040dd7c6246bd6da567ac",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/607/0/0",
+      "categoria": "story_text",
+      "banco": 607,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0607_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3b8f3c736633338ae8611d337737c2d56cabe478843e9544733af73bfaa28752",
+      "sha256_alvo_utf8": "80ac2dbc799c37672ed246f9b955cafa2be98d8d7537edbc7ea31fc734fd70fe",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e50c15dd651a7a99f75351517141d7b6c4298b44",
+      "conceito": "Akala, alimentação e relatos domésticos · 607/0",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "A cama aparenta limpeza mas ainda cheira levemente a suor; a pergunta final e o silêncio inicial conservam a surpresa do observador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0607_00.json",
+          "blob_sha": "e50c15dd651a7a99f75351517141d7b6c4298b44"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/605/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10335",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/607/0/0",
+        "sha256_original_utf8": "3b8f3c736633338ae8611d337737c2d56cabe478843e9544733af73bfaa28752",
+        "sha256_alvo_utf8": "80ac2dbc799c37672ed246f9b955cafa2be98d8d7537edbc7ea31fc734fd70fe",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/608/0/0",
+      "categoria": "story_text",
+      "banco": 608,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0608_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "16f490594b859e1bf5cb93b704153fd83076ad1f51d4c2fa0b05fe5f6a31ddb1",
+      "sha256_alvo_utf8": "5340cb5aaccae0d512dfdac1e2925c89e033e7dbadce659db9f87a14cb06b2a0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8fbc704d6bf2e6b02c905a6149317ff82bb7ac3b",
+      "conceito": "Akala, alimentação e relatos domésticos · 608/0",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "A foto retrata Lana mais nova pescando Wailord enorme; preserva comparação de idade e tamanho sem acrescentar idade numérica.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0608_00.json",
+          "blob_sha": "8fbc704d6bf2e6b02c905a6149317ff82bb7ac3b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/607/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10336",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/608/0/0",
+        "sha256_original_utf8": "16f490594b859e1bf5cb93b704153fd83076ad1f51d4c2fa0b05fe5f6a31ddb1",
+        "sha256_alvo_utf8": "5340cb5aaccae0d512dfdac1e2925c89e033e7dbadce659db9f87a14cb06b2a0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/608/0/1",
+      "categoria": "story_text",
+      "banco": 608,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0608_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8c4803b9ceec4a08f66359c98291f523f85c3bc05a48ad6e2d30a11871977ace",
+      "sha256_alvo_utf8": "6f604123d8e6d8bfbcb93e3855ffa73e9e4758a4f6a6952c1e59ca8a697390d4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8fbc704d6bf2e6b02c905a6149317ff82bb7ac3b",
+      "conceito": "Akala, alimentação e relatos domésticos · 608/1",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "O relato ouvido associa achados raros a pedras com bolhas; a condição da linha lançada ali permanece, sem garantia de captura rara.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0608_00.json",
+          "blob_sha": "8fbc704d6bf2e6b02c905a6149317ff82bb7ac3b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/608/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10337",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/608/0/1",
+        "sha256_original_utf8": "8c4803b9ceec4a08f66359c98291f523f85c3bc05a48ad6e2d30a11871977ace",
+        "sha256_alvo_utf8": "6f604123d8e6d8bfbcb93e3855ffa73e9e4758a4f6a6952c1e59ca8a697390d4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/608/0/2",
+      "categoria": "story_text",
+      "banco": 608,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0608_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b0afd439d5596d7b2615ebc94a63e6d6c7365ee21f6f324bb870025c1b53104c",
+      "sha256_alvo_utf8": "1a2da6cf16a76372dfdf9a9f892b5127725ff99912c9d8798f491dae6ae265d0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8fbc704d6bf2e6b02c905a6149317ff82bb7ac3b",
+      "conceito": "Akala, alimentação e relatos domésticos · 608/2",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "O marido pesca Pérolas e Escamas Coração, mas tem azar com Pokémon; nomes conferem com36/88 e93 e o contraste entre objetos e criaturas permanece.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0608_00.json",
+          "blob_sha": "8fbc704d6bf2e6b02c905a6149317ff82bb7ac3b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/608/0/1",
+        "game_text/36/0/88",
+        "game_text/36/0/93"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10338",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/608/0/2",
+        "sha256_original_utf8": "b0afd439d5596d7b2615ebc94a63e6d6c7365ee21f6f324bb870025c1b53104c",
+        "sha256_alvo_utf8": "1a2da6cf16a76372dfdf9a9f892b5127725ff99912c9d8798f491dae6ae265d0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/608/0/3",
+      "categoria": "story_text",
+      "banco": 608,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0608_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3ed3d0ccd6433e8197df46cc985160494a34e442644ac60735947d0cd3e27509",
+      "sha256_alvo_utf8": "acf62d8e2e775e515ea572aea35d05213b98da93f43b8c6b224fb11876c9882e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8fbc704d6bf2e6b02c905a6149317ff82bb7ac3b",
+      "conceito": "Akala, alimentação e relatos domésticos · 608/3",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Arranhões de Fúria confere com113/154 e é solicitado a Meowth para picar algo; o alvo conserva o uso culinário do golpe, sem transformar em combate.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0608_00.json",
+          "blob_sha": "8fbc704d6bf2e6b02c905a6149317ff82bb7ac3b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/608/0/2",
+        "game_text/113/0/154"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10339",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/608/0/3",
+        "sha256_original_utf8": "3ed3d0ccd6433e8197df46cc985160494a34e442644ac60735947d0cd3e27509",
+        "sha256_alvo_utf8": "acf62d8e2e775e515ea572aea35d05213b98da93f43b8c6b224fb11876c9882e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/608/0/4",
+      "categoria": "story_text",
+      "banco": 608,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0608_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5f11e85a4c4bd71713703bad3e13eb8c3e5516b9b542b669d17317bf1192f4a4",
+      "sha256_alvo_utf8": "5f11e85a4c4bd71713703bad3e13eb8c3e5516b9b542b669d17317bf1192f4a4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "8fbc704d6bf2e6b02c905a6149317ff82bb7ac3b",
+      "conceito": "Akala, alimentação e relatos domésticos · 608/4",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Mra e a sequência hifenizada alongada permanecem integralmente, inclusive as três exclamações da resposta ao pedido.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0608_00.json",
+          "blob_sha": "8fbc704d6bf2e6b02c905a6149317ff82bb7ac3b"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/608/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10340",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/608/0/4",
+        "sha256_original_utf8": "5f11e85a4c4bd71713703bad3e13eb8c3e5516b9b542b669d17317bf1192f4a4",
+        "sha256_alvo_utf8": "5f11e85a4c4bd71713703bad3e13eb8c3e5516b9b542b669d17317bf1192f4a4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/609/0/0",
+      "categoria": "story_text",
+      "banco": 609,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0609_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c1de2084fafeba58a0d9c2d6d95515419642f0ecef628a9c153e707455ebaf66",
+      "sha256_alvo_utf8": "8d123b77c547fb5c7ca8534c5223a6f02c11de649a626d13d24a5c1efbcd3af4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "7b92e4d815cf64cdfc59856e3b7588c6229cd578",
+      "conceito": "Akala, alimentação e relatos domésticos · 609/0",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "O aroma de brisa marítima envolve o observador e produz relaxamento; as reticências mantêm contemplação sem gênero do jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0609_00.json",
+          "blob_sha": "7b92e4d815cf64cdfc59856e3b7588c6229cd578"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/608/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10341",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/609/0/0",
+        "sha256_original_utf8": "c1de2084fafeba58a0d9c2d6d95515419642f0ecef628a9c153e707455ebaf66",
+        "sha256_alvo_utf8": "8d123b77c547fb5c7ca8534c5223a6f02c11de649a626d13d24a5c1efbcd3af4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/610/0/0",
+      "categoria": "story_text",
+      "banco": 610,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9fdee4550958843bb23239306b7d3a248792c7a2d9b86b556cd49d2a61d5d968",
+      "sha256_alvo_utf8": "0986c416d868d31193321079ed1d431a04d0240e99f8f4a31421397be0630a65",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07",
+      "conceito": "Akala, alimentação e relatos domésticos · 610/0",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "A comida gostosa em quantidade é proposta para fazer todos crescerem fortes; a relação alimentar permanece opinião do falante, não fórmula de atributo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+          "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/609/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10342",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/610/0/0",
+        "sha256_original_utf8": "9fdee4550958843bb23239306b7d3a248792c7a2d9b86b556cd49d2a61d5d968",
+        "sha256_alvo_utf8": "0986c416d868d31193321079ed1d431a04d0240e99f8f4a31421397be0630a65",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/610/0/1",
+      "categoria": "story_text",
+      "banco": 610,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5e9046cc82087b0a3736ac41e2f63f4c8e3a033f871930f82da0600cecce033c",
+      "sha256_alvo_utf8": "118a417b45b566a0b485ebb3381830d4e1fbf9ff027569d859cdcb26e01815e0",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07",
+      "conceito": "Akala, alimentação e relatos domésticos · 610/1",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "O falante come muito e percebe que os Pokémon fazem o esforço das batalhas; a pergunta sobre só eles ficarem magros conserva a autoironia.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+          "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/610/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10343",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/610/0/1",
+        "sha256_original_utf8": "5e9046cc82087b0a3736ac41e2f63f4c8e3a033f871930f82da0600cecce033c",
+        "sha256_alvo_utf8": "118a417b45b566a0b485ebb3381830d4e1fbf9ff027569d859cdcb26e01815e0",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/610/0/2",
+      "categoria": "story_text",
+      "banco": 610,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6a0918ac509b611110c184d36ecdaf3183aa737a23e8eb34431273ceaf0087ac",
+      "sha256_alvo_utf8": "5adb5d16726d802732848fc09469a711d61b3babaf11815b3cd3ff6012d9b462",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07",
+      "conceito": "Akala, alimentação e relatos domésticos · 610/2",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Enjoar de atividades abre oportunidades, mas o cardápio nunca cansa o falante; repetição nunca reforça a exceção e mantém humor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+          "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/610/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10344",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/610/0/2",
+        "sha256_original_utf8": "6a0918ac509b611110c184d36ecdaf3183aa737a23e8eb34431273ceaf0087ac",
+        "sha256_alvo_utf8": "5adb5d16726d802732848fc09469a711d61b3babaf11815b3cd3ff6012d9b462",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/610/0/3",
+      "categoria": "story_text",
+      "banco": 610,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "496848896103efe7b483f6c75004b9b178475a4c4267e93480e8250dce869b3d",
+      "sha256_alvo_utf8": "7f6d47886619cc7d59890a003c26482e527d24d877b9e6fd84fe5574b71aa374",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07",
+      "conceito": "Akala, alimentação e relatos domésticos · 610/3",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "Nhac nhac adapta a onomatopeia de mastigação Munch nunch com duas unidades; falta identificar emissor para confirmar política de som localizado, sem liberação final.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+          "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/610/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10345",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/610/0/3",
+        "sha256_original_utf8": "496848896103efe7b483f6c75004b9b178475a4c4267e93480e8250dce869b3d",
+        "sha256_alvo_utf8": "7f6d47886619cc7d59890a003c26482e527d24d877b9e6fd84fe5574b71aa374",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Nhac nhac adapta a onomatopeia de mastigação Munch nunch com duas unidades; falta identificar emissor para confirmar política de som localizado, sem liberação final.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/610/0/4",
+      "categoria": "story_text",
+      "banco": 610,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "83ff4efe9e9d2b928c2bccb8a617fc5fde26b19b7d7014310a7a94a24714fda4",
+      "sha256_alvo_utf8": "1bf975cf24dedf26f36a5ebf5ee923381416c2552ae30ba561932e1df4f435bf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07",
+      "conceito": "Akala, alimentação e relatos domésticos · 610/4",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "O quadro estimula imaginação e nem todos o entendem; assinatura Mina permanece na parte inferior, embora canto acrescente precisão não presente no original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+          "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/610/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10346",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/610/0/4",
+        "sha256_original_utf8": "83ff4efe9e9d2b928c2bccb8a617fc5fde26b19b7d7014310a7a94a24714fda4",
+        "sha256_alvo_utf8": "1bf975cf24dedf26f36a5ebf5ee923381416c2552ae30ba561932e1df4f435bf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/610/0/5",
+      "categoria": "story_text",
+      "banco": 610,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "1a146741ee5563204d4151aec7aba4c6b4c2a5c2c309cf01822e6775222f075a",
+      "sha256_alvo_utf8": "56d9fcc15e623c4217c304acd53bbab3d46e39f3ee84994fadaa780df52913fd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07",
+      "conceito": "Akala, alimentação e relatos domésticos · 610/5",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "O prato do dia depende da vontade de quem cozinha; o alvo remove uma quebra na primeira frase (No quadro está escrito o prato do dia), exigindo conferência de apresentação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+          "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/610/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10347",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/610/0/5",
+        "sha256_original_utf8": "1a146741ee5563204d4151aec7aba4c6b4c2a5c2c309cf01822e6775222f075a",
+        "sha256_alvo_utf8": "56d9fcc15e623c4217c304acd53bbab3d46e39f3ee84994fadaa780df52913fd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 2,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O prato do dia depende da vontade de quem cozinha; o alvo remove uma quebra na primeira frase (No quadro está escrito o prato do dia), exigindo conferência de apresentação.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/610/0/6",
+      "categoria": "story_text",
+      "banco": 610,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "77c3d95fd10330ac6578aa7c8bfe41bb1e5c4aae9be1e61b6de13a659d3eb4f0",
+      "sha256_alvo_utf8": "d0dae59c6d7c961f31e83a91709e9842eaeeadb39baff19f068b95d7b158db3c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07",
+      "conceito": "Akala, alimentação e relatos domésticos · 610/6",
+      "contexto": "Pares600–610 lidos individualmente: conselhos de exploração, itens, falas de Pokémon, quartos e restaurante. Nomes de itens e golpe comparados ao corpus; vocalizações adaptadas ficam pendentes de emissor.",
+      "justificativa": "A mistura de culturas produz pratos e inspira copiar o que é bom; a analogia final com golpes adversários mantém a transição para batalhas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0610_00.json",
+          "blob_sha": "16e03f6a13eeef235d7e4cf306b2611029ae3c07"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/610/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10348",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/610/0/6",
+        "sha256_original_utf8": "77c3d95fd10330ac6578aa7c8bfe41bb1e5c4aae9be1e61b6de13a659d3eb4f0",
+        "sha256_alvo_utf8": "d0dae59c6d7c961f31e83a91709e9842eaeeadb39baff19f068b95d7b158db3c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C09",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

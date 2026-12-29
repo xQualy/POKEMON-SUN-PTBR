@@ -1,0 +1,3663 @@
+{
+  "schema": 1,
+  "tarefa_id": "R078-C07",
+  "agente": "/root/auditoria_c",
+  "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/544/0/22",
+      "categoria": "story_text",
+      "banco": 544,
+      "subindice": 0,
+      "id": 22,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0544_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bc1471561b2f7b556cecb56ef38aed9fff1c22fb78509fbd09e693a7bb67dc93",
+      "sha256_alvo_utf8": "4e18065910563e059fc6fb933a6248ea07160bc90398cc41b692e61f46885b1e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "cedbb0dd8d8854c58ad7e9503c3ce868814d48ac",
+      "conceito": "Akala, montarias e exploração · 544/22",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "A formação de Heahea reúne viajantes de Kanto e Johto de tempos antigos; a omissão de Cidade não muda o topônimo presente no mapa 67/70.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0544_00.json",
+          "blob_sha": "cedbb0dd8d8854c58ad7e9503c3ce868814d48ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/544/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10046",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/544/0/22",
+        "sha256_original_utf8": "bc1471561b2f7b556cecb56ef38aed9fff1c22fb78509fbd09e693a7bb67dc93",
+        "sha256_alvo_utf8": "4e18065910563e059fc6fb933a6248ea07160bc90398cc41b692e61f46885b1e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/544/0/23",
+      "categoria": "story_text",
+      "banco": 544,
+      "subindice": 0,
+      "id": 23,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0544_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9e7cdecee39fbb9f9a6b58eb1a0d868b9f9d0b6b1f39342a7d6bae4fdd85e155",
+      "sha256_alvo_utf8": "7f0913667782243169822db7f1348422ea20b52b7901608e9425fb6c12d58f4f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "cedbb0dd8d8854c58ad7e9503c3ce868814d48ac",
+      "conceito": "Akala, montarias e exploração · 544/23",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "O funcionário passeia com Pokémon dos hóspedes; GENDBR deve conservar Sr./Sra. conforme ramos do codec, distinguindo gênero do destinatário do trabalho descrito.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0544_00.json",
+          "blob_sha": "cedbb0dd8d8854c58ad7e9503c3ce868814d48ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/544/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10047",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/544/0/23",
+        "sha256_original_utf8": "9e7cdecee39fbb9f9a6b58eb1a0d868b9f9d0b6b1f39342a7d6bae4fdd85e155",
+        "sha256_alvo_utf8": "7f0913667782243169822db7f1348422ea20b52b7901608e9425fb6c12d58f4f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [
+          {
+            "offset": 71,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              3,
+              4
+            ],
+            "alternatives": [
+              "sir",
+              "miss"
+            ]
+          }
+        ],
+        "ramificacoes_alvo": [
+          {
+            "offset": 74,
+            "code": 4352,
+            "selector": 255,
+            "lengths": [
+              3,
+              4
+            ],
+            "alternatives": [
+              "Sr.",
+              "Sra."
+            ]
+          }
+        ],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/544/0/24",
+      "categoria": "story_text",
+      "banco": 544,
+      "subindice": 0,
+      "id": 24,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0544_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d4c06b349e6bdc3551e402803a63aa8b05630ff428fb59635603bc2f0a98a0f2",
+      "sha256_alvo_utf8": "d4c06b349e6bdc3551e402803a63aa8b05630ff428fb59635603bc2f0a98a0f2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "cedbb0dd8d8854c58ad7e9503c3ce868814d48ac",
+      "conceito": "Akala, montarias e exploração · 544/24",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Row repetido com duas exclamações conserva o chamado duplo, sem traduzir como verbo remar fora do contexto sonoro.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0544_00.json",
+          "blob_sha": "cedbb0dd8d8854c58ad7e9503c3ce868814d48ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/544/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10048",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/544/0/24",
+        "sha256_original_utf8": "d4c06b349e6bdc3551e402803a63aa8b05630ff428fb59635603bc2f0a98a0f2",
+        "sha256_alvo_utf8": "d4c06b349e6bdc3551e402803a63aa8b05630ff428fb59635603bc2f0a98a0f2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/544/0/25",
+      "categoria": "story_text",
+      "banco": 544,
+      "subindice": 0,
+      "id": 25,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0544_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "890fc8ef758eea220a9ba319b11c2614dd6ef9a2a0e5ce8c8f2c166cecdf5854",
+      "sha256_alvo_utf8": "186ad3ab97ed23bdf93690494719b246e6f0f0cd629ee48403f584f2f58b137f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "cedbb0dd8d8854c58ad7e9503c3ce868814d48ac",
+      "conceito": "Akala, montarias e exploração · 544/25",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Caverna de Diglett em Kanto e Túnel de Diglett em Alola continuam distintos. O alvo acrescenta quebra na indicação da placa e enfraquece necessidade em quero; manter pendência de apresentação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0544_00.json",
+          "blob_sha": "cedbb0dd8d8854c58ad7e9503c3ce868814d48ac"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/544/0/24"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10049",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/544/0/25",
+        "sha256_original_utf8": "890fc8ef758eea220a9ba319b11c2614dd6ef9a2a0e5ce8c8f2c166cecdf5854",
+        "sha256_alvo_utf8": "186ad3ab97ed23bdf93690494719b246e6f0f0cd629ee48403f584f2f58b137f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 4,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Caverna de Diglett em Kanto e Túnel de Diglett em Alola continuam distintos. O alvo acrescenta quebra na indicação da placa e enfraquece necessidade em quero; manter pendência de apresentação.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/545/0/0",
+      "categoria": "story_text",
+      "banco": 545,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "111287d4122de2477e90af75ce463a6991b9e2ba9e09b91948a8547b23e4c272",
+      "sha256_alvo_utf8": "743139674ffcfd39ec2e06fb01b9490aab84de3b3709e3d8cc5ce147b3934369",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4",
+      "conceito": "Akala, montarias e exploração · 545/0",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "A surpresa com a elegância da loja contrasta com a normalidade percebida de Olivia; kahuna identifica a função sem alterar seu gênero.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+          "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/544/0/25"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10050",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/545/0/0",
+        "sha256_original_utf8": "111287d4122de2477e90af75ce463a6991b9e2ba9e09b91948a8547b23e4c272",
+        "sha256_alvo_utf8": "743139674ffcfd39ec2e06fb01b9490aab84de3b3709e3d8cc5ce147b3934369",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/545/0/2",
+      "categoria": "story_text",
+      "banco": 545,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "3b125eaf18d050a6d357e9aa0b97558624b04c70bac038ae1ee53b703fe15c4d",
+      "sha256_alvo_utf8": "f12ca76ff03912dbd6163ab8eab6075db1598981e519fbefb4469b7bcd2afcdf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4",
+      "conceito": "Akala, montarias e exploração · 545/2",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Produtos estrangeiros são curiosos apesar de pouco compreendidos; pedras e Fósseis são reconhecíveis na loja de Olivia. A referência espacial up there fica implícita na loja citada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+          "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/545/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10051",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/545/0/2",
+        "sha256_original_utf8": "3b125eaf18d050a6d357e9aa0b97558624b04c70bac038ae1ee53b703fe15c4d",
+        "sha256_alvo_utf8": "f12ca76ff03912dbd6163ab8eab6075db1598981e519fbefb4469b7bcd2afcdf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/545/0/3",
+      "categoria": "story_text",
+      "banco": 545,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "220e661894657af5c698d9fd6fa6d49e831afc0dc583864fe532e8b04ab4d726",
+      "sha256_alvo_utf8": "f99fda62d758926f466b2ad3ef606726554fc279f447c9b266e9bbb8d108c99a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4",
+      "conceito": "Akala, montarias e exploração · 545/3",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "As fraquezas do tipo Pedra tornam a força de Olivia impressionante; o texto conserva essa opinião do personagem sem afirmar cálculo específico de vantagens.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+          "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/545/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10052",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/545/0/3",
+        "sha256_original_utf8": "220e661894657af5c698d9fd6fa6d49e831afc0dc583864fe532e8b04ab4d726",
+        "sha256_alvo_utf8": "f99fda62d758926f466b2ad3ef606726554fc279f447c9b266e9bbb8d108c99a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/545/0/4",
+      "categoria": "story_text",
+      "banco": 545,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6579527a4348fdf5b6dc6612c93d06f1e91ddbe1617c310436e486277a0f47c4",
+      "sha256_alvo_utf8": "35bdedbf3e790627bfa010720161d173fd975fdd5dfed5f738f033006b70ffe4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4",
+      "conceito": "Akala, montarias e exploração · 545/4",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Colina Memorial e Ruínas da Vida coincidem com 67/76 e67/92; a presença dos reis é sensação evocada pelo local, não encontro efetivo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+          "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/545/0/3",
+        "game_text/67/0/76",
+        "game_text/67/0/92"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10053",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/545/0/4",
+        "sha256_original_utf8": "6579527a4348fdf5b6dc6612c93d06f1e91ddbe1617c310436e486277a0f47c4",
+        "sha256_alvo_utf8": "35bdedbf3e790627bfa010720161d173fd975fdd5dfed5f738f033006b70ffe4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/545/0/8",
+      "categoria": "story_text",
+      "banco": 545,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "495509d757e5b4ff8c7d5df1b326e134b7c24c5d87cdd515ff4a4a339b8d824b",
+      "sha256_alvo_utf8": "7396ba8d6c6f77504e93a66ced475e7fd72d37c27155f7e3a46d1a72ab4ff90e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4",
+      "conceito": "Akala, montarias e exploração · 545/8",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Morador marca masculino no destinatário da saudação sem seletor. Confirmar se a fala é fixa para NPC masculino ou pode dirigir-se à jogadora.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+          "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/545/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10054",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/545/0/8",
+        "sha256_original_utf8": "495509d757e5b4ff8c7d5df1b326e134b7c24c5d87cdd515ff4a4a339b8d824b",
+        "sha256_alvo_utf8": "7396ba8d6c6f77504e93a66ced475e7fd72d37c27155f7e3a46d1a72ab4ff90e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Morador marca masculino no destinatário da saudação sem seletor. Confirmar se a fala é fixa para NPC masculino ou pode dirigir-se à jogadora.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/545/0/9",
+      "categoria": "story_text",
+      "banco": 545,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8ab6231f680e9343a1ba58d42b9678a8b47ca137b344a1826b29179eaf681164",
+      "sha256_alvo_utf8": "8ab6231f680e9343a1ba58d42b9678a8b47ca137b344a1826b29179eaf681164",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4",
+      "conceito": "Akala, montarias e exploração · 545/9",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Pika pika conserva repetição e exclamação da vocalização, sem acrescentar fala humana ao Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+          "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/545/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10055",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/545/0/9",
+        "sha256_original_utf8": "8ab6231f680e9343a1ba58d42b9678a8b47ca137b344a1826b29179eaf681164",
+        "sha256_alvo_utf8": "8ab6231f680e9343a1ba58d42b9678a8b47ca137b344a1826b29179eaf681164",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/545/0/10",
+      "categoria": "story_text",
+      "banco": 545,
+      "subindice": 0,
+      "id": 10,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "239fe7cfad82246cf0e1141b85a79f43c9d79ff615158b46cd8692ee5d3ff170",
+      "sha256_alvo_utf8": "239fe7cfad82246cf0e1141b85a79f43c9d79ff615158b46cd8692ee5d3ff170",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4",
+      "conceito": "Akala, montarias e exploração · 545/10",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Pikapikapi mantém as sílabas concatenadas e sua exclamação, diferenciando esta emissão dos dois Pika separados.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+          "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/545/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10056",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/545/0/10",
+        "sha256_original_utf8": "239fe7cfad82246cf0e1141b85a79f43c9d79ff615158b46cd8692ee5d3ff170",
+        "sha256_alvo_utf8": "239fe7cfad82246cf0e1141b85a79f43c9d79ff615158b46cd8692ee5d3ff170",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/545/0/11",
+      "categoria": "story_text",
+      "banco": 545,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "659a4ee2f7153cd04f5797fe710587578a3a037d11d5e6e2448629bf64e6287a",
+      "sha256_alvo_utf8": "659a4ee2f7153cd04f5797fe710587578a3a037d11d5e6e2448629bf64e6287a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4",
+      "conceito": "Akala, montarias e exploração · 545/11",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Chaaa preserva prolongamento, exclamação e nota musical, sem substituir o símbolo de canto por palavra.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+          "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/545/0/10"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10057",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/545/0/11",
+        "sha256_original_utf8": "659a4ee2f7153cd04f5797fe710587578a3a037d11d5e6e2448629bf64e6287a",
+        "sha256_alvo_utf8": "659a4ee2f7153cd04f5797fe710587578a3a037d11d5e6e2448629bf64e6287a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/545/0/12",
+      "categoria": "story_text",
+      "banco": 545,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4607ff7d5e35eb58f719a3d99ad78bebed069fa8bc259c9a211e220171faacb0",
+      "sha256_alvo_utf8": "01700dbde636db1f59948fd3579c94a493a7ec67aafd08cae74a3b93925c78f4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4",
+      "conceito": "Akala, montarias e exploração · 545/12",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Mar de Pikachu adapta splash para a multidão e feliz conserva a empolgação que motiva oferecer Pikanium Z, mantendo o item específico.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+          "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/545/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10058",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/545/0/12",
+        "sha256_original_utf8": "4607ff7d5e35eb58f719a3d99ad78bebed069fa8bc259c9a211e220171faacb0",
+        "sha256_alvo_utf8": "01700dbde636db1f59948fd3579c94a493a7ec67aafd08cae74a3b93925c78f4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/545/0/13",
+      "categoria": "story_text",
+      "banco": 545,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7cf414314a60d14b953e25725d8a8e8238f048474b65158dbe4a2326d4c0f3e3",
+      "sha256_alvo_utf8": "596b27a6f596573e7c17858fa1172853f9bd1ca3cd2e8868f2295f2ac054370e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4",
+      "conceito": "Akala, montarias e exploração · 545/13",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Investida Trovão confere com Volt Tackle em113/344. A condição de voltar após ensinar o golpe e a ligação de Pikachu com Poder Z permanecem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0545_00.json",
+          "blob_sha": "5f087f44417aab797a5ef65f141b41a670b252e4"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/545/0/12",
+        "game_text/113/0/344"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10059",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/545/0/13",
+        "sha256_original_utf8": "7cf414314a60d14b953e25725d8a8e8238f048474b65158dbe4a2326d4c0f3e3",
+        "sha256_alvo_utf8": "596b27a6f596573e7c17858fa1172853f9bd1ca3cd2e8868f2295f2ac054370e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/0",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "526eee60253588a03cd6e450cc70017204f319818cb62d052c77c53be0c067c7",
+      "sha256_alvo_utf8": "943479c3ac5352f2e820dd1b42a040c80822d5add6bdfd30b901521cedbaaaf7",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/0",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "A pergunta sobre sentir-se da realeza adapta o trocadilho Royal; perde a ressalva de talvez nunca ser realeza, mas mantém o convite ao Domo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/545/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10060",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/0",
+        "sha256_original_utf8": "526eee60253588a03cd6e450cc70017204f319818cb62d052c77c53be0c067c7",
+        "sha256_alvo_utf8": "943479c3ac5352f2e820dd1b42a040c80822d5add6bdfd30b901521cedbaaaf7",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/1",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "35512d58123a52f7859fd79500f84b6c7f327fcdfbdd7211ad5e7aee1e62bfe8",
+      "sha256_alvo_utf8": "eb7e956a45545a9bf9ed1c4d5963f165ad5381fe1798c720f1461f2719f5ddea",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/1",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "A maneira de lançar Poké Bolas revela natureza de uma pessoa em sentido comportamental; não descreve mudar a Natureza mecânica dos Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10061",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/1",
+        "sha256_original_utf8": "35512d58123a52f7859fd79500f84b6c7f327fcdfbdd7211ad5e7aee1e62bfe8",
+        "sha256_alvo_utf8": "eb7e956a45545a9bf9ed1c4d5963f165ad5381fe1798c720f1461f2719f5ddea",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/2",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0ce6929356cd7b3590880de58b46ec82a190fff332639e7d019dea7616b6b4be",
+      "sha256_alvo_utf8": "1835222b781eb5a8fa229091b915a3da618b2d758038d609a3a9d972bef4f068",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/2",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "A vitória na Batalha Real é compartilhada pelo falante e parceiro. Parceiro fixa masculino do companheiro a conferir, pois a vocalização seguinte não prova gênero.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10062",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/2",
+        "sha256_original_utf8": "0ce6929356cd7b3590880de58b46ec82a190fff332639e7d019dea7616b6b4be",
+        "sha256_alvo_utf8": "1835222b781eb5a8fa229091b915a3da618b2d758038d609a3a9d972bef4f068",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A vitória na Batalha Real é compartilhada pelo falante e parceiro. Parceiro fixa masculino do companheiro a conferir, pois a vocalização seguinte não prova gênero.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/3",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "5cd944fc43b4bf1066c2062ebd5fd942f8ee7e1cbc487193e3c977582bd4b20d",
+      "sha256_alvo_utf8": "5cd944fc43b4bf1066c2062ebd5fd942f8ee7e1cbc487193e3c977582bd4b20d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/3",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Slow preserva o chamado exclamativo, sem convertê-lo em adjetivo lento nem acrescentar espécie nominalmente.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10063",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/3",
+        "sha256_original_utf8": "5cd944fc43b4bf1066c2062ebd5fd942f8ee7e1cbc487193e3c977582bd4b20d",
+        "sha256_alvo_utf8": "5cd944fc43b4bf1066c2062ebd5fd942f8ee7e1cbc487193e3c977582bd4b20d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/4",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "06c9bb92b26b59e055c78bd6f73b3b7565fde4679373e80cb96bbde599d64174",
+      "sha256_alvo_utf8": "2d407f08d13e56a71c81b06527cfdb280d38f8f4766114c192c050b894ba2da1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/4",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Mallow e seu prato Especial são elogiados pela explosão de sabor; a metáfora sensorial conserva entusiasmo sem efeito mecânico inventado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10064",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/4",
+        "sha256_original_utf8": "06c9bb92b26b59e055c78bd6f73b3b7565fde4679373e80cb96bbde599d64174",
+        "sha256_alvo_utf8": "2d407f08d13e56a71c81b06527cfdb280d38f8f4766114c192c050b894ba2da1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/5",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9b3894e86c32eca058f9aa054296baf2e5edef3bcc568f4e92dc076b7eb532cc",
+      "sha256_alvo_utf8": "d022eee47b1a2c3be32695bc09d3fe7aece30829a3f843ea3079ba516cc84dde",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/5",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "O lixo humano serve de comida a certos Pokémon e sustenta a reflexão sobre valor relativo; aspas em lixo mantêm a distância do rótulo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10065",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/5",
+        "sha256_original_utf8": "9b3894e86c32eca058f9aa054296baf2e5edef3bcc568f4e92dc076b7eb532cc",
+        "sha256_alvo_utf8": "d022eee47b1a2c3be32695bc09d3fe7aece30829a3f843ea3079ba516cc84dde",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/6",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a1d56e12643e597e1a83725ddf8ba17adf005543b6e0166b0e7259ae0631223a",
+      "sha256_alvo_utf8": "91bab40582dcf9612298bbffb3c2b71286d2ce644239652723e0b14a04559458",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/6",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Quatro guardiões disputam quem é mais forte e os Treinadores imitam isso na Batalha Real; quantidade e relação de inspiração permanecem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10066",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/6",
+        "sha256_original_utf8": "a1d56e12643e597e1a83725ddf8ba17adf005543b6e0166b0e7259ae0631223a",
+        "sha256_alvo_utf8": "91bab40582dcf9612298bbffb3c2b71286d2ce644239652723e0b14a04559458",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/7",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "925348fe104ad21351d922c53b7443bfbf4f2621d994bfc49d6599b06c215d13",
+      "sha256_alvo_utf8": "79dbcc63c9f2a957ff783ef7380cc57629915b7de04d3061f1d45f3006a9aaba",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/7",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Bicada Voraz corresponde a Pluck em113/365 e permite comer a Fruta segurada pelo alvo; o texto não confunde item do usuário com item adversário.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/6",
+        "game_text/113/0/365"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10067",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/7",
+        "sha256_original_utf8": "925348fe104ad21351d922c53b7443bfbf4f2621d994bfc49d6599b06c215d13",
+        "sha256_alvo_utf8": "79dbcc63c9f2a957ff783ef7380cc57629915b7de04d3061f1d45f3006a9aaba",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/8",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d67e8f55b2c983042cb8912573cbd88d7d0898e9dc30d8b4bec6b7c6e27a1638",
+      "sha256_alvo_utf8": "a80d1a2f88262fb4edae6da91dfe4a7c260a27e7efa188b3355b3792c9675992",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/8",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "A primeira vara incentiva procurar Pokémon na praia; a reflexão sobre mudança de vida mantém o tom figurado, sem prometer acesso universal à pesca.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10068",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/8",
+        "sha256_original_utf8": "d67e8f55b2c983042cb8912573cbd88d7d0898e9dc30d8b4bec6b7c6e27a1638",
+        "sha256_alvo_utf8": "a80d1a2f88262fb4edae6da91dfe4a7c260a27e7efa188b3355b3792c9675992",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/11",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 11,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "92036f88cc3057858b94b67bd72b7b9c61fbf08cd96c5432f072e506a3f1ddb2",
+      "sha256_alvo_utf8": "92036f88cc3057858b94b67bd72b7b9c61fbf08cd96c5432f072e506a3f1ddb2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/11",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Champ acompanhado de nota musical funciona aqui como emissão sonora, não título dirigido ao avatar; preservar sem confundir com omissões de campeão em diálogos.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10069",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/11",
+        "sha256_original_utf8": "92036f88cc3057858b94b67bd72b7b9c61fbf08cd96c5432f072e506a3f1ddb2",
+        "sha256_alvo_utf8": "92036f88cc3057858b94b67bd72b7b9c61fbf08cd96c5432f072e506a3f1ddb2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/12",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 12,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dc0f5685aa5da265bbf7de73bc27fe626e63c00220c1c58cdeebfa4302be29e8",
+      "sha256_alvo_utf8": "848ad348d53f158f27a80cc4eaf08517885f01f78adc3ed46644f556dd3b9f2e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/12",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "A orientação de dirigir com cuidado e vigiar Pokémon que surgem permanece, mas atento flexiona o destinatário masculino sem seletor; revisar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/11"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10070",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/12",
+        "sha256_original_utf8": "dc0f5685aa5da265bbf7de73bc27fe626e63c00220c1c58cdeebfa4302be29e8",
+        "sha256_alvo_utf8": "848ad348d53f158f27a80cc4eaf08517885f01f78adc3ed46644f556dd3b9f2e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "A orientação de dirigir com cuidado e vigiar Pokémon que surgem permanece, mas atento flexiona o destinatário masculino sem seletor; revisar.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/13",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bb3b16b8bc36a6294aa9ee1f435c28351dfe95700407a86ac466fe9601c6adff",
+      "sha256_alvo_utf8": "007d72224e2a271c351be205af95072919a34c4e3a75242935d2e2d2009f43af",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/13",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Um Treinador dirige masculino ao jogador antes da pergunta sobre Batalha Real. Confirmar ramo ou reformular tratamento antes de liberar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/12"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10071",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/13",
+        "sha256_original_utf8": "bb3b16b8bc36a6294aa9ee1f435c28351dfe95700407a86ac466fe9601c6adff",
+        "sha256_alvo_utf8": "007d72224e2a271c351be205af95072919a34c4e3a75242935d2e2d2009f43af",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Um Treinador dirige masculino ao jogador antes da pergunta sobre Batalha Real. Confirmar ramo ou reformular tratamento antes de liberar.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/14",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9956dbb1da46eac9a22e49f27e27dcf6e7c7de2dcb557b1f44b8f02898017f72",
+      "sha256_alvo_utf8": "655c2f79ec5ff7c2c04062318505a7310b009be1776d5537d7b0fb8eec980180",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/14",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "O Código QR corresponde a Pokémon capturado na Pokédex. O alvo separa Sabia numa terceira linha onde o original tem duas, exigindo avaliação de apresentação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/13"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10072",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/14",
+        "sha256_original_utf8": "9956dbb1da46eac9a22e49f27e27dcf6e7c7de2dcb557b1f44b8f02898017f72",
+        "sha256_alvo_utf8": "655c2f79ec5ff7c2c04062318505a7310b009be1776d5537d7b0fb8eec980180",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 2,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "O Código QR corresponde a Pokémon capturado na Pokédex. O alvo separa Sabia numa terceira linha onde o original tem duas, exigindo avaliação de apresentação.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/15",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "fccd834bbf1a6e16ad5527dae442e2cf0e232ec3c2d623b26f0a9fcb5c48f52e",
+      "sha256_alvo_utf8": "fccd834bbf1a6e16ad5527dae442e2cf0e232ec3c2d623b26f0a9fcb5c48f52e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/15",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Qrrr mantém a vocalização exclamativa curta e sua grafia, sem interpretar a emissão como comando relativo ao QR.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10073",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/15",
+        "sha256_original_utf8": "fccd834bbf1a6e16ad5527dae442e2cf0e232ec3c2d623b26f0a9fcb5c48f52e",
+        "sha256_alvo_utf8": "fccd834bbf1a6e16ad5527dae442e2cf0e232ec3c2d623b26f0a9fcb5c48f52e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/16",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a754d4d10bb4caf8216cae25e07b5c053d89eccd029f79ff865a906e1fc83089",
+      "sha256_alvo_utf8": "a754d4d10bb4caf8216cae25e07b5c053d89eccd029f79ff865a906e1fc83089",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/16",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "He he he conserva riso repetido, reticências e nota musical, sem acrescentar fala inteligível ao gesto sonoro.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10074",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/16",
+        "sha256_original_utf8": "a754d4d10bb4caf8216cae25e07b5c053d89eccd029f79ff865a906e1fc83089",
+        "sha256_alvo_utf8": "a754d4d10bb4caf8216cae25e07b5c053d89eccd029f79ff865a906e1fc83089",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/18",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "eb21e967384483ff1e881275f45bfdcc7c9cf9cb215255ad5c15e38838eb5eea",
+      "sha256_alvo_utf8": "737419f541f7ba51f7f22880266ae681686114c610a98d92e0732944618a9e08",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/18",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "A Pulseira Z está no pulso esquerdo, não direito; a admiração se dirige a qualquer portador, sem gênero do avatar.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10075",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/18",
+        "sha256_original_utf8": "eb21e967384483ff1e881275f45bfdcc7c9cf9cb215255ad5c15e38838eb5eea",
+        "sha256_alvo_utf8": "737419f541f7ba51f7f22880266ae681686114c610a98d92e0732944618a9e08",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/19",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "2b26c2a1f3939c97a92345a1b67023a7e925700e054eeb922a99cdb2902cff2f",
+      "sha256_alvo_utf8": "91ae84c6cad43aab7af1521021b06307b47ed50037b31d8dff1f014453028a6c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/19",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Zero agachamentos mantém a quebra de expectativa após a pausa, conservando a quantidade nula e a ação exercitada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10076",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/19",
+        "sha256_original_utf8": "2b26c2a1f3939c97a92345a1b67023a7e925700e054eeb922a99cdb2902cff2f",
+        "sha256_alvo_utf8": "91ae84c6cad43aab7af1521021b06307b47ed50037b31d8dff1f014453028a6c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/20",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c9ae12177580178416da1b7f6bff831371e44c08975492d0a40483305933b335",
+      "sha256_alvo_utf8": "c9ae12177580178416da1b7f6bff831371e44c08975492d0a40483305933b335",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/20",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Kraaa conserva alongamento e exclamação, sem converter a vocalização em palavra ou trocar sua pontuação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10077",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/20",
+        "sha256_original_utf8": "c9ae12177580178416da1b7f6bff831371e44c08975492d0a40483305933b335",
+        "sha256_alvo_utf8": "c9ae12177580178416da1b7f6bff831371e44c08975492d0a40483305933b335",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/546/0/21",
+      "categoria": "story_text",
+      "banco": 546,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "27c54c8d40442ae4b2badae6373e4387122a852ea9c4e8e88da1718d273df3d8",
+      "sha256_alvo_utf8": "a8af86d6634366a24fb825a2fb1a34e9abdc90d827dec97328a1423025fe7ce6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5",
+      "conceito": "Akala, montarias e exploração · 546/21",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Tenacidade coincide com Guts em96/62 e o aumento de Ataque é50%. As vezes carece de crase (Às vezes); condição negativa de status também deve ser alinhada a problema de estado em35/14, sem aprovar terminologia por repetição.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0546_00.json",
+          "blob_sha": "13fecc4579e5fb5dca20760580d613592e304cc5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/20",
+        "game_text/96/0/62",
+        "game_text/35/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10078",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/546/0/21",
+        "sha256_original_utf8": "27c54c8d40442ae4b2badae6373e4387122a852ea9c4e8e88da1718d273df3d8",
+        "sha256_alvo_utf8": "a8af86d6634366a24fb825a2fb1a34e9abdc90d827dec97328a1423025fe7ce6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Tenacidade coincide com Guts em96/62 e o aumento de Ataque é50%. As vezes carece de crase (Às vezes); condição negativa de status também deve ser alinhada a problema de estado em35/14, sem aprovar terminologia por repetição.",
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "PENDENCIA_LINGUISTICA",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/547/0/0",
+      "categoria": "story_text",
+      "banco": 547,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0547_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f94c01532742718404781e3ccff3964999458a5b9ab80e109903864d9f403017",
+      "sha256_alvo_utf8": "309f1f7a334f9216693064460cc63c8bc7eafa117c15f76edf16a31ee54f8df8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "f17a79dcf7ea3bd54490a31e09080c1253153357",
+      "conceito": "Akala, montarias e exploração · 547/0",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Às vezes preserva a frequência ocasional dos cantinhos ocultos nas rotas curvas, sem prometer segredo em toda rota.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0547_00.json",
+          "blob_sha": "f17a79dcf7ea3bd54490a31e09080c1253153357"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/546/0/21"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10079",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/547/0/0",
+        "sha256_original_utf8": "f94c01532742718404781e3ccff3964999458a5b9ab80e109903864d9f403017",
+        "sha256_alvo_utf8": "309f1f7a334f9216693064460cc63c8bc7eafa117c15f76edf16a31ee54f8df8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/548/0/0",
+      "categoria": "story_text",
+      "banco": 548,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0548_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "71b4e726e501a423755ba76918d47d9766f123a071de49e5c3a6e279e1c0cfec",
+      "sha256_alvo_utf8": "251cbcfefa71b65a6088fcc6566d2e00a647f24f6b77f5061440e0f8a23e15b5",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "910c176312d0b2dfd65b77631d050e8cc7e79552",
+      "conceito": "Akala, montarias e exploração · 548/0",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "O Centro Pokémon precede a Colina Brooklet, local da prova; a sequência espacial é mantida e o topônimo confere com67/86.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0548_00.json",
+          "blob_sha": "910c176312d0b2dfd65b77631d050e8cc7e79552"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/547/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10080",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/548/0/0",
+        "sha256_original_utf8": "71b4e726e501a423755ba76918d47d9766f123a071de49e5c3a6e279e1c0cfec",
+        "sha256_alvo_utf8": "251cbcfefa71b65a6088fcc6566d2e00a647f24f6b77f5061440e0f8a23e15b5",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/548/0/2",
+      "categoria": "story_text",
+      "banco": 548,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0548_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "8cc498a1ccd0ae6edb37c3453f21ef43a383f8fd8f2531eda89e5e7e2a6a749b",
+      "sha256_alvo_utf8": "961b6e0dfea53c767c7d0fa337d1861673fee2f6ef918b8247b4fc8b2cb540f2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "910c176312d0b2dfd65b77631d050e8cc7e79552",
+      "conceito": "Akala, montarias e exploração · 548/2",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Selva Lush coincide com67/90; tesouro de riquezas naturais conserva a metáfora promocional da placa e suas aspas.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0548_00.json",
+          "blob_sha": "910c176312d0b2dfd65b77631d050e8cc7e79552"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/548/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10081",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/548/0/2",
+        "sha256_original_utf8": "8cc498a1ccd0ae6edb37c3453f21ef43a383f8fd8f2531eda89e5e7e2a6a749b",
+        "sha256_alvo_utf8": "961b6e0dfea53c767c7d0fa337d1861673fee2f6ef918b8247b4fc8b2cb540f2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/550/0/0",
+      "categoria": "story_text",
+      "banco": 550,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0550_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ad4373cd212829c6b5f1e3a3bb91293e6b2fc9ad6a9d8b86947601ce24676524",
+      "sha256_alvo_utf8": "197920f2078ae09191d3f78d92f85958228ca200ed9379dc2894b77a2f14b791",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "1a030348312f53cf520c80320203a7ed8e14505e",
+      "conceito": "Akala, montarias e exploração · 550/0",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "A captura de raros nas pedras com bolhas continua hipótese interrogativa, sem garantir raridade a cada ponto de pesca.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0550_00.json",
+          "blob_sha": "1a030348312f53cf520c80320203a7ed8e14505e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/548/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10082",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/550/0/0",
+        "sha256_original_utf8": "ad4373cd212829c6b5f1e3a3bb91293e6b2fc9ad6a9d8b86947601ce24676524",
+        "sha256_alvo_utf8": "197920f2078ae09191d3f78d92f85958228ca200ed9379dc2894b77a2f14b791",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/550/0/1",
+      "categoria": "story_text",
+      "banco": 550,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0550_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "03de64ab7548bcfa670ffa0d1e8f65654226605f48812b730e48d96a6aee936d",
+      "sha256_alvo_utf8": "ab20ef08e5c9fe90144f90d2a1e8518bfc2d8f46a1c493543574e5186d329d8d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "1a030348312f53cf520c80320203a7ed8e14505e",
+      "conceito": "Akala, montarias e exploração · 550/1",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "A recomendação de subir ao vulcão decorre de não perder a dança de Kiawe; capitão permanece função do personagem masculino.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0550_00.json",
+          "blob_sha": "1a030348312f53cf520c80320203a7ed8e14505e"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/550/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10083",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/550/0/1",
+        "sha256_original_utf8": "03de64ab7548bcfa670ffa0d1e8f65654226605f48812b730e48d96a6aee936d",
+        "sha256_alvo_utf8": "ab20ef08e5c9fe90144f90d2a1e8518bfc2d8f46a1c493543574e5186d329d8d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/551/0/0",
+      "categoria": "story_text",
+      "banco": 551,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0551_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "a9305025b1196f6f7afc81acf32c0eed89d596a4aaeb67f2f11cddf99a2417ab",
+      "sha256_alvo_utf8": "6c248db8137666e6b5ffb68755f22857fb1578779055c3d420a28b64fbfbe244",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "473986d8aeb84e2b7164adb6436a94a08af05787",
+      "conceito": "Akala, montarias e exploração · 551/0",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Pokéfeijões oferecidos no Pokécuidado podem ser coletados no Poké Pelago; o alvo mantém origem e destino sem confundir alimento com remédio.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0551_00.json",
+          "blob_sha": "473986d8aeb84e2b7164adb6436a94a08af05787"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/550/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10084",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/551/0/0",
+        "sha256_original_utf8": "a9305025b1196f6f7afc81acf32c0eed89d596a4aaeb67f2f11cddf99a2417ab",
+        "sha256_alvo_utf8": "6c248db8137666e6b5ffb68755f22857fb1578779055c3d420a28b64fbfbe244",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/551/0/1",
+      "categoria": "story_text",
+      "banco": 551,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0551_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6a392a35e71861fc8b4cd9ef6b8f36186337766baceab46539eeb11c3ab0244c",
+      "sha256_alvo_utf8": "4d2b3ba3f2c74517e924718036360d028eecc4f66279fd983fdcad3bd8786240",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "473986d8aeb84e2b7164adb6436a94a08af05787",
+      "conceito": "Akala, montarias e exploração · 551/1",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "O desejo de parque temático pertence ao cara próximo e limita o acervo a Pokémon restaurados de Fósseis, sem afirmar existência do parque.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0551_00.json",
+          "blob_sha": "473986d8aeb84e2b7164adb6436a94a08af05787"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/551/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10085",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/551/0/1",
+        "sha256_original_utf8": "6a392a35e71861fc8b4cd9ef6b8f36186337766baceab46539eeb11c3ab0244c",
+        "sha256_alvo_utf8": "4d2b3ba3f2c74517e924718036360d028eecc4f66279fd983fdcad3bd8786240",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/551/0/2",
+      "categoria": "story_text",
+      "banco": 551,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0551_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "17498fdcd1289b5f5dde20f4c221c146b83ad6389d6db612379dfa381481f2cd",
+      "sha256_alvo_utf8": "08ea8bbdae6eed2baa0ed7595f0647540ccf88859650480911473b9aff7b26b6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "473986d8aeb84e2b7164adb6436a94a08af05787",
+      "conceito": "Akala, montarias e exploração · 551/2",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Wimpod foge antes da captura e usa itens coletados para distrair mesmo quando alcançado; o alvo conserva as duas oportunidades de fuga.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0551_00.json",
+          "blob_sha": "473986d8aeb84e2b7164adb6436a94a08af05787"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/551/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10086",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/551/0/2",
+        "sha256_original_utf8": "17498fdcd1289b5f5dde20f4c221c146b83ad6389d6db612379dfa381481f2cd",
+        "sha256_alvo_utf8": "08ea8bbdae6eed2baa0ed7595f0647540ccf88859650480911473b9aff7b26b6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/551/0/3",
+      "categoria": "story_text",
+      "banco": 551,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0551_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f44344e5f64a51d7538cf04eec0aa1fa73ed7d7a1d3147d4b6cdcd8202f8733a",
+      "sha256_alvo_utf8": "429350c5c014b0bf7a302151812e6e0e3e1ebae7fecefb6bf836d59ba4d04de1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "473986d8aeb84e2b7164adb6436a94a08af05787",
+      "conceito": "Akala, montarias e exploração · 551/3",
+      "contexto": "Leitura individual de Heahea, Konikoni, Batalha Real e rotas de Akala. Golpes, habilidade e locais comparados às entradas nominativas do corpus; fala de NPC não implica regra externa validada.",
+      "justificativa": "Mallow busca ingredientes na Selva Lush para que Olivia reconheça sua superioridade culinária; ela no fecho se refere a Mallow pelo motivo apresentado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0551_00.json",
+          "blob_sha": "473986d8aeb84e2b7164adb6436a94a08af05787"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/551/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10087",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/551/0/3",
+        "sha256_original_utf8": "f44344e5f64a51d7538cf04eec0aa1fa73ed7d7a1d3147d4b6cdcd8202f8733a",
+        "sha256_alvo_utf8": "429350c5c014b0bf7a302151812e6e0e3e1ebae7fecefb6bf836d59ba4d04de1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Layout e execução em jogo não verificados."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-C07",
+      "agente_responsavel": "/root/auditoria_c",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

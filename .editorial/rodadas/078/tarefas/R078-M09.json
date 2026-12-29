@@ -1,0 +1,3844 @@
+{
+  "schema": 1,
+  "tarefa_id": "R078-M09",
+  "agente": "/root/auditoria_m",
+  "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+  "estado": "PRODUZIDA_AGUARDANDO_AUDITORIA",
+  "aprovacoes_definitivas": 0,
+  "decisoes": [
+    {
+      "text_id": "story_text/585/0/13",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 13,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "58c8180c85ada9cdb1a04bc2c85fe39787a57c6843ebfe6f29eb3644047e4a9f",
+      "sha256_alvo_utf8": "5f1826b2b2288fff69f50229de9a262956d8123830ca7e33fdae72226826b65d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/13",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Os três bolos mantêm preços 970, 2500 e 600, distinguindo fatia e bolo inteiro. Separadores de milhar não alteram os valores nem a exclusividade para Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/14"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10224",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/13",
+        "sha256_original_utf8": "58c8180c85ada9cdb1a04bc2c85fe39787a57c6843ebfe6f29eb3644047e4a9f",
+        "sha256_alvo_utf8": "5f1826b2b2288fff69f50229de9a262956d8123830ca7e33fdae72226826b65d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/585/0/14",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 14,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "dbdeb4ac5bf8345bac7f338a6c53bb34bcd071744dc7e98e7cd46f4eadd726a5",
+      "sha256_alvo_utf8": "526a7fb44072a27040abfba1cebe53be2e5badbf349f40a9a9ba7ee3b6532dce",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/14",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Os pratos de Cauda de Slowpoke preservam valores e pacote, mas onça mantém unidade imperial. Confirmar política de pesos antes de liberar a apresentação dos preços.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/13",
+        "story_text/585/0/15"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10225",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/14",
+        "sha256_original_utf8": "dbdeb4ac5bf8345bac7f338a6c53bb34bcd071744dc7e98e7cd46f4eadd726a5",
+        "sha256_alvo_utf8": "526a7fb44072a27040abfba1cebe53be2e5badbf349f40a9a9ba7ee3b6532dce",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/585/0/15",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 15,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e193470f2a888bb8baf7516f880ea4a1674ebe9f8bda1dce8510e98dddc8ca34",
+      "sha256_alvo_utf8": "d241d2fbc75a9d80a5cfff2e8b1e287caa53ea88734212da2a78fbf12be5b969",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/15",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Travesseiros, almofadas e canetas mantêm espécies associadas e preços 4000, 17000 e 899. A distinção entre produtos impede tratar o anúncio como lista de Pokémon à venda.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/14",
+        "story_text/585/0/16"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10226",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/15",
+        "sha256_original_utf8": "e193470f2a888bb8baf7516f880ea4a1674ebe9f8bda1dce8510e98dddc8ca34",
+        "sha256_alvo_utf8": "d241d2fbc75a9d80a5cfff2e8b1e287caa53ea88734212da2a78fbf12be5b969",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/585/0/16",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 16,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7cd14d79a1af347c789c73074a2992d869760d64082675445d6c3f9fdeb1c380",
+      "sha256_alvo_utf8": "881b6b3d01f7bdce56e2e7fdba7d528f094804b8996c465a395bf2880c4d7936",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/16",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Conferir o caixa substitui a contagem da gaveta no contexto comercial. A fantasia dos quatro cérebros de Metagross conserva a comparação de facilidade mental.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/15",
+        "story_text/585/0/17"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10227",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/16",
+        "sha256_original_utf8": "7cd14d79a1af347c789c73074a2992d869760d64082675445d6c3f9fdeb1c380",
+        "sha256_alvo_utf8": "881b6b3d01f7bdce56e2e7fdba7d528f094804b8996c465a395bf2880c4d7936",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/585/0/17",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 17,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "ac94a8b17a638138d8235d946f85ecab5fa7449d4728b99ffe16c1177d541100",
+      "sha256_alvo_utf8": "93db26f77e469f015d2daa52be1ee9c4d5990d50b449b77b0d8afcafefbf179b",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/17",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O agradecimento pela visita mantém referência ao dia atual. Obrigado fixa gênero de quem atende, que precisa de identificação contextual.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/16",
+        "story_text/585/0/18"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10228",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/17",
+        "sha256_original_utf8": "ac94a8b17a638138d8235d946f85ecab5fa7449d4728b99ffe16c1177d541100",
+        "sha256_alvo_utf8": "93db26f77e469f015d2daa52be1ee9c4d5990d50b449b77b0d8afcafefbf179b",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/585/0/18",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 18,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b99a39a38b52023eeec741d97e662fc9dea590cf3b3e160f6f423de82389b299",
+      "sha256_alvo_utf8": "5f10fe783104c56fa0e70ead2749a27bebdc5f0c5419d401f77fae48614b6bcd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/18",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A dúvida sobre soma errada explica falta de dinheiro para as compras. Nem de longe preserva intensidade da insuficiência sem alterar preço de qualquer item.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/17",
+        "story_text/585/0/19"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10229",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/18",
+        "sha256_original_utf8": "b99a39a38b52023eeec741d97e662fc9dea590cf3b3e160f6f423de82389b299",
+        "sha256_alvo_utf8": "5f10fe783104c56fa0e70ead2749a27bebdc5f0c5419d401f77fae48614b6bcd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/585/0/19",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 19,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "0face0db2b258d946ae9f066bb46c310ea917f7b3c74bf9e00bb54ef59ced2b4",
+      "sha256_alvo_utf8": "223882a8fdd1cb28fa28257fd6c67d2edcc1f38be1b013837d7032113a61b066",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/19",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O amiguinho ajuda a abastecer prateleiras. O contexto indica um companheiro, mas a linha não permite nomear a espécie ou transformar ajuda em compra.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/18",
+        "story_text/585/0/20"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10230",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/19",
+        "sha256_original_utf8": "0face0db2b258d946ae9f066bb46c310ea917f7b3c74bf9e00bb54ef59ced2b4",
+        "sha256_alvo_utf8": "223882a8fdd1cb28fa28257fd6c67d2edcc1f38be1b013837d7032113a61b066",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/585/0/20",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 20,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4d0eb3344a8e21e83b6570eb692ee25c7f579b8818468764f59ee7ecfd491ac8",
+      "sha256_alvo_utf8": "4d0eb3344a8e21e83b6570eb692ee25c7f579b8818468764f59ee7ecfd491ac8",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/20",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Grrrr mantém rosnado exclamativo do ajudante junto às prateleiras. Não se infere ameaça ou fala humana a partir da vocalização curta.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/19",
+        "story_text/585/0/21",
+        "story_text/92/0/6",
+        "story_text/427/0/12"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/92/0/6",
+        "story_text/427/0/12"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10231",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/20",
+        "sha256_original_utf8": "4d0eb3344a8e21e83b6570eb692ee25c7f579b8818468764f59ee7ecfd491ac8",
+        "sha256_alvo_utf8": "4d0eb3344a8e21e83b6570eb692ee25c7f579b8818468764f59ee7ecfd491ac8",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/585/0/21",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 21,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "747be45228e70378d8b43a669b4c5701f574b2f6b9f8a33a4ef24b5c25313345",
+      "sha256_alvo_utf8": "d293397a618cdebfbb6aee19b25b26debc0e02a94636fa807a84bc1be2b86a5e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/21",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Os lanches são comprados para consumo durante disputas no Domo. O texto mantém simultaneidade e destino dos espectadores sem descrever serviço dentro da arena.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/20",
+        "story_text/585/0/22"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10232",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/21",
+        "sha256_original_utf8": "747be45228e70378d8b43a669b4c5701f574b2f6b9f8a33a4ef24b5c25313345",
+        "sha256_alvo_utf8": "d293397a618cdebfbb6aee19b25b26debc0e02a94636fa807a84bc1be2b86a5e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/585/0/22",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 22,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d718e21e01204e8ff8ae4d5d78be6e1a8a6cb66042be82c490c52f89552b3607",
+      "sha256_alvo_utf8": "65f4f6de16b7ad50bb832cc54536684bede5f1412ee7dc03be3672be87c8c672",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/22",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O Megamercado Thrifty original ficava em outra ilha antes da mudança. Não se nomeia a ilha nem se presume que a antiga unidade continue operando.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/21",
+        "story_text/585/0/23"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10233",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/22",
+        "sha256_original_utf8": "d718e21e01204e8ff8ae4d5d78be6e1a8a6cb66042be82c490c52f89552b3607",
+        "sha256_alvo_utf8": "65f4f6de16b7ad50bb832cc54536684bede5f1412ee7dc03be3672be87c8c672",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/585/0/23",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 23,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "9fd7e6e17847363793b5933932c8e8786d9d52c300adc6335b3211cb683048da",
+      "sha256_alvo_utf8": "9e5e294e88fc7a966bc04a6712fed03335d9aa8b891f1ecb9e6ac03351192615",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/23",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A casa cheia de crianças e Pokémon explica vantagem econômica do mercado. Bênção para o bolso preserva avaliação figurada de preços acessíveis.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/22",
+        "story_text/585/0/24"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10234",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/23",
+        "sha256_original_utf8": "9fd7e6e17847363793b5933932c8e8786d9d52c300adc6335b3211cb683048da",
+        "sha256_alvo_utf8": "9e5e294e88fc7a966bc04a6712fed03335d9aa8b891f1ecb9e6ac03351192615",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/585/0/24",
+      "categoria": "story_text",
+      "banco": 585,
+      "subindice": 0,
+      "id": 24,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "77be3f18d270aa319072c7251cc9f608bacea6658579d5213ddd9779f3b7d59e",
+      "sha256_alvo_utf8": "1b7abc7718ebfb8c99cefd233b17b4bba789ecb7c75c42d8f25ea92c4510c7f6",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 585/24",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A negação de relaxar contrasta com o golpe Relaxar de Slowpoke e Slowbro, que recupera metade dos PS. A fração e o jogo verbal permanecem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0585_00.json",
+          "blob_sha": "e3cb8cc5313a219aa9aecc5199deec6acd9af5e5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/23",
+        "story_text/586/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10235",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/585/0/24",
+        "sha256_original_utf8": "77be3f18d270aa319072c7251cc9f608bacea6658579d5213ddd9779f3b7d59e",
+        "sha256_alvo_utf8": "1b7abc7718ebfb8c99cefd233b17b4bba789ecb7c75c42d8f25ea92c4510c7f6",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/586/0/0",
+      "categoria": "story_text",
+      "banco": 586,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "116188f6c99ffdc68973c5d19845bff1f1818a8cde6af1bd2fd62c1eb5be898f",
+      "sha256_alvo_utf8": "54eae74428a047ac62cbbfe227bce08c4a7c546120382a7c937b0eff94d12693",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69",
+      "conceito": "Mercado, hospedagem e Batalha Real · 586/0",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A hospedagem informa falta de vagas hoje. A restrição temporal não se amplia para encerramento permanente do estabelecimento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+          "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/585/0/24",
+        "story_text/586/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10236",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/586/0/0",
+        "sha256_original_utf8": "116188f6c99ffdc68973c5d19845bff1f1818a8cde6af1bd2fd62c1eb5be898f",
+        "sha256_alvo_utf8": "54eae74428a047ac62cbbfe227bce08c4a7c546120382a7c937b0eff94d12693",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/586/0/1",
+      "categoria": "story_text",
+      "banco": 586,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bc50b2644949af8efd60b13dcab4ff41bafa26e2c1ab20a7dbb23b7520f91857",
+      "sha256_alvo_utf8": "2dc0468f8a92656efbbd36b7ec0aec4b4c97ef52594d8927073e8ee179aa6f94",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69",
+      "conceito": "Mercado, hospedagem e Batalha Real · 586/1",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O quarto duas portas adiante está continuamente alugado. Distância relativa e duração indefinida foram mantidas sem inventar número do quarto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+          "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/586/0/0",
+        "story_text/586/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10237",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/586/0/1",
+        "sha256_original_utf8": "bc50b2644949af8efd60b13dcab4ff41bafa26e2c1ab20a7dbb23b7520f91857",
+        "sha256_alvo_utf8": "2dc0468f8a92656efbbd36b7ec0aec4b4c97ef52594d8927073e8ee179aa6f94",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/586/0/2",
+      "categoria": "story_text",
+      "banco": 586,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c35315e16a4b5667b32754011710494d29ec83f4568edd7a9363d987e9d1452b",
+      "sha256_alvo_utf8": "1d33067e8d8b07fd1943d94d8f86a415f10365c40f8d1255de30d04e979a292d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69",
+      "conceito": "Mercado, hospedagem e Batalha Real · 586/2",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O garoto pagou dois ANOS adiantados e passou a gastar menos. A baixa remuneração Skull é inferência preservada por parece, não fato comprovado pelo narrador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+          "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/586/0/1",
+        "story_text/586/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10238",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/586/0/2",
+        "sha256_original_utf8": "c35315e16a4b5667b32754011710494d29ec83f4568edd7a9363d987e9d1452b",
+        "sha256_alvo_utf8": "1d33067e8d8b07fd1943d94d8f86a415f10365c40f8d1255de30d04e979a292d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 5,
+        "quebras_alvo": 5,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/586/0/3",
+      "categoria": "story_text",
+      "banco": 586,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6d00506c5bc9a9b74f05d9189dcba33f13fa9e0048a4964e4150b4f174f28719",
+      "sha256_alvo_utf8": "a90e567a78e5c80fdd8f81aa05042cc2c436f5210e7adb5275550a02ad6b2029",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69",
+      "conceito": "Mercado, hospedagem e Batalha Real · 586/3",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Após saída do garoto, a falta de vagas persiste e um objeto é encontrado na limpeza. A atualização narrativa não implica que o jogador pode alugar o quarto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+          "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/586/0/2",
+        "story_text/586/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10239",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/586/0/3",
+        "sha256_original_utf8": "6d00506c5bc9a9b74f05d9189dcba33f13fa9e0048a4964e4150b4f174f28719",
+        "sha256_alvo_utf8": "a90e567a78e5c80fdd8f81aa05042cc2c436f5210e7adb5275550a02ad6b2029",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/586/0/4",
+      "categoria": "story_text",
+      "banco": 586,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e0c0c3dbb813d41f4ca97732401943f2ce4f26109b9ca5070ec6d625e66e2e30",
+      "sha256_alvo_utf8": "1eee12398f9ba712e04ad3b9f2064e955f23e5540bb257a6868946f26e7bae05",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69",
+      "conceito": "Mercado, hospedagem e Batalha Real · 586/4",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A carta à mãe pede desculpas por levar Null e fugir, mas recusa arrependimento pelo bem maior. A tensão entre desculpa e justificativa foi conservada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+          "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/586/0/3",
+        "story_text/586/0/5"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10240",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/586/0/4",
+        "sha256_original_utf8": "e0c0c3dbb813d41f4ca97732401943f2ce4f26109b9ca5070ec6d625e66e2e30",
+        "sha256_alvo_utf8": "1eee12398f9ba712e04ad3b9f2064e955f23e5540bb257a6868946f26e7bae05",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 4,
+        "quebras_alvo": 4,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/586/0/5",
+      "categoria": "story_text",
+      "banco": 586,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "10a6e85a10cf2bc7762105c08f9299723ede33b302709fb6d2e7d65350bb23b2",
+      "sha256_alvo_utf8": "89a26b5719529b419c571eec0d9f6edbba029c73ba65c1d057b77874705a2787",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69",
+      "conceito": "Mercado, hospedagem e Batalha Real · 586/5",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O atendente reconsidera entregar a carta pelo jogador e decide guardá-la para o garoto. O destinatário final permanece o hóspede, não a mãe citada na carta.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+          "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/586/0/4",
+        "story_text/586/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10241",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/586/0/5",
+        "sha256_original_utf8": "10a6e85a10cf2bc7762105c08f9299723ede33b302709fb6d2e7d65350bb23b2",
+        "sha256_alvo_utf8": "89a26b5719529b419c571eec0d9f6edbba029c73ba65c1d057b77874705a2787",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/586/0/6",
+      "categoria": "story_text",
+      "banco": 586,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "045a4bf055ae4f5a1169da3ab6ac0ecd49255b8e08345a97970c19f2e0f73f86",
+      "sha256_alvo_utf8": "c21253437a92db8e4ff8a29940579ca3ab3072b7358d40c63bcc13e6faa33cff",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69",
+      "conceito": "Mercado, hospedagem e Batalha Real · 586/6",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Snubbull é ruim como guarda e ainda assim fofo. As aspas em guarda mantêm ironia sobre sua função sem negar vínculo afetivo.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+          "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/586/0/5",
+        "story_text/586/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10242",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/586/0/6",
+        "sha256_original_utf8": "045a4bf055ae4f5a1169da3ab6ac0ecd49255b8e08345a97970c19f2e0f73f86",
+        "sha256_alvo_utf8": "c21253437a92db8e4ff8a29940579ca3ab3072b7358d40c63bcc13e6faa33cff",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/586/0/7",
+      "categoria": "story_text",
+      "banco": 586,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6ecc9170d6f3749354aaa61515fd61d54c1f57cc6b4766aff18282cfe3a1fa7a",
+      "sha256_alvo_utf8": "6ecc9170d6f3749354aaa61515fd61d54c1f57cc6b4766aff18282cfe3a1fa7a",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69",
+      "conceito": "Mercado, hospedagem e Batalha Real · 586/7",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Grrr brrr conserva as duas emissões distintas do Snubbull. Não se traduz a vocalização como ordem de sair do quarto.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0586_00.json",
+          "blob_sha": "54693e4f1cd2af4dd5570cd89b565c54449f9e69"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/586/0/6",
+        "story_text/587/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10243",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/586/0/7",
+        "sha256_original_utf8": "6ecc9170d6f3749354aaa61515fd61d54c1f57cc6b4766aff18282cfe3a1fa7a",
+        "sha256_alvo_utf8": "6ecc9170d6f3749354aaa61515fd61d54c1f57cc6b4766aff18282cfe3a1fa7a",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/587/0/0",
+      "categoria": "story_text",
+      "banco": 587,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0587_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "815eb10d3fcad2a2f6ce2ab405953387ea38011f3409f5ff504e514981554b0d",
+      "sha256_alvo_utf8": "72e5a660bd25a205d1b68b03afaf5c4d47cd22dfdafd3c75593c8e7bd7b8d2ec",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "b0db9ec9b0c2a3ca1767879e7eb800385634b9ae",
+      "conceito": "Mercado, hospedagem e Batalha Real · 587/0",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Saia mantém ordem seca e marcador de voz, sem suavização ou complemento. A concisão é parte do tom hostil da interação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0587_00.json",
+          "blob_sha": "b0db9ec9b0c2a3ca1767879e7eb800385634b9ae"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/586/0/7",
+        "story_text/588/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10244",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/587/0/0",
+        "sha256_original_utf8": "815eb10d3fcad2a2f6ce2ab405953387ea38011f3409f5ff504e514981554b0d",
+        "sha256_alvo_utf8": "72e5a660bd25a205d1b68b03afaf5c4d47cd22dfdafd3c75593c8e7bd7b8d2ec",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/588/0/0",
+      "categoria": "story_text",
+      "banco": 588,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0588_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b1ec0751fdb71f028d5bb33983cd3eb62185f137cd1230320e0c13fcd45baa5a",
+      "sha256_alvo_utf8": "902d06ad26891975be68ec3f5ccb24e088d2b32016a3a853e66ba89ab831bd23",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d647984532e706289f9e3a3b08e2fd2a45789a50",
+      "conceito": "Mercado, hospedagem e Batalha Real · 588/0",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Malasadas Azeda e Seca são descritas como gostos adquiridos. Acho conserva avaliação pessoal sem dizer que todos os Pokémon rejeitam esses sabores.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0588_00.json",
+          "blob_sha": "d647984532e706289f9e3a3b08e2fd2a45789a50"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/587/0/0",
+        "story_text/588/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10245",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/588/0/0",
+        "sha256_original_utf8": "b1ec0751fdb71f028d5bb33983cd3eb62185f137cd1230320e0c13fcd45baa5a",
+        "sha256_alvo_utf8": "902d06ad26891975be68ec3f5ccb24e088d2b32016a3a853e66ba89ab831bd23",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/588/0/1",
+      "categoria": "story_text",
+      "banco": 588,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0588_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c55da4220330cf745795e22b86e004418af863e50db4af1e30ffc69ae82154eb",
+      "sha256_alvo_utf8": "25b865de8af55b4ca9554874843f31bd2b1295b18f3914b49f664b5ead5737cc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d647984532e706289f9e3a3b08e2fd2a45789a50",
+      "conceito": "Mercado, hospedagem e Batalha Real · 588/1",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A Natureza Despreocupada explica gosto de Sudowoodo por Malasada Azeda. A relação foi preservada, mas a linha adicional demanda conferência visual. A contagem de quebras difere no codec existente; conferir paginação e apresentação.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0588_00.json",
+          "blob_sha": "d647984532e706289f9e3a3b08e2fd2a45789a50"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/588/0/0",
+        "story_text/588/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10246",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/588/0/1",
+        "sha256_original_utf8": "c55da4220330cf745795e22b86e004418af863e50db4af1e30ffc69ae82154eb",
+        "sha256_alvo_utf8": "25b865de8af55b4ca9554874843f31bd2b1295b18f3914b49f664b5ead5737cc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 2,
+        "quebras_iguais": false
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_TECNICA",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/588/0/2",
+      "categoria": "story_text",
+      "banco": 588,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0588_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "77482da82020fd0630e0ff08bd160039e803b65d1430bdc968a89e823c75cff4",
+      "sha256_alvo_utf8": "77482da82020fd0630e0ff08bd160039e803b65d1430bdc968a89e823c75cff4",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d647984532e706289f9e3a3b08e2fd2a45789a50",
+      "conceito": "Mercado, hospedagem e Batalha Real · 588/2",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Su-doh mantém o chamado de Sudowoodo depois da explicação de preferência. A grafia não é substituída por nome de Natureza ou sabor.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0588_00.json",
+          "blob_sha": "d647984532e706289f9e3a3b08e2fd2a45789a50"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/588/0/1",
+        "story_text/588/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10247",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/588/0/2",
+        "sha256_original_utf8": "77482da82020fd0630e0ff08bd160039e803b65d1430bdc968a89e823c75cff4",
+        "sha256_alvo_utf8": "77482da82020fd0630e0ff08bd160039e803b65d1430bdc968a89e823c75cff4",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/588/0/3",
+      "categoria": "story_text",
+      "banco": 588,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0588_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "18fcd555a727842c72434498f848ac405228c293ad56d79920776ceaa7bb2fa3",
+      "sha256_alvo_utf8": "18fcd555a727842c72434498f848ac405228c293ad56d79920776ceaa7bb2fa3",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d647984532e706289f9e3a3b08e2fd2a45789a50",
+      "conceito": "Mercado, hospedagem e Batalha Real · 588/3",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Zzz cercado de reticências sugere sono no contexto. Não se transforma em confirmação textual de concentração consciente do personagem.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0588_00.json",
+          "blob_sha": "d647984532e706289f9e3a3b08e2fd2a45789a50"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/588/0/2",
+        "story_text/588/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10248",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/588/0/3",
+        "sha256_original_utf8": "18fcd555a727842c72434498f848ac405228c293ad56d79920776ceaa7bb2fa3",
+        "sha256_alvo_utf8": "18fcd555a727842c72434498f848ac405228c293ad56d79920776ceaa7bb2fa3",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/588/0/4",
+      "categoria": "story_text",
+      "banco": 588,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0588_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "db92cd51e75755f1bf7c93eb60552ff87ef62e34a55cb0ebe29d01932bff8b08",
+      "sha256_alvo_utf8": "90b1e02cdeb3bab5f0a929a42c74247ddb2acd686c6cb86dc2f62276e443c9cf",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "d647984532e706289f9e3a3b08e2fd2a45789a50",
+      "conceito": "Mercado, hospedagem e Batalha Real · 588/4",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O observador elogia concentração do Faixa-Preta, contrastando com Zzz próximo. Parece preserva a interpretação equivocada possível e o humor da cena.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0588_00.json",
+          "blob_sha": "d647984532e706289f9e3a3b08e2fd2a45789a50"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/588/0/3",
+        "story_text/589/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10249",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/588/0/4",
+        "sha256_original_utf8": "db92cd51e75755f1bf7c93eb60552ff87ef62e34a55cb0ebe29d01932bff8b08",
+        "sha256_alvo_utf8": "90b1e02cdeb3bab5f0a929a42c74247ddb2acd686c6cb86dc2f62276e443c9cf",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/589/0/0",
+      "categoria": "story_text",
+      "banco": 589,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0589_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "6695de203c618d078f6da40bf21fb923574769295ecf552ba015a434a3bee041",
+      "sha256_alvo_utf8": "76edfafdece341149909e1360b687ab98690007d7e53dbc5d7128117485c1fe2",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "bd244495edc2f52b98e34f081974897b0910ae16",
+      "conceito": "Mercado, hospedagem e Batalha Real · 589/0",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A roupa azul-arroxeada é cogitada para destacar a cor de Pikachu. A dúvida estética não implica alteração da coloração do próprio Pokémon.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0589_00.json",
+          "blob_sha": "bd244495edc2f52b98e34f081974897b0910ae16"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/588/0/4",
+        "story_text/589/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10250",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/589/0/0",
+        "sha256_original_utf8": "6695de203c618d078f6da40bf21fb923574769295ecf552ba015a434a3bee041",
+        "sha256_alvo_utf8": "76edfafdece341149909e1360b687ab98690007d7e53dbc5d7128117485c1fe2",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/589/0/1",
+      "categoria": "story_text",
+      "banco": 589,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0589_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "64e6413705df0716828026e9ac73c3f5ff8f28796663cd6a62436f9fd1412c78",
+      "sha256_alvo_utf8": "64e6413705df0716828026e9ac73c3f5ff8f28796663cd6a62436f9fd1412c78",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "bd244495edc2f52b98e34f081974897b0910ae16",
+      "conceito": "Mercado, hospedagem e Batalha Real · 589/1",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Cha permanece interrogativo na reação de Pikachu. Não é traduzido como palavra portuguesa ou assentimento à escolha de roupa.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0589_00.json",
+          "blob_sha": "bd244495edc2f52b98e34f081974897b0910ae16"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/589/0/0",
+        "story_text/589/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10251",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/589/0/1",
+        "sha256_original_utf8": "64e6413705df0716828026e9ac73c3f5ff8f28796663cd6a62436f9fd1412c78",
+        "sha256_alvo_utf8": "64e6413705df0716828026e9ac73c3f5ff8f28796663cd6a62436f9fd1412c78",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/589/0/2",
+      "categoria": "story_text",
+      "banco": 589,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0589_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "7444f9c59624831482cbb1dd84850f9a234553c54194a9d3abe3bd29b80a5f7f",
+      "sha256_alvo_utf8": "78f35fb7788dc9af359c9b9c965d704d06d939f8307867c6ac8cfa38422c66a1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "bd244495edc2f52b98e34f081974897b0910ae16",
+      "conceito": "Mercado, hospedagem e Batalha Real · 589/2",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A falta de roupas tradicionais compatíveis com Oranguru leva à hipótese de comprar itens de batalha. Talvez mantém alternativa ainda não decidida.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0589_00.json",
+          "blob_sha": "bd244495edc2f52b98e34f081974897b0910ae16"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/589/0/1",
+        "story_text/589/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10252",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/589/0/2",
+        "sha256_original_utf8": "7444f9c59624831482cbb1dd84850f9a234553c54194a9d3abe3bd29b80a5f7f",
+        "sha256_alvo_utf8": "78f35fb7788dc9af359c9b9c965d704d06d939f8307867c6ac8cfa38422c66a1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/589/0/3",
+      "categoria": "story_text",
+      "banco": 589,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0589_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "484a36c0ae6ddfe59c1c1f0afd7e1998a7e1a94cf7f3e424cbe448bd2086640f",
+      "sha256_alvo_utf8": "484a36c0ae6ddfe59c1c1f0afd7e1998a7e1a94cf7f3e424cbe448bd2086640f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "bd244495edc2f52b98e34f081974897b0910ae16",
+      "conceito": "Mercado, hospedagem e Batalha Real · 589/3",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Gu do it conserva a vocalização estilizada de Oranguru. Sem contexto de voz, não se converte automaticamente em instrução inglesa ao jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0589_00.json",
+          "blob_sha": "bd244495edc2f52b98e34f081974897b0910ae16"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/589/0/2",
+        "story_text/589/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10253",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/589/0/3",
+        "sha256_original_utf8": "484a36c0ae6ddfe59c1c1f0afd7e1998a7e1a94cf7f3e424cbe448bd2086640f",
+        "sha256_alvo_utf8": "484a36c0ae6ddfe59c1c1f0afd7e1998a7e1a94cf7f3e424cbe448bd2086640f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/589/0/4",
+      "categoria": "story_text",
+      "banco": 589,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0589_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "79b5e9104902507269cdcea6d042bbaa23a0ee94bddd905b54ca041f32f58d38",
+      "sha256_alvo_utf8": "17c010e926a52e7a3b5b767e9f21f3ba9468fc0833e28e8a4977539881a3e9dc",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "bd244495edc2f52b98e34f081974897b0910ae16",
+      "conceito": "Mercado, hospedagem e Batalha Real · 589/4",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O admirador de roupa na Praça Festival pode receber itens de vestuário pelo contato. A fala não certifica disponibilidade atual de recursos online.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0589_00.json",
+          "blob_sha": "bd244495edc2f52b98e34f081974897b0910ae16"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/589/0/3",
+        "story_text/590/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10254",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/589/0/4",
+        "sha256_original_utf8": "79b5e9104902507269cdcea6d042bbaa23a0ee94bddd905b54ca041f32f58d38",
+        "sha256_alvo_utf8": "17c010e926a52e7a3b5b767e9f21f3ba9468fc0833e28e8a4977539881a3e9dc",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/590/0/0",
+      "categoria": "story_text",
+      "banco": 590,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0590_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "b643fac0d161f7559568df8cc030c3aa8d0f8b5bed7e967f6787f66fd53de292",
+      "sha256_alvo_utf8": "893b7647c5e6b25ace6cd9218fd62904e469a49c121c5c6488223e805f4b7818",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "b856d5612d39858774309e548960217e3ad9aab5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 590/0",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Hypno fêmea precisa de aparo no pescoço e faz o profissional dormir. She sustenta minha Hypno; cabeleireiro fixa gênero do profissional ainda não identificado.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0590_00.json",
+          "blob_sha": "b856d5612d39858774309e548960217e3ad9aab5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/589/0/4",
+        "story_text/590/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10255",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/590/0/0",
+        "sha256_original_utf8": "b643fac0d161f7559568df8cc030c3aa8d0f8b5bed7e967f6787f66fd53de292",
+        "sha256_alvo_utf8": "893b7647c5e6b25ace6cd9218fd62904e469a49c121c5c6488223e805f4b7818",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/590/0/1",
+      "categoria": "story_text",
+      "banco": 590,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0590_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "c804480211fe3763b352bef6e79bc90223247e3a3ccd5aa9851b1eeab125f422",
+      "sha256_alvo_utf8": "c804480211fe3763b352bef6e79bc90223247e3a3ccd5aa9851b1eeab125f422",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "b856d5612d39858774309e548960217e3ad9aab5",
+      "conceito": "Mercado, hospedagem e Batalha Real · 590/1",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Nooo com reticências acompanha Hypno e conserva emissão alongada. Não foi interpretado como negativa humana explícita.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0590_00.json",
+          "blob_sha": "b856d5612d39858774309e548960217e3ad9aab5"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/590/0/0",
+        "story_text/591/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10256",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/590/0/1",
+        "sha256_original_utf8": "c804480211fe3763b352bef6e79bc90223247e3a3ccd5aa9851b1eeab125f422",
+        "sha256_alvo_utf8": "c804480211fe3763b352bef6e79bc90223247e3a3ccd5aa9851b1eeab125f422",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/591/0/0",
+      "categoria": "story_text",
+      "banco": 591,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0591_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "4df2c17364725b3257d083b499b8887a8660260c9e342668fad4b6ff7a0fa063",
+      "sha256_alvo_utf8": "4adc86ee6cf2b312af40416c84eaa1fff082451f604b5b4f7ae3dee738ec344e",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "59fd92a0d60359ba7bf920c88cc90058a1e41d9c",
+      "conceito": "Mercado, hospedagem e Batalha Real · 591/0",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Mapa da Região é recomendado para orientação quando se está sem rumo. A tradução evita gênero do jogador e não inventa destino automático.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0591_00.json",
+          "blob_sha": "59fd92a0d60359ba7bf920c88cc90058a1e41d9c"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/590/0/1",
+        "story_text/592/0/0"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10257",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/591/0/0",
+        "sha256_original_utf8": "4df2c17364725b3257d083b499b8887a8660260c9e342668fad4b6ff7a0fa063",
+        "sha256_alvo_utf8": "4adc86ee6cf2b312af40416c84eaa1fff082451f604b5b4f7ae3dee738ec344e",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/592/0/0",
+      "categoria": "story_text",
+      "banco": 592,
+      "subindice": 0,
+      "id": 0,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e66a066c38431743b4433cec534d457829d96f886c755d9bd741646bc40e7474",
+      "sha256_alvo_utf8": "66ff9f8cb20abf13ff6d513d3a7a49c6b979ccf6af66a4c22ce3a9fd721fe67c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952",
+      "conceito": "Mercado, hospedagem e Batalha Real · 592/0",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Folha Navalha e Cortador de Ar exemplificam golpes multialvo com poder reduzido nas Batalhas Reais. A redução não recebeu valor numérico ausente do original.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+          "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/591/0/0",
+        "story_text/592/0/1"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10258",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/592/0/0",
+        "sha256_original_utf8": "e66a066c38431743b4433cec534d457829d96f886c755d9bd741646bc40e7474",
+        "sha256_alvo_utf8": "66ff9f8cb20abf13ff6d513d3a7a49c6b979ccf6af66a4c22ce3a9fd721fe67c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/592/0/1",
+      "categoria": "story_text",
+      "banco": 592,
+      "subindice": 0,
+      "id": 1,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "05f474506cd4582ac15a3afd38f437b629ccb07c8d2ef1019c61f2063ce3df00",
+      "sha256_alvo_utf8": "c8447c35ba901f65654c8dd4d3f89d6117a2f6cd928ca7f95cf6ad61d99ac9bd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952",
+      "conceito": "Mercado, hospedagem e Batalha Real · 592/1",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Ser alvo de todos é chamado sinal de força, mas defesa constante não basta para vencer. O mais forte dirige masculino ao jogador e requer revisão de tratamento.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+          "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/592/0/0",
+        "story_text/592/0/2"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10259",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/592/0/1",
+        "sha256_original_utf8": "05f474506cd4582ac15a3afd38f437b629ccb07c8d2ef1019c61f2063ce3df00",
+        "sha256_alvo_utf8": "c8447c35ba901f65654c8dd4d3f89d6117a2f6cd928ca7f95cf6ad61d99ac9bd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 3,
+        "quebras_alvo": 3,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/592/0/2",
+      "categoria": "story_text",
+      "banco": 592,
+      "subindice": 0,
+      "id": 2,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "635f869af1416fc552f665a285d77cd5f45a52912fb71da1c353384be4bc54c9",
+      "sha256_alvo_utf8": "bb8ef8e8a918debdd3d23916908a534a0fc5b23f980a7f45f0080b73afb8041f",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952",
+      "conceito": "Mercado, hospedagem e Batalha Real · 592/2",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A diversão da Batalha Real decorre da incerteza sobre aliados. Não afirma existência de equipes fixas ou cooperação formal no formato.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+          "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/592/0/1",
+        "story_text/592/0/3"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10260",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/592/0/2",
+        "sha256_original_utf8": "635f869af1416fc552f665a285d77cd5f45a52912fb71da1c353384be4bc54c9",
+        "sha256_alvo_utf8": "bb8ef8e8a918debdd3d23916908a534a0fc5b23f980a7f45f0080b73afb8041f",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/592/0/3",
+      "categoria": "story_text",
+      "banco": 592,
+      "subindice": 0,
+      "id": 3,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "d9b4dd481b604fa49b4aa8076cbbb5e27a5406432919da2bd4f8c97f6ba9e008",
+      "sha256_alvo_utf8": "bc085748632890f25de2612967e706354898c085283950bf778522c67cc5b31c",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952",
+      "conceito": "Mercado, hospedagem e Batalha Real · 592/3",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O garoto vencedor é identificado como Gladio com dúvida do falante. Acho e a interrogação preservam lembrança incerta do nome.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+          "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/592/0/2",
+        "story_text/592/0/4"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10261",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/592/0/3",
+        "sha256_original_utf8": "d9b4dd481b604fa49b4aa8076cbbb5e27a5406432919da2bd4f8c97f6ba9e008",
+        "sha256_alvo_utf8": "bc085748632890f25de2612967e706354898c085283950bf778522c67cc5b31c",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 2,
+        "quebras_alvo": 2,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/592/0/4",
+      "categoria": "story_text",
+      "banco": 592,
+      "subindice": 0,
+      "id": 4,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "f4447e1e4a40dbaa6b3d86cb499e126c221dd6904f54029fa879e4d6892b165d",
+      "sha256_alvo_utf8": "f4447e1e4a40dbaa6b3d86cb499e126c221dd6904f54029fa879e4d6892b165d",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952",
+      "conceito": "Mercado, hospedagem e Batalha Real · 592/4",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Bull conserva chamado breve exclamativo no ambiente de batalhas. Não é convertido em categoria de espécie ou insulto em português.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+          "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/592/0/3",
+        "story_text/592/0/5",
+        "story_text/535/0/2"
+      ],
+      "ocorrencias_relacionadas": [
+        "story_text/535/0/2"
+      ],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10262",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/592/0/4",
+        "sha256_original_utf8": "f4447e1e4a40dbaa6b3d86cb499e126c221dd6904f54029fa879e4d6892b165d",
+        "sha256_alvo_utf8": "f4447e1e4a40dbaa6b3d86cb499e126c221dd6904f54029fa879e4d6892b165d",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/592/0/5",
+      "categoria": "story_text",
+      "banco": 592,
+      "subindice": 0,
+      "id": 5,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bdeb2a94d405c9a6f89fad287ea5d987df200e7cad1f56d2342a023382339ea5",
+      "sha256_alvo_utf8": "f271b2f1728e8fb6ef5db673f271de00ca13c1052451242e0a36d15172b85635",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952",
+      "conceito": "Mercado, hospedagem e Batalha Real · 592/5",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O conselho recomenda finalizar Pokémon já atingido por outro adversário. Não altera a autoria do dano anterior nem promete vitória garantida.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+          "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/592/0/4",
+        "story_text/592/0/6"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10263",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/592/0/5",
+        "sha256_original_utf8": "bdeb2a94d405c9a6f89fad287ea5d987df200e7cad1f56d2342a023382339ea5",
+        "sha256_alvo_utf8": "f271b2f1728e8fb6ef5db673f271de00ca13c1052451242e0a36d15172b85635",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/592/0/6",
+      "categoria": "story_text",
+      "banco": 592,
+      "subindice": 0,
+      "id": 6,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "14c8b6d1094800f8f4994cd1b9959b8e597af490b767678920018666e97b9202",
+      "sha256_alvo_utf8": "14c8b6d1094800f8f4994cd1b9959b8e597af490b767678920018666e97b9202",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952",
+      "conceito": "Mercado, hospedagem e Batalha Real · 592/6",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "Chaaa-ahhh mantém alongamento e divisão sonora da vocalização. A exclamação não é trocada por fala de incentivo humano.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+          "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/592/0/5",
+        "story_text/592/0/7"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10264",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/592/0/6",
+        "sha256_original_utf8": "14c8b6d1094800f8f4994cd1b9959b8e597af490b767678920018666e97b9202",
+        "sha256_alvo_utf8": "14c8b6d1094800f8f4994cd1b9959b8e597af490b767678920018666e97b9202",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 0,
+        "quebras_alvo": 0,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/592/0/7",
+      "categoria": "story_text",
+      "banco": 592,
+      "subindice": 0,
+      "id": 7,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "e2e7dd332f0e811e9806325d76073fd20d5db835208c1cfa2a0a5a5cdbe622b7",
+      "sha256_alvo_utf8": "2b18e4a3657fbf3156bc79bf0d08b5da16dbbb341189f09cb18488d1f2dfd4b1",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952",
+      "conceito": "Mercado, hospedagem e Batalha Real · 592/7",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A pergunta especula que lutadores troquem figurinos para vender produtos. O motivo comercial permanece hipótese, sem acusação factual acrescentada.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+          "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/592/0/6",
+        "story_text/592/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10265",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/592/0/7",
+        "sha256_original_utf8": "e2e7dd332f0e811e9806325d76073fd20d5db835208c1cfa2a0a5a5cdbe622b7",
+        "sha256_alvo_utf8": "2b18e4a3657fbf3156bc79bf0d08b5da16dbbb341189f09cb18488d1f2dfd4b1",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/592/0/8",
+      "categoria": "story_text",
+      "banco": 592,
+      "subindice": 0,
+      "id": 8,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "db9393f21f1ecd3f7f3a71371970d3b0c48e1819c3fc2af13745d5434b89ea7f",
+      "sha256_alvo_utf8": "3e11bedd1b055dede28d61ee87506ce2c57a0d8d4c334fc6c71116440863a946",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952",
+      "conceito": "Mercado, hospedagem e Batalha Real · 592/8",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "O pedido à avó é por máscara do Royal Mascarado. Nome da figura e objeto comprado permanecem distintos do desejo de conhecer o lutador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+          "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/592/0/7",
+        "story_text/592/0/9"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10266",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/592/0/8",
+        "sha256_original_utf8": "db9393f21f1ecd3f7f3a71371970d3b0c48e1819c3fc2af13745d5434b89ea7f",
+        "sha256_alvo_utf8": "3e11bedd1b055dede28d61ee87506ce2c57a0d8d4c334fc6c71116440863a946",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Auditoria e validação visual pendentes."
+      ],
+      "decisao": "MANTER_PROVISORIAMENTE",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    },
+    {
+      "text_id": "story_text/592/0/9",
+      "categoria": "story_text",
+      "banco": 592,
+      "subindice": 0,
+      "id": 9,
+      "texto_referenciado": {
+        "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+        "campos": [
+          "source",
+          "target"
+        ],
+        "motivo": "Par literal recuperável por blob; evitar republicação integral do corpus."
+      },
+      "sha256_original_utf8": "bc69ef0dc27a8a75130009c7e796b6b9680903b7779c359a570697e5589cb89d",
+      "sha256_alvo_utf8": "c5df2078e074fa073d0df23128a7e95529766e2125fc6a621f7b2229f7dfa6bd",
+      "sha256_proposta_utf8": null,
+      "commit_base": "2d82c3c986fc194d75ca660ee9f25684b2a5a7d8",
+      "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952",
+      "conceito": "Mercado, hospedagem e Batalha Real · 592/9",
+      "contexto": "Anúncios comerciais, saída do hóspede, carta, Malasadas e orientações táticas da arena; leitura dos pares Sun e histórico, sem teste em jogo.",
+      "justificativa": "A recepção contrapõe vencer e ser derrotado, mas derrotado fixa gênero do visitante sem seletor. Conferir tratamento para ambas as variantes do jogador.",
+      "fontes": [
+        {
+          "classe": "C",
+          "tipo": "extracao_corpus",
+          "path": "pokemon_sun_ptbr/translations/story_text/0592_00.json",
+          "blob_sha": "605d370e62b47332bb15c0643cc4a0131f507952"
+        }
+      ],
+      "classificacao_evidencia": [
+        "C",
+        "D"
+      ],
+      "dependencias": [
+        "story_text/592/0/8"
+      ],
+      "ocorrencias_relacionadas": [],
+      "historico_consultado": [
+        {
+          "arquivo": "Pokemon_Sun_PTBR_Rodada_70_Consolidacao.json",
+          "sha256": "67686ca4e68362fb41f904343c7354d529ba52784e688222b69f823c8bf54c81",
+          "json_pointer": "/fila_pendente/10267",
+          "estado": "PENDENTE_REVISAO_INDIVIDUAL",
+          "decisao_anterior_no_indice": null
+        }
+      ],
+      "validacao_semantica": {
+        "comparacao_bilingue_individual": true,
+        "escopo": "Fidelidade ao original do corpus Sun; exceções externas somente quando citadas.",
+        "resultado": "Ver justificativa individual."
+      },
+      "validacao_linguistica": {
+        "realizada": true,
+        "resultado": "Leitura individual de gramática, naturalidade e referências; não constitui aprovação final."
+      },
+      "validacao_estrutural": {
+        "text_id": "story_text/592/0/9",
+        "sha256_original_utf8": "bc69ef0dc27a8a75130009c7e796b6b9680903b7779c359a570697e5589cb89d",
+        "sha256_alvo_utf8": "c5df2078e074fa073d0df23128a7e95529766e2125fc6a621f7b2229f7dfa6bd",
+        "runtime_tested": false,
+        "layout_pendente": true,
+        "validacao_binaria_garc": false,
+        "codec_parse_ok": true,
+        "roundtrip_original": true,
+        "roundtrip_alvo": true,
+        "comandos_compativeis": true,
+        "ramificacoes_original": [],
+        "ramificacoes_alvo": [],
+        "unicode_nfc_ok": true,
+        "quebras_original": 1,
+        "quebras_alvo": 1,
+        "quebras_iguais": true
+      },
+      "layout_pendente": true,
+      "runtime_tested": false,
+      "pendencias": [
+        "Resolver ressalva individual e validar apresentação."
+      ],
+      "decisao": "PENDENCIA_CONTEXTUAL",
+      "rodada": 78,
+      "tarefa_id": "R078-M09",
+      "agente_responsavel": "/root/auditoria_m",
+      "auditor": null,
+      "liberada": false
+    }
+  ]
+}

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-![BLUE — Etapas do projeto e datas dos marcos](assets/blue-r77-41377.svg)
+![Etapas do projeto: cobertura documental de 100%, revisão em andamento e testes finais pendentes](assets/blue-r79-44042.svg)
 
 </div>
 
@@ -29,19 +29,19 @@ As contribuições da comunidade são bem-vindas e inteiramente voluntárias.
 
 <div align="center">
 
-![Progresso do projeto: tradução inicial, cobertura editorial, pesquisa e implementação.](assets/progresso-r77-41377.svg)
+![Rodada 79: 33.689 registros gerais e 10.353 narrativos documentados (100%)](assets/progresso-r79-44042.svg)
 
 </div>
 
 <!-- PROGRESSO:START -->
 
-**Última atualização: 20/12/2026 · rodada 78 em andamento.**
-
-**Cobertura documental: 43.225 / 44.042 registros (98,14%). Restam 817 registros sem formalização.**
+**Última atualização: 30/12/2026 · rodada 79.**
 
 <!-- PROGRESSO:END -->
 
-A tradução inicial dos registros traduzíveis está concluída. A versão disponível continua em **beta**: a nova revisão aprofundada ainda não foi finalizada e suas correções não foram incorporadas ao mod publicado.
+**Cobertura documental: 44.042 de 44.042 registros (100%).** Todos os 33.689 registros gerais e os 10.353 narrativos têm uma decisão registrada.
+
+A tradução inicial dos 32.780 textos traduzíveis está concluída. O mod continua em **beta**: ainda faltam resolver as pendências editoriais, aplicar as correções aprovadas e testar a campanha completa.
 
 O objetivo agora é aproximar a localização da terminologia brasileira utilizada nas mídias oficiais de Pokémon, mantendo os significados, as mecânicas da sétima geração e o contexto narrativo de Pokémon Sun. Trata-se de um projeto independente, não de uma tradução oficial da Nintendo ou da Panini.
 
@@ -51,9 +51,9 @@ Os primeiros testes no Azahar foram bem-sucedidos, conforme o histórico do proj
 
 <div align="center">
 
-![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial-r77-41377.svg)
+![Evolução real da revisão editorial: cobertura acumulada e avanço por frente de trabalho](assets/evolucao-editorial-r79-44042.svg)
 
-[Visualizar gráfico atualizado](assets/evolucao-editorial-r77-41377.svg)
+[Visualizar gráfico atualizado](assets/evolucao-editorial-r79-44042.svg)
 
 </div>
 
@@ -65,7 +65,11 @@ Os gráficos refletem os **endereços únicos documentados**, incluindo decisõe
 
 **A rodada 76 foi concluída documentalmente em 15/12/2026.** Foram consolidados 1.500 registros, com 326 segundas leituras e 147 pendências editoriais. Há 28 diferenças de quebra de linha para conferir em tela.
 
-**A rodada 77 foi concluída documentalmente em 20/12/2026.** Foram consolidados 1.500 registros: 1.347 manutenções provisórias, 10 preservações técnicas e 143 pendências editoriais. Nenhuma aprovação definitiva foi registrada nesta rodada. A cobertura acumulada chegou a 42.281 de 44.042 registros (96,00%). Restam 1.761 sem formalização, destinados à rodada 78. A conferência visual e os testes em jogo continuam pendentes.
+**Rodada 77 (20/12/2026):** 1.500 novos registros documentados, com 1.347 manutenções provisórias, 10 preservações técnicas e 143 pendências. A cobertura chegou a 42.281 registros (96,00%).
+
+**Rodada 78 (22/12/2026):** 1.500 novos registros documentados, com 1.331 manutenções provisórias e 169 pendências. A cobertura chegou a 43.781 registros (99,41%).
+
+**Rodada 79 (30/12/2026):** os últimos 261 registros narrativos foram documentados. A rodada registrou 215 manutenções provisórias, 7 preservações técnicas e 39 pendências editoriais. Houve 84 segundas leituras e 18 diferenças de quebra de linha sinalizadas para conferência em jogo.
 
 A pesquisa contextual e a revisão linguística são realizadas em conjunto, com verificações específicas das mecânicas de Pokémon Sun e da terminologia brasileira. As correções ainda precisam ser consolidadas, implementadas e testadas no jogo antes da próxima distribuição.
 
@@ -104,7 +108,7 @@ Os números representam registros ou relações, não necessariamente entidades 
 
 O painel acima é a referência de acompanhamento do ciclo atual. A contagem usa endereços únicos do corpus e inclui decisões provisórias, pendências e preservações técnicas; não equivale a um percentual de aprovação linguística final.
 
-Os gráficos e os números textuais acima refletem a consolidação parcial da rodada 78 (944 registros), em 20/12/2026. Os gráficos são gerados a partir de [dados consolidados](docs/progresso.json). A metodologia e o histórico atualizado estão em [Progresso](docs/PROGRESSO.md).
+Os gráficos usam os [dados consolidados](docs/progresso.json) até a rodada 79. Consulte o [histórico e a metodologia](docs/PROGRESSO.md) e as [métricas da rodada 79](.editorial/rodadas/079/metricas.json).
 
 ### Critérios de localização
 

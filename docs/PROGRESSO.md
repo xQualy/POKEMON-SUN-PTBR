@@ -27,14 +27,14 @@ A tradução inicial atingiu 100% dos registros traduzíveis (32.780/32.780), de
 
 <!-- PROGRESSO:START -->
 
-Atualização: **18/12/2026 · rodada 77**.
+Atualização: **30/12/2026 · rodada 79**.
 
 | Indicador | Quantidade | Cobertura |
 |---|---:|---:|
-| Registros com decisão documentada | 41.377 / 44.042 | 93,95% |
+| Registros com decisão documentada | 44.042 / 44.042 | 100,00% |
 | Textos gerais | 33.689 / 33.689 | 100,00% |
-| Textos narrativos | 7.688 / 10.353 | 74,26% |
-| Registros sem decisão documentada | 2.665 | 6,05% |
+| Textos narrativos | 10.353 / 10.353 | 100,00% |
+| Registros sem decisão documentada | 0 | 0,00% |
 
 | Rodada | Novos endereços | Cobertura acumulada |
 |---|---:|---:|
@@ -91,7 +91,9 @@ Atualização: **18/12/2026 · rodada 77**.
 | 74 | 1.500 | 37.781 (85,78%) |
 | 75 | 1.500 | 39.281 (89,19%) |
 | 76 | 1.500 | 40.781 (92,60%) |
-| 77 | 596 | 41.377 (93,95%) |
+| 77 | 1.500 | 42.281 (96,00%) |
+| 78 | 1.500 | 43.781 (99,41%) |
+| 79 | 261 | 44.042 (100,00%) |
 
 <!-- PROGRESSO:END -->
 
@@ -101,7 +103,13 @@ Entre as rodadas 45 e 56 houve conferências e pesquisa ainda não incorporadas 
 
 **Rodadas 73–75:** cada rodada fechou documentalmente com 1.500 novos endereços; na rodada 75 houve 547 segundas leituras, 149 pendências e 39 diferenças de quebra de linha para conferência visual. **A rodada 76 foi concluída documentalmente em 15/12/2026.** Foram consolidados 1.500 registros, com 326 segundas leituras e 147 pendências editoriais. Há 28 diferenças de quebra de linha para conferir em tela.
 
-**A rodada 77 está em andamento.** Dos 1.500 diálogos verificados pelo codec, 596 já têm decisão documentada. A auditoria incluiu 222 segundas leituras, com 45 pendências editoriais e 7 diferenças de quebra de linha sinalizadas para conferência visual. A cobertura acumulada chegou a 41.377 de 44.042 registros (93,95%). Restam 2.665 sem decisão documentada. A conferência visual e os testes em jogo continuam pendentes.
+**Rodada 77 (20/12/2026):** os 1.500 novos registros incluíram 1.347 manutenções provisórias, 10 preservações técnicas e 143 pendências. A cobertura chegou a 42.281 registros (96,00%).
+
+**[Rodada 78](../.editorial/rodadas/078/metricas.json) (22/12/2026):** foram documentados 1.500 registros narrativos, com 1.331 manutenções provisórias e 169 pendências. A cobertura chegou a 43.781 registros (99,41%). Houve 557 segundas leituras e 25 diferenças de quebra de linha sinalizadas para conferência.
+
+**[Rodada 79](../.editorial/rodadas/079/metricas.json) (30/12/2026):** os 261 registros narrativos restantes foram documentados, atingindo 44.042 de 44.042 (100%). A rodada registrou 215 manutenções provisórias, 7 preservações técnicas e 39 pendências: 16 contextuais, 17 técnicas, 4 linguísticas e 2 terminológicas. Houve 84 segundas leituras e 18 diferenças de quebra de linha sinalizadas para conferência.
+
+O [registro editorial](../.editorial/registro.json) cobre todo o corpus. As rodadas 78 e 79 não registraram aprovações definitivas, alterações no mod ou testes em jogo. A resolução das pendências e a validação em jogo continuam em aberto.
 
 
 ### Marcos do projeto
@@ -110,14 +118,14 @@ A barra de etapas no topo do README é gerada a partir de `docs/progresso.json`.
 
 ### Atualização dos gráficos
 
-O arquivo `docs/progresso.json` contém os dados consolidados usados por ambos os SVGs, pelo resumo do README e pela série de evolução. O gerador usa Node.js sem dependências externas e valida os denominadores, os subtotais e a continuidade da série. Os três gráficos incorporados no README recebem nomes versionados pela rodada e pelo total documentado, para evitar a exibição de versões antigas em cache; os caminhos canônicos também permanecem atualizados.
+O arquivo `docs/progresso.json` contém os dados consolidados usados pelos três gráficos, pelo resumo do README e pela série de evolução. O gerador usa Node.js sem dependências externas e valida os denominadores, os subtotais e a continuidade da série. Os três gráficos incorporados no README recebem nomes versionados pela rodada e pelo total documentado, para evitar a exibição de versões antigas em cache; os caminhos canônicos também permanecem atualizados.
 
 Na raiz do repositório:
 
 ```sh
 node tools/gerar_progresso.mjs --dossie /caminho/Dossie_Editorial.json --data AAAA-MM-DD
 node tools/gerar_progresso.mjs --check
-````
+```
 
 Também é possível regenerar os arquivos a partir do JSON existente com `node tools/gerar_progresso.mjs`. O comando não faz commit nem push. Os números do ciclo são importados do dossiê aprovado, não inferidos pelo número de commits. Os dados por frente incluem todos os endereços dos bancos selecionados, inclusive entradas reservadas; não são contagens de entidades únicas. O dossiê completo não precisa ser publicado.
 
